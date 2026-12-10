@@ -1,0 +1,9 @@
+name = "belgian-law-lean"
+version = "0.1.0"
+defaultTargets = ["BeLaw"]
+
+[[lean_lib]]
+name = "BeLaw"
+
+[[lean_lib]]
+name = "BeLawTest"
