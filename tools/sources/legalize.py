@@ -60,6 +60,8 @@ def dossier_code(dossier: str) -> int:
     seq = m.group(4)
     if seq.isdigit() and int(seq) >= 1000:
         raise LegalizeError(f"dossier number {dossier}: a sequence of four digits is not expected")
+    if not seq.isdigit() and len(seq) != 2:
+        raise LegalizeError(f"dossier number {dossier}: a sequence with letters must have two characters")
     return int("".join(m.groups()[:3])) * 10000 + (int(seq) if seq.isdigit() else 1000 + int(seq, 36))
 
 
@@ -89,7 +91,8 @@ def parse_file(text: str):
         for m in REVERSED.finditer(note):
             by_token.setdefault(m.start(3), (m.start(), m.group(2), m.group(3), m.group(1)))
         for _, kind, cited, art in sorted(by_token.values()):
-            notes.append((kind, cited, norm_label(art)))
+            if norm_label(art):   # `art. , 044` names no article: a reference without article
+                notes.append((kind, cited, norm_label(art)))
 
     sid = int(fields["identifier"])
     rank = fields.get("rank", "")
@@ -107,7 +110,9 @@ def load(md_dir: Path, snapshot_date: str) -> Snapshot:
     for path in files:
         try:
             doc, dossier, notes, n = parse_file(path.read_text(encoding="utf-8"))
-        except LegalizeError as e:
+            for _, cited, _ in notes:
+                dossier_code(cited)
+        except (LegalizeError, UnicodeDecodeError) as e:
             raise LegalizeError(f"{path.name}: {e}") from e
         if (dossier and dossier in by_dossier) or doc.sid in docs:
             raise LegalizeError(f"{path.name}: dossier number {dossier} or NUMAC {doc.sid} is in the directory two times")
@@ -172,6 +177,9 @@ def main(argv=None) -> int:
         return 1
     commit = subprocess.run(["git", "-C", str(Path(a.dir).parent), "rev-parse", "HEAD"],
                             capture_output=True, text=True).stdout.strip()
+    if not commit:
+        print(f"error: {Path(a.dir).parent} is not a Git clone; the commit of the copy is unknown", file=sys.stderr)
+        return 1
     counts = generate.write_all(snap, Path(a.out), Path(a.results),
                                 extra={"source_copy": "legalize-be", "source_commit": commit,
                                        "repeated_labels": repeated_labels(snap),

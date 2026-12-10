@@ -81,6 +81,10 @@ class NoteForms(unittest.TestCase):
         _, _, notes, tokens = notes_of("(NOTE : Confirmé par <L 2005-01-12/39, art. 169, 1°; En vigueur : 01-01-2005)")
         self.assertEqual((notes, tokens), ([("L", "2005-01-12/39", "169")], 1))
 
+    def test_note_without_article_number_is_no_relation(self):
+        _, _, notes, tokens = notes_of("<L 2003-08-05/32, art. , 044; **En vigueur :** 07-08-2003>")
+        self.assertEqual((notes, tokens), ([], 1))
+
     def test_reference_to_an_act_without_article_is_counted_apart(self):
         _, _, notes, tokens = notes_of("<Voir CN : 1947-08-29/30>", "<voir LC 1971-06-28/03>")
         self.assertEqual((notes, tokens), ([], 2))
@@ -92,6 +96,34 @@ class DossierCode(unittest.TestCase):
         self.assertEqual(legalize.dossier_code("2025-12-19/B5"), 202512191000 + int("B5", 36))
         self.assertNotEqual(legalize.dossier_code("2025-12-19/0A"), legalize.dossier_code("2025-12-19/10"))
         self.assertGreater(legalize.dossier_code("1831-02-07/01"), 9999999999, "a NUMAC has ten digits")
+
+    def test_sequence_that_can_collide_raises(self):
+        for seq in ("A", "ABC"):
+            with self.assertRaises(legalize.LegalizeError, msg=seq):
+                legalize.dossier_code(f"2025-12-19/{seq}")
+        self.assertEqual(legalize.dossier_code("2025-12-19/5"), legalize.dossier_code("2025-12-19/05"),
+                         "one digit and the same digit with a zero are one dossier number")
+
+    def test_error_in_a_file_names_the_file(self):
+        with tempfile.TemporaryDirectory() as d:
+            for f in FIX.glob("*.md"):
+                shutil.copy(f, d)
+            p = Path(d, "1867060850.md")
+            p.write_text(p.read_text(encoding="utf-8").replace("2025-12-19/B5", "2025-12-19/ABC"), encoding="utf-8")
+            with self.assertRaises(legalize.LegalizeError) as e:
+                legalize.load(Path(d), SNAP)
+            self.assertIn("1867060850.md", str(e.exception))
+            shutil.copy(FIX / "1867060850.md", d)
+            Path(d, "2025205555.md").write_bytes(b"\xff\xfe")
+            with self.assertRaises(legalize.LegalizeError) as e:
+                legalize.load(Path(d), SNAP)
+            self.assertIn("2025205555.md", str(e.exception))
+
+    def test_main_refuses_a_copy_that_is_not_a_git_clone(self):
+        with tempfile.TemporaryDirectory() as d:
+            for f in FIX.glob("*.md"):
+                shutil.copy(f, d)
+            self.assertEqual(legalize.main(["--dir", d, "--date", SNAP, "--out", d, "--results", d]), 1)
 
 
 class ParseFile(unittest.TestCase):

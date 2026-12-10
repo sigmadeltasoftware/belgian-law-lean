@@ -16,6 +16,7 @@ fi
 mkdir -p results/codex
 python3 -m tools.generate --slice "$SLICE" --cache cache --out . --results results/codex
 if [ -d "$COPY/be" ]; then
+  if [ -d justel-html ]; then echo "note: Justel comes from $COPY; justel-html/ is not used" >&2; fi
   python3 -m tools.sources.legalize --dir "$COPY/be" --date "$(git -C "$COPY" log -1 --format=%cs)" --out . --results results/justel
 elif [ -d justel-html ]; then
   python3 -m tools.sources.justel --html-dir justel-html --date "$JUSTEL_DATE" --out . --results results/justel
