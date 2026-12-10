@@ -22,7 +22,7 @@ def tiny(cn, body, title="1 JANUARI 2000. - Wet test."):
 
 class ParsePage(unittest.TestCase):
     def setUp(self):
-        self.doc, self.notes = justel.parse_page(page("1867060801"), SNAP)
+        self.doc, self.notes, self.tokens = justel.parse_page(page("1867060801"), SNAP)
 
     def test_document_fields(self):
         d = self.doc
@@ -74,8 +74,8 @@ class ParsePage(unittest.TestCase):
             self.assertIn(cited, self.notes)
 
     def test_ingevoegd_bij_note(self):
-        _, notes = justel.parse_page(tiny(2000010101, "<A NAME='Art.1'></A>Artikel <A HREF='#Art.2'> 1</A>. tekst "
-                                          "&lt;Ingevoegd bijW 2002-04-17/33, art. 3; <b> Inwerkingtreding : </b> 07-05-2002&gt;"), SNAP)
+        _, notes, _ = justel.parse_page(tiny(2000010101, "<A NAME='Art.1'></A>Artikel <A HREF='#Art.2'> 1</A>. tekst "
+                                             "&lt;Ingevoegd bijW 2002-04-17/33, art. 3; <b> Inwerkingtreding : </b> 07-05-2002&gt;"), SNAP)
         self.assertEqual(notes, [("W", 2002041733, "3")])
 
     def test_norm_label(self):
@@ -85,12 +85,20 @@ class ParsePage(unittest.TestCase):
         self.assertEqual(justel.norm_label("7bis "), "7bis")
         self.assertEqual(justel.norm_label("N1"), "N1")
 
+    def test_page_without_articles_raises(self):
+        with self.assertRaises(justel.JustelError):
+            justel.parse_page(tiny(2000010101, "<a name='art.1'></a>artikel 1. tekst"), SNAP)
+
+    def test_heading_without_line_end_raises(self):
+        with self.assertRaises(justel.JustelError):
+            justel.parse_page(tiny(2000010101, "<A NAME='Art.1'></A>Artikel 1. <A NAME='LNK0001' HREF='#LNKR0001'>TITEL I.</A> - x"), SNAP)
+
     def test_not_a_justel_page_raises(self):
         with self.assertRaises(justel.JustelError):
             justel.parse_page("<html><body>hello</body></html>", SNAP)
 
     def test_page_without_eli_takes_the_date_from_the_dossier_number(self):
-        doc, _ = justel.parse_page(tiny(2000010101, "<A NAME='Art.1'></A>Artikel <A HREF='#Art.2'> 1</A>. tekst"), SNAP)
+        doc, _, _ = justel.parse_page(tiny(2000010101, "<A NAME='Art.1'></A>Artikel <A HREF='#Art.2'> 1</A>. tekst"), SNAP)
         self.assertEqual((doc.type, doc.date, doc.numac), ("", "2000-01-01", 2000000001))
 
 
@@ -105,6 +113,15 @@ class Load(unittest.TestCase):
         self.assertEqual(s.doc_rels, ())
         self.assertEqual(len(s.art_rels), 18 + 7)
         self.assertEqual([r.rid for r in s.art_rels], list(range(1, 26)))
+        self.assertEqual(s.source_art_rels, 25, "each dossier-number token in the text is one citation")
+
+    def test_citation_that_the_pattern_misses_is_counted(self):
+        with tempfile.TemporaryDirectory() as d:
+            body = ("<A NAME='Art.1'></A>Artikel <A HREF='#Art.2'> 1</A>. tekst "
+                    "&lt;W 2000-02-02/02, Art 9; x&gt; &lt;W 2000-02-02/02, art. 3, 001; x&gt;")
+            (Path(d) / "a.html").write_text(tiny(2000010101, body), encoding="iso-8859-1")
+            s = justel.load(Path(d), SNAP)
+            self.assertEqual((len(s.art_rels), s.source_art_rels), (1, 2))
 
     def test_load_resolves_article_in_other_act(self):
         r = next(r for r in self.snap.art_rels if (r.host, r.target, r.nr) == (1867060801, 2014050511, "87"))

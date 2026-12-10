@@ -75,6 +75,25 @@ class CountsCheck(unittest.TestCase):
         p.write_text(re.sub(r"theorem \w+_doc_faults_\d+ : .*?decide \+kernel\n", "", p.read_text(), flags=re.S))
         self.assertTrue(check_counts.problems(self.pkg, self.results, "test"))
 
+    def test_counts_check_detects_relation_lost_before_the_generator(self):
+        import dataclasses
+        snap = hand_snapshot()
+        lost = dataclasses.replace(snap, doc_rels=snap.doc_rels[:-1], source_doc_rels=3, source_art_rels=11)
+        generate.write_all(lost, self.pkg, self.results, block=4, docs_per_module=2)
+        found = check_counts.problems(self.pkg, self.results, "test")
+        self.assertTrue(any("source" in line for line in found), found)
+
+    def test_counts_check_accepts_matching_source_totals(self):
+        import dataclasses
+        snap = dataclasses.replace(hand_snapshot(), source_doc_rels=3, source_art_rels=11)
+        generate.write_all(snap, self.pkg, self.results, block=4, docs_per_module=2)
+        self.assertEqual(check_counts.problems(self.pkg, self.results, "test"), [])
+
+    def test_generator_rejects_a_wrong_not_fetched_count(self):
+        import dataclasses
+        with self.assertRaises(ValueError):
+            generate.write_all(dataclasses.replace(hand_snapshot(), not_fetched=0), self.pkg, self.results)
+
     def test_counts_check_detects_changed_fault_total(self):
         p = self.results / "counts.json"
         p.write_text(p.read_text().replace('"art_faults": 3', '"art_faults": 2'))
@@ -144,11 +163,12 @@ class Readme(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             pkg = copy_package(Path(d) / "p", with_test_lib=False)
             counts = generate.write_all(hand_snapshot(), pkg, Path(d) / "r", block=4, docs_per_module=2)
-            build = {"build_seconds": 12, "requests": 34, "download_seconds": 56, "lean_version": "4.36.0"}
+            build = {"build_seconds": 12, "cached_replies": 34, "lean_version": "4.36.0"}
             justel_counts = dict(counts, snapshot_date="2026-12-10")
             out = render_readme.render((ROOT / "tools" / "README.template.md").read_text(),
                                        render_readme.values(counts, build, {"justel": justel_counts}))
             self.assertIn("## Justel sample", out)
+            self.assertIn("does not search", out.split("## What it does not prove")[1].split("\n## ")[0])
             self.assertNotIn("{{", out)
             self.assertIn("not an official version", out.split("\n## ")[0])
             self.assertIn("https://codex.vlaanderen.be", out.split("\n## ")[0])

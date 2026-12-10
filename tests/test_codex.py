@@ -200,10 +200,22 @@ class Load(unittest.TestCase):
         self.assertEqual(len(codex.list_ids(f)), 1201)
         self.assertEqual(len(f.urls), 3)
 
-    def test_paging_stops_on_an_empty_page(self):
+    def test_short_paging_raises(self):
         r = {f"{B}/WetgevingDocument?take=500&skip=0": page([{"Id": 1, "HeeftInhoud": False}], total=900),
              f"{B}/WetgevingDocument?take=500&skip=1": page([], total=900)}
-        self.assertEqual(len(codex.list_ids(FakeFetcher(r))), 1)
+        with self.assertRaises(codex.CodexError) as e:
+            codex.list_ids(FakeFetcher(r))
+        self.assertIn("WetgevingDocument", str(e.exception))
+
+    def test_reply_without_a_result_list_raises(self):
+        r = {f"{B}/WetgevingDocument?take=500&skip=0": {"Message": "An error has occurred."}}
+        with self.assertRaises(codex.CodexError):
+            codex.list_ids(FakeFetcher(r))
+
+    def test_snapshot_carries_the_totals_of_the_source(self):
+        s = codex.load(FakeFetcher(replies_for_load()), [1018092], [1018092])
+        self.assertEqual((s.source_doc_rels, s.source_art_rels), (4, 1))
+        self.assertEqual((len(s.doc_rels), len(s.art_rels)), (4, 1))
 
 
 if __name__ == "__main__":

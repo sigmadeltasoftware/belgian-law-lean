@@ -25,6 +25,11 @@ def cache_path(cache_dir: Path, url: str) -> Path:
     return Path(cache_dir) / digest[:2] / (digest[2:] + ".json")
 
 
+def cached_replies(cache_dir: Path) -> int:
+    """The number of replies in the cache. Each one is exactly one successful request."""
+    return sum(1 for _ in Path(cache_dir).glob("*/*.json"))
+
+
 class Fetcher:
     def __init__(self, cache_dir: Path, min_interval: float = 1.0, opener=None,
                  sleep=time.sleep, clock=time.monotonic):

@@ -253,13 +253,18 @@ def write_lean(snap, out: Path, block: int = 400, docs_per_module: int = 50) -> 
             entry["count"] += 1
     types = {kind: dict(sorted(group.items(), key=lambda kv: int(kv[0]))) for kind, group in sorted(types.items())}
     nodes = [x for d in snap.documents for x in d.nodes]
+    not_emitted = len(snap.art_rels) - sum(len(b) for b in art_blocks)
+    if not_emitted != snap.not_fetched:
+        raise ValueError(f"the generator leaves out {not_emitted} article relations, "
+                         f"but the adapter counted {snap.not_fetched} without target data")
     counts = {
         "source": snap.source, "snapshot_date": snap.date,
         "documents_indexed": len(snap.index), "documents_with_data": len(snap.documents),
         "nodes": len(nodes), "articles": sum(x.kind == "article" for x in nodes),
         "articles_live": sum(x.kind == "article" and x.live for x in nodes),
         "doc_rels": len(snap.doc_rels), "art_rels": sum(len(b) for b in art_blocks),
-        "art_rels_target_not_fetched": len(snap.art_rels) - sum(len(b) for b in art_blocks),
+        "art_rels_target_not_fetched": not_emitted,
+        "source_doc_rels": snap.source_doc_rels, "source_art_rels": snap.source_art_rels,
         "theorems": len(theorems), "block_size": block,
         **{key: len(rels) for key, rels in classes.items()},
         "relation_types": types,
@@ -307,11 +312,8 @@ def main(argv=None) -> int:
     f = Fetcher(Path(a.cache), min_interval=a.interval)
     snap = codex.load(f, s["docs"], s["deep"])
     counts = write_all(snap, Path(a.out), Path(a.results))
-    counts_path = Path(a.results) / "counts.json"
-    counts["requests_this_run"] = f.requests_made
+    print(f"requests in this run: {f.requests_made}", file=sys.stderr)
     print(json.dumps({k: v for k, v in counts.items() if k != "relation_types"}), file=sys.stderr)
-    del counts["requests_this_run"]
-    assert json.loads(counts_path.read_text()) == counts
     return 0
 
 

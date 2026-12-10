@@ -15,15 +15,23 @@ def in_force(start, end, snapshot_date: str) -> bool:
     return (not start or start[:10] <= snapshot_date) and (not end or end[:10] > snapshot_date)
 
 
+class CodexError(Exception):
+    """A reply of the Codex API does not have the expected content."""
+
+
 def _pages(f, url: str) -> list:
-    """All `ResultatenLijst` items of a paged call."""
+    """All `ResultatenLijst` items of a paged call. A reply that gives fewer items than its
+    `TotaalAantal` states is an error: a silent short list makes relations vanish."""
     items, total = [], None
     while total is None or len(items) < total:
-        reply = f.get_json(f"{url}?take={PAGE}&skip={len(items)}")
-        got = reply.get("ResultatenLijst") or []
-        total = reply.get("TotaalAantal") or 0
-        if not got:
-            break
+        page_url = f"{url}?take={PAGE}&skip={len(items)}"
+        reply = f.get_json(page_url)
+        if not isinstance(reply, dict) or not isinstance(reply.get("ResultatenLijst"), list) \
+                or not isinstance(reply.get("TotaalAantal"), int):
+            raise CodexError(f"{page_url}: no result list in the reply")
+        got, total = reply["ResultatenLijst"], reply["TotaalAantal"]
+        if not got and len(items) < total:
+            raise CodexError(f"{page_url}: {len(items)} items, but TotaalAantal is {total}")
         items.extend(got)
     return items
 
@@ -89,8 +97,10 @@ def load(f, doc_ids: list, deep_ids: list, progress=None) -> Snapshot:
     index = tuple(sorted(x["Id"] for x in list_ids(f)))
     deep = set(deep_ids)
     documents, doc_rels, art_rels = [], {}, {}
+    stated = {id(doc_rels): 0, id(art_rels): 0}   # items that the source returned, before any parse
 
     def keep(store, rels):
+        stated[id(store)] += len(rels)
         for r in rels:
             store.setdefault((r.rid, r.host, r.host_ver), r)
 
@@ -111,4 +121,5 @@ def load(f, doc_ids: list, deep_ids: list, progress=None) -> Snapshot:
     with_data = set(doc_ids)
     arts = tuple(art_rels.values())
     return Snapshot(SOURCE, date, index, tuple(documents), tuple(doc_rels.values()), arts,
-                    sum(1 for r in arts if r.target not in with_data))
+                    sum(1 for r in arts if r.target not in with_data),
+                    source_doc_rels=stated[id(doc_rels)], source_art_rels=stated[id(art_rels)])

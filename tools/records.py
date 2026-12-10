@@ -59,3 +59,7 @@ class Snapshot:
     doc_rels: tuple
     art_rels: tuple
     not_fetched: int     # article relations whose target document has no data
+    # The number of relations that the source states, counted without the parser of the adapter.
+    # -1 = the source gives no such number. `tools/check_counts.py` compares it with the Lean text.
+    source_doc_rels: int = -1
+    source_art_rels: int = -1

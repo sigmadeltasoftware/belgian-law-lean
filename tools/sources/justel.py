@@ -30,6 +30,7 @@ TITLE_ATTR = re.compile(r"title='[^']*'")
 PART = re.compile(r"(?=<A NAME='(?:LNK\d+|Art\.[^']*)')")
 HEADING = re.compile(r"<A NAME='LNK\d+'[^>]*>(.*?)<BR>", re.S | re.I)
 ARTICLE = re.compile(r"<A NAME='Art\.([^']*)'")
+DOSSIER_TOKEN = re.compile(r"\d{4}-\d{2}-\d{2}/\d+")
 CITATION = re.compile(r"([A-Z][A-Za-z.]{0,8}) (?:<A [^>]*>)?(\d{4})-(\d{2})-(\d{2})/(\d+)(?:</A>)?\s*, art\. ?([^,;&<)]+)")
 TAG = re.compile(r"<[^>]*>")
 SUP = re.compile(r"<sup>.*?</sup>", re.S | re.I)
@@ -49,7 +50,9 @@ def _plain(fragment: str) -> str:
 
 
 def parse_page(html: str, snapshot_date: str):
-    """The document of one page, and its citations as (act kind, dossier number, article label)."""
+    """The document of one page, its citations as (act kind, dossier number, article label), and
+    the number of dossier-number tokens in the text. Each token is a citation; if the citation
+    pattern misses one, the two numbers differ and `tools/check_counts.py` reports it."""
     start = TEXT_START.search(html)
     dossier = DOSSIER.search(html)
     if not start or not dossier:
@@ -68,6 +71,8 @@ def parse_page(html: str, snapshot_date: str):
     nodes, notes, stack, last_heading = [], [], [], 0   # stack: (rank, index + 1) of the open ranked headings
     for part in PART.split(text)[1:]:
         heading = HEADING.match(part)
+        if part.startswith("<A NAME='LNK") and not heading:
+            raise JustelError("a heading has no line end; the page format is not the expected one")
         if heading:
             label = _plain(heading.group(1))
             word = label.split(" ")[0].lower() if label else ""
@@ -87,10 +92,12 @@ def parse_page(html: str, snapshot_date: str):
         for kind, y, m, d, n, art in CITATION.findall(part):
             notes.append((kind, int(f"{y}{m}{d}{int(n):02d}"), norm_label(htmllib.unescape(art))))
 
+    if not any(n.kind == "article" for n in nodes):
+        raise JustelError("no article found; the page format is not the expected one")
     doc = Document(source=SOURCE, sid=sid, numac=int(numac.group(1)) if numac else 0,
                    type=eli.group(1) if eli else "", title="", date=date, federal=True,
                    has_content=True, in_force=in_force, nodes=tuple(nodes))
-    return doc, notes
+    return doc, notes, len(DOSSIER_TOKEN.findall(text))
 
 
 def load(html_dir: Path, snapshot_date: str) -> Snapshot:
@@ -100,15 +107,15 @@ def load(html_dir: Path, snapshot_date: str) -> Snapshot:
     parsed = {}
     for path in files:
         try:
-            doc, notes = parse_page(path.read_text(encoding="iso-8859-1"), snapshot_date)
+            doc, notes, tokens = parse_page(path.read_text(encoding="iso-8859-1"), snapshot_date)
         except JustelError as e:
             raise JustelError(f"{path.name}: {e}") from e
         if doc.sid in parsed:
             raise JustelError(f"{path.name}: dossier number {doc.sid} is in the directory two times")
-        parsed[doc.sid] = (doc, notes)
+        parsed[doc.sid] = (doc, notes, tokens)
 
     labels = {sid: {} for sid in parsed}
-    for sid, (doc, _) in parsed.items():
+    for sid, (doc, _, _) in parsed.items():
         for node in doc.nodes:
             if node.kind == "article":
                 labels[sid].setdefault(node.label, node.sid)
@@ -120,7 +127,8 @@ def load(html_dir: Path, snapshot_date: str) -> Snapshot:
                                     target=target, art=labels.get(target, {}).get(nr, 0), ver=0, nr=nr))
     index = tuple(sorted(set(parsed) | {r.target for r in rels}))
     return Snapshot(SOURCE, snapshot_date, index, tuple(parsed[sid][0] for sid in sorted(parsed)), (),
-                    tuple(rels), sum(1 for r in rels if r.target not in parsed))
+                    tuple(rels), sum(1 for r in rels if r.target not in parsed),
+                    source_art_rels=sum(p[2] for p in parsed.values()))
 
 
 def main(argv=None) -> int:

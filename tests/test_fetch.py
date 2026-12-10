@@ -127,6 +127,17 @@ class FetchTests(unittest.TestCase):
             self.assertEqual(len(opener.requests), 1)
             self.assertEqual(json.loads(p.read_text()), {"a": 1})
 
+    def test_cached_replies_counts_one_for_each_url(self):
+        from tools.fetch import cached_replies
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(cached_replies(Path(tmp)), 0)
+            f, _, _ = make(tmp, [OK, OK])
+            f.get_json("https://x/a")
+            f.get_json("https://x/b")
+            f.get_json("https://x/a")
+            self.assertEqual(cached_replies(Path(tmp)), 2)
+            self.assertEqual(cached_replies(Path(tmp) / "absent"), 0)
+
     def test_user_agent_has_no_personal_data(self):
         self.assertEqual(USER_AGENT, "belgian-law-lean/0.1 (research)")
         with tempfile.TemporaryDirectory() as tmp:
