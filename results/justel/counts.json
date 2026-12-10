@@ -1,0 +1,29 @@
+{
+ "source": "justel",
+ "snapshot_date": "2026-12-10",
+ "documents_indexed": 169,
+ "documents_with_data": 2,
+ "nodes": 1286,
+ "articles": 1039,
+ "articles_live": 1039,
+ "doc_rels": 0,
+ "art_rels": 1,
+ "art_rels_target_not_fetched": 1518,
+ "theorems": 6,
+ "block_size": 400,
+ "doc_faults": 0,
+ "art_doc_faults": 0,
+ "art_no_content": 0,
+ "art_faults": 0,
+ "art_nr_faults": 0,
+ "art_not_live": 0,
+ "art_old_ver": 0,
+ "relation_types": {
+  "doc_art": {
+   "1": {
+    "name": "W",
+    "count": 1519
+   }
+  }
+ }
+}

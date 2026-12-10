@@ -18,9 +18,12 @@ def render(template: str, values: dict) -> str:
     return re.sub(r"\{\{(\w+)(\|,)?\}\}", fill, template)
 
 
-def values(counts: dict, build: dict) -> dict:
+def values(counts: dict, build: dict, extra: dict = None) -> dict:
+    """The template values. The counts of each source in `extra` enter with the prefix `<source>_`."""
     out = {k: v for k, v in counts.items() if not isinstance(v, dict)}
     out.update(build)
+    for source, other in (extra or {}).items():
+        out.update({f"{source}_{k}": v for k, v in other.items() if not isinstance(v, dict)})
     names = {"doc": "document", "ver": "article version", "art": "article"}
     rows = [f"| {names[kind.split('_')[0]]} | {names[kind.split('_')[1]]} | {tid} | {t['name']} | {t['count']:,} |"
             for kind, types in counts.get("relation_types", {}).items() for tid, t in types.items()]
@@ -35,7 +38,9 @@ def main(argv=None) -> int:
     build = json.loads((root / "results" / "codex" / "build.json").read_text())
     template = (root / "tools" / "README.template.md").read_text()
     note = "<!-- Generated from tools/README.template.md by tools/render_readme.py. Edit the template. -->\n"
-    (root / "README.md").write_text(note + render(template, values(counts, build)))
+    extra = {p.parent.name: json.loads(p.read_text())
+             for p in sorted((root / "results").glob("*/counts.json")) if p.parent.name != "codex"}
+    (root / "README.md").write_text(note + render(template, values(counts, build, extra)))
     return 0
 
 

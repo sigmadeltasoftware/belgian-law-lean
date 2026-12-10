@@ -96,12 +96,48 @@ class Readme(unittest.TestCase):
         self.assertIn("| document | document | 1 | Wijzigt | 1,200 |", values["relation_types_table"])
         self.assertIn("| article version | article | 7 | Zie ook | 3 |", values["relation_types_table"])
 
+    def test_justel_keys_have_prefix(self):
+        values = render_readme.values({"n": 1}, {}, {"justel": {"art_rels": 7, "relation_types": {}}})
+        self.assertEqual(values["justel_art_rels"], 7)
+        self.assertEqual(values["n"], 1)
+        self.assertNotIn("justel_relation_types", values)
+
+    def test_generated_justel_package_builds(self):
+        from tests.leanutil import lake_build
+        from tools.sources import justel
+        with tempfile.TemporaryDirectory() as d:
+            pkg = copy_package(Path(d) / "p", with_test_lib=False)
+            snap = justel.load(ROOT / "tests" / "fixtures" / "justel", "2026-12-10")
+            counts = generate.write_all(snap, pkg, Path(d) / "r")
+            self.assertEqual((counts["art_rels"], counts["art_faults"], counts["art_rels_target_not_fetched"]), (1, 0, 24))
+            self.assertEqual(check_counts.problems(pkg, Path(d) / "r", "justel"), [])
+            self.assertEqual(check_lean_source.problems(pkg), [])
+            r = lake_build("BeLaw", pkg)
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+
+    def test_justel_fault_is_proved(self):
+        from tests.leanutil import lake_build
+        from tools.sources import justel
+        with tempfile.TemporaryDirectory() as d:
+            src = Path(d) / "html"
+            src.mkdir()
+            for p in (ROOT / "tests" / "fixtures" / "justel").glob("*.html"):
+                text = p.read_text(encoding="iso-8859-1")
+                (src / p.name).write_text(text.replace("art. 87, 109", "art. 88, 109"), encoding="iso-8859-1")
+            pkg = copy_package(Path(d) / "p", with_test_lib=False)
+            counts = generate.write_all(justel.load(src, "2026-12-10"), pkg, Path(d) / "r")
+            self.assertEqual((counts["art_rels"], counts["art_faults"]), (1, 1))
+            r = lake_build("BeLaw", pkg)
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+
     def test_template_has_no_digit_run_outside_placeholders(self):
         text = (ROOT / "tools" / "README.template.md").read_text()
         text = re.sub(r"\{\{.*?\}\}", "", text)
         text = re.sub(r"https?://\S+", "", text)
         text = re.sub(r"`[^`\n]*`", "", text)
         text = re.sub(r"\b\d{4}-\d{2}-\d{2}\b", "", text)
+        months = "January|February|March|April|May|June|July|August|September|October|November|December"
+        text = re.sub(rf"\b\d{{1,2}} (?:{months}) \d{{4}}\b", "", text)   # the date in the name of an act
         self.assertEqual(re.findall(r"\d{3,}", text), [])
 
     def test_template_renders_with_generated_counts(self):
@@ -109,8 +145,10 @@ class Readme(unittest.TestCase):
             pkg = copy_package(Path(d) / "p", with_test_lib=False)
             counts = generate.write_all(hand_snapshot(), pkg, Path(d) / "r", block=4, docs_per_module=2)
             build = {"build_seconds": 12, "requests": 34, "download_seconds": 56, "lean_version": "4.36.0"}
+            justel_counts = dict(counts, snapshot_date="2026-12-10")
             out = render_readme.render((ROOT / "tools" / "README.template.md").read_text(),
-                                       render_readme.values(counts, build))
+                                       render_readme.values(counts, build, {"justel": justel_counts}))
+            self.assertIn("## Justel sample", out)
             self.assertNotIn("{{", out)
             self.assertIn("not an official version", out.split("\n## ")[0])
             self.assertIn("https://codex.vlaanderen.be", out.split("\n## ")[0])

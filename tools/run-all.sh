@@ -13,10 +13,16 @@ t1=$(date +%s)
 requests=$(python3 -c "import json,sys; print(json.loads(open('results-generate.log').read().strip().splitlines()[-1])['requests_this_run'])")
 rm -f results-generate.log
 
+# Justel: only from saved pages in justel-html/. This project has no Justel download.
+if [ -d justel-html ]; then
+  python3 -m tools.sources.justel --html-dir justel-html --date "${JUSTEL_DATE:?set JUSTEL_DATE to the day the pages were saved}" --out . --results results/justel
+fi
+
 python3 -m tools.check_lean_source .
 lake build
 t2=$(date +%s)
 python3 -m tools.check_counts codex .
+if [ -d BeLaw/Justel ]; then python3 -m tools.check_counts justel .; fi
 
 # Keep the download numbers of the last run that made requests.
 python3 - "$requests" "$((t1 - t0))" "$((t2 - t1))" <<'PY'

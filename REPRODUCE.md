@@ -27,6 +27,20 @@ If the download stops, start the script again. It continues from the cache.
 The Codex changes each day. A new run on a later day gives a later snapshot date and can give
 other numbers. To repeat the committed numbers exactly, you need the cache of that day.
 
+## The Justel sample
+
+This project does not download Justel. The site disallows that in `robots.txt`.
+
+To repeat the sample, save the Dutch Justel page of each act by hand to `justel-html/`, one
+`.html` file for each act. Then run:
+
+```sh
+JUSTEL_DATE=2026-12-10 tools/run-all.sh
+```
+
+`JUSTEL_DATE` is the day you saved the pages. Without `justel-html/`, the script keeps the
+committed Justel results.
+
 ## The tests
 
 ```sh

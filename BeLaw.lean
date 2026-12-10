@@ -12,3 +12,6 @@ import BeLaw.Codex.D.D00001
 import BeLaw.Codex.D.D00002
 import BeLaw.Codex.D.D00003
 import BeLaw.Codex.Index
+import BeLaw.Justel.C.C00000
+import BeLaw.Justel.D.D00000
+import BeLaw.Justel.Index

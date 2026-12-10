@@ -100,6 +100,37 @@ is in the contents table of its document, and that article has no version on the
 The Codex lists only the versions in force in its contents table. Thus an older version is not
 in the data, and the check cannot say if such a version exists.
 
+## Justel sample
+
+[Justel](https://www.ejustice.just.fgov.be/cgi_loi/welcome.pl) is the consolidated federal
+legislation. Its site disallows automated download of act pages in `robots.txt`, and this
+project obeys that. Thus the repository has **no Justel download**. The adapter
+`tools/sources/justel.py` reads pages that a person saved to a local directory.
+
+The sample is **{{justel_documents_with_data}} acts**, saved on {{justel_snapshot_date}}: the
+Strafwetboek of 8 June 1867 and the act of 5 May 2014 on internment. It shows that the method
+works on federal law. It says nothing about federal law as a whole.
+
+A Justel page has one machine-readable reference: the amendment note, for example
+`<W 2014-05-05/11, art. 87, …>`. The note cites an act by its dossier number and one article of
+that act. Each citation is one relation.
+
+- The two acts have {{justel_nodes|,}} headings and articles.
+- Their notes hold {{justel_art_rels_target_not_fetched|,}} citations of an act that is not in
+  the sample. Those are not in Lean and are not checked.
+- {{justel_art_rels|,}} citation points at an act in the sample. The kernel checked it in
+  {{justel_theorems}} theorems. Faults: {{justel_art_faults}}.
+
+The checked citation is the note at article 71 of the Strafwetboek. It cites article 87 of the
+act of 5 May 2014, and that act has an article 87.
+
+One limit is specific to Justel. A note cites the article of the amending act as that act was
+enacted. Justel shows the amending act as it stands today. If that article was renumbered or
+removed later, the check reports a fault that is not an error in the law.
+
+A full Justel data set needs a permission of FPS Justice for an automated download, or an
+official open data set. Neither exists in this project.
+
 ## How it works
 
 1. **Download.** `tools/fetch.py` requests the Codex API at one request for each second. Each
@@ -126,7 +157,7 @@ in the data, and the check cannot say if such a version exists.
   from one seed document ([`slice/codex-slice.json`](slice/codex-slice.json)). The full run
   needs a download of more than one day. See [REPRODUCE.md](REPRODUCE.md).
 - **Flemish scope.** The Codex holds Flemish law and the federal texts that Flanders needs.
-  It is not all Belgian law. Justel, the federal source, is the next source.
+  It is not all Belgian law. Justel, the federal source, is a sample of two acts only.
 - **Dutch only.** The Codex has no French or German text.
 - **No history.** The data holds the versions in force on the snapshot date.
 - **Article-hosted relations** are downloaded only for a part of the slice (the `deep` list in
@@ -142,6 +173,8 @@ in the data, and the check cannot say if such a version exists.
 
 - **Data:** Vlaamse Codex open data API, `https://codex.opendata.api.vlaanderen.be/api`. The
   licence of this API is not verified. Do not publish the generated data before that is clear.
+- **Justel sample:** two pages of `https://www.ejustice.just.fgov.be`, saved one time. Justel
+  is not an official version of the law.
 - **Code:** MIT, see [LICENSE](LICENSE). The licence covers the code, not the law.
 
 ## Reproduce
