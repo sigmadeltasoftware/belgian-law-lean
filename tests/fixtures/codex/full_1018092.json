@@ -1,0 +1,226 @@
+{
+ "Info": {
+  "Errata": null,
+  "WetgevingDocumentRelaties": null,
+  "WetgevingArtikelRelaties": null,
+  "ExterneLinks": null
+ },
+ "Document": {
+  "BSDatum": "2009-07-07T00:00:00",
+  "BSPagina": 46145,
+  "StartDatum": "2011-01-01T00:00:00",
+  "EindDatum": null,
+  "StartDatumConditie": "SpecifiedDate",
+  "EindDatumConditie": "SpecifiedDate",
+  "Commentaar": "Dit decreet wordt aangehaald als \"het Energiedecreet\".<br /><br />* Het Hof van Beroep te Antwerpen stelde een prejudiciële vraag over de toepassing van artikel 1.1.3, 40/1°, al dan niet in samenhang gelezen met artikel 5.1.3, van dit decreet. Die zaak heeft rolnummer 8686 en is nog hangende. <br /><br />De oorspronkelijke titel XIV van dit decreet zou in werking treden op een door de Vlaamse Regering te bepalen datum. Dit gebeurde echter niet. Titel XIV werd met ingang van 1 januari 2015 vervangen bij artikel 100 van het decreet van 19 december 2014.",
+  "IsFederaal": false,
+  "KbNummer": null,
+  "Numac": 2009035580,
+  "Opmerkingen": [],
+  "MetaData": [
+   {
+    "Rel": "Structuur",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1018092/Structuur"
+   },
+   {
+    "Rel": "DocumentRelaties",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1018092/DocumentRelaties"
+   },
+   {
+    "Rel": "ArtikelversieRelaties",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1018092/ArtikelversieRelaties"
+   },
+   {
+    "Rel": "Themas",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1018092/Themas"
+   },
+   {
+    "Rel": "Trefwoorden",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1018092/Trefwoorden"
+   },
+   {
+    "Rel": "Errata",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1018092/Errata"
+   },
+   {
+    "Rel": "ExterneLinks",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1018092/ExterneLinks"
+   },
+   {
+    "Rel": "HoofdstukVersieRelaties",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1018092/HoofdstukVersieRelaties"
+   }
+  ],
+  "Opschrift": "houdende algemene bepalingen betreffende het energiebeleid [citeeropschrift: \"het Energiedecreet\"]",
+  "Datum": "2009-05-08T00:00:00",
+  "WetgevingDocumentType": "Decreet",
+  "HeeftInhoud": true,
+  "Link": {
+   "Rel": "self",
+   "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1018092"
+  },
+  "Id": 1018092
+ },
+ "Inhoudstafel": {
+  "Items": [
+   {
+    "ItemType": "H",
+    "Titel": "TITEL I. ALGEMENE BEPALINGEN",
+    "Items": [
+     {
+      "ArtikelType": "ART.",
+      "ItemType": "A",
+      "Titel": "1.1.1.",
+      "Items": [
+       {
+        "StartDatum": "2011-01-01T00:00:00",
+        "EindDatum": null,
+        "StartDatumConditie": "SpecifiedDate",
+        "EindDatumConditie": "SpecifiedDate",
+        "ArtikelType": "ART.",
+        "ItemType": "AV",
+        "Titel": "1.1.1. (01/01/2011 - ...)",
+        "Items": null,
+        "Versions": [],
+        "Link": {
+         "Rel": "self",
+         "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikelVersie/1135858"
+        },
+        "Id": 1135858
+       }
+      ],
+      "Versions": [],
+      "Link": {
+       "Rel": "self",
+       "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikel/1111457"
+      },
+      "Id": 1111457
+     },
+     {
+      "ArtikelType": "ART.",
+      "ItemType": "A",
+      "Titel": "1.1.2.",
+      "Items": [
+       {
+        "StartDatum": "2026-05-07T00:00:00",
+        "EindDatum": null,
+        "StartDatumConditie": "SpecifiedDate",
+        "EindDatumConditie": "SpecifiedDate",
+        "ArtikelType": "ART.",
+        "ItemType": "AV",
+        "Titel": "1.1.2. (07/05/2026 - ...)",
+        "Items": null,
+        "Versions": [],
+        "Link": {
+         "Rel": "self",
+         "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikelVersie/1542356"
+        },
+        "Id": 1542356
+       }
+      ],
+      "Versions": [],
+      "Link": {
+       "Rel": "self",
+       "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikel/1111458"
+      },
+      "Id": 1111458
+     }
+    ],
+    "Versions": [],
+    "Link": {
+     "Rel": "self",
+     "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingHoofdstuk/1045597"
+    },
+    "Id": 1045597
+   },
+   {
+    "ItemType": "H",
+    "Titel": "TITEL III. INSTELLINGEN",
+    "Items": [
+     {
+      "ItemType": "H",
+      "Titel": "HOOFDSTUK 1. De Vlaamse Regulator van de Elektriciteits- en Gasmarkt",
+      "Items": [
+       {
+        "ItemType": "H",
+        "Titel": "Afdeling I. Oprichting",
+        "Items": [
+         {
+          "ArtikelType": "ART.",
+          "ItemType": "A",
+          "Titel": "3.1.1.",
+          "Items": [
+           {
+            "StartDatum": "2025-01-01T00:00:00",
+            "EindDatum": null,
+            "StartDatumConditie": "SpecifiedDate",
+            "EindDatumConditie": "SpecifiedDate",
+            "ArtikelType": "ART.",
+            "ItemType": "AV",
+            "Titel": "3.1.1. (01/01/2025 - ...)",
+            "Items": null,
+            "Versions": [],
+            "Link": {
+             "Rel": "self",
+             "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikelVersie/1507282"
+            },
+            "Id": 1507282
+           }
+          ],
+          "Versions": [],
+          "Link": {
+           "Rel": "self",
+           "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikel/1111461"
+          },
+          "Id": 1111461
+         }
+        ],
+        "Versions": [],
+        "Link": {
+         "Rel": "self",
+         "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingHoofdstuk/1045601"
+        },
+        "Id": 1045601
+       }
+      ],
+      "Versions": [],
+      "Link": {
+       "Rel": "self",
+       "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingHoofdstuk/1045600"
+      },
+      "Id": 1045600
+     }
+    ],
+    "Versions": [],
+    "Link": {
+     "Rel": "self",
+     "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingHoofdstuk/1045599"
+    },
+    "Id": 1045599
+   },
+   {
+    "ArtikelType": "",
+    "ItemType": "A",
+    "Titel": "4.1.11/9.",
+    "Items": [],
+    "Versions": [],
+    "Link": {
+     "Rel": "self",
+     "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikel/1340656"
+    },
+    "Id": 1340656
+   }
+  ],
+  "Versions": null,
+  "Link": {
+   "Rel": "self",
+   "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1018092/Structuur"
+  }
+ },
+ "Inhoud": {},
+ "Link": {
+  "Rel": "self",
+  "Href": "0"
+ },
+ "Id": 0
+}

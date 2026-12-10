@@ -36,7 +36,7 @@ def T.at {α : Type} : T α → Nat → Option α
     - `sid`: the id of the element in the source.
     - `parent`: heap code of the heading that contains it, `0` = the document.
     - `live`: an article with a version in force on the snapshot date. A heading is `true`.
-    - `versions`: the source ids of all versions of an article.
+    - `versions`: the source ids of the versions of an article that the source lists.
     - `cur`: the source id of the version in force, `0` if there is none. -/
 structure Node where
   kind : String
@@ -102,11 +102,12 @@ def docFaults (index : T Nat) : List DocRel → List Nat
 def ArtRel.docOk (index : T Nat) (q : ArtRel) : Bool :=
   BeLaw.docOk index q.tgt q.ipos && q.doc.sid == q.tgt
 
-/-- The article node that `q` claims: an article at `q.pos` with source id `q.art` that has
-    version `q.ver`. -/
+/-- The article node that `q` claims: an article at `q.pos` with source id `q.art`.
+    The version `q.ver` is not compared with `versions`: the source lists only the versions in
+    force, so an older version is not in the data. `artOldVer` reports that case. -/
 def ArtRel.hit (q : ArtRel) : Option Node :=
   match q.doc.nodes.at q.pos with
-  | some x => if x.kind == "article" && x.sid == q.art && x.versions.contains q.ver then some x else none
+  | some x => if x.kind == "article" && x.sid == q.art then some x else none
   | none => none
 
 /-- The ids of the relations for which `p` is true, in order. -/
@@ -122,7 +123,7 @@ def artDocFaults (index : T Nat) : List ArtRel → List Nat :=
 def artNoContent (index : T Nat) : List ArtRel → List Nat :=
   pick fun q => q.docOk index && !q.doc.hasContent
 
-/-- Article relations into a document with content that has no such article or version. -/
+/-- Article relations into a document with content that has no such article. -/
 def artFaults (index : T Nat) : List ArtRel → List Nat :=
   pick fun q => q.docOk index && q.doc.hasContent && q.hit.isNone
 
@@ -140,7 +141,8 @@ def artNotLive (index : T Nat) : List ArtRel → List Nat :=
     | some x => !x.live
     | none => false
 
-/-- Article relations that resolve to a live article, but to a version that is not in force. -/
+/-- Article relations that resolve to a live article, but name a version that is not the
+    version in force (an older or a future version). -/
 def artOldVer (index : T Nat) : List ArtRel → List Nat :=
   pick fun q => q.docOk index && q.doc.hasContent &&
     match q.hit with

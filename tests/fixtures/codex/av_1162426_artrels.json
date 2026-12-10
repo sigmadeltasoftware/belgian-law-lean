@@ -1,0 +1,28 @@
+{
+ "TotaalAantal": 1,
+ "ResultatenLijst": [
+  {
+   "WetgevingArtikelVersieId": 1136056,
+   "WetgevingArtikelId": 1111634,
+   "WetgevingDocumentId": 1018092,
+   "Opschrift": "houdende algemene bepalingen betreffende het energiebeleid [citeeropschrift: \"het Energiedecreet\"]",
+   "Datum": "2009-05-08T00:00:00",
+   "BSDatum": "2009-07-07T00:00:00",
+   "BSPagina": "46145",
+   "RelatieType": "Zie ook",
+   "RelatieTypeId": 7,
+   "WetgevingDocumentType": "Decreet",
+   "ArtikelNummer": "15.3.8.",
+   "StartDatum": "2011-01-01T00:00:00",
+   "EindDatum": "0001-01-01T00:00:00",
+   "StartDatumConditie": "SpecifiedDate",
+   "EindDatumConditie": "SpecifiedDate",
+   "Geerfd": false,
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingArtikelversie/1162426/ArtikelversieRelaties/1041866"
+   },
+   "Id": 1041866
+  }
+ ]
+}

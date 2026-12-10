@@ -1,0 +1,61 @@
+"""Neutral records. Each source adapter emits these; the generator reads only these."""
+from dataclasses import dataclass
+
+
+@dataclass(frozen=True)
+class Node:
+    sid: int
+    kind: str            # "heading" or "article"
+    label: str
+    parent: int          # index + 1 in Document.nodes; 0 = the document
+    live: bool
+    versions: tuple
+    cur: int             # version in force; 0 = none
+
+
+@dataclass(frozen=True)
+class Document:
+    source: str
+    sid: int
+    numac: int
+    type: str
+    title: str
+    date: str
+    federal: bool
+    has_content: bool
+    in_force: bool
+    nodes: tuple
+
+
+@dataclass(frozen=True)
+class DocRelation:
+    rid: int
+    host: int
+    host_ver: int        # article version that is the host; 0 = the document
+    rtype: int
+    rtype_name: str
+    target: int
+
+
+@dataclass(frozen=True)
+class ArtRelation:
+    rid: int
+    host: int
+    host_ver: int
+    rtype: int
+    rtype_name: str
+    target: int
+    art: int
+    ver: int
+    nr: str
+
+
+@dataclass(frozen=True)
+class Snapshot:
+    source: str
+    date: str
+    index: tuple         # all document ids of the source, sorted
+    documents: tuple     # the documents with data
+    doc_rels: tuple
+    art_rels: tuple
+    not_fetched: int     # article relations whose target document has no data

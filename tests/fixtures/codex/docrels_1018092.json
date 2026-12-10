@@ -1,0 +1,53 @@
+{
+ "TotaalAantal": 3,
+ "ResultatenLijst": [
+  {
+   "WetgevingDocumentId": 1006784,
+   "Opschrift": "Gerechtelijk wetboek",
+   "Datum": "1967-10-10T00:00:00",
+   "BSDatum": "1967-10-31T00:00:00",
+   "BSPagina": 11360,
+   "RelatieType": "Wijzigt",
+   "RelatieTypeId": 1,
+   "WetgevingDocumentType": "Wetboek",
+   "HeeftInhoud": false,
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1018092/DocumentRelaties/1017093"
+   },
+   "Id": 1017093
+  },
+  {
+   "WetgevingDocumentId": 1005163,
+   "Opschrift": "[tot regeling van de rol van de lokale adviescommissie in het kader van het recht op minimumlevering van elektriciteit, gas en water][en de levering van thermische energie]",
+   "Datum": "1996-12-20T00:00:00",
+   "BSDatum": "1997-02-08T00:00:00",
+   "BSPagina": 2527,
+   "RelatieType": "Wijzigt",
+   "RelatieTypeId": 1,
+   "WetgevingDocumentType": "Decreet",
+   "HeeftInhoud": true,
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1018092/DocumentRelaties/1017094"
+   },
+   "Id": 1017094
+  },
+  {
+   "WetgevingDocumentId": 1007112,
+   "Opschrift": "op de elektriciteitsvoorziening",
+   "Datum": "1925-03-10T00:00:00",
+   "BSDatum": null,
+   "BSPagina": 0,
+   "RelatieType": "Heft op",
+   "RelatieTypeId": 2,
+   "WetgevingDocumentType": "Wet",
+   "HeeftInhoud": false,
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1018092/DocumentRelaties/1017095"
+   },
+   "Id": 1017095
+  }
+ ]
+}

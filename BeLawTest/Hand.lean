@@ -43,9 +43,9 @@ theorem at_absent : index.at 4 = none := by decide +kernel
 theorem doc_faults : docFaults index docRels = [2, 3] := by decide +kernel
 theorem art_doc_faults : artDocFaults index artRels = [12] := by decide +kernel
 theorem art_no_content : artNoContent index artRels = [13] := by decide +kernel
-theorem art_faults : artFaults index artRels = [14, 15, 19] := by decide +kernel
+theorem art_faults : artFaults index artRels = [14, 19] := by decide +kernel
 theorem art_nr_faults : artNrFaults index artRels = [16] := by decide +kernel
 theorem art_not_live : artNotLive index artRels = [17] := by decide +kernel
-theorem art_old_ver : artOldVer index artRels = [18] := by decide +kernel
+theorem art_old_ver : artOldVer index artRels = [15, 18] := by decide +kernel
 
 end BeLawTest

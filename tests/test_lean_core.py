@@ -8,8 +8,8 @@ from tests.leanutil import ROOT, copy_package, lake_build
 MUTATIONS = [
     ("a claimed position changes", "⟨11, 5, 0, 20, 1, d20, 101, 1002, \"1.\", 2⟩",
      "⟨11, 5, 0, 20, 1, d20, 101, 1002, \"1.\", 3⟩"),
-    ("an entry leaves a fault list", "artFaults index artRels = [14, 15, 19]",
-     "artFaults index artRels = [14, 19]"),
+    ("an entry leaves a fault list", "artFaults index artRels = [14, 19]",
+     "artFaults index artRels = [14]"),
     ("an entry enters a fault list", "docFaults index docRels = [2, 3]",
      "docFaults index docRels = [1, 2, 3]"),
 ]

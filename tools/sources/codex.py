@@ -1,0 +1,106 @@
+"""Adapter for the Vlaamse Codex open data API: source JSON → neutral records.
+
+A relation in the Codex is one record that the API shows from both sides, with the same `Id`
+and the inverse type name. This adapter stores each view: one for each (relation, host).
+"""
+from tools.records import ArtRelation, DocRelation, Document, Node, Snapshot
+
+BASE = "https://codex.opendata.api.vlaanderen.be/api"
+SOURCE = "codex"
+PAGE = 500
+
+
+def in_force(start, end, snapshot_date: str) -> bool:
+    """In force on the snapshot date: started on or before it, and not ended on or before it."""
+    return (not start or start[:10] <= snapshot_date) and (not end or end[:10] > snapshot_date)
+
+
+def _pages(f, url: str) -> list:
+    """All `ResultatenLijst` items of a paged call."""
+    items, total = [], None
+    while total is None or len(items) < total:
+        reply = f.get_json(f"{url}?take={PAGE}&skip={len(items)}")
+        got = reply.get("ResultatenLijst") or []
+        total = reply.get("TotaalAantal") or 0
+        if not got:
+            break
+        items.extend(got)
+    return items
+
+
+def list_ids(f) -> list:
+    return _pages(f, f"{BASE}/WetgevingDocument")
+
+
+def _label(item) -> str:
+    return " ".join((item.get("Titel") or "").split())
+
+
+def parse_document(full: dict, snapshot_date: str) -> Document:
+    meta = full["Document"]
+    nodes = []
+
+    def walk(items, parent):
+        for item in items or []:
+            kind = item.get("ItemType")
+            if kind == "H":
+                nodes.append(Node(item["Id"], "heading", _label(item), parent, True, (), 0))
+                walk(item.get("Items"), len(nodes))
+            elif kind == "A":
+                versions = [v for v in item.get("Items") or [] if v.get("ItemType") == "AV"]
+                cur = next((v["Id"] for v in versions
+                            if in_force(v.get("StartDatum"), v.get("EindDatum"), snapshot_date)), 0)
+                nodes.append(Node(item["Id"], "article", _label(item), parent, cur != 0,
+                                  tuple(v["Id"] for v in versions), cur))
+
+    walk((full.get("Inhoudstafel") or {}).get("Items"), 0)
+    return Document(
+        source=SOURCE, sid=meta["Id"], numac=meta.get("Numac") or 0,
+        type=meta.get("WetgevingDocumentType") or "", title=" ".join((meta.get("Opschrift") or "").split()),
+        date=(meta.get("Datum") or "")[:10], federal=bool(meta.get("IsFederaal")),
+        has_content=bool(meta.get("HeeftInhoud")),
+        in_force=in_force(meta.get("StartDatum"), meta.get("EindDatum"), snapshot_date),
+        nodes=tuple(nodes))
+
+
+def parse_doc_rels(host: int, host_ver: int, items: list) -> list:
+    return [DocRelation(x["Id"], host, host_ver, x["RelatieTypeId"], x.get("RelatieType") or "",
+                        x["WetgevingDocumentId"]) for x in items]
+
+
+def parse_art_rels(host: int, host_ver: int, items: list) -> list:
+    return [ArtRelation(x["Id"], host, host_ver, x["RelatieTypeId"], x.get("RelatieType") or "",
+                        x["WetgevingDocumentId"], x.get("WetgevingArtikelId") or 0,
+                        x.get("WetgevingArtikelVersieId") or 0, " ".join((x.get("ArtikelNummer") or "").split()))
+            for x in items]
+
+
+def load(f, doc_ids: list, deep_ids: list, progress=None) -> Snapshot:
+    """Read the documents `doc_ids`, and the relations of the article versions of `deep_ids`."""
+    date = f.get_json(f"{BASE}/WetgevingDocument/BijgewerktTot")[:10]
+    index = tuple(sorted(x["Id"] for x in list_ids(f)))
+    deep = set(deep_ids)
+    documents, doc_rels, art_rels = [], {}, {}
+
+    def keep(store, rels):
+        for r in rels:
+            store.setdefault((r.rid, r.host, r.host_ver), r)
+
+    for n, sid in enumerate(doc_ids):
+        if progress:
+            progress(n, len(doc_ids), sid)
+        doc = parse_document(f.get_json(f"{BASE}/WetgevingDocument/{sid}/VolledigDocument"), date)
+        documents.append(doc)
+        keep(doc_rels, parse_doc_rels(sid, 0, _pages(f, f"{BASE}/WetgevingDocument/{sid}/DocumentRelaties")))
+        keep(art_rels, parse_art_rels(sid, 0, _pages(f, f"{BASE}/WetgevingDocument/{sid}/ArtikelversieRelaties")))
+        if sid in deep:
+            for node in doc.nodes:
+                if node.cur:
+                    ver = f"{BASE}/WetgevingArtikelVersie/{node.cur}"
+                    keep(doc_rels, parse_doc_rels(sid, node.cur, _pages(f, f"{ver}/DocumentRelaties")))
+                    keep(art_rels, parse_art_rels(sid, node.cur, _pages(f, f"{ver}/ArtikelversieRelaties")))
+
+    with_data = set(doc_ids)
+    arts = tuple(art_rels.values())
+    return Snapshot(SOURCE, date, index, tuple(documents), tuple(doc_rels.values()), arts,
+                    sum(1 for r in arts if r.target not in with_data))

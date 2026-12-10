@@ -1,0 +1,80 @@
+{
+ "Info": {
+  "Errata": null,
+  "WetgevingDocumentRelaties": null,
+  "WetgevingArtikelRelaties": null,
+  "ExterneLinks": null
+ },
+ "Document": {
+  "BSDatum": "1967-10-31T00:00:00",
+  "BSPagina": 11360,
+  "StartDatum": null,
+  "EindDatum": null,
+  "StartDatumConditie": "SpecifiedDate",
+  "EindDatumConditie": "SpecifiedDate",
+  "Commentaar": "Geconsolideerde tekst voorlopig niet beschikbaar",
+  "IsFederaal": true,
+  "KbNummer": null,
+  "Numac": 1967101059,
+  "Opmerkingen": [
+   "Opgelet: Dit is een federale wettekst die buiten het bereik van de Vlaamse Codex valt. Bijgevolg kunnen wij de volledigheid van de gegevens met betrekking tot deze tekst niet garanderen"
+  ],
+  "MetaData": [
+   {
+    "Rel": "Structuur",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1006784/Structuur"
+   },
+   {
+    "Rel": "DocumentRelaties",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1006784/DocumentRelaties"
+   },
+   {
+    "Rel": "ArtikelversieRelaties",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1006784/ArtikelversieRelaties"
+   },
+   {
+    "Rel": "Themas",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1006784/Themas"
+   },
+   {
+    "Rel": "Trefwoorden",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1006784/Trefwoorden"
+   },
+   {
+    "Rel": "Errata",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1006784/Errata"
+   },
+   {
+    "Rel": "ExterneLinks",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1006784/ExterneLinks"
+   },
+   {
+    "Rel": "HoofdstukVersieRelaties",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1006784/HoofdstukVersieRelaties"
+   }
+  ],
+  "Opschrift": "Gerechtelijk wetboek",
+  "Datum": "1967-10-10T00:00:00",
+  "WetgevingDocumentType": "Wetboek",
+  "HeeftInhoud": false,
+  "Link": {
+   "Rel": "self",
+   "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1006784"
+  },
+  "Id": 1006784
+ },
+ "Inhoudstafel": {
+  "Items": [],
+  "Versions": null,
+  "Link": {
+   "Rel": "self",
+   "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1006784/Structuur"
+  }
+ },
+ "Inhoud": {},
+ "Link": {
+  "Rel": "self",
+  "Href": "0"
+ },
+ "Id": 0
+}

@@ -1,0 +1,27 @@
+{
+ "TotaalAantal": 1,
+ "ResultatenLijst": [
+  {
+   "WetgevingArtikelVersieId": 1162426,
+   "WetgevingArtikelId": 1129658,
+   "WetgevingDocumentId": 1019755,
+   "Opschrift": "houdende algemene bepalingen over het energiebeleid [citeeropschrift \"het Energiebesluit van 19 november 2010\"]",
+   "Datum": "2010-11-19T00:00:00",
+   "BSDatum": "2010-12-08T00:00:00",
+   "BSPagina": 74288,
+   "RelatieType": "Zie ook",
+   "RelatieTypeId": 5,
+   "WetgevingDocumentType": "Besluit van de Vlaamse Regering",
+   "ArtikelNummer": "12.4.1.",
+   "ArtikelVersieStartDatum": null,
+   "ArtikelVersieEindDatum": null,
+   "StartDatumConditie": "SpecifiedDate",
+   "EindDatumConditie": "SpecifiedDate",
+   "Link": {
+    "Rel": "self",
+    "Href": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1018092/ArtikelversieRelaties/1001278"
+   },
+   "Id": 1001278
+  }
+ ]
+}
