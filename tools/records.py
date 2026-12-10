@@ -63,3 +63,6 @@ class Snapshot:
     # -1 = the source gives no such number. `tools/check_counts.py` compares it with the Lean text.
     source_doc_rels: int = -1
     source_art_rels: int = -1
+    # References in the source that name an act and no article. They are part of
+    # `source_art_rels`, but they are not a relation.
+    source_without_article: int = 0

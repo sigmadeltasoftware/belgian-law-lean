@@ -266,6 +266,7 @@ def write_lean(snap, out: Path, block: int = 400, docs_per_module: int = 50) -> 
         "doc_rels": len(snap.doc_rels), "art_rels": sum(len(b) for b in art_blocks),
         "art_rels_target_not_fetched": not_emitted,
         "source_doc_rels": snap.source_doc_rels, "source_art_rels": snap.source_art_rels,
+        "source_without_article": snap.source_without_article,
         "theorems": len(theorems), "block_size": block,
         **{key: len(rels) for key, rels in classes.items()},
         "relation_types": types,
@@ -293,8 +294,11 @@ def write_results(written: dict, results: Path):
             [[t[k] for k in ("module", "theorem", "check", "relations", "faults")] for t in written["theorems"]])
 
 
-def write_all(snap, out: Path, results: Path, block: int = 400, docs_per_module: int = 50) -> dict:
+def write_all(snap, out: Path, results: Path, block: int = 400, docs_per_module: int = 50,
+              extra: dict = None) -> dict:
+    """`extra` adds values of the adapter to `counts.json`, for example the commit of a copy."""
     written = write_lean(snap, out, block, docs_per_module)
+    written["counts"].update(extra or {})
     write_results(written, results)
     return written["counts"]
 

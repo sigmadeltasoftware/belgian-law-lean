@@ -1,0 +1,150 @@
+"""Adapter for the `legalize-be` copy of Justel: Markdown files → neutral records.
+
+`legalize-be` (https://github.com/legalize-dev/legalize-be) holds the consolidated Belgian
+primary legislation of Justel in French: one Markdown file for each act, with YAML front matter.
+This module reads a local clone. It has no download code: a clone of a public Git repository
+does not touch the Justel site.
+
+The only machine-readable reference is the amendment note, for example
+`<L 2003-01-23/42, art. 62, 040; En vigueur : 13-03-2003>`. It cites article 62 of the act whose
+dossier number is 2003-01-23/42. Each note gives one article relation.
+
+Usage: python3 -m tools.sources.legalize --dir cache/legalize-be/be --date 2026-12-09 --out . --results results/justel
+"""
+import argparse
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+from tools.records import ArtRelation, Document, Node, Snapshot
+
+SOURCE = "justel"
+FEDERAL = ("loi", "constitution")
+
+FRONT = re.compile(r"\A---\n(.*?)\n---\n", re.S)
+FIELD = re.compile(r'^(\w+): "(.*)"$', re.M)
+DOSSIER = re.compile(r"(\d{4})-(\d{2})-(\d{2})/([0-9A-Z]+)")
+ARTICLE = re.compile(r"^#{5,6} Art(?:icle|\.)\s+(\S+)", re.M)
+NOTE = re.compile(r"<[^<>\n]*>")
+_KIND = r"([A-Z][A-Za-z0-9]{0,8})(?:\s\d+)?"   # `AR 80 1967-11-10/36`: the number of the decree is not kept
+_CITED = r"(?:\[|%%)?(\d{4}-\d{2}-\d{2}/[0-9A-Z]+)(?:\]|%%)?"
+# `L 2003-01-23/42, art. 62` — the act, then the article.
+CITATION = re.compile(r"(?:^<|[\s('])(?:[A-Z][a-zé]+ par )?" + _KIND + r"\s+" + _CITED +
+                      r"(?:\([^)]*\))?\s*,\s*art(?:icle|\.)?\s*([^,;>)]+)")
+# `disposition modificative de l'art. 12 de L 1963-08-09/01` — the article, then the act.
+REVERSED = re.compile(r"art(?:icle|\.)\s*([^,;>)]+?)(?:,[^<>]*?)?\s+(?:d(?:e|u|es)|dans)\s+(?:la\s+|le\s+|l')?" + _KIND +
+                      r"\.?\s+" + _CITED)
+DATE_ONLY = re.compile(r"(\d{4})-(\d{2})-(\d{2})/")
+FIRST_ER = re.compile(r"^(\d+)er$")
+
+
+class LegalizeError(Exception):
+    """A file is not an act of the copy, or the directory is not usable."""
+
+
+def norm_label(s: str) -> str:
+    """An article label in one form: `1er.` → `1`, `120/1..` → `120/1`, `2 et 6` → `2`, `6, 1°` → `6`."""
+    word = s.split(",")[0].strip().split(" ")[0] if s.strip() else ""
+    word = word.rstrip(".")
+    er = FIRST_ER.match(word)
+    return er.group(1) if er else word
+
+
+def parse_file(text: str):
+    """The document of one file, its dossier number, its citations as (act kind, dossier number,
+    article label), and the number of dossier numbers inside amendment notes. That number comes
+    from a pattern apart from the citation pattern; `tools/check_counts.py` compares the two."""
+    front = FRONT.match(text)
+    if not front:
+        raise LegalizeError("no front matter")
+    fields = dict(FIELD.findall(front.group(1)))
+    dossier = DOSSIER.fullmatch(fields.get("dossier_number", "")) or DATE_ONLY.fullmatch(fields.get("dossier_number", ""))
+    if not fields.get("identifier", "").isdigit() or not dossier:
+        raise LegalizeError("no identifier or no dossier number in the front matter")
+    key = fields["dossier_number"] if dossier.re is DOSSIER else None   # an incomplete number: no citation can reach the act
+    body = text[front.end():]
+
+    nodes = [Node(i + 1, "article", norm_label(label), 0, True, (), 0)
+             for i, label in enumerate(ARTICLE.findall(body))]
+    notes, tokens = [], 0
+    for note in NOTE.findall(body):
+        tokens += len(DOSSIER.findall(note))
+        found = [(m.start(), m.group(1), m.group(2), m.group(3)) for m in CITATION.finditer(note)]
+        found += [(m.start(), m.group(2), m.group(3), m.group(1)) for m in REVERSED.finditer(note)]
+        for _, kind, cited, art in sorted(found):
+            notes.append((kind, cited, norm_label(art)))
+
+    sid = int(fields["identifier"])
+    rank = fields.get("rank", "")
+    doc = Document(source=SOURCE, sid=sid, numac=sid, type=rank, title="",
+                   date="-".join(dossier.groups()[:3]), federal=rank in FEDERAL, has_content=bool(nodes),
+                   in_force=fields.get("status") == "in_force", nodes=tuple(nodes))
+    return doc, key, notes, tokens
+
+
+def load(md_dir: Path, snapshot_date: str) -> Snapshot:
+    files = sorted(Path(md_dir).glob("*.md"))
+    if not files:
+        raise LegalizeError(f"{md_dir}: no .md file")
+    docs, by_dossier, cites, tokens = {}, {}, {}, 0
+    for path in files:
+        try:
+            doc, dossier, notes, n = parse_file(path.read_text(encoding="utf-8"))
+        except LegalizeError as e:
+            raise LegalizeError(f"{path.name}: {e}") from e
+        if (dossier and dossier in by_dossier) or doc.sid in docs:
+            raise LegalizeError(f"{path.name}: dossier number {dossier} or NUMAC {doc.sid} is in the directory two times")
+        docs[doc.sid], cites[doc.sid] = doc, notes
+        if dossier:
+            by_dossier[dossier] = doc.sid
+        tokens += n
+
+    if not any(d.nodes for d in docs.values()):
+        raise LegalizeError(f"{md_dir}: no article in any file; the file format is not the expected one")
+    labels = {}
+    for sid, doc in docs.items():
+        labels[sid] = {}
+        for node in doc.nodes:
+            labels[sid].setdefault(node.label, node.sid)
+
+    rels = []
+    for sid in sorted(docs):
+        for kind, cited, nr in cites[sid]:
+            target = by_dossier.get(cited, 0)
+            rels.append(ArtRelation(rid=len(rels) + 1, host=sid, host_ver=0, rtype=1, rtype_name=kind,
+                                    target=target, art=labels.get(target, {}).get(nr, 0), ver=0, nr=nr))
+    return Snapshot(SOURCE, snapshot_date, tuple(sorted(docs)), tuple(docs[s] for s in sorted(docs)), (),
+                    tuple(rels), sum(1 for r in rels if r.target not in docs), source_art_rels=tokens,
+                    source_without_article=tokens - len(rels))
+
+
+def repeated_labels(snap: Snapshot) -> int:
+    """The number of article headings whose label occurs earlier in the same act."""
+    return sum(len(d.nodes) - len({n.label for n in d.nodes}) for d in snap.documents)
+
+
+def main(argv=None) -> int:
+    from tools import generate
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dir", default="cache/legalize-be/be")
+    ap.add_argument("--date", required=True, help="the date of the commit of the copy, YYYY-MM-DD")
+    ap.add_argument("--out", default=".")
+    ap.add_argument("--results", default="results/justel")
+    a = ap.parse_args(argv)
+    try:
+        snap = load(Path(a.dir), a.date)
+    except LegalizeError as e:
+        print(f"error: {e}", file=sys.stderr)
+        return 1
+    commit = subprocess.run(["git", "-C", str(Path(a.dir).parent), "rev-parse", "HEAD"],
+                            capture_output=True, text=True).stdout.strip()
+    counts = generate.write_all(snap, Path(a.out), Path(a.results),
+                                extra={"source_copy": "legalize-be", "source_commit": commit,
+                                       "repeated_labels": repeated_labels(snap)})
+    print({k: v for k, v in counts.items() if k != "relation_types"}, file=sys.stderr)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

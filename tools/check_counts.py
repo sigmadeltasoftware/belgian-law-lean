@@ -37,9 +37,9 @@ def problems(root: Path, results: Path, source: str) -> list:
              for key, n in seen.items() if counts.get(key) != n]
     if counts.get("source_doc_rels", -1) >= 0 and seen["doc_rels"] != counts["source_doc_rels"]:
         found.append(f"doc_rels: Lean text has {seen['doc_rels']}, the source states {counts['source_doc_rels']}")
-    in_all = seen["art_rels"] + counts.get("art_rels_target_not_fetched", 0)
+    in_all = seen["art_rels"] + counts.get("art_rels_target_not_fetched", 0) + counts.get("source_without_article", 0)
     if counts.get("source_art_rels", -1) >= 0 and in_all != counts["source_art_rels"]:
-        found.append(f"art_rels: Lean text and not-fetched have {in_all}, the source states {counts['source_art_rels']}")
+        found.append(f"art_rels: Lean text, not-fetched and without-article have {in_all}, the source states {counts['source_art_rels']}")
     if len(rows) != seen["theorems"]:
         found.append(f"theorems: Lean text has {seen['theorems']}, theorems.csv.gz has {len(rows)}")
     if len(re.findall(r"^theorem\b", text, re.M)) != seen["theorems"]:

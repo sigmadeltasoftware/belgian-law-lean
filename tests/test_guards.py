@@ -89,6 +89,17 @@ class CountsCheck(unittest.TestCase):
         generate.write_all(snap, self.pkg, self.results, block=4, docs_per_module=2)
         self.assertEqual(check_counts.problems(self.pkg, self.results, "test"), [])
 
+    def test_counts_check_takes_references_without_article_into_account(self):
+        import dataclasses, json
+        snap = dataclasses.replace(hand_snapshot(), source_doc_rels=3, source_art_rels=13, source_without_article=2)
+        generate.write_all(snap, self.pkg, self.results, block=4, docs_per_module=2, extra={"source_commit": "abc"})
+        counts = json.loads((self.results / "counts.json").read_text())
+        self.assertEqual((counts["source_without_article"], counts["source_commit"]), (2, "abc"))
+        self.assertEqual(check_counts.problems(self.pkg, self.results, "test"), [])
+        snap = dataclasses.replace(snap, source_without_article=1)
+        generate.write_all(snap, self.pkg, self.results, block=4, docs_per_module=2)
+        self.assertTrue(check_counts.problems(self.pkg, self.results, "test"))
+
     def test_generator_rejects_a_wrong_not_fetched_count(self):
         import dataclasses
         with self.assertRaises(ValueError):
