@@ -1,8 +1,10 @@
-"""Download JSON with a cache and a rate limit.
+"""Download JSON or text with a cache and a rate limit.
 
-A reply enters the cache only if the status is 200 and the body is valid JSON.
+A reply enters the cache only if the status is 200 and the body is valid JSON (`get_json`) or
+valid UTF-8 (`get_text`; it is stored compressed, as `.html.gz`).
 A URL in the cache is never requested again. A run that stops can continue.
 """
+import gzip
 import hashlib
 import json
 import os
@@ -25,6 +27,11 @@ def cache_path(cache_dir: Path, url: str) -> Path:
     return Path(cache_dir) / digest[:2] / (digest[2:] + ".json")
 
 
+def text_path(cache_dir: Path, url: str) -> Path:
+    digest = hashlib.sha256(url.encode("utf-8")).hexdigest()
+    return Path(cache_dir) / digest[:2] / (digest[2:] + ".html.gz")
+
+
 def cached_replies(cache_dir: Path) -> int:
     """The number of replies in the cache. Each one is exactly one successful request."""
     return sum(1 for _ in Path(cache_dir).glob("*/*.json"))
@@ -43,6 +50,32 @@ class Fetcher:
 
     def cached(self, url: str) -> bool:
         return self._read(cache_path(self.cache_dir, url)) is not None
+
+    def cached_text(self, url: str) -> bool:
+        return self._read_text(text_path(self.cache_dir, url)) is not None
+
+    def get_text(self, url: str) -> str:
+        path = text_path(self.cache_dir, url)
+        hit = self._read_text(path)
+        if hit is not None:
+            return hit
+        body = self._download(url, accept="text/html")
+        try:
+            text = body.decode("utf-8")
+        except UnicodeDecodeError as e:
+            raise FetchError(f"{url}: the body is not UTF-8") from e
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_suffix(".tmp")
+        tmp.write_bytes(gzip.compress(body))
+        os.replace(tmp, path)
+        return text
+
+    @staticmethod
+    def _read_text(path: Path):
+        try:
+            return gzip.decompress(path.read_bytes()).decode("utf-8")
+        except (OSError, ValueError, EOFError):
+            return None
 
     def get_json(self, url: str):
         path = cache_path(self.cache_dir, url)
@@ -75,8 +108,8 @@ class Fetcher:
                 self._sleep(rest)
         self._last = self._clock()
 
-    def _download(self, url: str) -> bytes:
-        request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+    def _download(self, url: str, accept: str = "application/json") -> bytes:
+        request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
         error = None
         for attempt in range(len(RETRY_WAITS)):
             if attempt:

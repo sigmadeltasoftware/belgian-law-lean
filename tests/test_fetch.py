@@ -155,3 +155,34 @@ class FetchTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TextTests(unittest.TestCase):
+    PAGE = (200, "<html>Arrêté é</html>".encode("utf-8"))
+
+    def test_text_is_cached_compressed_and_read_back(self):
+        import gzip
+        with tempfile.TemporaryDirectory() as tmp:
+            f, opener, _ = make(tmp, [self.PAGE])
+            self.assertEqual(f.get_text("https://x/t/1"), "<html>Arrêté é</html>")
+            self.assertEqual(f.get_text("https://x/t/1"), "<html>Arrêté é</html>")
+            self.assertEqual(len(opener.requests), 1)
+            files = list(Path(tmp).glob("*/*.html.gz"))
+            self.assertEqual(len(files), 1)
+            self.assertEqual(gzip.decompress(files[0].read_bytes()).decode("utf-8"), "<html>Arrêté é</html>")
+            self.assertTrue(f.cached_text("https://x/t/1"))
+            self.assertEqual(opener.requests[0].get_header("Accept"), "text/html")
+
+    def test_body_that_is_not_utf8_is_not_cached(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            f, _, _ = make(tmp, [(200, b"\xff\xfe bad")])
+            with self.assertRaises(FetchError):
+                f.get_text("https://x/t/2")
+            self.assertFalse(f.cached_text("https://x/t/2"))
+
+    def test_text_and_json_caches_are_apart(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            f, _, _ = make(tmp, [self.PAGE])
+            f.get_text("https://x/t/3")
+            from tools.fetch import cached_replies
+            self.assertEqual(cached_replies(Path(tmp)), 0, "cached_replies counts JSON replies only")
