@@ -18,10 +18,16 @@ class SourceCheck(unittest.TestCase):
             return check_lean_source.problems(Path(d))
 
     def test_source_check_rejects_each_forbidden_word(self):
-        for bad in ("theorem t : 1 = 1 := by native_decide\n", "theorem t : 1 = 2 := sorry\n",
-                    "axiom cheat : 1 = 2\n", "import Mathlib\n", "import Mathlib.Data.Nat.Basic\n"):
+        cases = [("def n : Nat := by native_decide\n", "forbidden: native_decide"),
+                 ("def n : Nat := sorry\n", "forbidden: sorry"),
+                 ("axiom cheat : 1 = 2\n", "forbidden: axiom"),
+                 ("import Mathlib\n", "outside the package: Mathlib"),
+                 ("import Mathlib.Data.Nat.Basic\n", "outside the package: Mathlib.Data.Nat.Basic")]
+        for bad, message in cases:
             with self.subTest(bad):
-                self.assertTrue(self.check("import BeLaw.Basic\n" + bad))
+                found = self.check("import BeLaw.Basic\n" + bad)
+                self.assertEqual(len(found), 1, found)
+                self.assertIn(message, found[0])
 
     def test_source_check_rejects_a_foreign_import(self):
         self.assertTrue(self.check("import BeLaw.Basic\nimport Std.Data.HashMap\n"))
