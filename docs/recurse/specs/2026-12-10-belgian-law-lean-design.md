@@ -300,3 +300,18 @@ Measured on the committed slice: 200 documents from seed 1018092, snapshot date 
 - Document level: 81 + 3 × 40,010 requests, about 120,000, about 34 hours at the measured rate.
 - Article-hosted relations: the slice has 9,052 articles in force in 200 documents, about 45 for each document. If that mean holds for the about 24,000 documents with content, the pass needs about 2.2 million requests, about 25 days. The slice starts at a large energy decree, so the true mean is probably lower.
 - Command: see `REPRODUCE.md`, "The full Codex". The owner must first close the open items.
+
+## The full Codex run (2026-12-10)
+
+The owner asked for the full Codex in the repository.
+
+- **Scope.** All 40,010 indexed documents at document level: 81 + 3 × 40,010 requests, about 34 hours.
+- **Ruling: no article-hosted pass for all documents.** It needs about 2.2 million requests, about 25 days.
+  A relation is one record seen from both sides. If every document is downloaded, the document side
+  shows each relation that has a document at one end. Only relations from an article to an article are
+  not in the data. Cost if wrong: the article-to-article relations stay unchecked.
+- **Ruling: the 8 `deep` documents of the slice stay `deep`.** Their replies are in the cache; they cost no request.
+- **Ruling: the rate stays at one request for each second.** The API states no limit. A faster rate
+  can block the project. Cost if wrong: the run takes about 34 hours, not fewer.
+- **Command.** `python3 -m tools.make_slice --all --out cache/codex-full.json`, then
+  `tools/run-all.sh cache/codex-full.json`. The cache makes a stopped run continue where it stopped.

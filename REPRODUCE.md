@@ -62,12 +62,19 @@ python3 -m tools.make_slice --seed 1018092 --limit 200 --budget 2400 --out slice
 
 ## The full Codex
 
-The full run is not done yet. It needs these decisions from the owner of the project:
+Before you publish the result of the full run, check these points:
 
 1. The licence of the Codex open data must permit the release of the generated data.
 2. The download makes about three requests for each document, and two more for each article
    version in force. The measured numbers of the slice are in the design document:
    `docs/recurse/specs/2026-12-10-belgian-law-lean-design.md`.
 
-To start the full run, make a slice file that holds all document ids in `docs`, and the ids
-that must get article-hosted relations in `deep`. Then run `tools/run-all.sh <that file>`.
+To start the full run, write the full slice file, then run the pipeline on it:
+
+```sh
+python3 -m tools.make_slice --all --out cache/codex-full.json
+tools/run-all.sh cache/codex-full.json
+```
+
+The full slice holds every indexed document. Its `deep` list is the one of the committed slice.
+If the run stops, start it again: the cache keeps each reply, so no request is made twice.
