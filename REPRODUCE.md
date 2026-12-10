@@ -92,3 +92,15 @@ tools/run-all.sh
 
 The pipeline reads `cache/legalize-be/be`. The snapshot date is the date of the commit of the copy.
 `results/justel/counts.json` records that commit in `source_commit`.
+
+## Gallilex (French Community)
+
+The Gallilex download takes about 77 hours: about 27,800 pages at one request for each
+10 seconds, as the `robots.txt` of the site asks. Start it, and start it again if it stops:
+
+```sh
+python3 -m tools.sources.gallilex --download --cache cache/gallilex
+```
+
+The cache keeps each page. `tools/run-all.sh` then writes the Lean data from the cache only.
+The snapshot date is the first day of the download, in `cache/gallilex/snapshot-date`.

@@ -12,7 +12,10 @@ class FakeText:
         self.pages, self.asked = pages, []
 
     def get_text(self, url):
+        from tools.fetch import FetchError
         self.asked.append(url)
+        if url not in self.pages:
+            raise FetchError(f"{url}: not in the cache")
         return self.pages[url]
 
 
@@ -47,3 +50,80 @@ class Sitemap(unittest.TestCase):
 
     def test_act_url(self):
         self.assertEqual(gallilex.act_url(22251), f"{B}/textes-normatifs/22251")
+
+
+FIX = Path(__file__).parent / "fixtures" / "gallilex"
+
+
+def page(sid=22251):
+    return (FIX / f"{sid}.html").read_text(encoding="utf-8")
+
+
+def tiny(sid, fields, date="2001-11-08", title="Arrêté test"):
+    """A minimal page in the Gallilex markup. `fields` is [(label, [(kind, id)])]."""
+    out = [f'<h1 class="node-title"><time datetime="{date}T12:00:00Z">x</time>\n - {title}</h1>',
+           f"<p>Document n° {sid}</p>"]
+    for label, links in fields:
+        rows = "".join(f'<div class="views-row"><a href="/{k}/{i}" hreflang="fr">{i}</a> [01/01/2000]</div>'
+                       for k, i in links) or "<p>-</p>"
+        out.append(f'<div class="col-lg-3 col-md-4 node-data-label">{label}</div>'
+                   f'<div class="col-lg-9 col-md-8">{rows}</div>')
+    return "\n".join(out)
+
+
+class ParseAct(unittest.TestCase):
+    def test_document_fields(self):
+        doc, rels, rows = gallilex.parse_act(page(), 22251)
+        self.assertEqual((doc.source, doc.sid, doc.numac, doc.date), ("gallilex", 22251, 0, "1998-07-28"))
+        self.assertEqual(doc.type, "Arrêté du Gouvernement de la Communauté française")
+        self.assertEqual((doc.federal, doc.has_content, doc.in_force, doc.nodes), (False, False, True, ()))
+
+    def test_relations_of_the_real_page(self):
+        _, rels, rows = gallilex.parse_act(page(), 22251)
+        self.assertEqual(rels, [("Est modifié par", 26285), ("Est référencé par", 41760)])
+        self.assertEqual(rows, 2)
+
+    def test_abrogated_text_is_not_in_force_and_links_of_all_kinds_count(self):
+        doc, rels, rows = gallilex.parse_act(tiny(5, [("Est abrogé par", [("textes-normatifs", 9)]),
+                                                     ("Modifie", [("circulaires", 7), ("textes-normatifs", 8)]),
+                                                     ("Thèmes", [("taxonomy", 3)])]), 5)
+        self.assertFalse(doc.in_force)
+        self.assertEqual(rels, [("Est abrogé par", 9), ("Modifie", 7), ("Modifie", 8)])
+        self.assertEqual(rows, 3, "a link outside a relation field is no relation")
+
+    def test_wrong_document_number_raises(self):
+        with self.assertRaises(gallilex.GallilexError):
+            gallilex.parse_act(page(), 22252)
+
+    def test_page_without_header_raises(self):
+        with self.assertRaises(gallilex.GallilexError):
+            gallilex.parse_act("<html>Page introuvable</html>", 5)
+
+
+class Load(unittest.TestCase):
+    def test_snapshot(self):
+        sm = {"textes-normatifs": [5, 8, 9], "circulaires": [7]}
+        pages = {gallilex.act_url(5): tiny(5, [("Modifie", [("circulaires", 7), ("textes-normatifs", 8)]),
+                                               ("Textes connexes", [("textes-normatifs", 404)])]),
+                 gallilex.act_url(8): tiny(8, [("Est modifié par", [("textes-normatifs", 5)])])}
+        snap = gallilex.load(FakeText(pages), sm, "2026-12-11")
+        self.assertEqual(snap.index, (5, 7, 8, 9))
+        self.assertEqual([d.sid for d in snap.documents], [5, 8], "text 9 was not downloaded")
+        got = [(r.rid, r.host, r.host_ver, r.rtype, r.rtype_name, r.target) for r in snap.doc_rels]
+        self.assertEqual(got, [(1, 5, 0, 1, "Modifie", 7), (2, 5, 0, 1, "Modifie", 8),
+                               (3, 5, 0, 8, "Textes connexes", 404), (4, 8, 0, 2, "Est modifié par", 5)])
+        self.assertEqual((snap.source_doc_rels, snap.art_rels, snap.source), (4, (), "gallilex"))
+        self.assertEqual(gallilex.not_downloaded(snap, sm), 1)
+
+
+class SnapshotDate(unittest.TestCase):
+    def test_first_day_is_kept(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(gallilex.snapshot_date(Path(d), "2026-12-11"), "2026-12-11")
+            self.assertEqual(gallilex.snapshot_date(Path(d), "2026-12-14"), "2026-12-11")
+
+    def test_no_date_and_no_today_raises(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d, self.assertRaises(gallilex.GallilexError):
+            gallilex.snapshot_date(Path(d))

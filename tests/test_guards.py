@@ -173,6 +173,23 @@ class Readme(unittest.TestCase):
             r = lake_build("BeLaw", pkg)
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
+    def test_generated_gallilex_package_builds(self):
+        from tests.leanutil import lake_build
+        from tests.test_gallilex import FakeText, tiny
+        from tools.sources import gallilex
+        sm = {"textes-normatifs": [5, 8, 9], "circulaires": [7]}
+        pages = {gallilex.act_url(5): tiny(5, [("Modifie", [("circulaires", 7), ("textes-normatifs", 8)]),
+                                               ("Textes connexes", [("textes-normatifs", 404)])]),
+                 gallilex.act_url(8): tiny(8, [("Est modifié par", [("textes-normatifs", 5)])])}
+        with tempfile.TemporaryDirectory() as d:
+            pkg = copy_package(Path(d) / "p", with_test_lib=False)
+            counts = generate.write_all(gallilex.load(FakeText(pages), sm, "2026-12-11"), pkg, Path(d) / "r")
+            self.assertEqual((counts["doc_rels"], counts["doc_faults"], counts["documents_with_data"]), (4, 1, 2))
+            self.assertEqual(check_counts.problems(pkg, Path(d) / "r", "gallilex"), [])
+            self.assertEqual(check_lean_source.problems(pkg), [])
+            r = lake_build("BeLaw", pkg)
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+
     def test_template_has_no_digit_run_outside_placeholders(self):
         text = (ROOT / "tools" / "README.template.md").read_text()
         text = re.sub(r"\{\{.*?\}\}", "", text)
@@ -191,13 +208,17 @@ class Readme(unittest.TestCase):
             justel_counts = dict(counts, snapshot_date="2026-12-10", source_commit="8092d7344a39",
                                  repeated_labels=3, cited_plain_lines=2)
             out = render_readme.render((ROOT / "tools" / "README.template.md").read_text(),
-                                       render_readme.values(counts, build, {"justel": justel_counts}))
+                                       render_readme.values(counts, build, {"justel": justel_counts,
+                                                                            "gallilex": dict(counts, texts_not_downloaded=0)}))
             justel = out.split("## Justel")[1].split("\n## ")[0]
             self.assertIn("legalize-be", justel)
             self.assertIn("8092d7344a39", justel, "the commit of the copy")
             self.assertIn("amending articles", justel, "the README explains the art_faults class of Justel")
             self.assertIn("plain line", justel, "the README names the entries that come from the copy")
             self.assertNotIn("cannot tell", justel)
+            gallilex = out.split("## Gallilex")[1].split("\n## ")[0]
+            self.assertIn("10 seconds", gallilex)
+            self.assertIn("PDF", gallilex, "the README says that the text is not in Lean")
             self.assertIn("does not search", out.split("## What it does not prove")[1].split("\n## ")[0])
             self.assertNotIn("{{", out)
             self.assertIn("not an official version", out.split("\n## ")[0])

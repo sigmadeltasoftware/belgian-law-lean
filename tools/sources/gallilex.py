@@ -8,15 +8,27 @@ requests in `robots.txt`, and the download obeys that.
 Usage: python3 -m tools.sources.gallilex --download --cache cache/gallilex
 """
 import argparse
+import html as htmllib
 import re
 import sys
 from pathlib import Path
+
+from tools.records import DocRelation, Document, Snapshot
 
 BASE = "https://gallilex.cfwb.be"
 SOURCE = "gallilex"
 KIND = "textes-normatifs"
 INTERVAL = 10.0   # the Crawl-delay of the site
 
+# The relation fields of a page; the position gives the type id.
+RELATIONS = ("Modifie", "Est modifié par", "Abroge", "Est abrogé par", "Textes de référence",
+             "Est référencé par", "Textes dépendants", "Textes connexes",
+             "Est indiqué comme texte connexe par")
+HEADER = re.compile(r'<h1 class="node-title"><time datetime="(\d{4}-\d{2}-\d{2})[^"]*">[^<]*</time>(.*?)</h1>', re.S)
+NUMBER = re.compile(r"Document n° (\d+)")
+FIELD = re.compile(r'<div class="col-lg-3 col-md-4 node-data-label">([^<]*)</div>')
+ROW = re.compile(r'class="views-row"')
+LINK = re.compile(r'<div class="views-row"><a href="/(textes-normatifs|circulaires|actes-de-delegation)/(\d+)"')
 LOC = re.compile(r"<loc>([^<]*)</loc>")
 DOC_PATH = re.compile(re.escape(BASE) + r"/([a-z-]+)/(\d+)$")
 
@@ -27,6 +39,58 @@ class GallilexError(Exception):
 
 def act_url(sid: int) -> str:
     return f"{BASE}/{KIND}/{sid}"
+
+
+def _plain(fragment: str) -> str:
+    return " ".join(htmllib.unescape(re.sub(r"<[^>]+>", " ", fragment)).split())
+
+
+def parse_act(page: str, sid: int):
+    """The document of one page, its relations as (field label, target id), and the number of
+    rows in its relation fields. That number comes from a pattern apart from the link pattern."""
+    header, number = HEADER.search(page), NUMBER.search(page)
+    if not header or not number:
+        raise GallilexError(f"{sid}: not a Gallilex text page")
+    if int(number.group(1)) != sid:
+        raise GallilexError(f"{sid}: the page states document number {number.group(1)}")
+    parts = FIELD.split(page)
+    fields, rels, rows = {}, [], 0
+    for i in range(1, len(parts) - 1, 2):   # in page order
+        label, body = parts[i].strip(), parts[i + 1]
+        if label in fields:
+            raise GallilexError(f"{sid}: the field {label!r} is on the page two times")
+        fields[label] = body
+        if label in RELATIONS:
+            rows += len(ROW.findall(body))
+            rels += [(label, int(n)) for _, n in LINK.findall(body)]
+    doc = Document(source=SOURCE, sid=sid, numac=0, type=_plain(fields.get("Nature juridique", "")),
+                   title="", date=header.group(1), federal=_plain(fields.get("Niveau de pouvoir", "")) == "Etat fédéral",
+                   has_content=False, in_force=not LINK.search(fields.get("Est abrogé par", "")), nodes=())
+    return doc, rels, rows
+
+
+def load(f, ids: dict, snapshot_date: str) -> Snapshot:
+    """The snapshot of the downloaded normative texts. `ids` is the result of `sitemap_ids`.
+    A text that is not in the cache is in the index, without data."""
+    from tools.fetch import FetchError
+    docs, rels, rows = [], [], 0
+    for sid in ids[KIND]:
+        try:
+            page = f.get_text(act_url(sid))
+        except FetchError:
+            continue
+        doc, links, n = parse_act(page, sid)
+        docs.append(doc)
+        rows += n
+        for label, target in links:
+            rels.append(DocRelation(rid=len(rels) + 1, host=sid, host_ver=0, rtype=RELATIONS.index(label) + 1,
+                                    rtype_name=label, target=target))
+    index = tuple(sorted(x for v in ids.values() for x in v))
+    return Snapshot(SOURCE, snapshot_date, index, tuple(docs), tuple(rels), (), 0, source_doc_rels=rows)
+
+
+def not_downloaded(snap: Snapshot, ids: dict) -> int:
+    return len(ids[KIND]) - len(snap.documents)
 
 
 def sitemap_ids(f) -> dict:
@@ -48,12 +112,44 @@ def sitemap_ids(f) -> dict:
     return {kind: sorted(v) for kind, v in ids.items()}
 
 
+def snapshot_date(cache_dir: Path, today: str = None) -> str:
+    """The first day of the download. The download writes it; the generation reads it."""
+    path = Path(cache_dir) / "snapshot-date"
+    if path.exists():
+        return path.read_text().strip()
+    if today is None:
+        raise GallilexError(f"{path}: no snapshot date; run the download first")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(today + "\n")
+    return today
+
+
+def _offline(request, timeout=None):
+    from tools.fetch import FetchError
+    raise FetchError(f"{request.full_url}: not in the cache")
+
+
 def main(argv=None) -> int:
+    import datetime
     from tools.fetch import Fetcher, FetchError
     ap = argparse.ArgumentParser()
     ap.add_argument("--download", action="store_true", help="download the sitemap and each normative text")
+    ap.add_argument("--generate", action="store_true", help="write the Lean data from the cache only")
     ap.add_argument("--cache", default="cache/gallilex")
+    ap.add_argument("--out", default=".")
+    ap.add_argument("--results", default="results/gallilex")
     a = ap.parse_args(argv)
+    if a.generate:
+        from tools import generate
+        f = Fetcher(Path(a.cache), opener=_offline)
+        ids = sitemap_ids(f)
+        snap = load(f, ids, snapshot_date(Path(a.cache)))
+        counts = generate.write_all(snap, Path(a.out), Path(a.results),
+                                    extra={"texts_not_downloaded": not_downloaded(snap, ids),
+                                           "documents_by_kind": {k: len(v) for k, v in ids.items()}})
+        print({k: v for k, v in counts.items() if k != "relation_types"}, file=sys.stderr)
+        return 0
+    snapshot_date(Path(a.cache), datetime.date.today().isoformat())
     f = Fetcher(Path(a.cache), min_interval=INTERVAL)
     ids = sitemap_ids(f)
     acts = ids[KIND]

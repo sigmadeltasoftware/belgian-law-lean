@@ -1,12 +1,14 @@
 # belgian-law-lean
 
-Belgian law as Lean 4 data, from two sources:
+Belgian law as Lean 4 data, from three sources:
 
 - **Justel**, the consolidated legislation of all Belgian legislators:
   {{justel_documents_with_data|,}} acts. That is the Constitution, the federal laws, the decrees
   of the regions and communities, and the Brussels ordinances.
 - **The [Vlaamse Codex](https://codex.vlaanderen.be)**: {{documents_with_data|,}} documents of
   Flemish law, with their typed relations, as they were on {{snapshot_date}}.
+- **[Gallilex](https://gallilex.cfwb.be)**, the legislation of the French Community:
+  {{gallilex_documents_with_data|,}} normative texts, with their typed relations.
 
 The data is the structure of each act and the references between acts. The Lean proof checker
 then proves, for each block of references, the exact list of references that point at nothing.
@@ -158,6 +160,30 @@ because some of them are quoted text of an amendment. The list is exact, and eac
 The article order in the copy is not the order of the act. Thus the data holds the articles of
 each act, without the heading tree.
 
+## Gallilex: French Community
+
+[Gallilex](https://gallilex.cfwb.be) is the legislation database of the French Community
+(Fédération Wallonie-Bruxelles). It holds the decrees and the orders of its government. Its
+sitemap lists {{gallilex_documents_indexed|,}} documents: normative texts, circulars and acts of
+delegation. This project downloads each normative text at one request for each 10 seconds, as
+the `robots.txt` of the site asks. The download started on {{gallilex_snapshot_date}}. The
+adapter is `tools/sources/gallilex.py`.
+
+Each text page states the date, the legal kind, and typed relations to other Gallilex
+documents: "Modifie", "Est modifié par", "Abroge", "Est abrogé par", the reference texts and
+the connected texts. The text itself is a PDF. **The text is not in Lean, and the articles are
+not in Lean.** The data holds the acts and their relations.
+
+- **{{gallilex_documents_with_data|,}}** normative texts are in Lean. {{gallilex_texts_not_downloaded|,}}
+  texts of the sitemap are not downloaded; they are in the index without data.
+- **{{gallilex_doc_rels|,}}** relation views. The kernel checked them in
+  {{gallilex_theorems|,}} theorems.
+- **{{gallilex_doc_faults|,}}** relations point at a document that is not in the sitemap.
+
+A relation is shown on the pages of both texts ("Modifie" and "Est modifié par"), so the numbers
+count views. A decree of the French Community is in Gallilex and in Justel, with two ids. This
+project does not link the two.
+
 ## How it works
 
 1. **Download.** `tools/fetch.py` requests the Codex API at one request for each second. Each
@@ -174,8 +200,9 @@ each act, without the heading tree.
    [`BeLaw/Basic.lean`](BeLaw/Basic.lean). The kernel reads each claimed position and compares.
    One wrong position, or a list with one entry too many or too few, fails the build.
 
-`lake build` checks all theorems: {{theorems|,}} for the Codex and {{justel_theorems|,}} for Justel.
-The Justel data follows the same steps from its adapter on. Core Lean {{lean_version}} only: no Mathlib, no
+`lake build` checks all theorems: {{theorems|,}} for the Codex, {{justel_theorems|,}} for Justel
+and {{gallilex_theorems|,}} for Gallilex. The Justel and Gallilex data follow the same steps from
+their adapters on. Core Lean {{lean_version}} only: no Mathlib, no
 `native_decide`, no `sorry`, no axioms. `tools/check_lean_source.py` enforces this.
 `tools/check_counts.py` compares the number of relations in the Lean text with `counts.json`
 and with the number that the source states.
@@ -188,7 +215,10 @@ and with the number that the source states.
 - **Primary legislation only for Justel.** The copy has no royal decrees, ministerial decrees
   or orders of a regional government. Those are only in Justel itself, whose site disallows an
   automated download.
-- **Languages.** The Codex data is Dutch. The Justel data is French.
+- **Languages.** The Codex data is Dutch. The Justel and Gallilex data is French.
+- **No articles for Gallilex.** Its text is a PDF; only the acts and their relations are in Lean.
+- **Missing secondary legislation.** The orders of the Walloon, Brussels and German-speaking
+  governments are not in the data. Wallex, the Walloon database, has no public list of its acts.
 - **No link between the sources.** A Flemish decree is in both sources, with two ids.
 - **No history.** The data holds the versions in force on the snapshot date.
 - **Article-hosted relations** are downloaded only for a part of the slice (the `deep` list in
@@ -206,6 +236,7 @@ and with the number that the source states.
   licence of this API is not verified. Do not publish the generated data before that is clear.
 - **Justel:** the `legalize-be` copy, https://github.com/legalize-dev/legalize-be. A third
   party made the copy from Justel. Justel is not an official version of the law.
+- **Gallilex:** https://gallilex.cfwb.be, downloaded at one request for each 10 seconds.
 - **Code:** MIT, see [LICENSE](LICENSE). The licence covers the code, not the law.
 
 ## Reproduce

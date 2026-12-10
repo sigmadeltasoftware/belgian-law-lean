@@ -21,6 +21,11 @@ elif [ -d justel-html ]; then
   python3 -m tools.sources.justel --html-dir justel-html --date "$JUSTEL_DATE" --out . --results results/justel
 fi
 
+# Gallilex: from its cache only. The download is a separate step (see REPRODUCE.md).
+if [ -f cache/gallilex/snapshot-date ]; then
+  python3 -m tools.sources.gallilex --generate --cache cache/gallilex --out . --results results/gallilex
+fi
+
 python3 -m tools.check_lean_source .
 
 # Build from a clean state, so that the time is the time of a full kernel check.
@@ -31,6 +36,7 @@ t1=$(date +%s)
 
 python3 -m tools.check_counts codex .
 if [ -d BeLaw/Justel ]; then python3 -m tools.check_counts justel .; fi
+if [ -d BeLaw/Gallilex ]; then python3 -m tools.check_counts gallilex .; fi
 
 python3 - "$((t1 - t0))" <<'PY'
 import json, subprocess, sys
