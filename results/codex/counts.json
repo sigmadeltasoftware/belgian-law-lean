@@ -9,6 +9,8 @@
  "doc_rels": 2403,
  "art_rels": 1634,
  "art_rels_target_not_fetched": 52,
+ "source_doc_rels": 2403,
+ "source_art_rels": 1686,
  "theorems": 37,
  "block_size": 400,
  "doc_faults": 0,

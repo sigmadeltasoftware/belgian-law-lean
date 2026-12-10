@@ -1,6 +1,5 @@
 {
- "requests": 2176,
- "download_seconds": 2227,
- "build_seconds": 0,
+ "cached_replies": 2188,
+ "build_seconds": 17,
  "lean_version": "4.36.0"
 }

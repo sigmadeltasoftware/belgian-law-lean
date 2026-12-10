@@ -48,6 +48,10 @@ result is different, because the source is different. See [Limits](#limits).
   project does not search the text.
 - Anything about the meaning of a rule. Interpretation stays with persons.
 - That the Codex data is right. The check is only as good as the source.
+- That a target in a fault list is absent from all of the data. The kernel reads the position
+  that the generator claims; it does not search. A generator error can thus give a false fault.
+  It can never give a false pass: a relation passes only if the kernel finds the stated id at
+  the claimed position.
 
 ## Results
 
@@ -88,6 +92,8 @@ Files:
 | article version | article | 11 | Heft op | 253 |
 | article version | article | 13 | Trekt in | 1 |
 | article version | document | 5 | Zie ook | 46 |
+
+The table counts each view that was downloaded, also the views that are kept apart.
 
 A relation in the Codex is one record. The API shows it from both sides, with the same id and
 the inverse name: "Wijzigt" on one side is "Gewijzigd bij" on the other side. This project
@@ -171,7 +177,8 @@ official open data set. Neither exists in this project.
 
 `lake build` checks all 37 theorems. Core Lean 4.36.0 only: no Mathlib, no
 `native_decide`, no `sorry`, no axioms. `tools/check_lean_source.py` enforces this.
-`tools/check_counts.py` compares the number of relations in the Lean text with `counts.json`.
+`tools/check_counts.py` compares the number of relations in the Lean text with `counts.json`
+and with the number that the source states.
 
 ## Limits
 
@@ -201,8 +208,9 @@ official open data set. Neither exists in this project.
 
 ## Reproduce
 
-`tools/run-all.sh` runs the full pipeline. The last run made 2,176 requests in
-2,227 seconds, and `lake build` took 0 seconds.
+`tools/run-all.sh` runs the full pipeline. The cache holds 2,188 replies. Each one
+is one request, at one request for each second. `lake build` from a clean state took
+17 seconds.
 Details: [REPRODUCE.md](REPRODUCE.md).
 
 ## Related work
