@@ -81,6 +81,19 @@ class Pure(unittest.TestCase):
         self.assertEqual(generate.lean_str("a\x01b"), '"a\\x01b"')
         self.assertEqual(generate.lean_str("é§"), '"é§"')
 
+    def test_tree_defs_keeps_the_shape_of_lean_tree(self):
+        items = [str(i) for i in range(300)]
+        defs, top = generate.tree_defs("t", "Nat", items, chunk=16)
+        names = dict(re.findall(r"def (\w+) : T Nat :=\n  (.*)\n", defs))
+        self.assertGreater(len(names), 10)
+
+        def expand(term):
+            return re.sub(r"\bt_\d+_\d+\b", lambda m: "(" + expand(names[m.group(0)]) + ")", term)
+        self.assertEqual(expand(top), generate.lean_tree(items))
+
+    def test_tree_defs_of_a_small_tree_has_no_definitions(self):
+        self.assertEqual(generate.tree_defs("t", "Nat", ["1", "2", "3"]), ("", generate.lean_tree(["1", "2", "3"])))
+
     def test_lean_tree_of_nothing_is_leaf(self):
         self.assertEqual(generate.lean_tree([]), ".leaf")
 
@@ -168,6 +181,20 @@ class Written(unittest.TestCase):
         self.assertIn("import BeLaw.Test.C.C00000", root)
         r = lake_build("BeLaw", self.pkg)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+
+    def test_large_index_and_large_document_build(self):
+        """The true index has 40,010 ids, and one document can have 1,000 nodes."""
+        import dataclasses
+        nodes = tuple(Node(i + 1, "article", f"{i + 1}.", 0, True, (9000 + i,), 9000 + i) for i in range(1500))
+        big = Document("test", 20, 0, "Decreet", "t", "2009-05-08", False, True, True, nodes)
+        snap = dataclasses.replace(
+            hand_snapshot(), index=tuple(range(10, 40010)), documents=(big,), doc_rels=(DocRelation(1, 20, 0, 6, "x", 39999),),
+            art_rels=(ArtRelation(11, 30, 0, 5, "Zie ook", 20, 1500, 10499, "1500."),
+                      ArtRelation(12, 30, 0, 5, "Zie ook", 20, 7777, 1, "1."),), not_fetched=0)
+        counts = generate.write_all(snap, self.pkg, self.results)
+        self.assertEqual((counts["doc_faults"], counts["art_faults"], counts["art_old_ver"]), (0, 1, 0))
+        r = lake_build("BeLaw", self.pkg)
+        self.assertEqual(r.returncode, 0, (r.stdout + r.stderr)[-1500:])
 
     def test_generated_package_builds(self):
         r = lake_build("BeLaw", self.pkg)

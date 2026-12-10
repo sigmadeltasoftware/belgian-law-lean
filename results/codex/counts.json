@@ -1,0 +1,67 @@
+{
+ "source": "codex",
+ "snapshot_date": "2026-12-09",
+ "documents_indexed": 40010,
+ "documents_with_data": 200,
+ "nodes": 12422,
+ "articles": 9293,
+ "articles_live": 9052,
+ "doc_rels": 2403,
+ "art_rels": 1634,
+ "art_rels_target_not_fetched": 52,
+ "theorems": 37,
+ "block_size": 400,
+ "doc_faults": 0,
+ "art_doc_faults": 0,
+ "art_no_content": 0,
+ "art_faults": 0,
+ "art_nr_faults": 3,
+ "art_not_live": 1,
+ "art_old_ver": 30,
+ "relation_types": {
+  "1": {
+   "name": "Wijzigt",
+   "count": 2008
+  },
+  "2": {
+   "name": "Heft op",
+   "count": 141
+  },
+  "3": {
+   "name": "Bekrachtigt",
+   "count": 251
+  },
+  "4": {
+   "name": "Opgeheven bij",
+   "count": 291
+  },
+  "5": {
+   "name": "Zie ook",
+   "count": 430
+  },
+  "6": {
+   "name": "Gewijzigd bij",
+   "count": 588
+  },
+  "7": {
+   "name": "Opgeheven bij",
+   "count": 83
+  },
+  "8": {
+   "name": "Bekrachtigd bij",
+   "count": 37
+  },
+  "10": {
+   "name": "Voegt in",
+   "count": 6
+  },
+  "11": {
+   "name": "Heft op",
+   "count": 253
+  },
+  "13": {
+   "name": "Trekt in",
+   "count": 1
+  }
+ }
+}

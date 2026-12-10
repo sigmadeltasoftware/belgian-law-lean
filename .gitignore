@@ -1,3 +1,4 @@
 cache/
 .lake/
 __pycache__/
+.superpowers/

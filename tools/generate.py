@@ -58,6 +58,39 @@ def lean_tree(items: list) -> str:
     return term(0, len(items), True)
 
 
+def tree_defs(prefix: str, elem_type: str, items: list, chunk: int = 64):
+    """The balanced tree as Lean text: (auxiliary definitions, top term).
+
+    Lean stops with "maximum recursion depth" on one term of many thousand elements. Thus a
+    subtree of more than `chunk` elements is split: each half becomes its own definition. The
+    shape of the tree is the same as that of `lean_tree`, so each heap code stays valid."""
+    defs = []
+
+    def inline(lo, hi, top):
+        if lo >= hi:
+            return ".leaf"
+        mid = (lo + hi) // 2
+        body = f".node {inline(lo, mid, False)} {items[mid]} {inline(mid + 1, hi, False)}"
+        return body if top else f"({body})"
+
+    def term(lo, hi):
+        if hi - lo <= chunk:
+            return inline(lo, hi, True)
+        mid = (lo + hi) // 2
+        return f".node {ref(lo, mid)} {items[mid]} {ref(mid + 1, hi)}"
+
+    def ref(lo, hi):
+        if lo >= hi:
+            return ".leaf"
+        name = f"{prefix}_{lo}_{hi}"
+        body = term(lo, hi)
+        defs.append(f"def {name} : T {elem_type} :=\n  {body}\n")
+        return name
+
+    top = term(0, len(items))
+    return "".join(defs), top
+
+
 def lean_str(s: str) -> str:
     out = []
     for ch in s:
@@ -129,8 +162,9 @@ def _render_doc(doc) -> str:
     n = len(doc.nodes)
     nodes = [f"⟨{lean_str(x.kind)}, {lean_str(x.label)}, {x.sid}, {heap_code(x.parent - 1, n) if x.parent else 0}, "
              f"{lean_bool(x.live)}, [{', '.join(map(str, x.versions))}], {x.cur}⟩" for x in doc.nodes]
-    return (f"def d{doc.sid} : Doc := ⟨{doc.sid}, {doc.numac}, {lean_str(doc.type)}, {lean_str(doc.date)}, "
-            f"{lean_bool(doc.federal)}, {lean_bool(doc.has_content)}, {lean_bool(doc.in_force)},\n  {lean_tree(nodes)}⟩\n")
+    defs, top = tree_defs(f"d{doc.sid}_n", "Node", nodes)
+    return (f"{defs}def d{doc.sid} : Doc := ⟨{doc.sid}, {doc.numac}, {lean_str(doc.type)}, {lean_str(doc.date)}, "
+            f"{lean_bool(doc.federal)}, {lean_bool(doc.has_content)}, {lean_bool(doc.in_force)},\n  {top}⟩\n")
 
 
 def _chunks(items: list, size: int) -> list:
@@ -148,10 +182,11 @@ def write_lean(snap, out: Path, block: int = 400, docs_per_module: int = 50) -> 
         (lib / sub).mkdir(parents=True)
 
     ipos = {sid: heap_code(i, len(snap.index)) for i, sid in enumerate(snap.index)}
+    index_defs, index_top = tree_defs("index", "Nat", [str(s) for s in snap.index])
     (lib / "Index.lean").write_text(
-        HEADER + f"import BeLaw.Basic\nnamespace {ns}\nopen BeLaw\n\n"
+        HEADER + f"import BeLaw.Basic\nnamespace {ns}\nopen BeLaw\n\n{index_defs}"
         "/-- All document ids of the source, in ascending order. -/\n"
-        f"def index : T Nat :=\n  {lean_tree([str(s) for s in snap.index])}\n\nend {ns}\n")
+        f"def index : T Nat :=\n  {index_top}\n\nend {ns}\n")
 
     module_of = {}
     for k, group in enumerate(_chunks(sorted(snap.documents, key=lambda d: d.sid), docs_per_module)):
