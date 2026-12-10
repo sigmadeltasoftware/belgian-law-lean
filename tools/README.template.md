@@ -111,7 +111,7 @@ is in the contents table of its document, and that article has no version on the
 | Target article has no version in force | {{art_not_live|,}} | the article is in the data, without a current version |
 | Target is not the version in force | {{art_old_ver|,}} | an older or a future version of a live article |
 | Target document has no content in the Codex | {{art_no_content|,}} | the target cannot be checked |
-| Target document is outside the slice | {{art_rels_target_not_fetched|,}} | not in Lean, not checked |
+| Target document has no data in Lean | {{art_rels_target_not_fetched|,}} | not in Lean, not checked |
 
 The Codex lists only the versions in force in its contents table. Thus an older version is not
 in the data, and the check cannot say if such a version exists.
@@ -209,9 +209,7 @@ and with the number that the source states.
 
 ## Limits
 
-- **A slice, not the full Codex.** The slice is a breadth-first walk over document relations
-  from one seed document ([`slice/codex-slice.json`](slice/codex-slice.json)). The full run
-  needs a download of more than one day. See [REPRODUCE.md](REPRODUCE.md).
+{{codex_scope}}
 - **Primary legislation only for Justel.** The copy has no royal decrees, ministerial decrees
   or orders of a regional government. Those are only in Justel itself, whose site disallows an
   automated download.
@@ -221,10 +219,8 @@ and with the number that the source states.
   governments are not in the data. Wallex, the Walloon database, has no public list of its acts.
 - **No link between the sources.** A Flemish decree is in both sources, with two ids.
 - **No history.** The data holds the versions in force on the snapshot date.
-- **Article-hosted relations** are downloaded only for a part of the slice (the `deep` list in
-  the slice file), and only for versions in force.
 - **No mirror check.** The two sides of a relation are one source record, so a check that each
-  relation has its inverse proves nothing. In the slice, each relation id that was downloaded
+  relation has its inverse proves nothing. In the first slice, each relation id that was downloaded
   from both sides is the same record with host and target exchanged.
 - **Type ids.** A relation type id has a meaning only together with the kind of the host and
   the kind of the target. The same id has another name in another of the four relation calls.

@@ -126,6 +126,16 @@ class Readme(unittest.TestCase):
         self.assertIn("| document | document | 1 | Wijzigt | 1,200 |", values["relation_types_table"])
         self.assertIn("| article version | article | 7 | Zie ook | 3 |", values["relation_types_table"])
 
+    def test_codex_scope_follows_the_data(self):
+        full = render_readme.values({"documents_indexed": 40010, "documents_with_data": 40010}, {})["codex_scope"]
+        part = render_readme.values({"documents_indexed": 40010, "documents_with_data": 200}, {})["codex_scope"]
+        self.assertIn("The full Codex", full)
+        self.assertIn("40,010", full)
+        self.assertNotIn("slice is a breadth-first walk", full)
+        self.assertIn("A slice, not the full Codex", part)
+        self.assertIn("deep", full)
+        self.assertIn("deep", part)
+
     def test_justel_keys_have_prefix(self):
         values = render_readme.values({"n": 1}, {}, {"justel": {"art_rels": 7, "relation_types": {}}})
         self.assertEqual(values["justel_art_rels"], 7)

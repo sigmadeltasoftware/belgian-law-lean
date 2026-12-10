@@ -18,6 +18,19 @@ def render(template: str, values: dict) -> str:
     return re.sub(r"\{\{(\w+)(\|,)?\}\}", fill, template)
 
 
+def codex_scope(counts: dict) -> str:
+    """The Limits line about the scope of the Codex data. It follows the data, not a hand edit."""
+    deep = ("Article-hosted relations come only from the documents of the `deep` list in\n"
+            "  [`slice/codex-slice.json`](slice/codex-slice.json), and only for versions in force.")
+    if "documents_indexed" in counts and counts.get("documents_with_data") == counts["documents_indexed"]:
+        return (f"- **The full Codex, at document level.** Each of the {counts['documents_indexed']:,} documents\n"
+                f"  of the index is in the data, with its document relations. {deep}\n"
+                "  A relation from an article to an article is thus not in the data.")
+    return ("- **A slice, not the full Codex.** The slice is a breadth-first walk over document relations\n"
+            "  from one seed document ([`slice/codex-slice.json`](slice/codex-slice.json)). The full run\n"
+            f"  needs a download of more than one day. See [REPRODUCE.md](REPRODUCE.md). {deep}")
+
+
 def values(counts: dict, build: dict, extra: dict = None) -> dict:
     """The template values. The counts of each source in `extra` enter with the prefix `<source>_`."""
     out = {k: v for k, v in counts.items() if not isinstance(v, dict)}
@@ -27,6 +40,7 @@ def values(counts: dict, build: dict, extra: dict = None) -> dict:
     names = {"doc": "document", "ver": "article version", "art": "article"}
     rows = [f"| {names[kind.split('_')[0]]} | {names[kind.split('_')[1]]} | {tid} | {t['name']} | {t['count']:,} |"
             for kind, types in counts.get("relation_types", {}).items() for tid, t in types.items()]
+    out["codex_scope"] = codex_scope(counts)
     out["relation_types_table"] = "\n".join(
         ["| Host | Target | Type id | Name | Views |", "|---|---|---:|---|---:|"] + rows)
     return out
