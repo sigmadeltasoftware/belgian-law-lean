@@ -136,7 +136,7 @@ def classify(snap) -> dict:
             if node is None:
                 out["art_faults"].append(r)
                 continue
-            if node.label != r.nr:
+            if r.nr and node.label != r.nr:
                 out["art_nr_faults"].append(r)
             if not node.live:
                 out["art_not_live"].append(r)
@@ -244,10 +244,14 @@ def write_lean(snap, out: Path, block: int = 400, docs_per_module: int = 50) -> 
 
     write_root(Path(out))
 
+    # A type id has a meaning only together with the kind of the host and the kind of the target.
     types = {}
-    for r in list(snap.doc_rels) + list(snap.art_rels):
-        entry = types.setdefault(str(r.rtype), {"name": r.rtype_name, "count": 0})
-        entry["count"] += 1
+    for target_kind, rels in (("doc", snap.doc_rels), ("art", snap.art_rels)):
+        for r in rels:
+            group = types.setdefault(("ver" if r.host_ver else "doc") + "_" + target_kind, {})
+            entry = group.setdefault(str(r.rtype), {"name": r.rtype_name, "count": 0})
+            entry["count"] += 1
+    types = {kind: dict(sorted(group.items(), key=lambda kv: int(kv[0]))) for kind, group in sorted(types.items())}
     nodes = [x for d in snap.documents for x in d.nodes]
     counts = {
         "source": snap.source, "snapshot_date": snap.date,
@@ -258,7 +262,7 @@ def write_lean(snap, out: Path, block: int = 400, docs_per_module: int = 50) -> 
         "art_rels_target_not_fetched": len(snap.art_rels) - sum(len(b) for b in art_blocks),
         "theorems": len(theorems), "block_size": block,
         **{key: len(rels) for key, rels in classes.items()},
-        "relation_types": dict(sorted(types.items(), key=lambda kv: int(kv[0]))),
+        "relation_types": types,
     }
     return {"counts": counts, "classes": classes, "theorems": theorems}
 

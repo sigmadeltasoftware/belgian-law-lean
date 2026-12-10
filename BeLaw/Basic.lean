@@ -127,9 +127,10 @@ def artNoContent (index : T Nat) : List ArtRel → List Nat :=
 def artFaults (index : T Nat) : List ArtRel → List Nat :=
   pick fun q => q.docOk index && q.doc.hasContent && q.hit.isNone
 
-/-- Article relations that resolve, but state an article number that the article does not have. -/
+/-- Article relations that resolve, but state an article number that the article does not have.
+    A relation with an empty `nr` states no number (the source does that for an annex). -/
 def artNrFaults (index : T Nat) : List ArtRel → List Nat :=
-  pick fun q => q.docOk index && q.doc.hasContent &&
+  pick fun q => q.docOk index && q.doc.hasContent && q.nr != "" &&
     match q.hit with
     | some x => x.label != q.nr
     | none => false

@@ -33,7 +33,8 @@ def artRels : List ArtRel := [
   ⟨16, 5, 0, 20, 1, d20, 101, 1002, "1bis.", 2⟩,
   ⟨17, 5, 0, 20, 1, d20, 102, 1003, "2.", 1⟩,
   ⟨18, 7, 555, 20, 1, d20, 101, 1001, "1.", 2⟩,
-  ⟨19, 5, 0, 20, 1, d20, 100, 0, "TITEL I", 4⟩]
+  ⟨19, 5, 0, 20, 1, d20, 100, 0, "TITEL I", 4⟩,
+  ⟨20, 5, 0, 20, 1, d20, 101, 1002, "", 2⟩]
 
 theorem at_leaf : (T.leaf : T Nat).at 1 = none := by decide +kernel
 theorem at_zero : index.at 0 = none := by decide +kernel

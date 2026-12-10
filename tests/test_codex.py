@@ -59,13 +59,13 @@ class ParseDocument(unittest.TestCase):
         got = [(n.kind, n.sid, n.label, n.parent) for n in self.doc.nodes]
         self.assertEqual(got, [
             ("heading", 1045597, "TITEL I. ALGEMENE BEPALINGEN", 0),
-            ("article", 1111457, "1.1.1.", 1),
-            ("article", 1111458, "1.1.2.", 1),
+            ("article", 1111457, "1.1.1", 1),
+            ("article", 1111458, "1.1.2", 1),
             ("heading", 1045599, "TITEL III. INSTELLINGEN", 0),
             ("heading", 1045600, "HOOFDSTUK 1. De Vlaamse Regulator van de Elektriciteits- en Gasmarkt", 4),
             ("heading", 1045601, "Afdeling I. Oprichting", 5),
-            ("article", 1111461, "3.1.1.", 6),
-            ("article", 1340656, "4.1.11/9.", 0),
+            ("article", 1111461, "3.1.1", 6),
+            ("article", 1340656, "4.1.11/9", 0),
         ])
 
     def test_article_cur_is_version_in_force(self):
@@ -101,6 +101,19 @@ class ParseDocument(unittest.TestCase):
         self.assertEqual(codex.parse_document(full, SNAP).numac, 0)
 
 
+class Numbers(unittest.TestCase):
+    def test_one_trailing_period_is_dropped(self):
+        self.assertEqual(codex.article_number("10."), "10")
+        self.assertEqual(codex.article_number("10"), "10")
+        self.assertEqual(codex.article_number(" 4.1.11/9. "), "4.1.11/9")
+        self.assertEqual(codex.article_number("1.."), "1.")
+        self.assertEqual(codex.article_number(None), "")
+
+    def test_heading_keeps_its_period(self):
+        doc = codex.parse_document(fx("full_1018092.json"), SNAP)
+        self.assertEqual(doc.nodes[0].label, "TITEL I. ALGEMENE BEPALINGEN")
+
+
 class ParseRelations(unittest.TestCase):
     def test_doc_rels_fields(self):
         rels = codex.parse_doc_rels(1018092, 0, fx("docrels_1018092.json")["ResultatenLijst"])
@@ -113,12 +126,12 @@ class ParseRelations(unittest.TestCase):
     def test_art_rels_fields(self):
         rels = codex.parse_art_rels(1018092, 0, fx("artrels_1018092.json")["ResultatenLijst"])
         self.assertEqual([(r.rid, r.host, r.host_ver, r.rtype, r.target, r.art, r.ver, r.nr) for r in rels],
-                         [(1001278, 1018092, 0, 5, 1019755, 1129658, 1162426, "12.4.1.")])
+                         [(1001278, 1018092, 0, 5, 1019755, 1129658, 1162426, "12.4.1")])
 
     def test_art_rel_with_version_host(self):
         rels = codex.parse_art_rels(1019755, 1162426, fx("av_1162426_artrels.json")["ResultatenLijst"])
         self.assertEqual([(r.rid, r.host, r.host_ver, r.rtype, r.target, r.ver, r.nr) for r in rels],
-                         [(1041866, 1019755, 1162426, 7, 1018092, 1136056, "15.3.8.")])
+                         [(1041866, 1019755, 1162426, 7, 1018092, 1136056, "15.3.8")])
 
 
 B = codex.BASE

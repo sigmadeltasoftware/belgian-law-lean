@@ -91,8 +91,10 @@ class Readme(unittest.TestCase):
             render_readme.render("{{nope}}", {"n": 1})
 
     def test_relation_type_table(self):
-        values = render_readme.values({"relation_types": {"1": {"name": "Wijzigt", "count": 1200}}, "n": 1}, {})
-        self.assertIn("| 1 | Wijzigt | 1,200 |", values["relation_types_table"])
+        types = {"doc_doc": {"1": {"name": "Wijzigt", "count": 1200}}, "ver_art": {"7": {"name": "Zie ook", "count": 3}}}
+        values = render_readme.values({"relation_types": types, "n": 1}, {})
+        self.assertIn("| document | document | 1 | Wijzigt | 1,200 |", values["relation_types_table"])
+        self.assertIn("| article version | article | 7 | Zie ook | 3 |", values["relation_types_table"])
 
     def test_template_has_no_digit_run_outside_placeholders(self):
         text = (ROOT / "tools" / "README.template.md").read_text()

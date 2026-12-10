@@ -21,8 +21,11 @@ def render(template: str, values: dict) -> str:
 def values(counts: dict, build: dict) -> dict:
     out = {k: v for k, v in counts.items() if not isinstance(v, dict)}
     out.update(build)
-    rows = [f"| {tid} | {t['name']} | {t['count']:,} |" for tid, t in counts.get("relation_types", {}).items()]
-    out["relation_types_table"] = "\n".join(["| Type id | Name | Views |", "|---:|---|---:|"] + rows)
+    names = {"doc": "document", "ver": "article version", "art": "article"}
+    rows = [f"| {names[kind.split('_')[0]]} | {names[kind.split('_')[1]]} | {tid} | {t['name']} | {t['count']:,} |"
+            for kind, types in counts.get("relation_types", {}).items() for tid, t in types.items()]
+    out["relation_types_table"] = "\n".join(
+        ["| Host | Target | Type id | Name | Views |", "|---|---|---:|---|---:|"] + rows)
     return out
 
 

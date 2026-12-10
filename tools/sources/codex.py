@@ -36,6 +36,14 @@ def _label(item) -> str:
     return " ".join((item.get("Titel") or "").split())
 
 
+def article_number(s) -> str:
+    """An article number in one form: white space collapsed, and one trailing period dropped.
+
+    The Codex prints the same number as `10` in the contents table and as `10.` in a relation."""
+    s = " ".join((s or "").split())
+    return s[:-1] if s.endswith(".") else s
+
+
 def parse_document(full: dict, snapshot_date: str) -> Document:
     meta = full["Document"]
     nodes = []
@@ -50,7 +58,7 @@ def parse_document(full: dict, snapshot_date: str) -> Document:
                 versions = [v for v in item.get("Items") or [] if v.get("ItemType") == "AV"]
                 cur = next((v["Id"] for v in versions
                             if in_force(v.get("StartDatum"), v.get("EindDatum"), snapshot_date)), 0)
-                nodes.append(Node(item["Id"], "article", _label(item), parent, cur != 0,
+                nodes.append(Node(item["Id"], "article", article_number(item.get("Titel")), parent, cur != 0,
                                   tuple(v["Id"] for v in versions), cur))
 
     walk((full.get("Inhoudstafel") or {}).get("Items"), 0)
@@ -71,7 +79,7 @@ def parse_doc_rels(host: int, host_ver: int, items: list) -> list:
 def parse_art_rels(host: int, host_ver: int, items: list) -> list:
     return [ArtRelation(x["Id"], host, host_ver, x["RelatieTypeId"], x.get("RelatieType") or "",
                         x["WetgevingDocumentId"], x.get("WetgevingArtikelId") or 0,
-                        x.get("WetgevingArtikelVersieId") or 0, " ".join((x.get("ArtikelNummer") or "").split()))
+                        x.get("WetgevingArtikelVersieId") or 0, article_number(x.get("ArtikelNummer")))
             for x in items]
 
 

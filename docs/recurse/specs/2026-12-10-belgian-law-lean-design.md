@@ -280,3 +280,23 @@ The owner picked the Vlaamse Codex as the first source and approach 1. The autho
 - The owner wants Justel in the same repository and the same Lean schema, because the request was "continue with the justel part".
 - The owner does not want a public release from this run. The autonomous mode forbids a push.
 
+
+## Findings of the slice (2026-12-10)
+
+Measured on the committed slice: 200 documents from seed 1018092, snapshot date 2026-12-09.
+
+- **Result.** 4,037 relation views in 37 theorems. No relation points at a document or an article that does not exist. Kept apart: 1 target article without a version in force, 30 targets that are not the version in force, 52 article relations into a document outside the slice.
+- **Kernel time.** `lake build` took 13 seconds for the slice on this machine.
+- **Lean limit.** One term with 40,010 elements stops Lean with "maximum recursion depth". The generator splits each tree of more than 64 elements into separate definitions.
+- **Download.** 2,176 requests in 2,227 seconds, about one second for each request. That is 81 requests for the document list, 3 for each document, and 2 for each article version in force of the 8 `deep` documents.
+- **Mirror check: not built.** 369 relation ids were downloaded from both sides. Each one is the same source record with host and target exchanged, and the inverse type name (`Wijzigt`/`Gewijzigd bij`, `Heft op`/`Opgeheven bij`, `Zie ook`/`Zie ook`). No relation between two slice documents was seen from one side only. Thus an inverse check can never fail.
+- **Relation types.** A type id has a meaning only together with the kind of the host and the kind of the target. The four relation calls use four separate id lists. `results/codex/counts.json` holds them under `relation_types`.
+- **Versions.** The contents table of a document lists only the article versions in force. An older version is not in the data. Thus the check does not compare the version id with a version list; it reports a target that is not the version in force in its own class.
+- **Article numbers.** The source prints one number as `10` in a contents table and as `10.` in a relation. The adapter drops one period at the end. A relation to an annex states no number and is not compared.
+- **Views.** The data holds one view for each relation and host. Where both sides were downloaded, one source record is two views.
+
+### Estimate for the full Codex
+
+- Document level: 81 + 3 × 40,010 requests, about 120,000, about 34 hours at the measured rate.
+- Article-hosted relations: the slice has 9,052 articles in force in 200 documents, about 45 for each document. If that mean holds for the about 24,000 documents with content, the pass needs about 2.2 million requests, about 25 days. The slice starts at a large energy decree, so the true mean is probably lower.
+- Command: see `REPRODUCE.md`, "The full Codex". The owner must first close the open items.

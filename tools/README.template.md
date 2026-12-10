@@ -72,6 +72,22 @@ the inverse name: "Wijzigt" on one side is "Gewijzigd bij" on the other side. Th
 stores each side that it downloaded as one **view**. Thus the numbers above count views, not
 source records.
 
+### Checked by hand
+
+The first run of the slice reported three relations whose article number did not agree. Each
+one was read against the source data:
+
+- Two relations state the number of an article with a period at the end. The contents table
+  of the target document prints the same number without that period.
+- One relation points at an annex and states no number.
+
+None is an error in the law. Thus the adapter now drops one period at the end of an article
+number, and a relation that states no number is not compared. This is the same rule that
+lean-dutch-law uses for its names.
+
+The one relation in the class "no version in force" is correct as reported: the target article
+is in the contents table of its document, and that article has no version on the snapshot date.
+
 ## Kept apart, never added to the fault count
 
 | Class | Views | Note |
@@ -116,7 +132,10 @@ in the data, and the check cannot say if such a version exists.
 - **Article-hosted relations** are downloaded only for a part of the slice (the `deep` list in
   the slice file), and only for versions in force.
 - **No mirror check.** The two sides of a relation are one source record, so a check that each
-  relation has its inverse proves nothing.
+  relation has its inverse proves nothing. In the slice, each relation id that was downloaded
+  from both sides is the same record with host and target exchanged.
+- **Type ids.** A relation type id has a meaning only together with the kind of the host and
+  the kind of the target. The same id has another name in another of the four relation calls.
 - **The data licence is not verified.** See below.
 
 ## Sources and licence

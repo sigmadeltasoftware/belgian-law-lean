@@ -15,53 +15,97 @@
  "art_doc_faults": 0,
  "art_no_content": 0,
  "art_faults": 0,
- "art_nr_faults": 3,
+ "art_nr_faults": 0,
  "art_not_live": 1,
  "art_old_ver": 30,
  "relation_types": {
-  "1": {
-   "name": "Wijzigt",
-   "count": 2008
+  "doc_art": {
+   "1": {
+    "name": "Wijzigt",
+    "count": 1
+   },
+   "5": {
+    "name": "Zie ook",
+    "count": 16
+   },
+   "7": {
+    "name": "Opgeheven bij",
+    "count": 9
+   }
   },
-  "2": {
-   "name": "Heft op",
-   "count": 141
+  "doc_doc": {
+   "1": {
+    "name": "Wijzigt",
+    "count": 1240
+   },
+   "2": {
+    "name": "Heft op",
+    "count": 113
+   },
+   "3": {
+    "name": "Bekrachtigt",
+    "count": 7
+   },
+   "5": {
+    "name": "Zie ook",
+    "count": 368
+   },
+   "6": {
+    "name": "Gewijzigd bij",
+    "count": 588
+   },
+   "7": {
+    "name": "Opgeheven bij",
+    "count": 39
+   },
+   "8": {
+    "name": "Bekrachtigd bij",
+    "count": 2
+   }
   },
-  "3": {
-   "name": "Bekrachtigt",
-   "count": 251
+  "ver_art": {
+   "1": {
+    "name": "Gewijzigd bij",
+    "count": 767
+   },
+   "2": {
+    "name": "Vervangen bij",
+    "count": 28
+   },
+   "3": {
+    "name": "Ingevoegd bij",
+    "count": 244
+   },
+   "4": {
+    "name": "Opgeheven bij",
+    "count": 291
+   },
+   "7": {
+    "name": "Zie ook",
+    "count": 35
+   },
+   "8": {
+    "name": "Wijzigt",
+    "count": 35
+   },
+   "10": {
+    "name": "Voegt in",
+    "count": 6
+   },
+   "11": {
+    "name": "Heft op",
+    "count": 253
+   },
+   "13": {
+    "name": "Trekt in",
+    "count": 1
+   }
   },
-  "4": {
-   "name": "Opgeheven bij",
-   "count": 291
-  },
-  "5": {
-   "name": "Zie ook",
-   "count": 430
-  },
-  "6": {
-   "name": "Gewijzigd bij",
-   "count": 588
-  },
-  "7": {
-   "name": "Opgeheven bij",
-   "count": 83
-  },
-  "8": {
-   "name": "Bekrachtigd bij",
-   "count": 37
-  },
-  "10": {
-   "name": "Voegt in",
-   "count": 6
-  },
-  "11": {
-   "name": "Heft op",
-   "count": 253
-  },
-  "13": {
-   "name": "Trekt in",
-   "count": 1
+  "ver_doc": {
+   "5": {
+    "name": "Zie ook",
+    "count": 46
+   }
   }
  }
 }

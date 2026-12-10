@@ -53,6 +53,7 @@ def hand_snapshot():
         ArtRelation(18, 30, 555, 7, "Zie ook", 20, 101, 1001, "1."),
         ArtRelation(19, 20, 0, 5, "Zie ook", 40, 1, 2, "1."),
         ArtRelation(20, 20, 0, 5, "Zie ook", 50, 1, 2, "1."),
+        ArtRelation(21, 30, 0, 5, "Zie ook", 20, 101, 1002, ""),
     )
     return Snapshot("test", "2026-12-09", (10, 20, 30, 40, 50), docs, doc_rels, art_rels, 1)
 
@@ -133,9 +134,12 @@ class Written(unittest.TestCase):
         self.assertEqual(c["documents_with_data"], 3)
         self.assertEqual((c["nodes"], c["articles"], c["articles_live"]), (4, 3, 2))
         self.assertEqual(c["doc_rels"], 3)
-        self.assertEqual(c["art_rels"], 9)
+        self.assertEqual(c["art_rels"], 10)
         self.assertEqual({k: c[k] for k in EXPECTED}, {k: len(v) for k, v in EXPECTED.items()})
-        self.assertEqual(c["relation_types"]["6"], {"name": "Gewijzigd bij", "count": 2})
+        self.assertEqual(c["relation_types"]["doc_doc"]["6"], {"name": "Gewijzigd bij", "count": 2})
+        self.assertEqual(c["relation_types"]["ver_doc"]["1"], {"name": "Wijzigt", "count": 1})
+        self.assertEqual(c["relation_types"]["ver_art"]["7"], {"name": "Zie ook", "count": 1})
+        self.assertEqual(c["relation_types"]["doc_art"]["5"]["count"], 10, "also the relation that is not emitted")
         self.assertEqual(json.loads((self.results / "counts.json").read_text()), c)
         text = self.lean_text()
         self.assertEqual(len(re.findall(r"^  ⟨\d+, \d+, \d+, \d+⟩[,\]]$", text, re.M)), c["doc_rels"])
@@ -145,7 +149,7 @@ class Written(unittest.TestCase):
         rows = list(csv.DictReader(io.TextIOWrapper(gzip.open(self.results / "theorems.csv.gz"), "utf-8")))
         self.assertEqual(len(rows), self.counts["theorems"])
         self.assertTrue(all(int(r["relations"]) <= 4 for r in rows))
-        self.assertEqual(sum(int(r["relations"]) for r in rows if r["check"] == "art_faults"), 9)
+        self.assertEqual(sum(int(r["relations"]) for r in rows if r["check"] == "art_faults"), 10)
         self.assertEqual(sum(int(r["faults"]) for r in rows if r["check"] == "art_faults"), 3)
 
     def test_faults_csv_lists_each_case(self):
