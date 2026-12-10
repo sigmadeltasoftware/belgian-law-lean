@@ -51,6 +51,17 @@ def norm_label(s: str) -> str:
     return er.group(1) if er else word
 
 
+def dossier_code(dossier: str) -> int:
+    """A number for an act that is not in the copy: `2000-07-20/71` → 200007200071.
+    A sequence with letters (`B5`) gets 1000 + its base-36 value. The code has twelve digits,
+    so it is never a NUMAC, which has ten."""
+    m = DOSSIER.fullmatch(dossier)
+    seq = m.group(4)
+    if seq.isdigit() and int(seq) >= 1000:
+        raise LegalizeError(f"dossier number {dossier}: a sequence of four digits is not expected")
+    return int("".join(m.groups()[:3])) * 10000 + (int(seq) if seq.isdigit() else 1000 + int(seq, 36))
+
+
 def parse_file(text: str):
     """The document of one file, its dossier number, its citations as (act kind, dossier number,
     article label), and the number of dossier numbers inside amendment notes. That number comes
@@ -111,10 +122,11 @@ def load(md_dir: Path, snapshot_date: str) -> Snapshot:
     rels = []
     for sid in sorted(docs):
         for kind, cited, nr in cites[sid]:
-            target = by_dossier.get(cited, 0)
+            target = by_dossier.get(cited) or dossier_code(cited)
             rels.append(ArtRelation(rid=len(rels) + 1, host=sid, host_ver=0, rtype=1, rtype_name=kind,
                                     target=target, art=labels.get(target, {}).get(nr, 0), ver=0, nr=nr))
-    return Snapshot(SOURCE, snapshot_date, tuple(sorted(docs)), tuple(docs[s] for s in sorted(docs)), (),
+    index = tuple(sorted(set(docs) | {r.target for r in rels}))
+    return Snapshot(SOURCE, snapshot_date, index, tuple(docs[s] for s in sorted(docs)), (),
                     tuple(rels), sum(1 for r in rels if r.target not in docs), source_art_rels=tokens,
                     source_without_article=tokens - len(rels))
 

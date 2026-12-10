@@ -160,6 +160,19 @@ class Readme(unittest.TestCase):
             r = lake_build("BeLaw", pkg)
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
+    def test_generated_legalize_package_builds(self):
+        from tests.leanutil import lake_build
+        from tools.sources import legalize
+        with tempfile.TemporaryDirectory() as d:
+            pkg = copy_package(Path(d) / "p", with_test_lib=False)
+            snap = legalize.load(ROOT / "tests" / "fixtures" / "legalize", "2026-12-09")
+            counts = generate.write_all(snap, pkg, Path(d) / "r")
+            self.assertEqual((counts["art_rels"], counts["art_faults"], counts["art_rels_target_not_fetched"]), (5, 1, 1))
+            self.assertEqual(check_counts.problems(pkg, Path(d) / "r", "justel"), [])
+            self.assertEqual(check_lean_source.problems(pkg), [])
+            r = lake_build("BeLaw", pkg)
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+
     def test_template_has_no_digit_run_outside_placeholders(self):
         text = (ROOT / "tools" / "README.template.md").read_text()
         text = re.sub(r"\{\{.*?\}\}", "", text)
@@ -175,10 +188,14 @@ class Readme(unittest.TestCase):
             pkg = copy_package(Path(d) / "p", with_test_lib=False)
             counts = generate.write_all(hand_snapshot(), pkg, Path(d) / "r", block=4, docs_per_module=2)
             build = {"build_seconds": 12, "cached_replies": 34, "lean_version": "4.36.0"}
-            justel_counts = dict(counts, snapshot_date="2026-12-10")
+            justel_counts = dict(counts, snapshot_date="2026-12-10", source_commit="8092d7344a39",
+                                 repeated_labels=3)
             out = render_readme.render((ROOT / "tools" / "README.template.md").read_text(),
                                        render_readme.values(counts, build, {"justel": justel_counts}))
-            self.assertIn("## Justel sample", out)
+            justel = out.split("## Justel")[1].split("\n## ")[0]
+            self.assertIn("legalize-be", justel)
+            self.assertIn("8092d7344a39", justel, "the commit of the copy")
+            self.assertIn("amending articles", justel, "the README explains the art_faults class of Justel")
             self.assertIn("does not search", out.split("## What it does not prove")[1].split("\n## ")[0])
             self.assertNotIn("{{", out)
             self.assertIn("not an official version", out.split("\n## ")[0])

@@ -6,14 +6,18 @@ cd "$(dirname "$0")/.."
 PATH="$HOME/.elan/bin:$PATH"
 SLICE="${1:-slice/codex-slice.json}"
 
-# Justel: only from saved pages in justel-html/. This project has no Justel download.
-if [ -d justel-html ]; then
+# Justel: from the legalize-be copy in cache/legalize-be if it exists, else from saved pages in
+# justel-html/. This project has no download from the Justel site.
+COPY=cache/legalize-be
+if [ ! -d "$COPY/be" ] && [ -d justel-html ]; then
   : "${JUSTEL_DATE:?set JUSTEL_DATE to the day the pages in justel-html/ were saved (YYYY-MM-DD)}"
 fi
 
 mkdir -p results/codex
 python3 -m tools.generate --slice "$SLICE" --cache cache --out . --results results/codex
-if [ -d justel-html ]; then
+if [ -d "$COPY/be" ]; then
+  python3 -m tools.sources.legalize --dir "$COPY/be" --date "$(git -C "$COPY" log -1 --format=%cs)" --out . --results results/justel
+elif [ -d justel-html ]; then
   python3 -m tools.sources.justel --html-dir justel-html --date "$JUSTEL_DATE" --out . --results results/justel
 fi
 

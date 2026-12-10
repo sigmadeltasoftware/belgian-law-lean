@@ -78,3 +78,15 @@ tools/run-all.sh cache/codex-full.json
 
 The full slice holds every indexed document. Its `deep` list is the one of the committed slice.
 If the run stops, start it again: the cache keeps each reply, so no request is made twice.
+
+## Justel (all primary legislation)
+
+The Justel data comes from the `legalize-be` copy. Clone it into the cache, then run the pipeline:
+
+```sh
+git clone --depth 1 https://github.com/legalize-dev/legalize-be.git cache/legalize-be
+tools/run-all.sh
+```
+
+The pipeline reads `cache/legalize-be/be`. The snapshot date is the date of the commit of the copy.
+`results/justel/counts.json` records that commit in `source_commit`.

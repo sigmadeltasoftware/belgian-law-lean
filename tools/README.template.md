@@ -1,21 +1,29 @@
 # belgian-law-lean
 
-Belgian law as Lean 4 data. This release holds a slice of the
-[Vlaamse Codex](https://codex.vlaanderen.be): {{documents_with_data|,}} documents of Flemish law,
-and the federal texts that the Codex holds, as they were on {{snapshot_date}}. The data is the
-structure of each document and the typed relations between documents. The Lean proof checker
-then proves, for each block of relations, the exact list of relations that point at nothing.
+Belgian law as Lean 4 data, from two sources:
+
+- **Justel**, the consolidated legislation of all Belgian legislators:
+  {{justel_documents_with_data|,}} acts. That is the Constitution, the federal laws, the decrees
+  of the regions and communities, and the Brussels ordinances.
+- **The [Vlaamse Codex](https://codex.vlaanderen.be)**: {{documents_with_data|,}} documents of
+  Flemish law, with their typed relations, as they were on {{snapshot_date}}.
+
+The data is the structure of each act and the references between acts. The Lean proof checker
+then proves, for each block of references, the exact list of references that point at nothing.
 
 > [!IMPORTANT]
 > **This is not an official version of Belgian law.** It is a research project built from the
-> open data of the Vlaamse Codex, and it can contain errors. For the authoritative text, use
-> https://codex.vlaanderen.be and the Belgisch Staatsblad.
+> open data of the Vlaamse Codex and on a copy of Justel, and it can contain errors. For the
+> authoritative text, use https://codex.vlaanderen.be, Justel and the Belgisch Staatsblad.
 
-Each number on this page comes from [`results/codex/counts.json`](results/codex/counts.json) or
+Each number on this page comes from [`results/codex/counts.json`](results/codex/counts.json),
+[`results/justel/counts.json`](results/justel/counts.json) or
 [`results/codex/build.json`](results/codex/build.json). `tools/render_readme.py` fills them in. No number is
 typed by hand.
 
 ## In one minute
+
+Vlaamse Codex:
 
 - **{{documents_indexed|,}}** documents are in the index. That is each document id of the Codex.
 - **{{documents_with_data|,}}** documents have their structure in Lean: {{nodes|,}} headings and
@@ -106,36 +114,47 @@ is in the contents table of its document, and that article has no version on the
 The Codex lists only the versions in force in its contents table. Thus an older version is not
 in the data, and the check cannot say if such a version exists.
 
-## Justel sample
+## Justel: all primary legislation
 
-[Justel](https://www.ejustice.just.fgov.be/cgi_loi/welcome.pl) is the consolidated federal
-legislation. Its site disallows automated download of act pages in `robots.txt`, and this
-project obeys that. Thus the repository has **no Justel download**. The adapter
-`tools/sources/justel.py` reads pages that a person saved to a local directory.
+[Justel](https://www.ejustice.just.fgov.be/cgi_loi/welcome.pl) is the consolidated legislation of
+the Belgisch Staatsblad. Its site disallows automated download of act pages in `robots.txt`, and
+this project obeys that. The project reads
+[legalize-be](https://github.com/legalize-dev/legalize-be) instead: a public Git copy of the
+Justel acts in French, as Markdown. The data is of commit `{{justel_source_commit}}`. The copy
+states the licence "Licence ouverte / open data fédéral belge (CC0 par défaut)".
+The adapter is `tools/sources/legalize.py`.
 
-The sample is **{{justel_documents_with_data}} acts**, saved on {{justel_snapshot_date}}: the
-Strafwetboek of 8 June 1867 and the act of 5 May 2014 on internment. It shows that the method
-works on federal law. It says nothing about federal law as a whole.
+The copy holds the primary legislation only. Royal decrees, ministerial decrees and the orders
+of the regional governments are not in it.
 
-A Justel page has one machine-readable reference: the amendment note, for example
-`<W 2014-05-05/11, art. 87, …>`. The note cites an act by its dossier number and one article of
-that act. Each citation is one relation.
+- **{{justel_documents_with_data|,}}** acts are in Lean, with {{justel_articles|,}} articles.
+  {{justel_repeated_labels|,}} article headings repeat a label of the same act; the first one counts.
+- A Justel act has one machine-readable reference: the amendment note, for example
+  `<L 2003-01-23/42, art. 62, …>`. It cites an act by its dossier number and one article of that
+  act. Each note gives one relation.
+- **{{justel_art_rels|,}}** relations point at an act of the copy. The kernel checked them in
+  {{justel_theorems|,}} theorems.
+- {{justel_art_rels_target_not_fetched|,}} relations point at an act that is not in the copy,
+  mostly a royal decree. They are not in Lean and are not checked.
+- {{justel_source_without_article|,}} references name an act and no article, for example
+  `<Voir CN : 1947-08-29/30>`. They are not relations.
 
-- The two acts have {{justel_nodes|,}} headings and articles.
-- Their notes hold {{justel_art_rels_target_not_fetched|,}} citations of an act that is not in
-  the sample. Those are not in Lean and are not checked.
-- {{justel_art_rels|,}} citation points at an act in the sample. The kernel checked it in
-  {{justel_theorems}} theorems. Faults: {{justel_art_faults}}.
+| Class | Relations |
+|---|---:|
+| Target act is not in the index | **{{justel_art_doc_faults|,}}** |
+| Target act has no article in the copy | {{justel_art_no_content|,}} |
+| No such article in the target act | **{{justel_art_faults|,}}** |
 
-The checked citation is the note at article 71 of the Strafwetboek. It cites article 87 of the
-act of 5 May 2014, and that act has an article 87.
+**Most entries of "no such article" are not errors in the law.** Justel shows an amending act
+without its amending articles: those articles are in the text of the act that they changed. A
+note cites the amending article that made the change. Thus the target act exists, and the cited
+article is not in its consolidated text. Some entries can also come from the copy: some acts
+in it hold fewer articles than their kind of act leads one to expect. This project cannot tell
+the two cases apart without Justel itself. The list is exact, and each entry is in
+[`results/justel/faults.csv.gz`](results/justel/faults.csv.gz).
 
-One limit is specific to Justel. A note cites the article of the amending act as that act was
-enacted. Justel shows the amending act as it stands today. If that article was renumbered or
-removed later, the check reports a fault that is not an error in the law.
-
-A full Justel data set needs a permission of FPS Justice for an automated download, or an
-official open data set. Neither exists in this project.
+The article order in the copy is not the order of the act. Thus the data holds the articles of
+each act, without the heading tree.
 
 ## How it works
 
@@ -163,9 +182,11 @@ and with the number that the source states.
 - **A slice, not the full Codex.** The slice is a breadth-first walk over document relations
   from one seed document ([`slice/codex-slice.json`](slice/codex-slice.json)). The full run
   needs a download of more than one day. See [REPRODUCE.md](REPRODUCE.md).
-- **Flemish scope.** The Codex holds Flemish law and the federal texts that Flanders needs.
-  It is not all Belgian law. Justel, the federal source, is a sample of two acts only.
-- **Dutch only.** The Codex has no French or German text.
+- **Primary legislation only for Justel.** The copy has no royal decrees, ministerial decrees
+  or orders of a regional government. Those are only in Justel itself, whose site disallows an
+  automated download.
+- **Languages.** The Codex data is Dutch. The Justel data is French.
+- **No link between the sources.** A Flemish decree is in both sources, with two ids.
 - **No history.** The data holds the versions in force on the snapshot date.
 - **Article-hosted relations** are downloaded only for a part of the slice (the `deep` list in
   the slice file), and only for versions in force.
@@ -180,8 +201,8 @@ and with the number that the source states.
 
 - **Data:** Vlaamse Codex open data API, `https://codex.opendata.api.vlaanderen.be/api`. The
   licence of this API is not verified. Do not publish the generated data before that is clear.
-- **Justel sample:** two pages of `https://www.ejustice.just.fgov.be`, saved one time. Justel
-  is not an official version of the law.
+- **Justel:** the `legalize-be` copy, https://github.com/legalize-dev/legalize-be. A third
+  party made the copy from Justel. Justel is not an official version of the law.
 - **Code:** MIT, see [LICENSE](LICENSE). The licence covers the code, not the law.
 
 ## Reproduce

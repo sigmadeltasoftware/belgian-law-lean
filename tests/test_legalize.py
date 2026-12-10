@@ -63,6 +63,14 @@ class NoteForms(unittest.TestCase):
         self.assertEqual((notes, tokens), ([], 2))
 
 
+class DossierCode(unittest.TestCase):
+    def test_codes_are_distinct_and_never_a_numac(self):
+        self.assertEqual(legalize.dossier_code("2000-07-20/71"), 200007200071)
+        self.assertEqual(legalize.dossier_code("2025-12-19/B5"), 202512191000 + int("B5", 36))
+        self.assertNotEqual(legalize.dossier_code("2025-12-19/0A"), legalize.dossier_code("2025-12-19/10"))
+        self.assertGreater(legalize.dossier_code("1831-02-07/01"), 9999999999, "a NUMAC has ten digits")
+
+
 class ParseFile(unittest.TestCase):
     def setUp(self):
         self.doc, self.dossier, self.notes, self.tokens = legalize.parse_file(text("1867060850"))
@@ -123,14 +131,15 @@ class Load(unittest.TestCase):
 
     def test_documents_and_index(self):
         self.assertEqual([d.sid for d in self.snap.documents], [1867060850, 2003009042, 2025205555])
-        self.assertEqual(self.snap.index, (1867060850, 2003009042, 2025205555))
+        self.assertEqual(self.snap.index, (1867060850, 2003009042, 2025205555, 200007200071),
+                         "an act outside the copy is in the index, without data")
         self.assertEqual((self.snap.source, self.snap.date), ("justel", SNAP))
 
     def test_relations_resolve_by_dossier_number(self):
         got = [(r.rid, r.host, r.rtype_name, r.target, r.art, r.nr) for r in self.snap.art_rels]
         self.assertEqual(got, [(1, 1867060850, "L", 2003009042, 3, "62"),
                                (2, 1867060850, "L", 2003009042, 2, "3"),
-                               (3, 1867060850, "AR", 0, 0, "7"),
+                               (3, 1867060850, "AR", 200007200071, 0, "7"),
                                (4, 1867060850, "L", 2003009042, 0, "99"),
                                (5, 1867060850, "DRW", 2025205555, 1, "2"),
                                (6, 1867060850, "DRW", 2025205555, 2, "6")])

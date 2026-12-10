@@ -11,6 +11,7 @@
  "art_rels_target_not_fetched": 52,
  "source_doc_rels": 2403,
  "source_art_rels": 1686,
+ "source_without_article": 0,
  "theorems": 37,
  "block_size": 400,
  "doc_faults": 0,

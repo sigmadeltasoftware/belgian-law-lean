@@ -1,31 +1,35 @@
 {
  "source": "justel",
- "snapshot_date": "2026-12-10",
- "documents_indexed": 169,
- "documents_with_data": 2,
- "nodes": 1286,
- "articles": 1039,
- "articles_live": 1039,
+ "snapshot_date": "2026-12-09",
+ "documents_indexed": 19888,
+ "documents_with_data": 17744,
+ "nodes": 355061,
+ "articles": 355061,
+ "articles_live": 355061,
  "doc_rels": 0,
- "art_rels": 1,
- "art_rels_target_not_fetched": 1518,
+ "art_rels": 134736,
+ "art_rels_target_not_fetched": 14945,
  "source_doc_rels": -1,
- "source_art_rels": 1519,
- "theorems": 6,
+ "source_art_rels": 150873,
+ "source_without_article": 1192,
+ "theorems": 2022,
  "block_size": 400,
  "doc_faults": 0,
  "art_doc_faults": 0,
- "art_no_content": 0,
- "art_faults": 0,
+ "art_no_content": 661,
+ "art_faults": 1616,
  "art_nr_faults": 0,
  "art_not_live": 0,
  "art_old_ver": 0,
  "relation_types": {
   "doc_art": {
    "1": {
-    "name": "W",
-    "count": 1519
+    "name": "L",
+    "count": 149681
    }
   }
- }
+ },
+ "source_copy": "legalize-be",
+ "source_commit": "8092d7344a399b7fd54c5c2df4910c089addcf10",
+ "repeated_labels": 3143
 }
