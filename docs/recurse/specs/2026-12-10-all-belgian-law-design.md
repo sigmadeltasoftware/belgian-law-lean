@@ -114,3 +114,32 @@ The project pattern stays: `source adapter → neutral records → generator →
 - Q: A note with more articles? Pick: the first article — this keeps one relation for each
   dossier number, so the source total stays independent.
 - Q: Secondary legislation? Pick: out of this design; recorded as a gap and a later phase.
+
+## Findings of the run (2026-12-10)
+
+- **Justel copy.** 17,744 acts and 355,061 articles are in Lean. The kernel checks 134,736
+  citations in 2,022 theorems; a clean `lake build` of the repository took 258 seconds.
+  1,616 citations are in "no such article". Five of them were read by hand: each target is an
+  amending act whose copy holds only a few articles. Some acts in the copy look short for their
+  kind, so the copy itself can lack articles.
+- **Real note forms.** The copy has forms that the first pattern did not know: a second citation
+  in parentheses, the reversed form `disposition modificative de l'art. 12 de L …`, `%%…%%`
+  around the number, `AR 80 1967-11-10/36`, `insertion d'un article … dans L …`. With these,
+  1,192 of 150,873 dossier numbers in notes are not an article citation. They name an act only.
+- **Scale.** A synthetic Codex of full size (1,000,250 nodes, 900,000 relations, 6,000
+  theorems, 129 MB of Lean) builds in 871 seconds in 4,610 jobs.
+- **Ruling: Wallex is not added in this run.** Its act pages have stable numbers
+  (`/contents/acts/<n>.html`), but no public list. The year listing of its ELI redirects to a
+  search page whose results come from an internal endpoint that returns an empty reply to a
+  plain request. A list by number needs about 130,000 requests: 26 of 30 sampled numbers were
+  404. Its pages state the NUMAC, not the dossier number, so a citation of a Walloon order
+  cannot resolve to a Wallex act without a guess. Cost if wrong: the Walloon orders stay out.
+  The next step is a request to the Walloon public service for an export, under the open data
+  decree of 24 November 2022.
+- **Gallilex** (French Community orders) permits act pages with a 10-second delay. It was not
+  probed further, for the same reason: no list of acts was found.
+- **Gaps that need a permission:** federal royal and ministerial decrees, and the orders of the
+  Brussels and German-speaking governments, are only in Justel. The German-speaking portal
+  answers with a Cloudflare challenge.
+- **Ruling: the work continues on local `main`.** The earlier run merged its branch into local
+  `main`; nothing is pushed. Cost if wrong: none; the owner pushes.
