@@ -27,19 +27,21 @@ If the download stops, start the script again. It continues from the cache.
 The Codex changes each day. A new run on a later day gives a later snapshot date and can give
 other numbers. To repeat the committed numbers exactly, you need the cache of that day.
 
-## The Justel sample
+## Saved Justel pages
 
-This project does not download Justel. The site disallows that in `robots.txt`.
+This project does not download from the Justel site. The site disallows that in `robots.txt`.
+The committed Justel results come from the `legalize-be` copy (see the end of this file).
 
-To repeat the sample, save the Dutch Justel page of each act by hand to `justel-html/`, one
-`.html` file for each act. Then run:
+The adapter `tools/sources/justel.py` can also read Dutch Justel pages that a person saved by
+hand to `justel-html/`, one `.html` file for each act. The script uses them only if
+`cache/legalize-be/be` does not exist:
 
 ```sh
 JUSTEL_DATE=2026-12-10 tools/run-all.sh
 ```
 
-`JUSTEL_DATE` is the day you saved the pages. Without `justel-html/`, the script keeps the
-committed Justel results.
+`JUSTEL_DATE` is the day you saved the pages. Without the copy and without `justel-html/`, the
+script keeps the committed Justel results.
 
 ## The tests
 

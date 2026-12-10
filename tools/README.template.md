@@ -13,7 +13,7 @@ then proves, for each block of references, the exact list of references that poi
 
 > [!IMPORTANT]
 > **This is not an official version of Belgian law.** It is a research project built from the
-> open data of the Vlaamse Codex and on a copy of Justel, and it can contain errors. For the
+> open data of the Vlaamse Codex and on a copy of Justel. It can contain errors. For the
 > authoritative text, use https://codex.vlaanderen.be, Justel and the Belgisch Staatsblad.
 
 Each number on this page comes from [`results/codex/counts.json`](results/codex/counts.json),
@@ -135,7 +135,8 @@ of the regional governments are not in it.
 - **{{justel_art_rels|,}}** relations point at an act of the copy. The kernel checked them in
   {{justel_theorems|,}} theorems.
 - {{justel_art_rels_target_not_fetched|,}} relations point at an act that is not in the copy,
-  mostly a royal decree. They are not in Lean and are not checked.
+  for example a royal decree, a ministerial decree or an order of a regional government. They
+  are not in Lean and are not checked.
 - {{justel_source_without_article|,}} references name an act and no article, for example
   `<Voir CN : 1947-08-29/30>`. They are not relations.
 
@@ -148,9 +149,10 @@ of the regional governments are not in it.
 **Most entries of "no such article" are not errors in the law.** Justel shows an amending act
 without its amending articles: those articles are in the text of the act that they changed. A
 note cites the amending article that made the change. Thus the target act exists, and the cited
-article is not in its consolidated text. Some entries can also come from the copy: some acts
-in it hold fewer articles than their kind of act leads one to expect. This project cannot tell
-the two cases apart without Justel itself. The list is exact, and each entry is in
+article is not in its consolidated text. Other entries come from the copy:
+{{justel_cited_plain_lines|,}} entries cite a label that the target act holds on a plain line
+that starts with "Article", without a heading. The reader does not take such lines as articles,
+because some of them are quoted text of an amendment. The list is exact, and each entry is in
 [`results/justel/faults.csv.gz`](results/justel/faults.csv.gz).
 
 The article order in the copy is not the order of the act. Thus the data holds the articles of
@@ -172,7 +174,8 @@ each act, without the heading tree.
    [`BeLaw/Basic.lean`](BeLaw/Basic.lean). The kernel reads each claimed position and compares.
    One wrong position, or a list with one entry too many or too few, fails the build.
 
-`lake build` checks all {{theorems|,}} theorems. Core Lean {{lean_version}} only: no Mathlib, no
+`lake build` checks all theorems: {{theorems|,}} for the Codex and {{justel_theorems|,}} for Justel.
+The Justel data follows the same steps from its adapter on. Core Lean {{lean_version}} only: no Mathlib, no
 `native_decide`, no `sorry`, no axioms. `tools/check_lean_source.py` enforces this.
 `tools/check_counts.py` compares the number of relations in the Lean text with `counts.json`
 and with the number that the source states.

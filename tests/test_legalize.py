@@ -58,6 +58,29 @@ class NoteForms(unittest.TestCase):
                                  ("L", "1980-12-15/30", "51bis"), ("CPM", "1870-05-27/30", "18bis")])
         self.assertEqual(tokens, 6)
 
+    def test_reversed_form_does_not_join_across_a_citation(self):
+        _, _, notes, tokens = notes_of(
+            "<L [2003-05-22/42](https://x), art. 10, 003; En vigueur : 01-06-2003 (voir art. 6 de L [2011-12-28/01](https://x))>")
+        self.assertEqual(notes, [("L", "2003-05-22/42", "10"), ("L", "2011-12-28/01", "6")])
+
+    def test_one_dossier_number_gives_at_most_one_relation(self):
+        _, _, notes, tokens = notes_of(
+            "<AR 1999-01-01/01, art. 14, 002; compte tenu de l'AR 1994-11-21/33, art. 3>")
+        self.assertEqual(notes, [("AR", "1999-01-01/01", "14"), ("AR", "1994-11-21/33", "3")])
+        self.assertEqual(tokens, 2)
+        _, _, notes, tokens = notes_of("<AR 1999-01-01/01, art. 14, compte tenu de l'AR 1994-11-21/33, art. 3>")
+        self.assertEqual(notes, [("AR", "1999-01-01/01", "14"), ("AR", "1994-11-21/33", "3")],
+                         "both patterns match 1994-11-21/33; it gives one relation")
+
+    def test_plural_articles_and_space_before_period(self):
+        _, _, notes, _ = notes_of("<Disposition modificative des articles 27 et 28 de la L 1935-06-15/01>",
+                                  "<L 1997-05-06/38, art . 30, 014; En vigueur : 01-01-1998>")
+        self.assertEqual(notes, [("L", "1935-06-15/01", "27"), ("L", "1997-05-06/38", "30")])
+
+    def test_note_without_closing_bracket_counts(self):
+        _, _, notes, tokens = notes_of("(NOTE : Confirmé par <L 2005-01-12/39, art. 169, 1°; En vigueur : 01-01-2005)")
+        self.assertEqual((notes, tokens), ([("L", "2005-01-12/39", "169")], 1))
+
     def test_reference_to_an_act_without_article_is_counted_apart(self):
         _, _, notes, tokens = notes_of("<Voir CN : 1947-08-29/30>", "<voir LC 1971-06-28/03>")
         self.assertEqual((notes, tokens), ([], 2))
@@ -80,6 +103,11 @@ class ParseFile(unittest.TestCase):
         self.assertEqual((d.source, d.sid, d.numac, d.type, d.date), ("justel", 1867060850, 1867060850, "loi", "1867-06-08"))
         self.assertTrue(d.federal and d.has_content and d.in_force)
         self.assertEqual(self.dossier, "1867-06-08/01")
+
+    def test_article_heading_of_any_level_and_plain_lines_counted_apart(self):
+        doc = legalize.parse_file(text("2003009042") + "\n## Art. 47/1. Texte.\n\nArticle 99. Texte en ligne.\n")[0]
+        self.assertEqual([n.label for n in doc.nodes], ["1", "3", "62", "47/1"])
+        self.assertEqual(legalize.plain_labels(text("2003009042") + "\nArticle 99. Texte.\nArticle 3. x\n"), {"99", "3"})
 
     def test_articles_only_flat_in_file_order(self):
         got = [(n.sid, n.kind, n.label, n.parent) for n in self.doc.nodes]
@@ -144,6 +172,15 @@ class Load(unittest.TestCase):
                                (5, 1867060850, "DRW", 2025205555, 1, "2"),
                                (6, 1867060850, "DRW", 2025205555, 2, "6")])
         self.assertTrue(all(r.host_ver == 0 and r.ver == 0 and r.rtype == 1 for r in self.snap.art_rels))
+
+    def test_faults_on_a_plain_line_are_counted(self):
+        with tempfile.TemporaryDirectory() as d:
+            for f in FIX.glob("*.md"):
+                shutil.copy(f, d)
+            p = Path(d, "2003009042.md")
+            p.write_text(p.read_text(encoding="utf-8") + "\nArticle 99. Texte en ligne.\n", encoding="utf-8")
+            s = legalize.load(Path(d), SNAP)
+            self.assertEqual(legalize.cited_plain_lines(s, Path(d)), 1, "art. 99 of 2003-01-23/42 is a plain line")
 
     def test_counts(self):
         s = self.snap

@@ -189,13 +189,15 @@ class Readme(unittest.TestCase):
             counts = generate.write_all(hand_snapshot(), pkg, Path(d) / "r", block=4, docs_per_module=2)
             build = {"build_seconds": 12, "cached_replies": 34, "lean_version": "4.36.0"}
             justel_counts = dict(counts, snapshot_date="2026-12-10", source_commit="8092d7344a39",
-                                 repeated_labels=3)
+                                 repeated_labels=3, cited_plain_lines=2)
             out = render_readme.render((ROOT / "tools" / "README.template.md").read_text(),
                                        render_readme.values(counts, build, {"justel": justel_counts}))
             justel = out.split("## Justel")[1].split("\n## ")[0]
             self.assertIn("legalize-be", justel)
             self.assertIn("8092d7344a39", justel, "the commit of the copy")
             self.assertIn("amending articles", justel, "the README explains the art_faults class of Justel")
+            self.assertIn("plain line", justel, "the README names the entries that come from the copy")
+            self.assertNotIn("cannot tell", justel)
             self.assertIn("does not search", out.split("## What it does not prove")[1].split("\n## ")[0])
             self.assertNotIn("{{", out)
             self.assertIn("not an official version", out.split("\n## ")[0])

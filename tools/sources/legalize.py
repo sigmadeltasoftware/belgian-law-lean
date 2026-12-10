@@ -25,15 +25,16 @@ FEDERAL = ("loi", "constitution")
 FRONT = re.compile(r"\A---\n(.*?)\n---\n", re.S)
 FIELD = re.compile(r'^(\w+): "(.*)"$', re.M)
 DOSSIER = re.compile(r"(\d{4})-(\d{2})-(\d{2})/([0-9A-Z]+)")
-ARTICLE = re.compile(r"^#{5,6} Art(?:icle|\.)\s+(\S+)", re.M)
-NOTE = re.compile(r"<[^<>\n]*>")
+ARTICLE = re.compile(r"^#{2,6} Art(?:icle|\.)\s+(\S+)", re.M)
+PLAIN = re.compile(r"^Art(?:icle|\.)\s+(\S+)", re.M)   # an article line without heading: not read as an article
+NOTE = re.compile(r"<[^<>\n]*>?")   # a note can lack its closing bracket
 _KIND = r"([A-Z][A-Za-z0-9]{0,8})(?:\s\d+)?"   # `AR 80 1967-11-10/36`: the number of the decree is not kept
 _CITED = r"(?:\[|%%)?(\d{4}-\d{2}-\d{2}/[0-9A-Z]+)(?:\]|%%)?"
 # `L 2003-01-23/42, art. 62` — the act, then the article.
 CITATION = re.compile(r"(?:^<|[\s('])(?:[A-Z][a-zé]+ par )?" + _KIND + r"\s+" + _CITED +
-                      r"(?:\([^)]*\))?\s*,\s*art(?:icle|\.)?\s*([^,;>)]+)")
+                      r"(?:\([^)]*\))?\s*,\s*art(?:icles?|\s*\.)?\s*([^,;>)]+)")
 # `disposition modificative de l'art. 12 de L 1963-08-09/01` — the article, then the act.
-REVERSED = re.compile(r"art(?:icle|\.)\s*([^,;>)]+?)(?:,[^<>]*?)?\s+(?:d(?:e|u|es)|dans)\s+(?:la\s+|le\s+|l')?" + _KIND +
+REVERSED = re.compile(r"art(?:icles?|\s*\.)\s*([^,;>)(]+?)(?:,[^<>;()]*?)?\s+(?:d(?:e|u|es)|dans)\s+(?:la\s+|le\s+|l')?" + _KIND +
                       r"\.?\s+" + _CITED)
 DATE_ONLY = re.compile(r"(\d{4})-(\d{2})-(\d{2})/")
 FIRST_ER = re.compile(r"^(\d+)er$")
@@ -81,9 +82,13 @@ def parse_file(text: str):
     notes, tokens = [], 0
     for note in NOTE.findall(body):
         tokens += len(DOSSIER.findall(note))
-        found = [(m.start(), m.group(1), m.group(2), m.group(3)) for m in CITATION.finditer(note)]
-        found += [(m.start(), m.group(2), m.group(3), m.group(1)) for m in REVERSED.finditer(note)]
-        for _, kind, cited, art in sorted(found):
+        # One relation for each dossier number at most: a number that both patterns match counts once.
+        by_token = {}
+        for m in CITATION.finditer(note):
+            by_token.setdefault(m.start(2), (m.start(), m.group(1), m.group(2), m.group(3)))
+        for m in REVERSED.finditer(note):
+            by_token.setdefault(m.start(3), (m.start(), m.group(2), m.group(3), m.group(1)))
+        for _, kind, cited, art in sorted(by_token.values()):
             notes.append((kind, cited, norm_label(art)))
 
     sid = int(fields["identifier"])
@@ -131,6 +136,22 @@ def load(md_dir: Path, snapshot_date: str) -> Snapshot:
                     source_without_article=tokens - len(rels))
 
 
+def plain_labels(text: str) -> set:
+    """The labels of the lines that start with `Article` but are no heading. Some are articles
+    that the copy did not mark; some are quoted text of an amendment. The reader does not use them."""
+    return {norm_label(x) for x in PLAIN.findall(text)}
+
+
+def cited_plain_lines(snap: Snapshot, md_dir: Path) -> int:
+    """The number of citations into an act of the copy whose article is missing, but whose label
+    is on a plain `Article` line of that act. These entries of `art_faults` can come from the copy."""
+    misses = [r for r in snap.art_rels if r.art == 0 and r.nr and r.target < 10_000_000_000]
+    with_data = {d.sid for d in snap.documents}
+    plain = {sid: plain_labels((Path(md_dir) / f"{sid}.md").read_text(encoding="utf-8"))
+             for sid in {r.target for r in misses} if sid in with_data}
+    return sum(1 for r in misses if r.nr in plain.get(r.target, ()))
+
+
 def repeated_labels(snap: Snapshot) -> int:
     """The number of article headings whose label occurs earlier in the same act."""
     return sum(len(d.nodes) - len({n.label for n in d.nodes}) for d in snap.documents)
@@ -153,7 +174,8 @@ def main(argv=None) -> int:
                             capture_output=True, text=True).stdout.strip()
     counts = generate.write_all(snap, Path(a.out), Path(a.results),
                                 extra={"source_copy": "legalize-be", "source_commit": commit,
-                                       "repeated_labels": repeated_labels(snap)})
+                                       "repeated_labels": repeated_labels(snap),
+                                       "cited_plain_lines": cited_plain_lines(snap, Path(a.dir))})
     print({k: v for k, v in counts.items() if k != "relation_types"}, file=sys.stderr)
     return 0
 
