@@ -63,22 +63,22 @@ class CountsCheck(unittest.TestCase):
         self.tmp.cleanup()
 
     def test_counts_check_accepts_generated_output(self):
-        self.assertEqual(check_counts.problems(self.pkg, self.results), [])
+        self.assertEqual(check_counts.problems(self.pkg, self.results, "test"), [])
 
     def test_counts_check_detects_dropped_relation(self):
-        p = next(q for q in sorted((self.pkg / "BeLaw" / "C").glob("*.lean")) if "⟨1, 6, 10," in q.read_text())
+        p = next(q for q in sorted((self.pkg / "BeLaw" / "Test" / "C").glob("*.lean")) if "⟨1, 6, 10," in q.read_text())
         p.write_text(re.sub(r"  ⟨1, 6, 10, \d+⟩,\n", "", p.read_text()))
-        self.assertTrue(check_counts.problems(self.pkg, self.results))
+        self.assertTrue(check_counts.problems(self.pkg, self.results, "test"))
 
     def test_counts_check_detects_dropped_theorem(self):
-        p = sorted((self.pkg / "BeLaw" / "C").glob("*.lean"))[0]
+        p = sorted((self.pkg / "BeLaw" / "Test" / "C").glob("*.lean"))[0]
         p.write_text(re.sub(r"theorem \w+_doc_faults_\d+ : .*?decide \+kernel\n", "", p.read_text(), flags=re.S))
-        self.assertTrue(check_counts.problems(self.pkg, self.results))
+        self.assertTrue(check_counts.problems(self.pkg, self.results, "test"))
 
     def test_counts_check_detects_changed_fault_total(self):
         p = self.results / "counts.json"
         p.write_text(p.read_text().replace('"art_faults": 3', '"art_faults": 2'))
-        self.assertTrue(check_counts.problems(self.pkg, self.results))
+        self.assertTrue(check_counts.problems(self.pkg, self.results, "test"))
 
 
 class Readme(unittest.TestCase):

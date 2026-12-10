@@ -100,7 +100,7 @@ class Written(unittest.TestCase):
         self.tmp.cleanup()
 
     def lean_text(self):
-        return "\n".join(p.read_text() for p in sorted((self.pkg / "BeLaw").rglob("*.lean")))
+        return "\n".join(p.read_text() for p in sorted((self.pkg / "BeLaw" / "Test").rglob("*.lean")))
 
     def test_missing_target_gets_position_zero_and_is_listed(self):
         text = self.lean_text()
@@ -151,17 +151,30 @@ class Written(unittest.TestCase):
         self.assertEqual(self.lean_text(), text)
 
     def test_stale_generated_modules_are_removed(self):
-        stale = self.pkg / "BeLaw" / "C" / "C99999.lean"
+        stale = self.pkg / "BeLaw" / "Test" / "C" / "C99999.lean"
         stale.write_text("theorem stale : True := trivial\n")
         generate.write_all(hand_snapshot(), self.pkg, self.results, block=4, docs_per_module=2)
         self.assertFalse(stale.exists())
+
+    def test_two_sources_live_side_by_side(self):
+        import dataclasses
+        other = dataclasses.replace(hand_snapshot(), source="other", index=(20, 30), doc_rels=(), art_rels=(), not_fetched=0)
+        generate.write_all(other, self.pkg, Path(self.tmp.name) / "results-other", block=4, docs_per_module=2)
+        self.assertTrue((self.pkg / "BeLaw" / "Test" / "Index.lean").exists())
+        self.assertTrue((self.pkg / "BeLaw" / "Other" / "Index.lean").exists())
+        root = (self.pkg / "BeLaw.lean").read_text()
+        self.assertIn("import BeLaw.Test.Index", root)
+        self.assertIn("import BeLaw.Other.Index", root)
+        self.assertIn("import BeLaw.Test.C.C00000", root)
+        r = lake_build("BeLaw", self.pkg)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
     def test_generated_package_builds(self):
         r = lake_build("BeLaw", self.pkg)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
     def test_generated_mutation_fails(self):
-        files = sorted((self.pkg / "BeLaw" / "C").glob("*.lean"))
+        files = sorted((self.pkg / "BeLaw" / "Test" / "C").glob("*.lean"))
         target = next(p for p in files if re.search(r"artFaults index \w+ = \[14\]", p.read_text()))
         target.write_text(re.sub(r"(artFaults index \w+ = )\[14\]", r"\1[]", target.read_text()))
         r = lake_build("BeLaw", self.pkg)

@@ -1,4 +1,4 @@
-"""Fill the README template from `results/counts.json` and `results/build.json`.
+"""Fill the README template from `results/codex/counts.json` and `results/codex/build.json`.
 
 `{{key}}` gives the value. `{{key|,}}` gives a number with a thousands separator.
 An unknown key raises `KeyError`, so a README number cannot exist without a source.
@@ -28,8 +28,8 @@ def values(counts: dict, build: dict) -> dict:
 
 def main(argv=None) -> int:
     root = Path((argv or sys.argv[1:] or ["."])[0])
-    counts = json.loads((root / "results" / "counts.json").read_text())
-    build = json.loads((root / "results" / "build.json").read_text())
+    counts = json.loads((root / "results" / "codex" / "counts.json").read_text())
+    build = json.loads((root / "results" / "codex" / "build.json").read_text())
     template = (root / "tools" / "README.template.md").read_text()
     note = "<!-- Generated from tools/README.template.md by tools/render_readme.py. Edit the template. -->\n"
     (root / "README.md").write_text(note + render(template, values(counts, build)))

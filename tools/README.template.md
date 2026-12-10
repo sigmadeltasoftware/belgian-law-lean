@@ -11,8 +11,8 @@ then proves, for each block of relations, the exact list of relations that point
 > open data of the Vlaamse Codex, and it can contain errors. For the authoritative text, use
 > https://codex.vlaanderen.be and the Belgisch Staatsblad.
 
-Each number on this page comes from [`results/counts.json`](results/counts.json) or
-[`results/build.json`](results/build.json). `tools/render_readme.py` fills them in. No number is
+Each number on this page comes from [`results/codex/counts.json`](results/codex/counts.json) or
+[`results/codex/build.json`](results/codex/build.json). `tools/render_readme.py` fills them in. No number is
 typed by hand.
 
 ## In one minute
@@ -59,9 +59,9 @@ result is different, because the source is different. See [Limits](#limits).
 
 Files:
 
-- [`results/faults.csv.gz`](results/faults.csv.gz): each relation of each class, also the classes kept apart.
-- [`results/theorems.csv.gz`](results/theorems.csv.gz): each theorem and its number of faults.
-- [`results/counts.json`](results/counts.json): all the numbers.
+- [`results/codex/faults.csv.gz`](results/codex/faults.csv.gz): each relation of each class, also the classes kept apart.
+- [`results/codex/theorems.csv.gz`](results/codex/theorems.csv.gz): each theorem and its number of faults.
+- [`results/codex/counts.json`](results/codex/counts.json): all the numbers.
 
 ### Relation types in the data
 
@@ -90,10 +90,10 @@ in the data, and the check cannot say if such a version exists.
    reply goes to a cache. A cached URL is never requested again.
 2. **Records.** `tools/sources/codex.py` converts the source JSON to neutral records
    (`tools/records.py`). A second source needs only a second adapter.
-3. **Data.** `tools/generate.py` writes one Lean value for each document (`BeLaw/D/`): id, NUMAC,
+3. **Data.** `tools/generate.py` writes one Lean value for each document (`BeLaw/Codex/D/`): id, NUMAC,
    type, date, flags, and each heading and article with its parent. **The article text is not
    in Lean.**
-4. **Relations.** Each relation view is a Lean value (`BeLaw/C/`) with the target it claims and
+4. **Relations.** Each relation view is a Lean value (`BeLaw/Codex/C/`) with the target it claims and
    the position where that target must be in the data.
 5. **Proofs.** For each block of at most {{block_size}} relations, theorems state the exact
    list of each class. `decide +kernel` proves them with the functions of

@@ -7,7 +7,8 @@ PATH="$HOME/.elan/bin:$PATH"
 SLICE="${1:-slice/codex-slice.json}"
 
 t0=$(date +%s)
-python3 -m tools.generate --slice "$SLICE" --cache cache --out . --results results 2> results-generate.log || { cat results-generate.log >&2; exit 1; }
+mkdir -p results/codex
+python3 -m tools.generate --slice "$SLICE" --cache cache --out . --results results/codex 2> results-generate.log || { cat results-generate.log >&2; exit 1; }
 t1=$(date +%s)
 requests=$(python3 -c "import json,sys; print(json.loads(open('results-generate.log').read().strip().splitlines()[-1])['requests_this_run'])")
 rm -f results-generate.log
@@ -15,14 +16,14 @@ rm -f results-generate.log
 python3 -m tools.check_lean_source .
 lake build
 t2=$(date +%s)
-python3 -m tools.check_counts . results
+python3 -m tools.check_counts codex .
 
 # Keep the download numbers of the last run that made requests.
 python3 - "$requests" "$((t1 - t0))" "$((t2 - t1))" <<'PY'
 import json, subprocess, sys
 from pathlib import Path
 requests, download, build = map(int, sys.argv[1:])
-path = Path("results/build.json")
+path = Path("results/codex/build.json")
 old = json.loads(path.read_text()) if path.exists() else {}
 if requests == 0 and "requests" in old:
     requests, download = old["requests"], old["download_seconds"]
@@ -31,4 +32,4 @@ path.write_text(json.dumps({"requests": requests, "download_seconds": download,
                             "build_seconds": build, "lean_version": version}, indent=1) + "\n")
 PY
 python3 -m tools.render_readme .
-echo "done: $(python3 -c "import json; c=json.load(open('results/counts.json')); print(c['theorems'], 'theorems,', c['doc_rels'] + c['art_rels'], 'relation views')")"
+echo "done: $(python3 -c "import json; c=json.load(open('results/codex/counts.json')); print(c['theorems'], 'theorems,', c['doc_rels'] + c['art_rels'], 'relation views')")"

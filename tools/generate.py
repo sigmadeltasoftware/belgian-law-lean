@@ -112,6 +112,19 @@ def classify(snap) -> dict:
     return out
 
 
+def source_dir(source: str) -> str:
+    """The directory and namespace part of a source: `codex` → `Codex`."""
+    return source.capitalize()
+
+
+def write_root(out: Path):
+    """Write `BeLaw.lean`: it imports the core and each generated module of each source on disk."""
+    lib = out / "BeLaw"
+    modules = sorted(".".join(p.relative_to(out).with_suffix("").parts)
+                     for p in lib.rglob("*.lean") if p.parent != lib)
+    (out / "BeLaw.lean").write_text(HEADER + "import BeLaw.Basic\n" + "".join(f"import {m}\n" for m in modules))
+
+
 def _render_doc(doc) -> str:
     n = len(doc.nodes)
     nodes = [f"⟨{lean_str(x.kind)}, {lean_str(x.label)}, {x.sid}, {heap_code(x.parent - 1, n) if x.parent else 0}, "
@@ -125,24 +138,27 @@ def _chunks(items: list, size: int) -> list:
 
 
 def write_lean(snap, out: Path, block: int = 400, docs_per_module: int = 50) -> dict:
-    """Write `BeLaw/Index.lean`, `BeLaw/D/`, `BeLaw/C/` and `BeLaw.lean`. Return counts and theorem rows."""
-    lib = Path(out) / "BeLaw"
+    """Write `BeLaw/<Source>/Index.lean`, `D/`, `C/`, and `BeLaw.lean`. Return counts and theorem rows.
+
+    Each source has its own directory and namespace, so two sources do not overwrite each other."""
+    ns = "BeLaw." + source_dir(snap.source)
+    lib = Path(out) / "BeLaw" / source_dir(snap.source)
     for sub in ("D", "C"):
         shutil.rmtree(lib / sub, ignore_errors=True)
         (lib / sub).mkdir(parents=True)
 
     ipos = {sid: heap_code(i, len(snap.index)) for i, sid in enumerate(snap.index)}
     (lib / "Index.lean").write_text(
-        HEADER + "import BeLaw.Basic\nnamespace BeLaw\n\n/-- All document ids of the source, in ascending order. -/\n"
-        f"def index : T Nat :=\n  {lean_tree([str(s) for s in snap.index])}\n\nend BeLaw\n")
+        HEADER + f"import BeLaw.Basic\nnamespace {ns}\nopen BeLaw\n\n"
+        "/-- All document ids of the source, in ascending order. -/\n"
+        f"def index : T Nat :=\n  {lean_tree([str(s) for s in snap.index])}\n\nend {ns}\n")
 
-    module_of, modules = {}, []
+    module_of = {}
     for k, group in enumerate(_chunks(sorted(snap.documents, key=lambda d: d.sid), docs_per_module)):
         name = f"D{k:05d}"
-        modules.append(f"BeLaw.D.{name}")
         (lib / "D" / f"{name}.lean").write_text(
-            HEADER + "import BeLaw.Basic\nnamespace BeLaw.D\nopen BeLaw\n\n"
-            + "\n".join(_render_doc(d) for d in group) + "\nend BeLaw.D\n")
+            HEADER + f"import BeLaw.Basic\nnamespace {ns}.D\nopen BeLaw\n\n"
+            + "\n".join(_render_doc(d) for d in group) + f"\nend {ns}.D\n")
         for d in group:
             module_of[d.sid] = name
 
@@ -157,7 +173,7 @@ def write_lean(snap, out: Path, block: int = 400, docs_per_module: int = 50) -> 
 
     for k in range(max(len(doc_blocks), len(art_blocks))):
         name = f"C{k:05d}"
-        imports, body = {"BeLaw.Index"}, []
+        imports, body = {f"{ns}.Index"}, []
 
         def prove(checks, rels, list_name):
             for key, fn in checks:
@@ -182,18 +198,16 @@ def write_lean(snap, out: Path, block: int = 400, docs_per_module: int = 50) -> 
                     term, pos = "Doc.absent", 0
                 else:
                     term, pos = f"D.d{doc.sid}", node_pos[doc.sid].get(r.art, 0)
-                    imports.add(f"BeLaw.D.{module_of[doc.sid]}")
+                    imports.add(f"{ns}.D.{module_of[doc.sid]}")
                 rows.append(f"  ⟨{r.rid}, {r.rtype}, {r.host_ver}, {r.target}, {ipos.get(r.target, 0)}, {term}, "
                             f"{r.art}, {r.ver}, {lean_str(r.nr)}, {pos}⟩")
             body.append("def artRels : List ArtRel := [\n" + ",\n".join(rows) + "]\n")
             prove(ART_CHECKS, rels, "artRels")
-        modules.append(f"BeLaw.C.{name}")
         (lib / "C" / f"{name}.lean").write_text(
             HEADER + "".join(f"import {m}\n" for m in sorted(imports))
-            + f"namespace BeLaw.C.{name}\nopen BeLaw\n\n" + "\n".join(body) + f"\nend BeLaw.C.{name}\n")
+            + f"namespace {ns}.C.{name}\nopen BeLaw {ns}\n\n" + "\n".join(body) + f"\nend {ns}.C.{name}\n")
 
-    (Path(out) / "BeLaw.lean").write_text(
-        HEADER + "import BeLaw.Basic\nimport BeLaw.Index\n" + "".join(f"import {m}\n" for m in modules))
+    write_root(Path(out))
 
     types = {}
     for r in list(snap.doc_rels) + list(snap.art_rels):
@@ -247,7 +261,7 @@ def main(argv=None) -> int:
     ap.add_argument("--slice", default="slice/codex-slice.json")
     ap.add_argument("--cache", default="cache")
     ap.add_argument("--out", default=".")
-    ap.add_argument("--results", default="results")
+    ap.add_argument("--results", default="results/codex")
     ap.add_argument("--interval", type=float, default=1.0)
     a = ap.parse_args(argv)
     s = json.loads(Path(a.slice).read_text())
