@@ -1,0 +1,139 @@
+# belgian-law-lean
+
+Belgian law as Lean 4 data. This release holds a slice of the
+[Vlaamse Codex](https://codex.vlaanderen.be): {{documents_with_data|,}} documents of Flemish law,
+and the federal texts that the Codex holds, as they were on {{snapshot_date}}. The data is the
+structure of each document and the typed relations between documents. The Lean proof checker
+then proves, for each block of relations, the exact list of relations that point at nothing.
+
+> [!IMPORTANT]
+> **This is not an official version of Belgian law.** It is a research project built from the
+> open data of the Vlaamse Codex, and it can contain errors. For the authoritative text, use
+> https://codex.vlaanderen.be and the Belgisch Staatsblad.
+
+Each number on this page comes from [`results/counts.json`](results/counts.json) or
+[`results/build.json`](results/build.json). `tools/render_readme.py` fills them in. No number is
+typed by hand.
+
+## In one minute
+
+- **{{documents_indexed|,}}** documents are in the index. That is each document id of the Codex.
+- **{{documents_with_data|,}}** documents have their structure in Lean: {{nodes|,}} headings and
+  articles, of which {{articles|,}} are articles and {{articles_live|,}} have a version in force.
+- **{{doc_rels|,}}** relation views point at a document. **{{art_rels|,}}** relation views point at
+  one version of one article.
+- The Lean kernel checked all of them in **{{theorems|,}}** theorems.
+- **{{doc_faults|,}}** document relations point at a document that is not in the Codex.
+- **{{art_faults|,}}** article relations point at an article that the target document does not have.
+- **{{art_nr_faults|,}}** article relations state an article number that the target article does not have.
+
+The method is that of [lean-dutch-law](https://github.com/degrootruben/lean-dutch-law). The
+result is different, because the source is different. See [Limits](#limits).
+
+## What the check proves
+
+- A document relation that passes points at a document id that **exists** in the index.
+- An article relation that passes points at an article that **exists** in the target document,
+  with the article number that the relation states.
+- The lists are exact. No failing relation is left out, and no passing relation is added.
+
+## What it does not prove
+
+- That a relation is correct in law. A relation "amended by" that names the wrong decree passes,
+  if that decree exists.
+- That the list of relations is complete. A relation that the Codex does not record is not in
+  the data.
+- Anything about a citation in the text of an article. The Codex does not tag those. This
+  project does not search the text.
+- Anything about the meaning of a rule. Interpretation stays with persons.
+- That the Codex data is right. The check is only as good as the source.
+
+## Results
+
+| Class | Views |
+|---|---:|
+| Document relation, target not in the index | **{{doc_faults|,}}** |
+| Article relation, target document not in the index | **{{art_doc_faults|,}}** |
+| Article relation, no such article in the target | **{{art_faults|,}}** |
+| Article relation, article number does not agree | **{{art_nr_faults|,}}** |
+
+Files:
+
+- [`results/faults.csv.gz`](results/faults.csv.gz): each relation of each class, also the classes kept apart.
+- [`results/theorems.csv.gz`](results/theorems.csv.gz): each theorem and its number of faults.
+- [`results/counts.json`](results/counts.json): all the numbers.
+
+### Relation types in the data
+
+{{relation_types_table}}
+
+A relation in the Codex is one record. The API shows it from both sides, with the same id and
+the inverse name: "Wijzigt" on one side is "Gewijzigd bij" on the other side. This project
+stores each side that it downloaded as one **view**. Thus the numbers above count views, not
+source records.
+
+## Kept apart, never added to the fault count
+
+| Class | Views | Note |
+|---|---:|---|
+| Target article has no version in force | {{art_not_live|,}} | the article is in the data, without a current version |
+| Target is not the version in force | {{art_old_ver|,}} | an older or a future version of a live article |
+| Target document has no content in the Codex | {{art_no_content|,}} | the target cannot be checked |
+| Target document is outside the slice | {{art_rels_target_not_fetched|,}} | not in Lean, not checked |
+
+The Codex lists only the versions in force in its contents table. Thus an older version is not
+in the data, and the check cannot say if such a version exists.
+
+## How it works
+
+1. **Download.** `tools/fetch.py` requests the Codex API at one request for each second. Each
+   reply goes to a cache. A cached URL is never requested again.
+2. **Records.** `tools/sources/codex.py` converts the source JSON to neutral records
+   (`tools/records.py`). A second source needs only a second adapter.
+3. **Data.** `tools/generate.py` writes one Lean value for each document (`BeLaw/D/`): id, NUMAC,
+   type, date, flags, and each heading and article with its parent. **The article text is not
+   in Lean.**
+4. **Relations.** Each relation view is a Lean value (`BeLaw/C/`) with the target it claims and
+   the position where that target must be in the data.
+5. **Proofs.** For each block of at most {{block_size}} relations, theorems state the exact
+   list of each class. `decide +kernel` proves them with the functions of
+   [`BeLaw/Basic.lean`](BeLaw/Basic.lean). The kernel reads each claimed position and compares.
+   One wrong position, or a list with one entry too many or too few, fails the build.
+
+`lake build` checks all {{theorems|,}} theorems. Core Lean {{lean_version}} only: no Mathlib, no
+`native_decide`, no `sorry`, no axioms. `tools/check_lean_source.py` enforces this.
+`tools/check_counts.py` compares the number of relations in the Lean text with `counts.json`.
+
+## Limits
+
+- **A slice, not the full Codex.** The slice is a breadth-first walk over document relations
+  from one seed document ([`slice/codex-slice.json`](slice/codex-slice.json)). The full run
+  needs a download of more than one day. See [REPRODUCE.md](REPRODUCE.md).
+- **Flemish scope.** The Codex holds Flemish law and the federal texts that Flanders needs.
+  It is not all Belgian law. Justel, the federal source, is the next source.
+- **Dutch only.** The Codex has no French or German text.
+- **No history.** The data holds the versions in force on the snapshot date.
+- **Article-hosted relations** are downloaded only for a part of the slice (the `deep` list in
+  the slice file), and only for versions in force.
+- **No mirror check.** The two sides of a relation are one source record, so a check that each
+  relation has its inverse proves nothing.
+- **The data licence is not verified.** See below.
+
+## Sources and licence
+
+- **Data:** Vlaamse Codex open data API, `https://codex.opendata.api.vlaanderen.be/api`. The
+  licence of this API is not verified. Do not publish the generated data before that is clear.
+- **Code:** MIT, see [LICENSE](LICENSE). The licence covers the code, not the law.
+
+## Reproduce
+
+`tools/run-all.sh` runs the full pipeline. The last run made {{requests|,}} requests in
+{{download_seconds|,}} seconds, and `lake build` took {{build_seconds|,}} seconds.
+Details: [REPRODUCE.md](REPRODUCE.md).
+
+## Related work
+
+- [degrootruben/lean-dutch-law](https://github.com/degrootruben/lean-dutch-law): the model for
+  this project. It checks the tagged cross-references of all Dutch national law.
+- [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law) and
+  [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law): the origin of the method.

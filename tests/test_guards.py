@@ -1,0 +1,112 @@
+"""The guards: forbidden Lean constructs, count agreement, and the README numbers."""
+import re
+import tempfile
+import unittest
+from pathlib import Path
+
+from tests.leanutil import ROOT, copy_package
+from tests.test_generate import hand_snapshot
+from tools import check_counts, check_lean_source, generate, render_readme
+
+
+class SourceCheck(unittest.TestCase):
+    def check(self, text, name="BeLaw/C/C00000.lean"):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / name
+            p.parent.mkdir(parents=True)
+            p.write_text(text)
+            return check_lean_source.problems(Path(d))
+
+    def test_source_check_rejects_each_forbidden_word(self):
+        for bad in ("theorem t : 1 = 1 := by native_decide\n", "theorem t : 1 = 2 := sorry\n",
+                    "axiom cheat : 1 = 2\n", "import Mathlib\n", "import Mathlib.Data.Nat.Basic\n"):
+            with self.subTest(bad):
+                self.assertTrue(self.check("import BeLaw.Basic\n" + bad))
+
+    def test_source_check_rejects_a_foreign_import(self):
+        self.assertTrue(self.check("import BeLaw.Basic\nimport Std.Data.HashMap\n"))
+
+    def test_source_check_rejects_another_proof_method(self):
+        self.assertTrue(self.check("import BeLaw.Basic\ntheorem t : 1 = 1 := by\n  rfl\n"))
+
+    def test_words_in_comments_and_strings_are_not_code(self):
+        text = ('import BeLaw.Basic\n/-! no sorry, no axiom /- nested native_decide -/ here -/\n'
+                '-- sorry\ndef s : String := "sorry \\" axiom -- native_decide"\n')
+        self.assertEqual(self.check(text), [])
+
+    def test_source_check_accepts_basic(self):
+        with tempfile.TemporaryDirectory() as d:
+            pkg = copy_package(Path(d), with_test_lib=False)
+            self.assertEqual(check_lean_source.problems(pkg), [])
+
+    def test_source_check_accepts_generated_code(self):
+        with tempfile.TemporaryDirectory() as d:
+            pkg = copy_package(Path(d) / "p", with_test_lib=False)
+            generate.write_all(hand_snapshot(), pkg, Path(d) / "r", block=4, docs_per_module=2)
+            self.assertEqual(check_lean_source.problems(pkg), [])
+
+
+class CountsCheck(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.pkg = copy_package(Path(self.tmp.name) / "p", with_test_lib=False)
+        self.results = Path(self.tmp.name) / "r"
+        generate.write_all(hand_snapshot(), self.pkg, self.results, block=4, docs_per_module=2)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_counts_check_accepts_generated_output(self):
+        self.assertEqual(check_counts.problems(self.pkg, self.results), [])
+
+    def test_counts_check_detects_dropped_relation(self):
+        p = next(q for q in sorted((self.pkg / "BeLaw" / "C").glob("*.lean")) if "⟨1, 6, 10," in q.read_text())
+        p.write_text(re.sub(r"  ⟨1, 6, 10, \d+⟩,\n", "", p.read_text()))
+        self.assertTrue(check_counts.problems(self.pkg, self.results))
+
+    def test_counts_check_detects_dropped_theorem(self):
+        p = sorted((self.pkg / "BeLaw" / "C").glob("*.lean"))[0]
+        p.write_text(re.sub(r"theorem \w+_doc_faults_\d+ : .*?decide \+kernel\n", "", p.read_text(), flags=re.S))
+        self.assertTrue(check_counts.problems(self.pkg, self.results))
+
+    def test_counts_check_detects_changed_fault_total(self):
+        p = self.results / "counts.json"
+        p.write_text(p.read_text().replace('"art_faults": 3', '"art_faults": 2'))
+        self.assertTrue(check_counts.problems(self.pkg, self.results))
+
+
+class Readme(unittest.TestCase):
+    def test_render_plain_and_thousands(self):
+        self.assertEqual(render_readme.render("a {{n}} b {{n|,}} c {{s}}", {"n": 1234567, "s": "x"}),
+                         "a 1234567 b 1,234,567 c x")
+
+    def test_render_unknown_key_raises(self):
+        with self.assertRaises(KeyError):
+            render_readme.render("{{nope}}", {"n": 1})
+
+    def test_relation_type_table(self):
+        values = render_readme.values({"relation_types": {"1": {"name": "Wijzigt", "count": 1200}}, "n": 1}, {})
+        self.assertIn("| 1 | Wijzigt | 1,200 |", values["relation_types_table"])
+
+    def test_template_has_no_digit_run_outside_placeholders(self):
+        text = (ROOT / "tools" / "README.template.md").read_text()
+        text = re.sub(r"\{\{.*?\}\}", "", text)
+        text = re.sub(r"https?://\S+", "", text)
+        text = re.sub(r"`[^`\n]*`", "", text)
+        text = re.sub(r"\b\d{4}-\d{2}-\d{2}\b", "", text)
+        self.assertEqual(re.findall(r"\d{3,}", text), [])
+
+    def test_template_renders_with_generated_counts(self):
+        with tempfile.TemporaryDirectory() as d:
+            pkg = copy_package(Path(d) / "p", with_test_lib=False)
+            counts = generate.write_all(hand_snapshot(), pkg, Path(d) / "r", block=4, docs_per_module=2)
+            build = {"build_seconds": 12, "requests": 34, "download_seconds": 56, "lean_version": "4.36.0"}
+            out = render_readme.render((ROOT / "tools" / "README.template.md").read_text(),
+                                       render_readme.values(counts, build))
+            self.assertNotIn("{{", out)
+            self.assertIn("not an official version", out.split("\n## ")[0])
+            self.assertIn("https://codex.vlaanderen.be", out.split("\n## ")[0])
+
+
+if __name__ == "__main__":
+    unittest.main()

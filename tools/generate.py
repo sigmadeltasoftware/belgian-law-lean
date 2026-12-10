@@ -207,7 +207,7 @@ def write_lean(snap, out: Path, block: int = 400, docs_per_module: int = 50) -> 
         "articles_live": sum(x.kind == "article" and x.live for x in nodes),
         "doc_rels": len(snap.doc_rels), "art_rels": sum(len(b) for b in art_blocks),
         "art_rels_target_not_fetched": len(snap.art_rels) - sum(len(b) for b in art_blocks),
-        "theorems": len(theorems),
+        "theorems": len(theorems), "block_size": block,
         **{key: len(rels) for key, rels in classes.items()},
         "relation_types": dict(sorted(types.items(), key=lambda kv: int(kv[0]))),
     }
