@@ -44,3 +44,16 @@ class DeepPrefix(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Full(unittest.TestCase):
+    def test_full_slice_holds_every_indexed_document_and_keeps_deep(self):
+        base = {"source": "codex", "seed": 1, "docs": [5, 3], "deep": [5]}
+        s = make_slice.full_slice([9, 3, 5, 7], base)
+        self.assertEqual(s["docs"], [3, 5, 7, 9])
+        self.assertEqual(s["deep"], [5])
+        self.assertEqual(s["source"], "codex")
+
+    def test_full_slice_drops_a_deep_id_that_is_not_indexed(self):
+        s = make_slice.full_slice([3], {"source": "codex", "seed": 1, "docs": [3, 8], "deep": [8, 3]})
+        self.assertEqual(s["deep"], [3])

@@ -5,6 +5,9 @@ targets with content enter the slice. `deep` is the longest prefix of the slice 
 versions in force fit in the request budget; only those get the article-hosted relations.
 
 Usage: python3 -m tools.make_slice --seed 1018092 --limit 200 --budget 2400 --out slice/codex-slice.json
+
+The full Codex: `--all` writes every indexed document, and keeps the `deep` list of `--base`.
+       python3 -m tools.make_slice --all --base slice/codex-slice.json --out cache/codex-full.json
 """
 import argparse
 import json
@@ -43,6 +46,14 @@ def deep_prefix(live_counts: list, budget: int) -> list:
     return deep
 
 
+def full_slice(index_ids: list, base: dict) -> dict:
+    """Every indexed document. `deep` is the part of the `deep` list of `base` that is indexed."""
+    ids = sorted(index_ids)
+    indexed = set(ids)
+    return {"source": "codex", "seed": base.get("seed"), "docs": ids,
+            "deep": [d for d in base["deep"] if d in indexed]}
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--seed", type=int, default=1018092)
@@ -50,8 +61,16 @@ def main(argv=None) -> int:
     ap.add_argument("--budget", type=int, default=2400)
     ap.add_argument("--cache", default="cache")
     ap.add_argument("--out", default="slice/codex-slice.json")
+    ap.add_argument("--all", action="store_true", help="every indexed document")
+    ap.add_argument("--base", default="slice/codex-slice.json", help="with --all: the deep list to keep")
     a = ap.parse_args(argv)
     f = Fetcher(Path(a.cache))
+    if a.all:
+        s = full_slice([x["Id"] for x in codex.list_ids(f)], json.loads(Path(a.base).read_text()))
+        Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+        Path(a.out).write_text(json.dumps(s) + "\n")
+        print(f"full slice: {len(s['docs'])} documents, {len(s['deep'])} deep", file=sys.stderr)
+        return 0
     docs = walk(f, a.seed, a.limit)
     date = f.get_json(f"{codex.BASE}/WetgevingDocument/BijgewerktTot")[:10]
     counts = []
