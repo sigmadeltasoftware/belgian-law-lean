@@ -203,7 +203,9 @@ class Load(unittest.TestCase):
                                (4, 1867060850, "L", 2003009042, 0, "99"),
                                (5, 1867060850, "DRW", 2025205555, 1, "2"),
                                (6, 1867060850, "DRW", 2025205555, 2, "6")])
-        self.assertTrue(all(r.host_ver == 0 and r.ver == 0 and r.rtype == 1 for r in self.snap.art_rels))
+        self.assertTrue(all(r.host_ver == 0 and r.ver == 0 for r in self.snap.art_rels))
+        self.assertEqual({(r.rtype_name, r.rtype) for r in self.snap.art_rels}, {("AR", 1), ("DRW", 2), ("L", 3)},
+                         "one type id for each act kind, in the order of the kind names")
 
     def test_faults_on_a_plain_line_are_counted(self):
         with tempfile.TemporaryDirectory() as d:
