@@ -91,6 +91,14 @@ class ParseAct(unittest.TestCase):
         self.assertEqual(rels, [("Est abrogé par", 9), ("Modifie", 7), ("Modifie", 8)])
         self.assertEqual(rows, 3, "a link outside a relation field is no relation")
 
+    def test_modification_row_with_a_paragraph_around_the_link(self):
+        row = ('<div class="views-row"><div class="paragraph paragraph--type--modification paragraph--view-mode--default">'
+               ' <span><a href="/textes-normatifs/788" hreflang="fr">788</a></span> [14/12/1976] <div>Arrêté royal</div></div></div>')
+        page = tiny(28, []) + ('\n<div class="col-lg-3 col-md-4 node-data-label">Est modifié par</div>'
+                               f'<div class="col-lg-9 col-md-8">{row}</div>')
+        _, rels, rows = gallilex.parse_act(page, 28)
+        self.assertEqual((rels, rows), ([("Est modifié par", 788)], 1))
+
     def test_wrong_document_number_raises(self):
         with self.assertRaises(gallilex.GallilexError):
             gallilex.parse_act(page(), 22252)
@@ -127,3 +135,15 @@ class SnapshotDate(unittest.TestCase):
         import tempfile
         with tempfile.TemporaryDirectory() as d, self.assertRaises(gallilex.GallilexError):
             gallilex.snapshot_date(Path(d))
+
+
+class Offline(unittest.TestCase):
+    def test_offline_fetcher_never_waits_and_never_downloads(self):
+        import tempfile
+        from tools.fetch import FetchError
+        with tempfile.TemporaryDirectory() as d:
+            f = gallilex.offline_fetcher(Path(d))
+            f._sleep = lambda s: self.fail(f"the offline fetcher waited {s} s")
+            for i in range(3):
+                with self.assertRaises(FetchError):
+                    f.get_text(gallilex.act_url(i))

@@ -28,7 +28,7 @@ HEADER = re.compile(r'<h1 class="node-title"><time datetime="(\d{4}-\d{2}-\d{2})
 NUMBER = re.compile(r"Document n° (\d+)")
 FIELD = re.compile(r'<div class="col-lg-3 col-md-4 node-data-label">([^<]*)</div>')
 ROW = re.compile(r'class="views-row"')
-LINK = re.compile(r'<div class="views-row"><a href="/(textes-normatifs|circulaires|actes-de-delegation)/(\d+)"')
+LINK = re.compile(r'href="/(textes-normatifs|circulaires|actes-de-delegation)/(\d+)"')   # the first one in a row
 LOC = re.compile(r"<loc>([^<]*)</loc>")
 DOC_PATH = re.compile(re.escape(BASE) + r"/([a-z-]+)/(\d+)$")
 
@@ -62,10 +62,13 @@ def parse_act(page: str, sid: int):
         fields[label] = body
         if label in RELATIONS:
             rows += len(ROW.findall(body))
-            rels += [(label, int(n)) for _, n in LINK.findall(body)]
+            for row in ROW.split(body)[1:]:
+                link = LINK.search(row)
+                if link:
+                    rels.append((label, int(link.group(2))))
     doc = Document(source=SOURCE, sid=sid, numac=0, type=_plain(fields.get("Nature juridique", "")),
                    title="", date=header.group(1), federal=_plain(fields.get("Niveau de pouvoir", "")) == "Etat fédéral",
-                   has_content=False, in_force=not LINK.search(fields.get("Est abrogé par", "")), nodes=())
+                   has_content=False, in_force=not ROW.search(fields.get("Est abrogé par", "")), nodes=())
     return doc, rels, rows
 
 
@@ -129,6 +132,12 @@ def _offline(request, timeout=None):
     raise FetchError(f"{request.full_url}: not in the cache")
 
 
+def offline_fetcher(cache_dir: Path):
+    """A fetcher that reads the cache only: a page that is not there raises at once, with no wait."""
+    from tools.fetch import Fetcher
+    return Fetcher(Path(cache_dir), min_interval=0.0, opener=_offline)
+
+
 def main(argv=None) -> int:
     import datetime
     from tools.fetch import Fetcher, FetchError
@@ -141,7 +150,7 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     if a.generate:
         from tools import generate
-        f = Fetcher(Path(a.cache), opener=_offline)
+        f = offline_fetcher(Path(a.cache))
         ids = sitemap_ids(f)
         snap = load(f, ids, snapshot_date(Path(a.cache)))
         counts = generate.write_all(snap, Path(a.out), Path(a.results),
