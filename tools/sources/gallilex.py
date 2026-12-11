@@ -67,7 +67,7 @@ def parse_act(page: str, sid: int):
                 if link:
                     rels.append((label, int(link.group(2))))
     doc = Document(source=SOURCE, sid=sid, numac=0, type=_plain(fields.get("Nature juridique", "")),
-                   title="", date=header.group(1), federal=_plain(fields.get("Niveau de pouvoir", "")) == "Etat fédéral",
+                   title="", date=header.group(1), federal=_plain(fields.get("Niveau de pouvoir", "")) == "Fédéral",
                    has_content=False, in_force=not ROW.search(fields.get("Est abrogé par", "")), nodes=())
     return doc, rels, rows
 

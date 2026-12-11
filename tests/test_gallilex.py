@@ -78,6 +78,14 @@ class ParseAct(unittest.TestCase):
         self.assertEqual(doc.type, "Arrêté du Gouvernement de la Communauté française")
         self.assertEqual((doc.federal, doc.has_content, doc.in_force, doc.nodes), (False, False, True, ()))
 
+    def test_federal_level_as_the_site_writes_it(self):
+        level = ':25647">Communauté française</a>'
+        self.assertEqual(page().count(level), 1)
+        doc, _, _ = gallilex.parse_act(page().replace(level, ':1">Fédéral</a>'), 22251)
+        self.assertTrue(doc.federal, "the site writes the federal level as 'Fédéral'")
+        doc, _, _ = gallilex.parse_act(page().replace(level, ':2">Inconnu</a>'), 22251)
+        self.assertFalse(doc.federal)
+
     def test_relations_of_the_real_page(self):
         _, rels, rows = gallilex.parse_act(page(), 22251)
         self.assertEqual(rels, [("Est modifié par", 26285), ("Est référencé par", 41760)])
