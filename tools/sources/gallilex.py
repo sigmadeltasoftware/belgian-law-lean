@@ -72,11 +72,23 @@ def parse_act(page: str, sid: int):
     return doc, rels, rows
 
 
+def empty_rows(page: str) -> int:
+    """The rows of the relation fields that have no text and no link."""
+    parts = FIELD.split(page)
+    return sum(1 for i in range(1, len(parts) - 1, 2) if parts[i].strip() in RELATIONS
+               for row in ROW.split(parts[i + 1])[1:] if not LINK.search(row) and not _row_text(row))
+
+
+def _row_text(segment: str) -> str:
+    """The text of one row segment. It starts after the row attribute and can end in an open tag."""
+    return _plain(re.sub(r"<[^>]*$", "", segment.split(">", 1)[-1]))
+
+
 def load(f, ids: dict, snapshot_date: str) -> Snapshot:
     """The snapshot of the downloaded normative texts. `ids` is the result of `sitemap_ids`.
     A text that is not in the cache is in the index, without data."""
     from tools.fetch import FetchError
-    docs, rels, rows = [], [], 0
+    docs, rels, rows, empty = [], [], 0, 0
     for sid in ids[KIND]:
         try:
             page = f.get_text(act_url(sid))
@@ -85,11 +97,13 @@ def load(f, ids: dict, snapshot_date: str) -> Snapshot:
         doc, links, n = parse_act(page, sid)
         docs.append(doc)
         rows += n
+        empty += empty_rows(page)
         for label, target in links:
             rels.append(DocRelation(rid=len(rels) + 1, host=sid, host_ver=0, rtype=RELATIONS.index(label) + 1,
                                     rtype_name=label, target=target))
     index = tuple(sorted(x for v in ids.values() for x in v))
-    return Snapshot(SOURCE, snapshot_date, index, tuple(docs), tuple(rels), (), 0, source_doc_rels=rows)
+    return Snapshot(SOURCE, snapshot_date, index, tuple(docs), tuple(rels), (), 0, source_doc_rels=rows,
+                    empty_rows=empty)
 
 
 def not_downloaded(snap: Snapshot, ids: dict) -> int:

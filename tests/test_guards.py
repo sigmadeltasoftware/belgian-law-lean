@@ -110,6 +110,16 @@ class CountsCheck(unittest.TestCase):
         generate.write_all(snap, self.pkg, self.results, block=4, docs_per_module=2)
         self.assertTrue(check_counts.problems(self.pkg, self.results, "test"))
 
+    def test_counts_check_takes_empty_rows_into_account(self):
+        import dataclasses, json
+        snap = dataclasses.replace(hand_snapshot(), source_doc_rels=6, source_art_rels=11, self_mirrors=2, empty_rows=1)
+        generate.write_all(snap, self.pkg, self.results, block=4, docs_per_module=2)
+        self.assertEqual(json.loads((self.results / "counts.json").read_text())["empty_rows"], 1)
+        self.assertEqual(check_counts.problems(self.pkg, self.results, "test"), [])
+        snap = dataclasses.replace(snap, empty_rows=0)
+        generate.write_all(snap, self.pkg, self.results, block=4, docs_per_module=2)
+        self.assertTrue(check_counts.problems(self.pkg, self.results, "test"))
+
     def test_generator_rejects_a_wrong_not_fetched_count(self):
         import dataclasses
         with self.assertRaises(ValueError):

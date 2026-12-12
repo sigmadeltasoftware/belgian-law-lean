@@ -69,3 +69,6 @@ class Snapshot:
     # Second views of a relation from a document to itself ("Wijzigt" and "Gewijzigd bij" under one
     # relation id). They are part of `source_doc_rels`; Lean holds the first view only.
     self_mirrors: int = 0
+    # Rows of a relation field with no text and no link. They are part of `source_doc_rels`;
+    # they are not a relation.
+    empty_rows: int = 0

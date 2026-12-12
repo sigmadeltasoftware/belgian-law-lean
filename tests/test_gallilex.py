@@ -132,6 +132,34 @@ class Load(unittest.TestCase):
         self.assertEqual(gallilex.not_downloaded(snap, sm), 1)
 
 
+EMPTY_ROW = ('<div class="views-row"><div class="paragraph paragraph--type--modification '
+             'paragraph--view-mode--default"> </div></div>')
+
+
+class EmptyRows(unittest.TestCase):
+    def test_empty_row_is_counted_apart(self):
+        sm = {"textes-normatifs": [5, 8]}
+        p5 = tiny(5, [("Modifie", [("textes-normatifs", 8)])]).replace(
+            '[01/01/2000]</div>', '[01/01/2000]</div>' + EMPTY_ROW, 1)
+        snap = gallilex.load(FakeText({gallilex.act_url(5): p5}), sm, "2026-12-11")
+        self.assertEqual([r.target for r in snap.doc_rels], [8])
+        self.assertEqual((snap.source_doc_rels, snap.empty_rows), (2, 1))
+
+    def test_row_with_text_and_no_link_is_not_empty(self):
+        sm = {"textes-normatifs": [5]}
+        p5 = tiny(5, [("Modifie", [])]).replace(
+            "<p>-</p>", '<div class="views-row">Arrêté sans lien [01/01/2000]</div>', 1)
+        snap = gallilex.load(FakeText({gallilex.act_url(5): p5}), sm, "2026-12-11")
+        self.assertEqual((snap.source_doc_rels, snap.empty_rows, len(snap.doc_rels)), (1, 0, 0),
+                         "the guard must still see this row")
+
+    def test_empty_row_outside_a_relation_field_is_not_counted(self):
+        sm = {"textes-normatifs": [5]}
+        p5 = tiny(5, [("Thèmes", [])]).replace("<p>-</p>", EMPTY_ROW, 1)
+        snap = gallilex.load(FakeText({gallilex.act_url(5): p5}), sm, "2026-12-11")
+        self.assertEqual((snap.source_doc_rels, snap.empty_rows), (0, 0))
+
+
 class SnapshotDate(unittest.TestCase):
     def test_first_day_is_kept(self):
         import tempfile

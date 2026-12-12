@@ -267,6 +267,7 @@ def write_lean(snap, out: Path, block: int = 400, docs_per_module: int = 50) -> 
         "art_rels_target_not_fetched": not_emitted,
         "source_doc_rels": snap.source_doc_rels, "source_art_rels": snap.source_art_rels,
         "source_without_article": snap.source_without_article, "self_mirrors": snap.self_mirrors,
+        "empty_rows": snap.empty_rows,
         "theorems": len(theorems), "block_size": block,
         **{key: len(rels) for key, rels in classes.items()},
         "relation_types": types,

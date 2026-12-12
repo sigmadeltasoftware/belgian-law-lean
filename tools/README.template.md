@@ -19,7 +19,8 @@ then proves, for each block of references, the exact list of references that poi
 > authoritative text, use https://codex.vlaanderen.be, Justel and the Belgisch Staatsblad.
 
 Each number on this page comes from [`results/codex/counts.json`](results/codex/counts.json),
-[`results/justel/counts.json`](results/justel/counts.json) or
+[`results/justel/counts.json`](results/justel/counts.json),
+[`results/gallilex/counts.json`](results/gallilex/counts.json) or
 [`results/codex/build.json`](results/codex/build.json). `tools/render_readme.py` fills them in. No number is
 typed by hand.
 
@@ -88,6 +89,9 @@ the inverse name: "Wijzigt" on one side is "Gewijzigd bij" on the other side. Th
 stores each side that it downloaded as one **view**. Thus the numbers above count views, not
 source records.
 
+A document that amends itself gives one record with both names, from one side. Lean keeps the
+first view. The count check adds the {{self_mirrors|,}} second views back.
+
 ### Checked by hand
 
 The first run of the slice reported three relations whose article number did not agree. Each
@@ -101,8 +105,14 @@ None is an error in the law. Thus the adapter now drops one period at the end of
 number, and a relation that states no number is not compared. This is the same rule that
 lean-dutch-law uses for its names.
 
-The one relation in the class "no version in force" is correct as reported: the target article
-is in the contents table of its document, and that article has no version on the snapshot date.
+In the first slice, the one relation in the class "no version in force" was correct as reported:
+the target article is in the contents table of its document, and that article has no version on
+the snapshot date.
+
+The full run reported {{doc_faults|,}} document fault(s). The fault of the run of 2026-12-12 was read
+against the source: its target is a ministerial decree of 2026-12-09 that has no date in the
+Belgisch Staatsblad yet. That decree is not in the document list of the API. The fault is thus
+in the source data, not in the reader.
 
 ## Kept apart, never added to the fault count
 
