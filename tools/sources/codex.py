@@ -98,11 +98,15 @@ def load(f, doc_ids: list, deep_ids: list, progress=None) -> Snapshot:
     deep = set(deep_ids)
     documents, doc_rels, art_rels = [], {}, {}
     stated = {id(doc_rels): 0, id(art_rels): 0}   # items that the source returned, before any parse
+    mirrors = 0
 
     def keep(store, rels):
+        nonlocal mirrors
         stated[id(store)] += len(rels)
         for r in rels:
-            store.setdefault((r.rid, r.host, r.host_ver), r)
+            first = store.setdefault((r.rid, r.host, r.host_ver), r)
+            if first is not r and r.target == r.host == first.target and r.rtype != first.rtype:
+                mirrors += 1
 
     for n, sid in enumerate(doc_ids):
         if progress:
@@ -122,4 +126,5 @@ def load(f, doc_ids: list, deep_ids: list, progress=None) -> Snapshot:
     arts = tuple(art_rels.values())
     return Snapshot(SOURCE, date, index, tuple(documents), tuple(doc_rels.values()), arts,
                     sum(1 for r in arts if r.target not in with_data),
-                    source_doc_rels=stated[id(doc_rels)], source_art_rels=stated[id(art_rels)])
+                    source_doc_rels=stated[id(doc_rels)], source_art_rels=stated[id(art_rels)],
+                    self_mirrors=mirrors)

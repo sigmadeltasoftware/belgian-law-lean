@@ -35,8 +35,9 @@ def problems(root: Path, results: Path, source: str) -> list:
             "theorems": len(theorems), **{key: faults.get(fn, 0) for key, fn in DOC_CHECKS + ART_CHECKS}}
     found = [f"{key}: Lean text has {n}, counts.json has {counts.get(key)}"
              for key, n in seen.items() if counts.get(key) != n]
-    if counts.get("source_doc_rels", -1) >= 0 and seen["doc_rels"] != counts["source_doc_rels"]:
-        found.append(f"doc_rels: Lean text has {seen['doc_rels']}, the source states {counts['source_doc_rels']}")
+    doc_all = seen["doc_rels"] + counts.get("self_mirrors", 0)
+    if counts.get("source_doc_rels", -1) >= 0 and doc_all != counts["source_doc_rels"]:
+        found.append(f"doc_rels: Lean text and self mirrors have {doc_all}, the source states {counts['source_doc_rels']}")
     in_all = seen["art_rels"] + counts.get("art_rels_target_not_fetched", 0) + counts.get("source_without_article", 0)
     if counts.get("source_art_rels", -1) >= 0 and in_all != counts["source_art_rels"]:
         found.append(f"art_rels: Lean text, not-fetched and without-article have {in_all}, the source states {counts['source_art_rels']}")

@@ -193,6 +193,39 @@ class Load(unittest.TestCase):
         s = codex.load(FakeFetcher(replies), [1018092], [])
         self.assertEqual(sorted(r.rid for r in s.doc_rels), [1017093, 1017094, 1017095])
 
+    def test_self_relation_mirror_is_counted_apart(self):
+        """A document that amends itself: the source gives one relation id as "Wijzigt" and as
+        "Gewijzigd bij". Lean keeps one; the other view is a mirror, not a second relation."""
+        replies = replies_for_load()
+        rels = fx("docrels_1018092.json")
+        own = dict(rels["ResultatenLijst"][0], WetgevingDocumentId=1018092, Id=1099999)
+        mirror = dict(own, RelatieType="Gewijzigd bij", RelatieTypeId=6)
+        rels["ResultatenLijst"] = rels["ResultatenLijst"] + [own, mirror]
+        rels["TotaalAantal"] = len(rels["ResultatenLijst"])
+        replies[f"{B}/WetgevingDocument/1018092/DocumentRelaties?take=500&skip=0"] = rels
+        s = codex.load(FakeFetcher(replies), [1018092], [])
+        self.assertEqual([r.rtype for r in s.doc_rels if r.rid == 1099999], [1])
+        self.assertEqual((s.source_doc_rels, s.self_mirrors), (5, 1))
+
+    def test_other_repeat_is_not_a_mirror(self):
+        replies = replies_for_load()
+        doubled = fx("docrels_1018092.json")
+        doubled["ResultatenLijst"] = doubled["ResultatenLijst"] + doubled["ResultatenLijst"][:1]
+        doubled["TotaalAantal"] = 4
+        replies[f"{B}/WetgevingDocument/1018092/DocumentRelaties?take=500&skip=0"] = doubled
+        s = codex.load(FakeFetcher(replies), [1018092], [])
+        self.assertEqual((s.source_doc_rels, s.self_mirrors), (4, 0), "the guard must still see this repeat")
+
+    def test_repeat_with_another_type_to_another_document_is_not_a_mirror(self):
+        replies = replies_for_load()
+        rels = fx("docrels_1018092.json")
+        other = dict(rels["ResultatenLijst"][0], RelatieType="Gewijzigd bij", RelatieTypeId=6)
+        rels["ResultatenLijst"] = rels["ResultatenLijst"] + [other]
+        rels["TotaalAantal"] = 4
+        replies[f"{B}/WetgevingDocument/1018092/DocumentRelaties?take=500&skip=0"] = rels
+        s = codex.load(FakeFetcher(replies), [1018092], [])
+        self.assertEqual((s.source_doc_rels, s.self_mirrors), (4, 0))
+
     def test_paging_reads_all_pages(self):
         items = [{"Id": i, "HeeftInhoud": False} for i in range(1, 1202)]
         r = {f"{B}/WetgevingDocument?take=500&skip={s}": page(items[s:s + 500], total=1201) for s in (0, 500, 1000)}

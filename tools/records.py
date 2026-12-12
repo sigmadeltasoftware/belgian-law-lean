@@ -66,3 +66,6 @@ class Snapshot:
     # References in the source that name an act and no article. They are part of
     # `source_art_rels`, but they are not a relation.
     source_without_article: int = 0
+    # Second views of a relation from a document to itself ("Wijzigt" and "Gewijzigd bij" under one
+    # relation id). They are part of `source_doc_rels`; Lean holds the first view only.
+    self_mirrors: int = 0
