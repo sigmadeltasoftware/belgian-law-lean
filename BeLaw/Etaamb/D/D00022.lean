@@ -3,6 +3,15 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2003011175 : Doc := ⟨2003011175, 2003011175, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2003011176 : Doc := ⟨2003011176, 2003011176, "Federal ministerial decree", "2003-03-21", true, false, false,
+  .leaf⟩
+
+def d2003011183 : Doc := ⟨2003011183, 2003011183, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d2003011184 : Doc := ⟨2003011184, 2003011184, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -139,6 +148,9 @@ def d2003011331 : Doc := ⟨2003011331, 2003011331, "Federal ministerial decree"
   .leaf⟩
 
 def d2003011332 : Doc := ⟨2003011332, 2003011332, "Federal ministerial decree", "2003-05-15", true, false, false,
+  .leaf⟩
+
+def d2003011333 : Doc := ⟨2003011333, 2003011333, "Royal decree", "2003-07-11", true, false, false,
   .leaf⟩
 
 def d2003011334 : Doc := ⟨2003011334, 2003011334, "Gazette publication", "", false, false, false,
@@ -441,6 +453,9 @@ def d2003011563 : Doc := ⟨2003011563, 2003011563, "Gazette publication", "", f
 def d2003011564 : Doc := ⟨2003011564, 2003011564, "Gazette publication", "", false, false, false,
   .leaf⟩
 
+def d2003011566 : Doc := ⟨2003011566, 2003011566, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d2003011568 : Doc := ⟨2003011568, 2003011568, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -652,6 +667,9 @@ def d2003012250 : Doc := ⟨2003012250, 2003012250, "Royal decree", "2003-07-11"
   .leaf⟩
 
 def d2003012256 : Doc := ⟨2003012256, 2003012256, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2003012257 : Doc := ⟨2003012257, 2003012257, "Royal decree", "2003-05-22", true, false, false,
   .leaf⟩
 
 def d2003012263 : Doc := ⟨2003012263, 2003012263, "Royal decree", "2003-05-05", true, false, false,
@@ -1483,24 +1501,6 @@ def d2003022037 : Doc := ⟨2003022037, 2003022037, "Royal decree", "2002-12-16"
   .leaf⟩
 
 def d2003022038 : Doc := ⟨2003022038, 2003022038, "Federal ministerial decree", "2003-01-10", true, false, false,
-  .leaf⟩
-
-def d2003022039 : Doc := ⟨2003022039, 2003022039, "Federal ministerial decree", "2003-01-10", true, false, false,
-  .leaf⟩
-
-def d2003022041 : Doc := ⟨2003022041, 2003022041, "Federal ministerial decree", "2003-01-10", true, false, false,
-  .leaf⟩
-
-def d2003022042 : Doc := ⟨2003022042, 2003022042, "Federal ministerial decree", "2003-01-10", true, false, false,
-  .leaf⟩
-
-def d2003022044 : Doc := ⟨2003022044, 2003022044, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2003022051 : Doc := ⟨2003022051, 2003022051, "Federal ministerial decree", "2003-01-09", true, false, false,
-  .leaf⟩
-
-def d2003022052 : Doc := ⟨2003022052, 2003022052, "Federal ministerial decree", "2003-01-14", true, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D
