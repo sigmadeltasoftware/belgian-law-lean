@@ -18,9 +18,17 @@ class Labels(unittest.TestCase):
     def test_one_form_for_headings_and_citations(self):
         cases = {"1er.": "1", "1er": "1", "33bis.": "33bis", "120/1..": "120/1", "5.1.2.": "5.1.2",
                  "L1122-30.": "L1122-30", "1:1.": "1:1", "2 et 6": "2", "6, 1°": "6", "25 1°": "25",
-                 "12_DROIT_FUTUR.": "12_DROIT_FUTUR", "10er": "10"}
+                 "12_DROIT_FUTUR.": "12_DROIT_FUTUR", "10er": "10",
+                 "Art. 4.3.0.0.7": "4.3.0.0.7", "Article 5": "5", "Art.4": "Art.4"}
         for raw, want in cases.items():
             self.assertEqual(legalize.norm_label(raw), want, raw)
+
+
+class DoubledArticleWord(unittest.TestCase):
+    def test_note_with_art_art_cites_the_number(self):
+        """The real form in 1995036290.md (18 notes): the source repeats the article word."""
+        _, _, notes, _ = notes_of("<Abrogé par CFF [2013-12-13/06], art. Art. 4.3.0.0.7, 022; En vigueur : 01-01-2014>")
+        self.assertEqual([(c, nr) for _, c, nr in notes], [("2013-12-13/06", "4.3.0.0.7")])
 
 
 def notes_of(*notes):

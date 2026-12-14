@@ -46,7 +46,10 @@ class LegalizeError(Exception):
 
 def norm_label(s: str) -> str:
     """An article label in one form: `1er.` → `1`, `120/1..` → `120/1`, `2 et 6` → `2`, `6, 1°` → `6`."""
-    word = s.split(",")[0].strip().split(" ")[0] if s.strip() else ""
+    words = s.split(",")[0].split()
+    if len(words) > 1 and words[0] in ("Art.", "Art", "Article"):   # the source repeats the article word
+        words = words[1:]
+    word = words[0] if words else ""
     word = word.rstrip(".")
     er = FIRST_ER.match(word)
     return er.group(1) if er else word
