@@ -3,6 +3,15 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2013031410 : Doc := ⟨2013031410, 2013031410, "Brussels government order", "2013-05-02", false, false, false,
+  .leaf⟩
+
+def d2013031413 : Doc := ⟨2013031413, 2013031413, "Brussels government order", "2013-05-16", false, false, false,
+  .leaf⟩
+
+def d2013031420 : Doc := ⟨2013031420, 2013031420, "Brussels government order", "2013-05-23", false, false, false,
+  .leaf⟩
+
 def d2013031448 : Doc := ⟨2013031448, 2013031448, "Brussels government order", "2013-05-30", false, false, false,
   .leaf⟩
 
@@ -306,11 +315,11 @@ def d2013032008 : Doc := ⟨2013032008, 2013032008, "Brussels government order",
 def d2013032009 : Doc := ⟨2013032009, 2013032009, "Brussels government order", "2013-10-17", false, false, false,
   .leaf⟩
 
-def d2013032029 : Doc := ⟨2013032029, 2013032029, "Brussels government order", "2013-12-19", false, false, false,
-  .leaf⟩
+def d2013032029 : Doc := ⟨2013032029, 2013032029, "Brussels government order", "2013-12-19", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
-def d2013032030 : Doc := ⟨2013032030, 2013032030, "Brussels government order", "2013-12-19", false, false, false,
-  .leaf⟩
+def d2013032030 : Doc := ⟨2013032030, 2013032030, "Brussels government order", "2013-12-19", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2013032031 : Doc := ⟨2013032031, 2013032031, "Brussels government order", "2013-12-19", false, false, false,
   .leaf⟩
@@ -921,8 +930,8 @@ def d2013202329 : Doc := ⟨2013202329, 2013202329, "Gazette publication", "", f
 def d2013202332 : Doc := ⟨2013202332, 2013202332, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2013202361 : Doc := ⟨2013202361, 2013202361, "German-speaking Community government order", "2013-02-21", false, false, false,
-  .leaf⟩
+def d2013202361 : Doc := ⟨2013202361, 2013202361, "German-speaking Community government order", "2013-02-21", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, false, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, false, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, false, [], 0⟩ .leaf))⟩
 
 def d2013202362 : Doc := ⟨2013202362, 2013202362, "German-speaking Community government order", "2013-03-14", false, false, false,
   .leaf⟩
@@ -1492,15 +1501,6 @@ def d2013204548 : Doc := ⟨2013204548, 2013204548, "Gazette publication", "", f
   .leaf⟩
 
 def d2013204568 : Doc := ⟨2013204568, 2013204568, "Royal decree", "2013-07-18", true, false, false,
-  .leaf⟩
-
-def d2013204579 : Doc := ⟨2013204579, 2013204579, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2013204581 : Doc := ⟨2013204581, 2013204581, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2013204604 : Doc := ⟨2013204604, 2013204604, "Gazette publication", "", false, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

@@ -1371,8 +1371,8 @@ def d1999011396 : Doc := ⟨1999011396, 1999011396, "Gazette publication", "", f
 def d1999011399 : Doc := ⟨1999011399, 1999011399, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d1999011412 : Doc := ⟨1999011412, 1999011412, "Federal ministerial decree", "1999-11-16", true, false, false,
-  .leaf⟩
+def d1999011412 : Doc := ⟨1999011412, 1999011412, "Federal ministerial decree", "1999-11-16", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d1999011417 : Doc := ⟨1999011417, 1999011417, "Gazette publication", "", false, false, false,
   .leaf⟩

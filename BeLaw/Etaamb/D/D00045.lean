@@ -630,8 +630,8 @@ def d2007029455 : Doc := ⟨2007029455, 2007029455, "Gazette publication", "", f
 def d2007029456 : Doc := ⟨2007029456, 2007029456, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2007031008 : Doc := ⟨2007031008, 2007031008, "Brussels government order", "2006-11-21", false, false, false,
-  .leaf⟩
+def d2007031008 : Doc := ⟨2007031008, 2007031008, "Brussels government order", "2006-11-21", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2007031010 : Doc := ⟨2007031010, 2007031010, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -1173,8 +1173,8 @@ def d2007031569 : Doc := ⟨2007031569, 2007031569, "Gazette publication", "", f
 def d2007031571 : Doc := ⟨2007031571, 2007031571, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2007031573 : Doc := ⟨2007031573, 2007031573, "Brussels government order", "2007-05-10", false, false, false,
-  .leaf⟩
+def d2007031573 : Doc := ⟨2007031573, 2007031573, "Brussels government order", "2007-05-10", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2007033006 : Doc := ⟨2007033006, 2007033006, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -1422,8 +1422,8 @@ def d2007200172 : Doc := ⟨2007200172, 2007200172, "Royal decree", "2007-01-29"
 def d2007200175 : Doc := ⟨2007200175, 2007200175, "Royal decree", "2007-01-29", true, false, false,
   .leaf⟩
 
-def d2007200188 : Doc := ⟨2007200188, 2007200188, "Wallonia government order", "2006-11-30", false, false, false,
-  .leaf⟩
+def d2007200188 : Doc := ⟨2007200188, 2007200188, "Wallonia government order", "2006-11-30", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2007200189 : Doc := ⟨2007200189, 2007200189, "Gazette publication", "", false, false, false,
   .leaf⟩

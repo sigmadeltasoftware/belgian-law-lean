@@ -1086,8 +1086,8 @@ def d2009206079 : Doc := ⟨2009206079, 2009206079, "Wallonia government order",
 def d2009206083 : Doc := ⟨2009206083, 2009206083, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2009206084 : Doc := ⟨2009206084, 2009206084, "Wallonia government order", "2009-12-10", false, false, false,
-  .leaf⟩
+def d2009206084 : Doc := ⟨2009206084, 2009206084, "Wallonia government order", "2009-12-10", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2009206085 : Doc := ⟨2009206085, 2009206085, "Wallonia government order", "2009-12-10", false, false, false,
   .leaf⟩

@@ -3,1504 +3,1504 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
-def d2021040605 : Doc := ⟨2021040605, 2021040605, "Federal ministerial decree", "2021-02-19", true, false, false,
+def d2020040118 : Doc := ⟨2020040118, 2020040118, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040607 : Doc := ⟨2021040607, 2021040607, "Gazette publication", "", false, false, false,
+def d2020040120 : Doc := ⟨2020040120, 2020040120, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040613 : Doc := ⟨2021040613, 2021040613, "Gazette publication", "", false, false, false,
+def d2020040132 : Doc := ⟨2020040132, 2020040132, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040614 : Doc := ⟨2021040614, 2021040614, "Gazette publication", "", false, false, false,
+def d2020040133 : Doc := ⟨2020040133, 2020040133, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040622 : Doc := ⟨2021040622, 2021040622, "Gazette publication", "", false, false, false,
+def d2020040134 : Doc := ⟨2020040134, 2020040134, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040645 : Doc := ⟨2021040645, 2021040645, "Gazette publication", "", false, false, false,
+def d2020040135 : Doc := ⟨2020040135, 2020040135, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040646 : Doc := ⟨2021040646, 2021040646, "Gazette publication", "", false, false, false,
+def d2020040137 : Doc := ⟨2020040137, 2020040137, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040649 : Doc := ⟨2021040649, 2021040649, "Gazette publication", "", false, false, false,
+def d2020040141 : Doc := ⟨2020040141, 2020040141, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040650 : Doc := ⟨2021040650, 2021040650, "Gazette publication", "", false, false, false,
+def d2020040148 : Doc := ⟨2020040148, 2020040148, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040652 : Doc := ⟨2021040652, 2021040652, "Gazette publication", "", false, false, false,
+def d2020040149 : Doc := ⟨2020040149, 2020040149, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040653 : Doc := ⟨2021040653, 2021040653, "Gazette publication", "", false, false, false,
+def d2020040153 : Doc := ⟨2020040153, 2020040153, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040654 : Doc := ⟨2021040654, 2021040654, "Gazette publication", "", false, false, false,
+def d2020040154 : Doc := ⟨2020040154, 2020040154, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040655 : Doc := ⟨2021040655, 2021040655, "Gazette publication", "", false, false, false,
+def d2020040155 : Doc := ⟨2020040155, 2020040155, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040656 : Doc := ⟨2021040656, 2021040656, "Gazette publication", "", false, false, false,
+def d2020040174 : Doc := ⟨2020040174, 2020040174, "Brussels government order", "2019-09-19", false, false, false,
   .leaf⟩
 
-def d2021040661 : Doc := ⟨2021040661, 2021040661, "Gazette publication", "", false, false, false,
+def d2020040195 : Doc := ⟨2020040195, 2020040195, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040674 : Doc := ⟨2021040674, 2021040674, "Gazette publication", "", false, false, false,
+def d2020040209 : Doc := ⟨2020040209, 2020040209, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040676 : Doc := ⟨2021040676, 2021040676, "Gazette publication", "", false, false, false,
+def d2020040212 : Doc := ⟨2020040212, 2020040212, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040678 : Doc := ⟨2021040678, 2021040678, "Gazette publication", "", false, false, false,
+def d2020040224 : Doc := ⟨2020040224, 2020040224, "Federal ministerial decree", "2020-01-24", true, false, false,
   .leaf⟩
 
-def d2021040679 : Doc := ⟨2021040679, 2021040679, "Royal decree", "2021-01-31", true, false, false,
+def d2020040227 : Doc := ⟨2020040227, 2020040227, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040681 : Doc := ⟨2021040681, 2021040681, "Royal decree", "2021-02-11", true, false, false,
+def d2020040228 : Doc := ⟨2020040228, 2020040228, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040682 : Doc := ⟨2021040682, 2021040682, "Royal decree", "2021-02-11", true, false, false,
+def d2020040229 : Doc := ⟨2020040229, 2020040229, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040688 : Doc := ⟨2021040688, 2021040688, "Federal ministerial decree", "2021-02-25", true, false, false,
+def d2020040230 : Doc := ⟨2020040230, 2020040230, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040698 : Doc := ⟨2021040698, 2021040698, "Gazette publication", "", false, false, false,
+def d2020040231 : Doc := ⟨2020040231, 2020040231, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040700 : Doc := ⟨2021040700, 2021040700, "Gazette publication", "", false, false, false,
+def d2020040232 : Doc := ⟨2020040232, 2020040232, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040703 : Doc := ⟨2021040703, 2021040703, "Wallonia government order", "2021-02-25", false, false, false,
+def d2020040233 : Doc := ⟨2020040233, 2020040233, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040704 : Doc := ⟨2021040704, 2021040704, "Gazette publication", "", false, false, false,
+def d2020040234 : Doc := ⟨2020040234, 2020040234, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040715 : Doc := ⟨2021040715, 2021040715, "Gazette publication", "", false, false, false,
+def d2020040237 : Doc := ⟨2020040237, 2020040237, "Brussels government order", "2019-12-19", false, false, false,
   .leaf⟩
 
-def d2021040716 : Doc := ⟨2021040716, 2021040716, "Gazette publication", "", false, false, false,
+def d2020040238 : Doc := ⟨2020040238, 2020040238, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040717 : Doc := ⟨2021040717, 2021040717, "Gazette publication", "", false, false, false,
+def d2020040239 : Doc := ⟨2020040239, 2020040239, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040747 : Doc := ⟨2021040747, 2021040747, "Gazette publication", "", false, false, false,
+def d2020040245 : Doc := ⟨2020040245, 2020040245, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040748 : Doc := ⟨2021040748, 2021040748, "Gazette publication", "", false, false, false,
+def d2020040250 : Doc := ⟨2020040250, 2020040250, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040754 : Doc := ⟨2021040754, 2021040754, "Gazette publication", "", false, false, false,
+def d2020040260 : Doc := ⟨2020040260, 2020040260, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040755 : Doc := ⟨2021040755, 2021040755, "Gazette publication", "", false, false, false,
+def d2020040265 : Doc := ⟨2020040265, 2020040265, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040756 : Doc := ⟨2021040756, 2021040756, "Gazette publication", "", false, false, false,
+def d2020040269 : Doc := ⟨2020040269, 2020040269, "Wallonia government order", "2020-01-23", false, false, false,
   .leaf⟩
 
-def d2021040762 : Doc := ⟨2021040762, 2021040762, "Federal ministerial decree", "2021-02-25", true, false, false,
+def d2020040270 : Doc := ⟨2020040270, 2020040270, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040789 : Doc := ⟨2021040789, 2021040789, "Royal decree", "2021-02-17", true, false, false,
+def d2020040284 : Doc := ⟨2020040284, 2020040284, "Federal ministerial decree", "2020-02-03", true, false, false,
   .leaf⟩
 
-def d2021040790 : Doc := ⟨2021040790, 2021040790, "Gazette publication", "", false, false, false,
+def d2020040300 : Doc := ⟨2020040300, 2020040300, "Royal decree", "2020-02-09", true, false, false,
   .leaf⟩
 
-def d2021040800 : Doc := ⟨2021040800, 2021040800, "Gazette publication", "", false, false, false,
+def d2020040302 : Doc := ⟨2020040302, 2020040302, "Royal decree", "2020-01-26", true, false, false,
   .leaf⟩
 
-def d2021040804 : Doc := ⟨2021040804, 2021040804, "Royal decree", "2021-02-26", true, false, false,
+def d2020040304 : Doc := ⟨2020040304, 2020040304, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040805 : Doc := ⟨2021040805, 2021040805, "Gazette publication", "", false, false, false,
+def d2020040333 : Doc := ⟨2020040333, 2020040333, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040806 : Doc := ⟨2021040806, 2021040806, "Gazette publication", "", false, false, false,
+def d2020040338 : Doc := ⟨2020040338, 2020040338, "Federal ministerial decree", "2020-02-05", true, false, false,
   .leaf⟩
 
-def d2021040807 : Doc := ⟨2021040807, 2021040807, "Gazette publication", "", false, false, false,
+def d2020040339 : Doc := ⟨2020040339, 2020040339, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040823 : Doc := ⟨2021040823, 2021040823, "Gazette publication", "", false, false, false,
+def d2020040340 : Doc := ⟨2020040340, 2020040340, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040855 : Doc := ⟨2021040855, 2021040855, "Federal ministerial decree", "2021-02-26", true, false, false,
+def d2020040388 : Doc := ⟨2020040388, 2020040388, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040856 : Doc := ⟨2021040856, 2021040856, "Gazette publication", "", false, false, false,
+def d2020040397 : Doc := ⟨2020040397, 2020040397, "Royal decree", "2020-02-18", true, false, false,
   .leaf⟩
 
-def d2021040858 : Doc := ⟨2021040858, 2021040858, "Gazette publication", "", false, false, false,
+def d2020040398 : Doc := ⟨2020040398, 2020040398, "Royal decree", "2020-02-18", true, false, false,
   .leaf⟩
 
-def d2021040859 : Doc := ⟨2021040859, 2021040859, "Gazette publication", "", false, false, false,
+def d2020040399 : Doc := ⟨2020040399, 2020040399, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040869 : Doc := ⟨2021040869, 2021040869, "Gazette publication", "", false, false, false,
+def d2020040401 : Doc := ⟨2020040401, 2020040401, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040871 : Doc := ⟨2021040871, 2021040871, "Gazette publication", "", false, false, false,
+def d2020040402 : Doc := ⟨2020040402, 2020040402, "Brussels government order", "2020-02-13", false, false, false,
   .leaf⟩
 
-def d2021040876 : Doc := ⟨2021040876, 2021040876, "Gazette publication", "", false, false, false,
+def d2020040404 : Doc := ⟨2020040404, 2020040404, "Brussels government order", "2020-02-13", false, false, false,
   .leaf⟩
 
-def d2021040877 : Doc := ⟨2021040877, 2021040877, "Gazette publication", "", false, false, false,
+def d2020040407 : Doc := ⟨2020040407, 2020040407, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040878 : Doc := ⟨2021040878, 2021040878, "Gazette publication", "", false, false, false,
+def d2020040419 : Doc := ⟨2020040419, 2020040419, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040879 : Doc := ⟨2021040879, 2021040879, "Gazette publication", "", false, false, false,
+def d2020040420 : Doc := ⟨2020040420, 2020040420, "Royal decree", "2020-01-28", true, false, false,
   .leaf⟩
 
-def d2021040885 : Doc := ⟨2021040885, 2021040885, "Gazette publication", "", false, false, false,
+def d2020040423 : Doc := ⟨2020040423, 2020040423, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040887 : Doc := ⟨2021040887, 2021040887, "Gazette publication", "", false, false, false,
+def d2020040427 : Doc := ⟨2020040427, 2020040427, "Royal decree", "2020-02-17", true, false, false,
   .leaf⟩
 
-def d2021040900 : Doc := ⟨2021040900, 2021040900, "Gazette publication", "", false, false, false,
+def d2020040428 : Doc := ⟨2020040428, 2020040428, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040901 : Doc := ⟨2021040901, 2021040901, "Gazette publication", "", false, false, false,
+def d2020040429 : Doc := ⟨2020040429, 2020040429, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040902 : Doc := ⟨2021040902, 2021040902, "Gazette publication", "", false, false, false,
+def d2020040432 : Doc := ⟨2020040432, 2020040432, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040904 : Doc := ⟨2021040904, 2021040904, "Gazette publication", "", false, false, false,
+def d2020040439 : Doc := ⟨2020040439, 2020040439, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040905 : Doc := ⟨2021040905, 2021040905, "Gazette publication", "", false, false, false,
+def d2020040449 : Doc := ⟨2020040449, 2020040449, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040907 : Doc := ⟨2021040907, 2021040907, "Gazette publication", "", false, false, false,
+def d2020040450 : Doc := ⟨2020040450, 2020040450, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040923 : Doc := ⟨2021040923, 2021040923, "Gazette publication", "", false, false, false,
+def d2020040456 : Doc := ⟨2020040456, 2020040456, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040930 : Doc := ⟨2021040930, 2021040930, "Royal decree", "2021-03-02", true, false, false,
+def d2020040477 : Doc := ⟨2020040477, 2020040477, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040934 : Doc := ⟨2021040934, 2021040934, "Wallonia government order", "2021-03-04", false, false, false,
+def d2020040490 : Doc := ⟨2020040490, 2020040490, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040935 : Doc := ⟨2021040935, 2021040935, "Royal decree", "2020-10-29", true, false, false,
+def d2020040492 : Doc := ⟨2020040492, 2020040492, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040936 : Doc := ⟨2021040936, 2021040936, "Gazette publication", "", false, false, false,
+def d2020040505 : Doc := ⟨2020040505, 2020040505, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040937 : Doc := ⟨2021040937, 2021040937, "Wallonia government order", "2021-03-04", false, false, false,
+def d2020040506 : Doc := ⟨2020040506, 2020040506, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040951 : Doc := ⟨2021040951, 2021040951, "Gazette publication", "", false, false, false,
+def d2020040507 : Doc := ⟨2020040507, 2020040507, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040957 : Doc := ⟨2021040957, 2021040957, "Gazette publication", "", false, false, false,
+def d2020040520 : Doc := ⟨2020040520, 2020040520, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040964 : Doc := ⟨2021040964, 2021040964, "Royal decree", "2021-03-09", true, false, false,
+def d2020040521 : Doc := ⟨2020040521, 2020040521, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040965 : Doc := ⟨2021040965, 2021040965, "Gazette publication", "", false, false, false,
+def d2020040524 : Doc := ⟨2020040524, 2020040524, "Federal ministerial decree", "2020-02-17", true, false, false,
   .leaf⟩
 
-def d2021040969 : Doc := ⟨2021040969, 2021040969, "Gazette publication", "", false, false, false,
+def d2020040525 : Doc := ⟨2020040525, 2020040525, "Royal decree", "2020-02-21", true, false, false,
   .leaf⟩
 
-def d2021040970 : Doc := ⟨2021040970, 2021040970, "Gazette publication", "", false, false, false,
+def d2020040534 : Doc := ⟨2020040534, 2020040534, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040972 : Doc := ⟨2021040972, 2021040972, "Gazette publication", "", false, false, false,
+def d2020040538 : Doc := ⟨2020040538, 2020040538, "Brussels government order", "2019-10-03", false, false, false,
   .leaf⟩
 
-def d2021040973 : Doc := ⟨2021040973, 2021040973, "Royal decree", "2021-03-09", true, false, false,
+def d2020040553 : Doc := ⟨2020040553, 2020040553, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040975 : Doc := ⟨2021040975, 2021040975, "Federal ministerial decree", "2021-03-18", true, false, false,
+def d2020040554 : Doc := ⟨2020040554, 2020040554, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040977 : Doc := ⟨2021040977, 2021040977, "Gazette publication", "", false, false, false,
+def d2020040556 : Doc := ⟨2020040556, 2020040556, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040978 : Doc := ⟨2021040978, 2021040978, "Gazette publication", "", false, false, false,
+def d2020040569 : Doc := ⟨2020040569, 2020040569, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040980 : Doc := ⟨2021040980, 2021040980, "Royal decree", "2021-03-16", true, false, false,
+def d2020040570 : Doc := ⟨2020040570, 2020040570, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040987 : Doc := ⟨2021040987, 2021040987, "Gazette publication", "", false, false, false,
+def d2020040580 : Doc := ⟨2020040580, 2020040580, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040991 : Doc := ⟨2021040991, 2021040991, "Gazette publication", "", false, false, false,
+def d2020040582 : Doc := ⟨2020040582, 2020040582, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021040998 : Doc := ⟨2021040998, 2021040998, "Gazette publication", "", false, false, false,
+def d2020040584 : Doc := ⟨2020040584, 2020040584, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041001 : Doc := ⟨2021041001, 2021041001, "Federal ministerial decree", "2021-03-15", true, false, false,
+def d2020040602 : Doc := ⟨2020040602, 2020040602, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041004 : Doc := ⟨2021041004, 2021041004, "Gazette publication", "", false, false, false,
+def d2020040611 : Doc := ⟨2020040611, 2020040611, "Royal decree", "2020-03-06", true, false, false,
   .leaf⟩
 
-def d2021041005 : Doc := ⟨2021041005, 2021041005, "Gazette publication", "", false, false, false,
+def d2020040613 : Doc := ⟨2020040613, 2020040613, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041010 : Doc := ⟨2021041010, 2021041010, "Gazette publication", "", false, false, false,
+def d2020040615 : Doc := ⟨2020040615, 2020040615, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041012 : Doc := ⟨2021041012, 2021041012, "Brussels government order", "2020-11-12", false, false, false,
+def d2020040618 : Doc := ⟨2020040618, 2020040618, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041014 : Doc := ⟨2021041014, 2021041014, "Gazette publication", "", false, false, false,
+def d2020040622 : Doc := ⟨2020040622, 2020040622, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041015 : Doc := ⟨2021041015, 2021041015, "Gazette publication", "", false, false, false,
+def d2020040623 : Doc := ⟨2020040623, 2020040623, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041016 : Doc := ⟨2021041016, 2021041016, "Gazette publication", "", false, false, false,
+def d2020040624 : Doc := ⟨2020040624, 2020040624, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041018 : Doc := ⟨2021041018, 2021041018, "Gazette publication", "", false, false, false,
+def d2020040626 : Doc := ⟨2020040626, 2020040626, "Federal ministerial decree", "2020-03-10", true, false, false,
   .leaf⟩
 
-def d2021041030 : Doc := ⟨2021041030, 2021041030, "Gazette publication", "", false, false, false,
+def d2020040627 : Doc := ⟨2020040627, 2020040627, "Federal ministerial decree", "2020-03-10", true, false, false,
   .leaf⟩
 
-def d2021041040 : Doc := ⟨2021041040, 2021041040, "Gazette publication", "", false, false, false,
+def d2020040630 : Doc := ⟨2020040630, 2020040630, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041042 : Doc := ⟨2021041042, 2021041042, "Royal decree", "2021-03-25", true, false, false,
+def d2020040633 : Doc := ⟨2020040633, 2020040633, "Brussels government order", "2020-03-12", false, false, false,
   .leaf⟩
 
-def d2021041043 : Doc := ⟨2021041043, 2021041043, "Royal decree", "2021-03-25", true, false, false,
+def d2020040659 : Doc := ⟨2020040659, 2020040659, "Brussels government order", "2020-03-12", false, false, false,
   .leaf⟩
 
-def d2021041044 : Doc := ⟨2021041044, 2021041044, "Gazette publication", "", false, false, false,
+def d2020040663 : Doc := ⟨2020040663, 2020040663, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041059 : Doc := ⟨2021041059, 2021041059, "Gazette publication", "", false, false, false,
+def d2020040665 : Doc := ⟨2020040665, 2020040665, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041061 : Doc := ⟨2021041061, 2021041061, "Gazette publication", "", false, false, false,
+def d2020040704 : Doc := ⟨2020040704, 2020040704, "Federal ministerial decree", "2020-03-17", true, false, false,
   .leaf⟩
 
-def d2021041066 : Doc := ⟨2021041066, 2021041066, "Brussels government order", "2021-03-18", false, false, false,
+def d2020040732 : Doc := ⟨2020040732, 2020040732, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041091 : Doc := ⟨2021041091, 2021041091, "Wallonia government order", "2021-03-25", false, false, false,
+def d2020040739 : Doc := ⟨2020040739, 2020040739, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041092 : Doc := ⟨2021041092, 2021041092, "Gazette publication", "", false, false, false,
+def d2020040748 : Doc := ⟨2020040748, 2020040748, "Royal decree", "2020-02-21", true, false, false,
   .leaf⟩
 
-def d2021041094 : Doc := ⟨2021041094, 2021041094, "Gazette publication", "", false, false, false,
+def d2020040749 : Doc := ⟨2020040749, 2020040749, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041104 : Doc := ⟨2021041104, 2021041104, "Gazette publication", "", false, false, false,
+def d2020040755 : Doc := ⟨2020040755, 2020040755, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041116 : Doc := ⟨2021041116, 2021041116, "Gazette publication", "", false, false, false,
+def d2020040776 : Doc := ⟨2020040776, 2020040776, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041118 : Doc := ⟨2021041118, 2021041118, "Gazette publication", "", false, false, false,
+def d2020040786 : Doc := ⟨2020040786, 2020040786, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041121 : Doc := ⟨2021041121, 2021041121, "Gazette publication", "", false, false, false,
+def d2020040787 : Doc := ⟨2020040787, 2020040787, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041124 : Doc := ⟨2021041124, 2021041124, "Gazette publication", "", false, false, false,
+def d2020040794 : Doc := ⟨2020040794, 2020040794, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041126 : Doc := ⟨2021041126, 2021041126, "Royal decree", "2021-03-23", true, false, false,
+def d2020040795 : Doc := ⟨2020040795, 2020040795, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041137 : Doc := ⟨2021041137, 2021041137, "Gazette publication", "", false, false, false,
+def d2020040796 : Doc := ⟨2020040796, 2020040796, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041139 : Doc := ⟨2021041139, 2021041139, "Gazette publication", "", false, false, false,
+def d2020040797 : Doc := ⟨2020040797, 2020040797, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041141 : Doc := ⟨2021041141, 2021041141, "Gazette publication", "", false, false, false,
+def d2020040798 : Doc := ⟨2020040798, 2020040798, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041142 : Doc := ⟨2021041142, 2021041142, "Gazette publication", "", false, false, false,
+def d2020040862 : Doc := ⟨2020040862, 2020040862, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041143 : Doc := ⟨2021041143, 2021041143, "Gazette publication", "", false, false, false,
+def d2020040863 : Doc := ⟨2020040863, 2020040863, "Royal decree", "2020-03-18", true, false, false,
   .leaf⟩
 
-def d2021041144 : Doc := ⟨2021041144, 2021041144, "Gazette publication", "", false, false, false,
+def d2020040896 : Doc := ⟨2020040896, 2020040896, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041152 : Doc := ⟨2021041152, 2021041152, "Gazette publication", "", false, false, false,
+def d2020040912 : Doc := ⟨2020040912, 2020040912, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041156 : Doc := ⟨2021041156, 2021041156, "Gazette publication", "", false, false, false,
+def d2020040918 : Doc := ⟨2020040918, 2020040918, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041158 : Doc := ⟨2021041158, 2021041158, "Gazette publication", "", false, false, false,
+def d2020040919 : Doc := ⟨2020040919, 2020040919, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041159 : Doc := ⟨2021041159, 2021041159, "Gazette publication", "", false, false, false,
+def d2020040922 : Doc := ⟨2020040922, 2020040922, "Federal ministerial decree", "2020-03-26", true, false, false,
   .leaf⟩
 
-def d2021041161 : Doc := ⟨2021041161, 2021041161, "Gazette publication", "", false, false, false,
+def d2020040929 : Doc := ⟨2020040929, 2020040929, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041163 : Doc := ⟨2021041163, 2021041163, "Gazette publication", "", false, false, false,
+def d2020040930 : Doc := ⟨2020040930, 2020040930, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041167 : Doc := ⟨2021041167, 2021041167, "Gazette publication", "", false, false, false,
+def d2020040931 : Doc := ⟨2020040931, 2020040931, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041168 : Doc := ⟨2021041168, 2021041168, "Gazette publication", "", false, false, false,
+def d2020040936 : Doc := ⟨2020040936, 2020040936, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041170 : Doc := ⟨2021041170, 2021041170, "Gazette publication", "", false, false, false,
+def d2020040947 : Doc := ⟨2020040947, 2020040947, "Federal ministerial decree", "2020-04-08", true, false, false,
   .leaf⟩
 
-def d2021041173 : Doc := ⟨2021041173, 2021041173, "Gazette publication", "", false, false, false,
+def d2020040949 : Doc := ⟨2020040949, 2020040949, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041184 : Doc := ⟨2021041184, 2021041184, "Gazette publication", "", false, false, false,
+def d2020040951 : Doc := ⟨2020040951, 2020040951, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041185 : Doc := ⟨2021041185, 2021041185, "Gazette publication", "", false, false, false,
+def d2020040959 : Doc := ⟨2020040959, 2020040959, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041186 : Doc := ⟨2021041186, 2021041186, "Gazette publication", "", false, false, false,
+def d2020040963 : Doc := ⟨2020040963, 2020040963, "Brussels government order", "2020-03-12", false, false, false,
   .leaf⟩
 
-def d2021041194 : Doc := ⟨2021041194, 2021041194, "Gazette publication", "", false, false, false,
+def d2020040964 : Doc := ⟨2020040964, 2020040964, "Brussels government order", "2020-03-12", false, false, false,
   .leaf⟩
 
-def d2021041201 : Doc := ⟨2021041201, 2021041201, "Gazette publication", "", false, false, false,
+def d2020040965 : Doc := ⟨2020040965, 2020040965, "Brussels government order", "2020-03-12", false, false, false,
   .leaf⟩
 
-def d2021041202 : Doc := ⟨2021041202, 2021041202, "Gazette publication", "", false, false, false,
+def d2020040966 : Doc := ⟨2020040966, 2020040966, "Brussels government order", "2020-03-12", false, false, false,
   .leaf⟩
 
-def d2021041210 : Doc := ⟨2021041210, 2021041210, "Gazette publication", "", false, false, false,
+def d2020040967 : Doc := ⟨2020040967, 2020040967, "Brussels government order", "2020-03-12", false, false, false,
   .leaf⟩
 
-def d2021041244 : Doc := ⟨2021041244, 2021041244, "Gazette publication", "", false, false, false,
+def d2020040968 : Doc := ⟨2020040968, 2020040968, "Brussels government order", "2020-03-12", false, false, false,
   .leaf⟩
 
-def d2021041257 : Doc := ⟨2021041257, 2021041257, "Gazette publication", "", false, false, false,
+def d2020040989 : Doc := ⟨2020040989, 2020040989, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041258 : Doc := ⟨2021041258, 2021041258, "Gazette publication", "", false, false, false,
+def d2020040990 : Doc := ⟨2020040990, 2020040990, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041259 : Doc := ⟨2021041259, 2021041259, "Gazette publication", "", false, false, false,
+def d2020040991 : Doc := ⟨2020040991, 2020040991, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041260 : Doc := ⟨2021041260, 2021041260, "Gazette publication", "", false, false, false,
+def d2020040992 : Doc := ⟨2020040992, 2020040992, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041263 : Doc := ⟨2021041263, 2021041263, "Gazette publication", "", false, false, false,
+def d2020040993 : Doc := ⟨2020040993, 2020040993, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041264 : Doc := ⟨2021041264, 2021041264, "Federal ministerial decree", "2021-03-18", true, false, false,
+def d2020040994 : Doc := ⟨2020040994, 2020040994, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041265 : Doc := ⟨2021041265, 2021041265, "Federal ministerial decree", "2021-03-18", true, false, false,
+def d2020040997 : Doc := ⟨2020040997, 2020040997, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041266 : Doc := ⟨2021041266, 2021041266, "Federal ministerial decree", "2021-03-18", true, false, false,
+def d2020040999 : Doc := ⟨2020040999, 2020040999, "Royal decree", "2020-04-21", true, false, false,
   .leaf⟩
 
-def d2021041273 : Doc := ⟨2021041273, 2021041273, "Gazette publication", "", false, false, false,
+def d2020041002 : Doc := ⟨2020041002, 2020041002, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041274 : Doc := ⟨2021041274, 2021041274, "Gazette publication", "", false, false, false,
+def d2020041005 : Doc := ⟨2020041005, 2020041005, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041275 : Doc := ⟨2021041275, 2021041275, "Gazette publication", "", false, false, false,
+def d2020041007 : Doc := ⟨2020041007, 2020041007, "Federal ministerial decree", "2020-04-27", true, false, false,
   .leaf⟩
 
-def d2021041276 : Doc := ⟨2021041276, 2021041276, "Gazette publication", "", false, false, false,
+def d2020041010 : Doc := ⟨2020041010, 2020041010, "Royal decree", "2020-04-21", true, false, false,
   .leaf⟩
 
-def d2021041293 : Doc := ⟨2021041293, 2021041293, "Gazette publication", "", false, false, false,
+def d2020041026 : Doc := ⟨2020041026, 2020041026, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041294 : Doc := ⟨2021041294, 2021041294, "Gazette publication", "", false, false, false,
+def d2020041032 : Doc := ⟨2020041032, 2020041032, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041301 : Doc := ⟨2021041301, 2021041301, "Gazette publication", "", false, false, false,
+def d2020041036 : Doc := ⟨2020041036, 2020041036, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041304 : Doc := ⟨2021041304, 2021041304, "Gazette publication", "", false, false, false,
+def d2020041037 : Doc := ⟨2020041037, 2020041037, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041309 : Doc := ⟨2021041309, 2021041309, "Gazette publication", "", false, false, false,
+def d2020041038 : Doc := ⟨2020041038, 2020041038, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041311 : Doc := ⟨2021041311, 2021041311, "Gazette publication", "", false, false, false,
+def d2020041040 : Doc := ⟨2020041040, 2020041040, "Federal ministerial decree", "2020-04-27", true, false, false,
   .leaf⟩
 
-def d2021041315 : Doc := ⟨2021041315, 2021041315, "Gazette publication", "", false, false, false,
+def d2020041054 : Doc := ⟨2020041054, 2020041054, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041317 : Doc := ⟨2021041317, 2021041317, "Federal ministerial decree", "2021-04-22", true, false, false,
+def d2020041060 : Doc := ⟨2020041060, 2020041060, "Federal ministerial decree", "2020-04-28", true, false, false,
   .leaf⟩
 
-def d2021041318 : Doc := ⟨2021041318, 2021041318, "Federal ministerial decree", "2021-04-22", true, false, false,
+def d2020041065 : Doc := ⟨2020041065, 2020041065, "Brussels government order", "2020-02-20", false, false, false,
   .leaf⟩
 
-def d2021041319 : Doc := ⟨2021041319, 2021041319, "Federal ministerial decree", "2021-04-22", true, false, false,
+def d2020041070 : Doc := ⟨2020041070, 2020041070, "Royal decree", "2020-04-30", true, false, false,
   .leaf⟩
 
-def d2021041322 : Doc := ⟨2021041322, 2021041322, "Royal decree", "2021-04-18", true, false, false,
+def d2020041071 : Doc := ⟨2020041071, 2020041071, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041323 : Doc := ⟨2021041323, 2021041323, "Gazette publication", "", false, false, false,
+def d2020041072 : Doc := ⟨2020041072, 2020041072, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041325 : Doc := ⟨2021041325, 2021041325, "Gazette publication", "", false, false, false,
+def d2020041073 : Doc := ⟨2020041073, 2020041073, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041326 : Doc := ⟨2021041326, 2021041326, "Gazette publication", "", false, false, false,
+def d2020041089 : Doc := ⟨2020041089, 2020041089, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041341 : Doc := ⟨2021041341, 2021041341, "Gazette publication", "", false, false, false,
+def d2020041090 : Doc := ⟨2020041090, 2020041090, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041368 : Doc := ⟨2021041368, 2021041368, "Gazette publication", "", false, false, false,
+def d2020041093 : Doc := ⟨2020041093, 2020041093, "Royal decree", "2020-04-28", true, false, false,
   .leaf⟩
 
-def d2021041372 : Doc := ⟨2021041372, 2021041372, "Gazette publication", "", false, false, false,
+def d2020041116 : Doc := ⟨2020041116, 2020041116, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041375 : Doc := ⟨2021041375, 2021041375, "Royal decree", "2021-05-04", true, false, false,
+def d2020041117 : Doc := ⟨2020041117, 2020041117, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041393 : Doc := ⟨2021041393, 2021041393, "Gazette publication", "", false, false, false,
+def d2020041120 : Doc := ⟨2020041120, 2020041120, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041394 : Doc := ⟨2021041394, 2021041394, "Gazette publication", "", false, false, false,
+def d2020041141 : Doc := ⟨2020041141, 2020041141, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041396 : Doc := ⟨2021041396, 2021041396, "Gazette publication", "", false, false, false,
+def d2020041168 : Doc := ⟨2020041168, 2020041168, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041397 : Doc := ⟨2021041397, 2021041397, "Gazette publication", "", false, false, false,
+def d2020041173 : Doc := ⟨2020041173, 2020041173, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041417 : Doc := ⟨2021041417, 2021041417, "Gazette publication", "", false, false, false,
+def d2020041174 : Doc := ⟨2020041174, 2020041174, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041423 : Doc := ⟨2021041423, 2021041423, "Federal ministerial decree", "2021-05-10", true, false, false,
+def d2020041175 : Doc := ⟨2020041175, 2020041175, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041424 : Doc := ⟨2021041424, 2021041424, "Gazette publication", "", false, false, false,
+def d2020041176 : Doc := ⟨2020041176, 2020041176, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041436 : Doc := ⟨2021041436, 2021041436, "Gazette publication", "", false, false, false,
+def d2020041180 : Doc := ⟨2020041180, 2020041180, "Federal ministerial decree", "2020-04-29", true, false, false,
   .leaf⟩
 
-def d2021041437 : Doc := ⟨2021041437, 2021041437, "Gazette publication", "", false, false, false,
+def d2020041181 : Doc := ⟨2020041181, 2020041181, "Federal ministerial decree", "2020-04-29", true, false, false,
   .leaf⟩
 
-def d2021041438 : Doc := ⟨2021041438, 2021041438, "Federal ministerial decree", "2021-05-10", true, false, false,
+def d2020041183 : Doc := ⟨2020041183, 2020041183, "Federal ministerial decree", "2020-05-04", true, false, false,
   .leaf⟩
 
-def d2021041448 : Doc := ⟨2021041448, 2021041448, "Gazette publication", "", false, false, false,
+def d2020041185 : Doc := ⟨2020041185, 2020041185, "Federal ministerial decree", "2020-05-04", true, false, false,
   .leaf⟩
 
-def d2021041449 : Doc := ⟨2021041449, 2021041449, "Gazette publication", "", false, false, false,
+def d2020041190 : Doc := ⟨2020041190, 2020041190, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041455 : Doc := ⟨2021041455, 2021041455, "Gazette publication", "", false, false, false,
+def d2020041191 : Doc := ⟨2020041191, 2020041191, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041456 : Doc := ⟨2021041456, 2021041456, "Gazette publication", "", false, false, false,
+def d2020041197 : Doc := ⟨2020041197, 2020041197, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041458 : Doc := ⟨2021041458, 2021041458, "Gazette publication", "", false, false, false,
+def d2020041210 : Doc := ⟨2020041210, 2020041210, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041459 : Doc := ⟨2021041459, 2021041459, "Gazette publication", "", false, false, false,
+def d2020041220 : Doc := ⟨2020041220, 2020041220, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041461 : Doc := ⟨2021041461, 2021041461, "Gazette publication", "", false, false, false,
+def d2020041225 : Doc := ⟨2020041225, 2020041225, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041463 : Doc := ⟨2021041463, 2021041463, "Gazette publication", "", false, false, false,
+def d2020041226 : Doc := ⟨2020041226, 2020041226, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041464 : Doc := ⟨2021041464, 2021041464, "Gazette publication", "", false, false, false,
+def d2020041228 : Doc := ⟨2020041228, 2020041228, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041478 : Doc := ⟨2021041478, 2021041478, "Gazette publication", "", false, false, false,
+def d2020041232 : Doc := ⟨2020041232, 2020041232, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041480 : Doc := ⟨2021041480, 2021041480, "Gazette publication", "", false, false, false,
+def d2020041234 : Doc := ⟨2020041234, 2020041234, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041484 : Doc := ⟨2021041484, 2021041484, "Gazette publication", "", false, false, false,
+def d2020041246 : Doc := ⟨2020041246, 2020041246, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041491 : Doc := ⟨2021041491, 2021041491, "Royal decree", "2021-05-09", true, false, false,
+def d2020041250 : Doc := ⟨2020041250, 2020041250, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041492 : Doc := ⟨2021041492, 2021041492, "Federal ministerial decree", "2021-05-11", true, false, false,
+def d2020041255 : Doc := ⟨2020041255, 2020041255, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041498 : Doc := ⟨2021041498, 2021041498, "Gazette publication", "", false, false, false,
+def d2020041257 : Doc := ⟨2020041257, 2020041257, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041499 : Doc := ⟨2021041499, 2021041499, "Gazette publication", "", false, false, false,
+def d2020041264 : Doc := ⟨2020041264, 2020041264, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041502 : Doc := ⟨2021041502, 2021041502, "Gazette publication", "", false, false, false,
+def d2020041273 : Doc := ⟨2020041273, 2020041273, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041507 : Doc := ⟨2021041507, 2021041507, "Gazette publication", "", false, false, false,
+def d2020041298 : Doc := ⟨2020041298, 2020041298, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041522 : Doc := ⟨2021041522, 2021041522, "Gazette publication", "", false, false, false,
+def d2020041322 : Doc := ⟨2020041322, 2020041322, "Royal decree", "2020-02-22", true, false, false,
   .leaf⟩
 
-def d2021041523 : Doc := ⟨2021041523, 2021041523, "Gazette publication", "", false, false, false,
+def d2020041324 : Doc := ⟨2020041324, 2020041324, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041535 : Doc := ⟨2021041535, 2021041535, "Gazette publication", "", false, false, false,
+def d2020041339 : Doc := ⟨2020041339, 2020041339, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041538 : Doc := ⟨2021041538, 2021041538, "Gazette publication", "", false, false, false,
+def d2020041361 : Doc := ⟨2020041361, 2020041361, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041539 : Doc := ⟨2021041539, 2021041539, "Royal decree", "2021-05-09", true, false, false,
+def d2020041362 : Doc := ⟨2020041362, 2020041362, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041548 : Doc := ⟨2021041548, 2021041548, "Federal ministerial decree", "2021-05-18", true, false, false,
+def d2020041368 : Doc := ⟨2020041368, 2020041368, "Federal ministerial decree", "2020-05-14", true, false, false,
   .leaf⟩
 
-def d2021041549 : Doc := ⟨2021041549, 2021041549, "Gazette publication", "", false, false, false,
+def d2020041370 : Doc := ⟨2020041370, 2020041370, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041555 : Doc := ⟨2021041555, 2021041555, "Gazette publication", "", false, false, false,
+def d2020041372 : Doc := ⟨2020041372, 2020041372, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041560 : Doc := ⟨2021041560, 2021041560, "Gazette publication", "", false, false, false,
+def d2020041383 : Doc := ⟨2020041383, 2020041383, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041571 : Doc := ⟨2021041571, 2021041571, "Royal decree", "2021-03-21", true, false, false,
+def d2020041384 : Doc := ⟨2020041384, 2020041384, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041574 : Doc := ⟨2021041574, 2021041574, "Gazette publication", "", false, false, false,
+def d2020041386 : Doc := ⟨2020041386, 2020041386, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041584 : Doc := ⟨2021041584, 2021041584, "Gazette publication", "", false, false, false,
+def d2020041400 : Doc := ⟨2020041400, 2020041400, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041601 : Doc := ⟨2021041601, 2021041601, "Gazette publication", "", false, false, false,
+def d2020041402 : Doc := ⟨2020041402, 2020041402, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041603 : Doc := ⟨2021041603, 2021041603, "Royal decree", "2021-04-21", true, false, false,
+def d2020041435 : Doc := ⟨2020041435, 2020041435, "Federal ministerial decree", "2020-05-18", true, false, false,
   .leaf⟩
 
-def d2021041617 : Doc := ⟨2021041617, 2021041617, "Gazette publication", "", false, false, false,
+def d2020041446 : Doc := ⟨2020041446, 2020041446, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041618 : Doc := ⟨2021041618, 2021041618, "Gazette publication", "", false, false, false,
+def d2020041450 : Doc := ⟨2020041450, 2020041450, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041628 : Doc := ⟨2021041628, 2021041628, "Gazette publication", "", false, false, false,
+def d2020041451 : Doc := ⟨2020041451, 2020041451, "Brussels government order", "2020-04-30", false, false, false,
   .leaf⟩
 
-def d2021041629 : Doc := ⟨2021041629, 2021041629, "Gazette publication", "", false, false, false,
+def d2020041468 : Doc := ⟨2020041468, 2020041468, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041630 : Doc := ⟨2021041630, 2021041630, "Gazette publication", "", false, false, false,
+def d2020041469 : Doc := ⟨2020041469, 2020041469, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041631 : Doc := ⟨2021041631, 2021041631, "Gazette publication", "", false, false, false,
+def d2020041470 : Doc := ⟨2020041470, 2020041470, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041633 : Doc := ⟨2021041633, 2021041633, "Gazette publication", "", false, false, false,
+def d2020041471 : Doc := ⟨2020041471, 2020041471, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041634 : Doc := ⟨2021041634, 2021041634, "Gazette publication", "", false, false, false,
+def d2020041472 : Doc := ⟨2020041472, 2020041472, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041640 : Doc := ⟨2021041640, 2021041640, "Federal ministerial decree", "2021-05-18", true, false, false,
+def d2020041473 : Doc := ⟨2020041473, 2020041473, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041641 : Doc := ⟨2021041641, 2021041641, "Gazette publication", "", false, false, false,
+def d2020041475 : Doc := ⟨2020041475, 2020041475, "Federal ministerial decree", "2020-05-14", true, false, false,
   .leaf⟩
 
-def d2021041642 : Doc := ⟨2021041642, 2021041642, "Gazette publication", "", false, false, false,
+def d2020041497 : Doc := ⟨2020041497, 2020041497, "Royal decree", "2020-05-20", true, false, false,
   .leaf⟩
 
-def d2021041645 : Doc := ⟨2021041645, 2021041645, "Gazette publication", "", false, false, false,
+def d2020041499 : Doc := ⟨2020041499, 2020041499, "Federal ministerial decree", "2020-04-21", true, false, false,
   .leaf⟩
 
-def d2021041646 : Doc := ⟨2021041646, 2021041646, "Brussels government order", "2021-03-25", false, false, false,
+def d2020041501 : Doc := ⟨2020041501, 2020041501, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041647 : Doc := ⟨2021041647, 2021041647, "Gazette publication", "", false, false, false,
+def d2020041523 : Doc := ⟨2020041523, 2020041523, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041648 : Doc := ⟨2021041648, 2021041648, "Gazette publication", "", false, false, false,
+def d2020041524 : Doc := ⟨2020041524, 2020041524, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041649 : Doc := ⟨2021041649, 2021041649, "Gazette publication", "", false, false, false,
+def d2020041525 : Doc := ⟨2020041525, 2020041525, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041652 : Doc := ⟨2021041652, 2021041652, "Federal ministerial decree", "2021-05-19", true, false, false,
+def d2020041529 : Doc := ⟨2020041529, 2020041529, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041655 : Doc := ⟨2021041655, 2021041655, "Gazette publication", "", false, false, false,
+def d2020041552 : Doc := ⟨2020041552, 2020041552, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041671 : Doc := ⟨2021041671, 2021041671, "Gazette publication", "", false, false, false,
+def d2020041556 : Doc := ⟨2020041556, 2020041556, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041672 : Doc := ⟨2021041672, 2021041672, "Federal ministerial decree", "2021-05-07", true, false, false,
+def d2020041558 : Doc := ⟨2020041558, 2020041558, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041674 : Doc := ⟨2021041674, 2021041674, "Brussels government order", "2021-05-12", false, false, false,
+def d2020041559 : Doc := ⟨2020041559, 2020041559, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041679 : Doc := ⟨2021041679, 2021041679, "Federal ministerial decree", "2021-06-02", true, false, false,
+def d2020041564 : Doc := ⟨2020041564, 2020041564, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041682 : Doc := ⟨2021041682, 2021041682, "Gazette publication", "", false, false, false,
+def d2020041574 : Doc := ⟨2020041574, 2020041574, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041684 : Doc := ⟨2021041684, 2021041684, "Gazette publication", "", false, false, false,
+def d2020041581 : Doc := ⟨2020041581, 2020041581, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041687 : Doc := ⟨2021041687, 2021041687, "Gazette publication", "", false, false, false,
+def d2020041593 : Doc := ⟨2020041593, 2020041593, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041688 : Doc := ⟨2021041688, 2021041688, "Gazette publication", "", false, false, false,
+def d2020041605 : Doc := ⟨2020041605, 2020041605, "Federal ministerial decree", "2020-05-18", true, false, false,
   .leaf⟩
 
-def d2021041689 : Doc := ⟨2021041689, 2021041689, "Gazette publication", "", false, false, false,
+def d2020041610 : Doc := ⟨2020041610, 2020041610, "Federal ministerial decree", "2020-05-28", true, false, false,
   .leaf⟩
 
-def d2021041690 : Doc := ⟨2021041690, 2021041690, "Gazette publication", "", false, false, false,
+def d2020041624 : Doc := ⟨2020041624, 2020041624, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041698 : Doc := ⟨2021041698, 2021041698, "Federal ministerial decree", "2021-05-20", true, false, false,
+def d2020041625 : Doc := ⟨2020041625, 2020041625, "Federal ministerial decree", "2020-06-02", true, false, false,
   .leaf⟩
 
-def d2021041704 : Doc := ⟨2021041704, 2021041704, "Gazette publication", "", false, false, false,
+def d2020041628 : Doc := ⟨2020041628, 2020041628, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041714 : Doc := ⟨2021041714, 2021041714, "Federal ministerial decree", "2021-05-20", true, false, false,
+def d2020041631 : Doc := ⟨2020041631, 2020041631, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041718 : Doc := ⟨2021041718, 2021041718, "Federal ministerial decree", "2021-05-20", true, false, false,
+def d2020041634 : Doc := ⟨2020041634, 2020041634, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041721 : Doc := ⟨2021041721, 2021041721, "Federal ministerial decree", "2021-05-20", true, false, false,
+def d2020041635 : Doc := ⟨2020041635, 2020041635, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041770 : Doc := ⟨2021041770, 2021041770, "Gazette publication", "", false, false, false,
+def d2020041638 : Doc := ⟨2020041638, 2020041638, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041771 : Doc := ⟨2021041771, 2021041771, "Gazette publication", "", false, false, false,
+def d2020041643 : Doc := ⟨2020041643, 2020041643, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041773 : Doc := ⟨2021041773, 2021041773, "Gazette publication", "", false, false, false,
+def d2020041644 : Doc := ⟨2020041644, 2020041644, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041774 : Doc := ⟨2021041774, 2021041774, "Gazette publication", "", false, false, false,
+def d2020041645 : Doc := ⟨2020041645, 2020041645, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041776 : Doc := ⟨2021041776, 2021041776, "Royal decree", "2021-05-17", true, false, false,
+def d2020041653 : Doc := ⟨2020041653, 2020041653, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041781 : Doc := ⟨2021041781, 2021041781, "Royal decree", "2021-05-30", true, false, false,
+def d2020041673 : Doc := ⟨2020041673, 2020041673, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041786 : Doc := ⟨2021041786, 2021041786, "Federal ministerial decree", "2021-05-07", true, false, false,
+def d2020041681 : Doc := ⟨2020041681, 2020041681, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041788 : Doc := ⟨2021041788, 2021041788, "Royal decree", "2021-04-23", true, false, false,
+def d2020041699 : Doc := ⟨2020041699, 2020041699, "Brussels government order", "2019-12-19", false, false, false,
   .leaf⟩
 
-def d2021041789 : Doc := ⟨2021041789, 2021041789, "Royal decree", "2021-04-23", true, false, false,
+def d2020041700 : Doc := ⟨2020041700, 2020041700, "Brussels government order", "2020-01-23", false, false, false,
   .leaf⟩
 
-def d2021041790 : Doc := ⟨2021041790, 2021041790, "Royal decree", "2021-04-23", true, false, false,
+def d2020041724 : Doc := ⟨2020041724, 2020041724, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041791 : Doc := ⟨2021041791, 2021041791, "Royal decree", "2021-04-23", true, false, false,
+def d2020041725 : Doc := ⟨2020041725, 2020041725, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041792 : Doc := ⟨2021041792, 2021041792, "Federal ministerial decree", "2021-04-23", true, false, false,
+def d2020041738 : Doc := ⟨2020041738, 2020041738, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041802 : Doc := ⟨2021041802, 2021041802, "Gazette publication", "", false, false, false,
+def d2020041742 : Doc := ⟨2020041742, 2020041742, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041804 : Doc := ⟨2021041804, 2021041804, "Gazette publication", "", false, false, false,
+def d2020041750 : Doc := ⟨2020041750, 2020041750, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041815 : Doc := ⟨2021041815, 2021041815, "Gazette publication", "", false, false, false,
+def d2020041755 : Doc := ⟨2020041755, 2020041755, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041821 : Doc := ⟨2021041821, 2021041821, "Gazette publication", "", false, false, false,
+def d2020041762 : Doc := ⟨2020041762, 2020041762, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041822 : Doc := ⟨2021041822, 2021041822, "Gazette publication", "", false, false, false,
+def d2020041766 : Doc := ⟨2020041766, 2020041766, "Brussels government order", "2020-05-28", false, false, false,
   .leaf⟩
 
-def d2021041824 : Doc := ⟨2021041824, 2021041824, "Royal decree", "2021-05-20", true, false, false,
+def d2020041768 : Doc := ⟨2020041768, 2020041768, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041836 : Doc := ⟨2021041836, 2021041836, "Gazette publication", "", false, false, false,
+def d2020041769 : Doc := ⟨2020041769, 2020041769, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041838 : Doc := ⟨2021041838, 2021041838, "Gazette publication", "", false, false, false,
+def d2020041771 : Doc := ⟨2020041771, 2020041771, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041839 : Doc := ⟨2021041839, 2021041839, "Royal decree", "2021-05-27", true, false, false,
+def d2020041788 : Doc := ⟨2020041788, 2020041788, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041840 : Doc := ⟨2021041840, 2021041840, "Gazette publication", "", false, false, false,
+def d2020041789 : Doc := ⟨2020041789, 2020041789, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041842 : Doc := ⟨2021041842, 2021041842, "Royal decree", "2021-05-27", true, false, false,
+def d2020041791 : Doc := ⟨2020041791, 2020041791, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041843 : Doc := ⟨2021041843, 2021041843, "Royal decree", "2021-05-27", true, false, false,
+def d2020041799 : Doc := ⟨2020041799, 2020041799, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041844 : Doc := ⟨2021041844, 2021041844, "Gazette publication", "", false, false, false,
+def d2020041808 : Doc := ⟨2020041808, 2020041808, "Federal ministerial decree", "2020-06-17", true, false, false,
   .leaf⟩
 
-def d2021041845 : Doc := ⟨2021041845, 2021041845, "Gazette publication", "", false, false, false,
+def d2020041811 : Doc := ⟨2020041811, 2020041811, "Federal ministerial decree", "2020-06-17", true, false, false,
   .leaf⟩
 
-def d2021041851 : Doc := ⟨2021041851, 2021041851, "Gazette publication", "", false, false, false,
+def d2020041812 : Doc := ⟨2020041812, 2020041812, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041852 : Doc := ⟨2021041852, 2021041852, "Gazette publication", "", false, false, false,
+def d2020041813 : Doc := ⟨2020041813, 2020041813, "Federal ministerial decree", "2020-06-16", true, false, false,
   .leaf⟩
 
-def d2021041855 : Doc := ⟨2021041855, 2021041855, "Gazette publication", "", false, false, false,
+def d2020041817 : Doc := ⟨2020041817, 2020041817, "Royal decree", "2020-06-12", true, false, false,
   .leaf⟩
 
-def d2021041857 : Doc := ⟨2021041857, 2021041857, "Gazette publication", "", false, false, false,
+def d2020041819 : Doc := ⟨2020041819, 2020041819, "Federal ministerial decree", "2020-06-16", true, false, false,
   .leaf⟩
 
-def d2021041866 : Doc := ⟨2021041866, 2021041866, "Gazette publication", "", false, false, false,
+def d2020041823 : Doc := ⟨2020041823, 2020041823, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041869 : Doc := ⟨2021041869, 2021041869, "Royal decree", "2021-05-12", true, false, false,
+def d2020041824 : Doc := ⟨2020041824, 2020041824, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041954 : Doc := ⟨2021041954, 2021041954, "Royal decree", "2021-05-25", true, false, false,
+def d2020041825 : Doc := ⟨2020041825, 2020041825, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041977 : Doc := ⟨2021041977, 2021041977, "Gazette publication", "", false, false, false,
+def d2020041841 : Doc := ⟨2020041841, 2020041841, "Federal ministerial decree", "2020-06-18", true, false, false,
   .leaf⟩
 
-def d2021041978 : Doc := ⟨2021041978, 2021041978, "Gazette publication", "", false, false, false,
+def d2020041845 : Doc := ⟨2020041845, 2020041845, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041986 : Doc := ⟨2021041986, 2021041986, "Gazette publication", "", false, false, false,
+def d2020041853 : Doc := ⟨2020041853, 2020041853, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041987 : Doc := ⟨2021041987, 2021041987, "Royal decree", "2021-05-27", true, false, false,
+def d2020041874 : Doc := ⟨2020041874, 2020041874, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041989 : Doc := ⟨2021041989, 2021041989, "Federal ministerial decree", "2021-05-31", true, false, false,
+def d2020041879 : Doc := ⟨2020041879, 2020041879, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021041992 : Doc := ⟨2021041992, 2021041992, "Gazette publication", "", false, false, false,
+def d2020041885 : Doc := ⟨2020041885, 2020041885, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042002 : Doc := ⟨2021042002, 2021042002, "Gazette publication", "", false, false, false,
+def d2020041900 : Doc := ⟨2020041900, 2020041900, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042004 : Doc := ⟨2021042004, 2021042004, "Gazette publication", "", false, false, false,
+def d2020041913 : Doc := ⟨2020041913, 2020041913, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042009 : Doc := ⟨2021042009, 2021042009, "Gazette publication", "", false, false, false,
+def d2020041934 : Doc := ⟨2020041934, 2020041934, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042024 : Doc := ⟨2021042024, 2021042024, "Gazette publication", "", false, false, false,
+def d2020041942 : Doc := ⟨2020041942, 2020041942, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042026 : Doc := ⟨2021042026, 2021042026, "Gazette publication", "", false, false, false,
+def d2020041947 : Doc := ⟨2020041947, 2020041947, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042028 : Doc := ⟨2021042028, 2021042028, "Gazette publication", "", false, false, false,
+def d2020041948 : Doc := ⟨2020041948, 2020041948, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042032 : Doc := ⟨2021042032, 2021042032, "Gazette publication", "", false, false, false,
+def d2020041955 : Doc := ⟨2020041955, 2020041955, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042040 : Doc := ⟨2021042040, 2021042040, "Gazette publication", "", false, false, false,
+def d2020041977 : Doc := ⟨2020041977, 2020041977, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042042 : Doc := ⟨2021042042, 2021042042, "Gazette publication", "", false, false, false,
+def d2020041983 : Doc := ⟨2020041983, 2020041983, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042043 : Doc := ⟨2021042043, 2021042043, "Gazette publication", "", false, false, false,
+def d2020041996 : Doc := ⟨2020041996, 2020041996, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042044 : Doc := ⟨2021042044, 2021042044, "Gazette publication", "", false, false, false,
+def d2020042001 : Doc := ⟨2020042001, 2020042001, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042048 : Doc := ⟨2021042048, 2021042048, "Gazette publication", "", false, false, false,
+def d2020042006 : Doc := ⟨2020042006, 2020042006, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042050 : Doc := ⟨2021042050, 2021042050, "Gazette publication", "", false, false, false,
+def d2020042009 : Doc := ⟨2020042009, 2020042009, "Royal decree", "2020-06-24", true, false, false,
   .leaf⟩
 
-def d2021042057 : Doc := ⟨2021042057, 2021042057, "Royal decree", "2021-05-30", true, false, false,
+def d2020042013 : Doc := ⟨2020042013, 2020042013, "Brussels government order", "2020-01-30", false, false, false,
   .leaf⟩
 
-def d2021042061 : Doc := ⟨2021042061, 2021042061, "Gazette publication", "", false, false, false,
+def d2020042017 : Doc := ⟨2020042017, 2020042017, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042062 : Doc := ⟨2021042062, 2021042062, "Gazette publication", "", false, false, false,
+def d2020042025 : Doc := ⟨2020042025, 2020042025, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042063 : Doc := ⟨2021042063, 2021042063, "Federal ministerial decree", "2021-06-02", true, false, false,
+def d2020042027 : Doc := ⟨2020042027, 2020042027, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042079 : Doc := ⟨2021042079, 2021042079, "Gazette publication", "", false, false, false,
+def d2020042030 : Doc := ⟨2020042030, 2020042030, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042091 : Doc := ⟨2021042091, 2021042091, "Gazette publication", "", false, false, false,
+def d2020042041 : Doc := ⟨2020042041, 2020042041, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042093 : Doc := ⟨2021042093, 2021042093, "Royal decree", "2021-05-30", true, false, false,
+def d2020042043 : Doc := ⟨2020042043, 2020042043, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042094 : Doc := ⟨2021042094, 2021042094, "Gazette publication", "", false, false, false,
+def d2020042047 : Doc := ⟨2020042047, 2020042047, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042095 : Doc := ⟨2021042095, 2021042095, "Federal ministerial decree", "2021-05-31", true, false, false,
+def d2020042049 : Doc := ⟨2020042049, 2020042049, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042096 : Doc := ⟨2021042096, 2021042096, "Gazette publication", "", false, false, false,
+def d2020042053 : Doc := ⟨2020042053, 2020042053, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042097 : Doc := ⟨2021042097, 2021042097, "Gazette publication", "", false, false, false,
+def d2020042055 : Doc := ⟨2020042055, 2020042055, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042102 : Doc := ⟨2021042102, 2021042102, "Federal ministerial decree", "2021-05-25", true, false, false,
+def d2020042059 : Doc := ⟨2020042059, 2020042059, "Brussels government order", "2020-06-25", false, false, false,
   .leaf⟩
 
-def d2021042105 : Doc := ⟨2021042105, 2021042105, "Gazette publication", "", false, false, false,
+def d2020042062 : Doc := ⟨2020042062, 2020042062, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042106 : Doc := ⟨2021042106, 2021042106, "Federal ministerial decree", "2021-06-09", true, false, false,
+def d2020042063 : Doc := ⟨2020042063, 2020042063, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042109 : Doc := ⟨2021042109, 2021042109, "Gazette publication", "", false, false, false,
+def d2020042081 : Doc := ⟨2020042081, 2020042081, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042110 : Doc := ⟨2021042110, 2021042110, "Gazette publication", "", false, false, false,
+def d2020042093 : Doc := ⟨2020042093, 2020042093, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042112 : Doc := ⟨2021042112, 2021042112, "Gazette publication", "", false, false, false,
+def d2020042095 : Doc := ⟨2020042095, 2020042095, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042115 : Doc := ⟨2021042115, 2021042115, "Gazette publication", "", false, false, false,
+def d2020042098 : Doc := ⟨2020042098, 2020042098, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042122 : Doc := ⟨2021042122, 2021042122, "Gazette publication", "", false, false, false,
+def d2020042102 : Doc := ⟨2020042102, 2020042102, "Royal decree", "2020-06-24", true, false, false,
   .leaf⟩
 
-def d2021042134 : Doc := ⟨2021042134, 2021042134, "Federal ministerial decree", "2021-06-09", true, false, false,
+def d2020042123 : Doc := ⟨2020042123, 2020042123, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042135 : Doc := ⟨2021042135, 2021042135, "Federal ministerial decree", "2021-06-09", true, false, false,
+def d2020042138 : Doc := ⟨2020042138, 2020042138, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042136 : Doc := ⟨2021042136, 2021042136, "Gazette publication", "", false, false, false,
+def d2020042139 : Doc := ⟨2020042139, 2020042139, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042137 : Doc := ⟨2021042137, 2021042137, "Federal ministerial decree", "2021-06-09", true, false, false,
+def d2020042148 : Doc := ⟨2020042148, 2020042148, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042138 : Doc := ⟨2021042138, 2021042138, "Federal ministerial decree", "2021-06-09", true, false, false,
+def d2020042164 : Doc := ⟨2020042164, 2020042164, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042148 : Doc := ⟨2021042148, 2021042148, "Federal ministerial decree", "2021-06-07", true, false, false,
+def d2020042170 : Doc := ⟨2020042170, 2020042170, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042149 : Doc := ⟨2021042149, 2021042149, "Federal ministerial decree", "2021-06-07", true, false, false,
+def d2020042174 : Doc := ⟨2020042174, 2020042174, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042151 : Doc := ⟨2021042151, 2021042151, "Federal ministerial decree", "2021-04-29", true, false, false,
+def d2020042217 : Doc := ⟨2020042217, 2020042217, "Federal ministerial decree", "2020-07-06", true, false, false,
   .leaf⟩
 
-def d2021042165 : Doc := ⟨2021042165, 2021042165, "Gazette publication", "", false, false, false,
+def d2020042218 : Doc := ⟨2020042218, 2020042218, "Federal ministerial decree", "2020-07-06", true, false, false,
   .leaf⟩
 
-def d2021042184 : Doc := ⟨2021042184, 2021042184, "Brussels government order", "2021-06-10", false, false, false,
+def d2020042236 : Doc := ⟨2020042236, 2020042236, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042188 : Doc := ⟨2021042188, 2021042188, "Gazette publication", "", false, false, false,
+def d2020042237 : Doc := ⟨2020042237, 2020042237, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042189 : Doc := ⟨2021042189, 2021042189, "Gazette publication", "", false, false, false,
+def d2020042241 : Doc := ⟨2020042241, 2020042241, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042191 : Doc := ⟨2021042191, 2021042191, "Gazette publication", "", false, false, false,
+def d2020042246 : Doc := ⟨2020042246, 2020042246, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042192 : Doc := ⟨2021042192, 2021042192, "Gazette publication", "", false, false, false,
+def d2020042250 : Doc := ⟨2020042250, 2020042250, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042213 : Doc := ⟨2021042213, 2021042213, "Gazette publication", "", false, false, false,
+def d2020042254 : Doc := ⟨2020042254, 2020042254, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042220 : Doc := ⟨2021042220, 2021042220, "Gazette publication", "", false, false, false,
+def d2020042256 : Doc := ⟨2020042256, 2020042256, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042221 : Doc := ⟨2021042221, 2021042221, "Gazette publication", "", false, false, false,
+def d2020042264 : Doc := ⟨2020042264, 2020042264, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042242 : Doc := ⟨2021042242, 2021042242, "Royal decree", "2021-06-20", true, false, false,
+def d2020042268 : Doc := ⟨2020042268, 2020042268, "Federal ministerial decree", "2020-06-22", true, false, false,
   .leaf⟩
 
-def d2021042245 : Doc := ⟨2021042245, 2021042245, "Gazette publication", "", false, false, false,
+def d2020042272 : Doc := ⟨2020042272, 2020042272, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042248 : Doc := ⟨2021042248, 2021042248, "Gazette publication", "", false, false, false,
+def d2020042284 : Doc := ⟨2020042284, 2020042284, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042253 : Doc := ⟨2021042253, 2021042253, "Gazette publication", "", false, false, false,
+def d2020042302 : Doc := ⟨2020042302, 2020042302, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042254 : Doc := ⟨2021042254, 2021042254, "Gazette publication", "", false, false, false,
+def d2020042315 : Doc := ⟨2020042315, 2020042315, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042263 : Doc := ⟨2021042263, 2021042263, "Gazette publication", "", false, false, false,
+def d2020042316 : Doc := ⟨2020042316, 2020042316, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042265 : Doc := ⟨2021042265, 2021042265, "Gazette publication", "", false, false, false,
+def d2020042327 : Doc := ⟨2020042327, 2020042327, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042272 : Doc := ⟨2021042272, 2021042272, "Gazette publication", "", false, false, false,
+def d2020042331 : Doc := ⟨2020042331, 2020042331, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042273 : Doc := ⟨2021042273, 2021042273, "Gazette publication", "", false, false, false,
+def d2020042335 : Doc := ⟨2020042335, 2020042335, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042275 : Doc := ⟨2021042275, 2021042275, "Gazette publication", "", false, false, false,
+def d2020042338 : Doc := ⟨2020042338, 2020042338, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042286 : Doc := ⟨2021042286, 2021042286, "Gazette publication", "", false, false, false,
+def d2020042340 : Doc := ⟨2020042340, 2020042340, "Federal ministerial decree", "2020-07-13", true, false, false,
   .leaf⟩
 
-def d2021042293 : Doc := ⟨2021042293, 2021042293, "Federal ministerial decree", "2021-06-08", true, false, false,
+def d2020042342 : Doc := ⟨2020042342, 2020042342, "Federal ministerial decree", "2020-07-13", true, false, false,
   .leaf⟩
 
-def d2021042294 : Doc := ⟨2021042294, 2021042294, "Federal ministerial decree", "2021-06-08", true, false, false,
+def d2020042343 : Doc := ⟨2020042343, 2020042343, "Federal ministerial decree", "2020-07-13", true, false, false,
   .leaf⟩
 
-def d2021042295 : Doc := ⟨2021042295, 2021042295, "Federal ministerial decree", "2021-06-08", true, false, false,
+def d2020042345 : Doc := ⟨2020042345, 2020042345, "Federal ministerial decree", "2020-07-13", true, false, false,
   .leaf⟩
 
-def d2021042296 : Doc := ⟨2021042296, 2021042296, "Federal ministerial decree", "2021-06-08", true, false, false,
+def d2020042349 : Doc := ⟨2020042349, 2020042349, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042297 : Doc := ⟨2021042297, 2021042297, "Federal ministerial decree", "2021-06-08", true, false, false,
+def d2020042350 : Doc := ⟨2020042350, 2020042350, "Brussels government order", "2020-07-09", false, false, false,
   .leaf⟩
 
-def d2021042298 : Doc := ⟨2021042298, 2021042298, "Federal ministerial decree", "2021-06-08", true, false, false,
+def d2020042355 : Doc := ⟨2020042355, 2020042355, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042301 : Doc := ⟨2021042301, 2021042301, "Gazette publication", "", false, false, false,
+def d2020042356 : Doc := ⟨2020042356, 2020042356, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042302 : Doc := ⟨2021042302, 2021042302, "Gazette publication", "", false, false, false,
+def d2020042357 : Doc := ⟨2020042357, 2020042357, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042304 : Doc := ⟨2021042304, 2021042304, "Gazette publication", "", false, false, false,
+def d2020042358 : Doc := ⟨2020042358, 2020042358, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042306 : Doc := ⟨2021042306, 2021042306, "Gazette publication", "", false, false, false,
+def d2020042360 : Doc := ⟨2020042360, 2020042360, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042307 : Doc := ⟨2021042307, 2021042307, "Gazette publication", "", false, false, false,
+def d2020042366 : Doc := ⟨2020042366, 2020042366, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042311 : Doc := ⟨2021042311, 2021042311, "Federal ministerial decree", "2021-06-08", true, false, false,
+def d2020042382 : Doc := ⟨2020042382, 2020042382, "Royal decree", "2020-07-08", true, false, false,
   .leaf⟩
 
-def d2021042312 : Doc := ⟨2021042312, 2021042312, "Federal ministerial decree", "2021-06-08", true, false, false,
+def d2020042383 : Doc := ⟨2020042383, 2020042383, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042317 : Doc := ⟨2021042317, 2021042317, "Gazette publication", "", false, false, false,
+def d2020042389 : Doc := ⟨2020042389, 2020042389, "Royal decree", "2020-07-16", true, false, false,
   .leaf⟩
 
-def d2021042322 : Doc := ⟨2021042322, 2021042322, "Gazette publication", "", false, false, false,
+def d2020042407 : Doc := ⟨2020042407, 2020042407, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042323 : Doc := ⟨2021042323, 2021042323, "Gazette publication", "", false, false, false,
+def d2020042409 : Doc := ⟨2020042409, 2020042409, "Royal decree", "2020-07-20", true, false, false,
   .leaf⟩
 
-def d2021042329 : Doc := ⟨2021042329, 2021042329, "Gazette publication", "", false, false, false,
+def d2020042410 : Doc := ⟨2020042410, 2020042410, "Royal decree", "2020-07-20", true, false, false,
   .leaf⟩
 
-def d2021042332 : Doc := ⟨2021042332, 2021042332, "Gazette publication", "", false, false, false,
+def d2020042421 : Doc := ⟨2020042421, 2020042421, "Royal decree", "2020-06-24", true, false, false,
   .leaf⟩
 
-def d2021042335 : Doc := ⟨2021042335, 2021042335, "Gazette publication", "", false, false, false,
+def d2020042422 : Doc := ⟨2020042422, 2020042422, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042337 : Doc := ⟨2021042337, 2021042337, "Gazette publication", "", false, false, false,
+def d2020042425 : Doc := ⟨2020042425, 2020042425, "Federal ministerial decree", "2020-07-14", true, false, false,
   .leaf⟩
 
-def d2021042338 : Doc := ⟨2021042338, 2021042338, "Gazette publication", "", false, false, false,
+def d2020042426 : Doc := ⟨2020042426, 2020042426, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042339 : Doc := ⟨2021042339, 2021042339, "Gazette publication", "", false, false, false,
+def d2020042428 : Doc := ⟨2020042428, 2020042428, "Royal decree", "2020-07-31", true, false, false,
   .leaf⟩
 
-def d2021042351 : Doc := ⟨2021042351, 2021042351, "Royal decree", "2021-06-13", true, false, false,
+def d2020042432 : Doc := ⟨2020042432, 2020042432, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042362 : Doc := ⟨2021042362, 2021042362, "Gazette publication", "", false, false, false,
+def d2020042436 : Doc := ⟨2020042436, 2020042436, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042369 : Doc := ⟨2021042369, 2021042369, "Gazette publication", "", false, false, false,
+def d2020042444 : Doc := ⟨2020042444, 2020042444, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042370 : Doc := ⟨2021042370, 2021042370, "Gazette publication", "", false, false, false,
+def d2020042451 : Doc := ⟨2020042451, 2020042451, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042372 : Doc := ⟨2021042372, 2021042372, "Gazette publication", "", false, false, false,
+def d2020042457 : Doc := ⟨2020042457, 2020042457, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042373 : Doc := ⟨2021042373, 2021042373, "Gazette publication", "", false, false, false,
+def d2020042472 : Doc := ⟨2020042472, 2020042472, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042374 : Doc := ⟨2021042374, 2021042374, "Gazette publication", "", false, false, false,
+def d2020042476 : Doc := ⟨2020042476, 2020042476, "Royal decree", "2020-04-09", true, false, false,
   .leaf⟩
 
-def d2021042376 : Doc := ⟨2021042376, 2021042376, "Gazette publication", "", false, false, false,
+def d2020042477 : Doc := ⟨2020042477, 2020042477, "Royal decree", "2020-04-09", true, false, false,
   .leaf⟩
 
-def d2021042378 : Doc := ⟨2021042378, 2021042378, "Wallonia government order", "2021-06-17", false, false, false,
+def d2020042486 : Doc := ⟨2020042486, 2020042486, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042382 : Doc := ⟨2021042382, 2021042382, "Gazette publication", "", false, false, false,
+def d2020042494 : Doc := ⟨2020042494, 2020042494, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042384 : Doc := ⟨2021042384, 2021042384, "Federal ministerial decree", "2021-06-17", true, false, false,
+def d2020042500 : Doc := ⟨2020042500, 2020042500, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042401 : Doc := ⟨2021042401, 2021042401, "Gazette publication", "", false, false, false,
+def d2020042503 : Doc := ⟨2020042503, 2020042503, "Royal decree", "2020-04-23", true, false, false,
   .leaf⟩
 
-def d2021042411 : Doc := ⟨2021042411, 2021042411, "Gazette publication", "", false, false, false,
+def d2020042504 : Doc := ⟨2020042504, 2020042504, "Federal ministerial decree", "2020-07-24", true, false, false,
   .leaf⟩
 
-def d2021042416 : Doc := ⟨2021042416, 2021042416, "Gazette publication", "", false, false, false,
+def d2020042507 : Doc := ⟨2020042507, 2020042507, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042417 : Doc := ⟨2021042417, 2021042417, "Royal decree", "2021-06-08", true, false, false,
+def d2020042508 : Doc := ⟨2020042508, 2020042508, "Federal ministerial decree", "2020-07-09", true, false, false,
   .leaf⟩
 
-def d2021042422 : Doc := ⟨2021042422, 2021042422, "Royal decree", "2021-06-13", true, false, false,
+def d2020042513 : Doc := ⟨2020042513, 2020042513, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042424 : Doc := ⟨2021042424, 2021042424, "Gazette publication", "", false, false, false,
+def d2020042520 : Doc := ⟨2020042520, 2020042520, "Federal ministerial decree", "2020-07-17", true, false, false,
   .leaf⟩
 
-def d2021042432 : Doc := ⟨2021042432, 2021042432, "Gazette publication", "", false, false, false,
+def d2020042529 : Doc := ⟨2020042529, 2020042529, "Federal ministerial decree", "2020-07-22", true, false, false,
   .leaf⟩
 
-def d2021042433 : Doc := ⟨2021042433, 2021042433, "Gazette publication", "", false, false, false,
+def d2020042532 : Doc := ⟨2020042532, 2020042532, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042439 : Doc := ⟨2021042439, 2021042439, "Gazette publication", "", false, false, false,
+def d2020042533 : Doc := ⟨2020042533, 2020042533, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042441 : Doc := ⟨2021042441, 2021042441, "Gazette publication", "", false, false, false,
+def d2020042534 : Doc := ⟨2020042534, 2020042534, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042442 : Doc := ⟨2021042442, 2021042442, "Gazette publication", "", false, false, false,
+def d2020042546 : Doc := ⟨2020042546, 2020042546, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042443 : Doc := ⟨2021042443, 2021042443, "Gazette publication", "", false, false, false,
+def d2020042547 : Doc := ⟨2020042547, 2020042547, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042444 : Doc := ⟨2021042444, 2021042444, "Gazette publication", "", false, false, false,
+def d2020042569 : Doc := ⟨2020042569, 2020042569, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042445 : Doc := ⟨2021042445, 2021042445, "Gazette publication", "", false, false, false,
+def d2020042574 : Doc := ⟨2020042574, 2020042574, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042447 : Doc := ⟨2021042447, 2021042447, "Brussels government order", "2021-06-10", false, false, false,
+def d2020042576 : Doc := ⟨2020042576, 2020042576, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042452 : Doc := ⟨2021042452, 2021042452, "Gazette publication", "", false, false, false,
+def d2020042578 : Doc := ⟨2020042578, 2020042578, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042458 : Doc := ⟨2021042458, 2021042458, "Royal decree", "2021-06-13", true, false, false,
+def d2020042611 : Doc := ⟨2020042611, 2020042611, "Royal decree", "2020-08-09", true, false, false,
   .leaf⟩
 
-def d2021042471 : Doc := ⟨2021042471, 2021042471, "Brussels government order", "2021-06-24", false, false, false,
+def d2020042621 : Doc := ⟨2020042621, 2020042621, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042490 : Doc := ⟨2021042490, 2021042490, "Federal ministerial decree", "2021-06-15", true, false, false,
+def d2020042632 : Doc := ⟨2020042632, 2020042632, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042491 : Doc := ⟨2021042491, 2021042491, "Gazette publication", "", false, false, false,
+def d2020042633 : Doc := ⟨2020042633, 2020042633, "Brussels government order", "2020-07-09", false, false, false,
   .leaf⟩
 
-def d2021042494 : Doc := ⟨2021042494, 2021042494, "Gazette publication", "", false, false, false,
+def d2020042652 : Doc := ⟨2020042652, 2020042652, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042498 : Doc := ⟨2021042498, 2021042498, "Gazette publication", "", false, false, false,
+def d2020042653 : Doc := ⟨2020042653, 2020042653, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042499 : Doc := ⟨2021042499, 2021042499, "Gazette publication", "", false, false, false,
+def d2020042655 : Doc := ⟨2020042655, 2020042655, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042514 : Doc := ⟨2021042514, 2021042514, "Federal ministerial decree", "2021-06-16", true, false, false,
+def d2020042656 : Doc := ⟨2020042656, 2020042656, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042518 : Doc := ⟨2021042518, 2021042518, "Wallonia government order", "2021-06-24", false, false, false,
+def d2020042666 : Doc := ⟨2020042666, 2020042666, "Royal decree", "2020-07-31", true, false, false,
   .leaf⟩
 
-def d2021042540 : Doc := ⟨2021042540, 2021042540, "Royal decree", "2021-06-14", true, false, false,
+def d2020042676 : Doc := ⟨2020042676, 2020042676, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042552 : Doc := ⟨2021042552, 2021042552, "Gazette publication", "", false, false, false,
+def d2020042679 : Doc := ⟨2020042679, 2020042679, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042562 : Doc := ⟨2021042562, 2021042562, "Gazette publication", "", false, false, false,
+def d2020042703 : Doc := ⟨2020042703, 2020042703, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042565 : Doc := ⟨2021042565, 2021042565, "Gazette publication", "", false, false, false,
+def d2020042711 : Doc := ⟨2020042711, 2020042711, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042566 : Doc := ⟨2021042566, 2021042566, "Gazette publication", "", false, false, false,
+def d2020042712 : Doc := ⟨2020042712, 2020042712, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042567 : Doc := ⟨2021042567, 2021042567, "Brussels government order", "2021-06-24", false, false, false,
+def d2020042714 : Doc := ⟨2020042714, 2020042714, "Royal decree", "2020-07-15", true, false, false,
   .leaf⟩
 
-def d2021042570 : Doc := ⟨2021042570, 2021042570, "Royal decree", "2021-06-24", true, false, false,
+def d2020042724 : Doc := ⟨2020042724, 2020042724, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042575 : Doc := ⟨2021042575, 2021042575, "Gazette publication", "", false, false, false,
+def d2020042728 : Doc := ⟨2020042728, 2020042728, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042579 : Doc := ⟨2021042579, 2021042579, "Brussels government order", "2021-06-24", false, false, false,
+def d2020042741 : Doc := ⟨2020042741, 2020042741, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042582 : Doc := ⟨2021042582, 2021042582, "Gazette publication", "", false, false, false,
+def d2020042744 : Doc := ⟨2020042744, 2020042744, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042589 : Doc := ⟨2021042589, 2021042589, "Gazette publication", "", false, false, false,
+def d2020042755 : Doc := ⟨2020042755, 2020042755, "Federal ministerial decree", "2020-07-15", true, false, false,
   .leaf⟩
 
-def d2021042590 : Doc := ⟨2021042590, 2021042590, "Gazette publication", "", false, false, false,
+def d2020042758 : Doc := ⟨2020042758, 2020042758, "Royal decree", "2020-07-31", true, false, false,
   .leaf⟩
 
-def d2021042591 : Doc := ⟨2021042591, 2021042591, "Gazette publication", "", false, false, false,
+def d2020042760 : Doc := ⟨2020042760, 2020042760, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042592 : Doc := ⟨2021042592, 2021042592, "Gazette publication", "", false, false, false,
+def d2020042762 : Doc := ⟨2020042762, 2020042762, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042593 : Doc := ⟨2021042593, 2021042593, "Royal decree", "2021-06-27", true, false, false,
+def d2020042765 : Doc := ⟨2020042765, 2020042765, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042594 : Doc := ⟨2021042594, 2021042594, "Gazette publication", "", false, false, false,
+def d2020042767 : Doc := ⟨2020042767, 2020042767, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042598 : Doc := ⟨2021042598, 2021042598, "Gazette publication", "", false, false, false,
+def d2020042770 : Doc := ⟨2020042770, 2020042770, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042599 : Doc := ⟨2021042599, 2021042599, "Royal decree", "2021-06-27", true, false, false,
+def d2020042799 : Doc := ⟨2020042799, 2020042799, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042604 : Doc := ⟨2021042604, 2021042604, "Gazette publication", "", false, false, false,
+def d2020042805 : Doc := ⟨2020042805, 2020042805, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042659 : Doc := ⟨2021042659, 2021042659, "Gazette publication", "", false, false, false,
+def d2020042808 : Doc := ⟨2020042808, 2020042808, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042660 : Doc := ⟨2021042660, 2021042660, "Royal decree", "2021-07-19", true, false, false,
+def d2020042826 : Doc := ⟨2020042826, 2020042826, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042662 : Doc := ⟨2021042662, 2021042662, "Royal decree", "2021-07-18", true, false, false,
+def d2020042827 : Doc := ⟨2020042827, 2020042827, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042663 : Doc := ⟨2021042663, 2021042663, "Gazette publication", "", false, false, false,
+def d2020042828 : Doc := ⟨2020042828, 2020042828, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042687 : Doc := ⟨2021042687, 2021042687, "Gazette publication", "", false, false, false,
+def d2020042829 : Doc := ⟨2020042829, 2020042829, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042688 : Doc := ⟨2021042688, 2021042688, "Gazette publication", "", false, false, false,
+def d2020042830 : Doc := ⟨2020042830, 2020042830, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042689 : Doc := ⟨2021042689, 2021042689, "Gazette publication", "", false, false, false,
+def d2020042831 : Doc := ⟨2020042831, 2020042831, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042710 : Doc := ⟨2021042710, 2021042710, "Gazette publication", "", false, false, false,
+def d2020042834 : Doc := ⟨2020042834, 2020042834, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042711 : Doc := ⟨2021042711, 2021042711, "Gazette publication", "", false, false, false,
+def d2020042835 : Doc := ⟨2020042835, 2020042835, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042713 : Doc := ⟨2021042713, 2021042713, "Gazette publication", "", false, false, false,
+def d2020042840 : Doc := ⟨2020042840, 2020042840, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042714 : Doc := ⟨2021042714, 2021042714, "Gazette publication", "", false, false, false,
+def d2020042841 : Doc := ⟨2020042841, 2020042841, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042715 : Doc := ⟨2021042715, 2021042715, "Gazette publication", "", false, false, false,
+def d2020042844 : Doc := ⟨2020042844, 2020042844, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042749 : Doc := ⟨2021042749, 2021042749, "Gazette publication", "", false, false, false,
+def d2020042847 : Doc := ⟨2020042847, 2020042847, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042750 : Doc := ⟨2021042750, 2021042750, "Gazette publication", "", false, false, false,
+def d2020042849 : Doc := ⟨2020042849, 2020042849, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042758 : Doc := ⟨2021042758, 2021042758, "Gazette publication", "", false, false, false,
+def d2020042850 : Doc := ⟨2020042850, 2020042850, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042777 : Doc := ⟨2021042777, 2021042777, "Royal decree", "2021-07-30", true, false, false,
+def d2020042851 : Doc := ⟨2020042851, 2020042851, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042788 : Doc := ⟨2021042788, 2021042788, "Royal decree", "2021-07-24", true, false, false,
+def d2020042852 : Doc := ⟨2020042852, 2020042852, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042793 : Doc := ⟨2021042793, 2021042793, "Gazette publication", "", false, false, false,
+def d2020042853 : Doc := ⟨2020042853, 2020042853, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042794 : Doc := ⟨2021042794, 2021042794, "Gazette publication", "", false, false, false,
+def d2020042854 : Doc := ⟨2020042854, 2020042854, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042796 : Doc := ⟨2021042796, 2021042796, "Gazette publication", "", false, false, false,
+def d2020042855 : Doc := ⟨2020042855, 2020042855, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042797 : Doc := ⟨2021042797, 2021042797, "Gazette publication", "", false, false, false,
+def d2020042881 : Doc := ⟨2020042881, 2020042881, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042800 : Doc := ⟨2021042800, 2021042800, "Gazette publication", "", false, false, false,
+def d2020042884 : Doc := ⟨2020042884, 2020042884, "Brussels government order", "2020-09-03", false, false, false,
   .leaf⟩
 
-def d2021042803 : Doc := ⟨2021042803, 2021042803, "Federal ministerial decree", "2021-08-18", true, false, false,
+def d2020042887 : Doc := ⟨2020042887, 2020042887, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042804 : Doc := ⟨2021042804, 2021042804, "Gazette publication", "", false, false, false,
+def d2020042892 : Doc := ⟨2020042892, 2020042892, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042821 : Doc := ⟨2021042821, 2021042821, "Brussels government order", "2021-10-07", false, false, false,
+def d2020042900 : Doc := ⟨2020042900, 2020042900, "Royal decree", "2020-08-31", true, false, false,
   .leaf⟩
 
-def d2021042824 : Doc := ⟨2021042824, 2021042824, "Gazette publication", "", false, false, false,
+def d2020042902 : Doc := ⟨2020042902, 2020042902, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042828 : Doc := ⟨2021042828, 2021042828, "Gazette publication", "", false, false, false,
+def d2020042903 : Doc := ⟨2020042903, 2020042903, "Federal ministerial decree", "2020-09-07", true, false, false,
   .leaf⟩
 
-def d2021042831 : Doc := ⟨2021042831, 2021042831, "Gazette publication", "", false, false, false,
+def d2020042912 : Doc := ⟨2020042912, 2020042912, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042834 : Doc := ⟨2021042834, 2021042834, "Gazette publication", "", false, false, false,
+def d2020042919 : Doc := ⟨2020042919, 2020042919, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042835 : Doc := ⟨2021042835, 2021042835, "Gazette publication", "", false, false, false,
+def d2020042920 : Doc := ⟨2020042920, 2020042920, "Brussels government order", "2020-09-03", false, false, false,
   .leaf⟩
 
-def d2021042836 : Doc := ⟨2021042836, 2021042836, "Gazette publication", "", false, false, false,
+def d2020042927 : Doc := ⟨2020042927, 2020042927, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042837 : Doc := ⟨2021042837, 2021042837, "Gazette publication", "", false, false, false,
+def d2020042941 : Doc := ⟨2020042941, 2020042941, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042838 : Doc := ⟨2021042838, 2021042838, "Gazette publication", "", false, false, false,
+def d2020042942 : Doc := ⟨2020042942, 2020042942, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042843 : Doc := ⟨2021042843, 2021042843, "Gazette publication", "", false, false, false,
+def d2020042945 : Doc := ⟨2020042945, 2020042945, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042845 : Doc := ⟨2021042845, 2021042845, "Gazette publication", "", false, false, false,
+def d2020042947 : Doc := ⟨2020042947, 2020042947, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042846 : Doc := ⟨2021042846, 2021042846, "Gazette publication", "", false, false, false,
+def d2020042949 : Doc := ⟨2020042949, 2020042949, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042847 : Doc := ⟨2021042847, 2021042847, "Gazette publication", "", false, false, false,
+def d2020042950 : Doc := ⟨2020042950, 2020042950, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042849 : Doc := ⟨2021042849, 2021042849, "Gazette publication", "", false, false, false,
+def d2020042951 : Doc := ⟨2020042951, 2020042951, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042851 : Doc := ⟨2021042851, 2021042851, "Gazette publication", "", false, false, false,
+def d2020042955 : Doc := ⟨2020042955, 2020042955, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042880 : Doc := ⟨2021042880, 2021042880, "Gazette publication", "", false, false, false,
+def d2020042957 : Doc := ⟨2020042957, 2020042957, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042881 : Doc := ⟨2021042881, 2021042881, "Gazette publication", "", false, false, false,
+def d2020042958 : Doc := ⟨2020042958, 2020042958, "Brussels government order", "2020-07-16", false, false, false,
   .leaf⟩
 
-def d2021042890 : Doc := ⟨2021042890, 2021042890, "Gazette publication", "", false, false, false,
+def d2020042959 : Doc := ⟨2020042959, 2020042959, "Brussels government order", "2020-07-16", false, false, false,
   .leaf⟩
 
-def d2021042891 : Doc := ⟨2021042891, 2021042891, "Gazette publication", "", false, false, false,
+def d2020042960 : Doc := ⟨2020042960, 2020042960, "Brussels government order", "2020-07-16", false, false, false,
   .leaf⟩
 
-def d2021042895 : Doc := ⟨2021042895, 2021042895, "Gazette publication", "", false, false, false,
+def d2020042962 : Doc := ⟨2020042962, 2020042962, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042949 : Doc := ⟨2021042949, 2021042949, "Royal decree", "2021-10-24", true, false, false,
+def d2020042973 : Doc := ⟨2020042973, 2020042973, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042961 : Doc := ⟨2021042961, 2021042961, "Gazette publication", "", false, false, false,
+def d2020042980 : Doc := ⟨2020042980, 2020042980, "Brussels government order", "2020-09-10", false, false, false,
   .leaf⟩
 
-def d2021042962 : Doc := ⟨2021042962, 2021042962, "Gazette publication", "", false, false, false,
+def d2020043012 : Doc := ⟨2020043012, 2020043012, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042986 : Doc := ⟨2021042986, 2021042986, "Gazette publication", "", false, false, false,
+def d2020043018 : Doc := ⟨2020043018, 2020043018, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042991 : Doc := ⟨2021042991, 2021042991, "Gazette publication", "", false, false, false,
+def d2020043022 : Doc := ⟨2020043022, 2020043022, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021042993 : Doc := ⟨2021042993, 2021042993, "Royal decree", "2021-10-17", true, false, false,
+def d2020043026 : Doc := ⟨2020043026, 2020043026, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043001 : Doc := ⟨2021043001, 2021043001, "Gazette publication", "", false, false, false,
+def d2020043029 : Doc := ⟨2020043029, 2020043029, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043010 : Doc := ⟨2021043010, 2021043010, "Gazette publication", "", false, false, false,
+def d2020043032 : Doc := ⟨2020043032, 2020043032, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043011 : Doc := ⟨2021043011, 2021043011, "Gazette publication", "", false, false, false,
+def d2020043048 : Doc := ⟨2020043048, 2020043048, "Federal ministerial decree", "2020-09-16", true, false, false,
   .leaf⟩
 
-def d2021043016 : Doc := ⟨2021043016, 2021043016, "Gazette publication", "", false, false, false,
+def d2020043052 : Doc := ⟨2020043052, 2020043052, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043017 : Doc := ⟨2021043017, 2021043017, "Gazette publication", "", false, false, false,
+def d2020043059 : Doc := ⟨2020043059, 2020043059, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043018 : Doc := ⟨2021043018, 2021043018, "Gazette publication", "", false, false, false,
+def d2020043070 : Doc := ⟨2020043070, 2020043070, "Federal ministerial decree", "2020-09-08", true, false, false,
   .leaf⟩
 
-def d2021043020 : Doc := ⟨2021043020, 2021043020, "Royal decree", "2021-10-25", true, false, false,
+def d2020043075 : Doc := ⟨2020043075, 2020043075, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043021 : Doc := ⟨2021043021, 2021043021, "Gazette publication", "", false, false, false,
+def d2020043094 : Doc := ⟨2020043094, 2020043094, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043039 : Doc := ⟨2021043039, 2021043039, "Gazette publication", "", false, false, false,
+def d2020043118 : Doc := ⟨2020043118, 2020043118, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043054 : Doc := ⟨2021043054, 2021043054, "Gazette publication", "", false, false, false,
+def d2020043122 : Doc := ⟨2020043122, 2020043122, "Federal ministerial decree", "2020-09-17", true, false, false,
   .leaf⟩
 
-def d2021043057 : Doc := ⟨2021043057, 2021043057, "Gazette publication", "", false, false, false,
+def d2020043131 : Doc := ⟨2020043131, 2020043131, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043069 : Doc := ⟨2021043069, 2021043069, "Gazette publication", "", false, false, false,
+def d2020043132 : Doc := ⟨2020043132, 2020043132, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043074 : Doc := ⟨2021043074, 2021043074, "Gazette publication", "", false, false, false,
+def d2020043133 : Doc := ⟨2020043133, 2020043133, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043075 : Doc := ⟨2021043075, 2021043075, "Gazette publication", "", false, false, false,
+def d2020043136 : Doc := ⟨2020043136, 2020043136, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043076 : Doc := ⟨2021043076, 2021043076, "Gazette publication", "", false, false, false,
+def d2020043140 : Doc := ⟨2020043140, 2020043140, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043077 : Doc := ⟨2021043077, 2021043077, "Gazette publication", "", false, false, false,
+def d2020043142 : Doc := ⟨2020043142, 2020043142, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043090 : Doc := ⟨2021043090, 2021043090, "Royal decree", "2021-10-25", true, false, false,
+def d2020043149 : Doc := ⟨2020043149, 2020043149, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043094 : Doc := ⟨2021043094, 2021043094, "Gazette publication", "", false, false, false,
+def d2020043158 : Doc := ⟨2020043158, 2020043158, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043096 : Doc := ⟨2021043096, 2021043096, "Gazette publication", "", false, false, false,
+def d2020043163 : Doc := ⟨2020043163, 2020043163, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043097 : Doc := ⟨2021043097, 2021043097, "Gazette publication", "", false, false, false,
+def d2020043166 : Doc := ⟨2020043166, 2020043166, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043105 : Doc := ⟨2021043105, 2021043105, "Gazette publication", "", false, false, false,
+def d2020043168 : Doc := ⟨2020043168, 2020043168, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043106 : Doc := ⟨2021043106, 2021043106, "Gazette publication", "", false, false, false,
+def d2020043171 : Doc := ⟨2020043171, 2020043171, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043108 : Doc := ⟨2021043108, 2021043108, "Gazette publication", "", false, false, false,
+def d2020043173 : Doc := ⟨2020043173, 2020043173, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043110 : Doc := ⟨2021043110, 2021043110, "Gazette publication", "", false, false, false,
+def d2020043175 : Doc := ⟨2020043175, 2020043175, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043115 : Doc := ⟨2021043115, 2021043115, "Gazette publication", "", false, false, false,
+def d2020043176 : Doc := ⟨2020043176, 2020043176, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043118 : Doc := ⟨2021043118, 2021043118, "Gazette publication", "", false, false, false,
+def d2020043178 : Doc := ⟨2020043178, 2020043178, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043119 : Doc := ⟨2021043119, 2021043119, "Gazette publication", "", false, false, false,
+def d2020043184 : Doc := ⟨2020043184, 2020043184, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043120 : Doc := ⟨2021043120, 2021043120, "Gazette publication", "", false, false, false,
+def d2020043194 : Doc := ⟨2020043194, 2020043194, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043121 : Doc := ⟨2021043121, 2021043121, "Gazette publication", "", false, false, false,
+def d2020043197 : Doc := ⟨2020043197, 2020043197, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043122 : Doc := ⟨2021043122, 2021043122, "Gazette publication", "", false, false, false,
+def d2020043202 : Doc := ⟨2020043202, 2020043202, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043123 : Doc := ⟨2021043123, 2021043123, "Gazette publication", "", false, false, false,
+def d2020043205 : Doc := ⟨2020043205, 2020043205, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043129 : Doc := ⟨2021043129, 2021043129, "Royal decree", "2021-10-27", true, false, false,
+def d2020043207 : Doc := ⟨2020043207, 2020043207, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043155 : Doc := ⟨2021043155, 2021043155, "Gazette publication", "", false, false, false,
+def d2020043232 : Doc := ⟨2020043232, 2020043232, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043156 : Doc := ⟨2021043156, 2021043156, "Gazette publication", "", false, false, false,
+def d2020043244 : Doc := ⟨2020043244, 2020043244, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043157 : Doc := ⟨2021043157, 2021043157, "Gazette publication", "", false, false, false,
+def d2020043251 : Doc := ⟨2020043251, 2020043251, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043158 : Doc := ⟨2021043158, 2021043158, "Gazette publication", "", false, false, false,
+def d2020043257 : Doc := ⟨2020043257, 2020043257, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021043164 : Doc := ⟨2021043164, 2021043164, "Federal ministerial decree", "2021-10-04", true, false, false,
+def d2020043258 : Doc := ⟨2020043258, 2020043258, "Federal ministerial decree", "2020-09-28", true, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

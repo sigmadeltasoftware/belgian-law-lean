@@ -741,8 +741,8 @@ def d2002011528 : Doc := ⟨2002011528, 2002011528, "Royal decree", "2002-12-24"
 def d2002011530 : Doc := ⟨2002011530, 2002011530, "Federal ministerial decree", "2002-12-23", true, false, false,
   .leaf⟩
 
-def d2002011531 : Doc := ⟨2002011531, 2002011531, "Federal ministerial decree", "2002-12-23", true, false, false,
-  .leaf⟩
+def d2002011531 : Doc := ⟨2002011531, 2002011531, "Federal ministerial decree", "2002-12-23", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2002012044 : Doc := ⟨2002012044, 2002012044, "Gazette publication", "", false, false, false,
   .leaf⟩

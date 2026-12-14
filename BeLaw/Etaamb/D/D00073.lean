@@ -18,6 +18,9 @@ def d2013014423 : Doc := ⟨2013014423, 2013014423, "Gazette publication", "", f
 def d2013014426 : Doc := ⟨2013014426, 2013014426, "Gazette publication", "", false, false, false,
   .leaf⟩
 
+def d2013014432 : Doc := ⟨2013014432, 2013014432, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d2013014439 : Doc := ⟨2013014439, 2013014439, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -46,6 +49,12 @@ def d2013014546 : Doc := ⟨2013014546, 2013014546, "Royal decree", "2013-09-06"
   .leaf⟩
 
 def d2013014559 : Doc := ⟨2013014559, 2013014559, "Federal ministerial decree", "2013-09-09", true, false, false,
+  .leaf⟩
+
+def d2013014561 : Doc := ⟨2013014561, 2013014561, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2013014562 : Doc := ⟨2013014562, 2013014562, "Gazette publication", "", false, false, false,
   .leaf⟩
 
 def d2013014564 : Doc := ⟨2013014564, 2013014564, "Gazette publication", "", false, false, false,
@@ -861,8 +870,8 @@ def d2013022566 : Doc := ⟨2013022566, 2013022566, "Federal ministerial decree"
 def d2013022598 : Doc := ⟨2013022598, 2013022598, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2013022604 : Doc := ⟨2013022604, 2013022604, "Royal decree", "2013-11-26", true, false, false,
-  .leaf⟩
+def d2013022604 : Doc := ⟨2013022604, 2013022604, "Royal decree", "2013-11-26", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2013022613 : Doc := ⟨2013022613, 2013022613, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -1374,8 +1383,8 @@ def d2013031033 : Doc := ⟨2013031033, 2013031033, "Gazette publication", "", f
 def d2013031034 : Doc := ⟨2013031034, 2013031034, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2013031043 : Doc := ⟨2013031043, 2013031043, "Brussels government order", "2012-10-25", false, false, false,
-  .leaf⟩
+def d2013031043 : Doc := ⟨2013031043, 2013031043, "Brussels government order", "2012-10-25", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
 def d2013031044 : Doc := ⟨2013031044, 2013031044, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -1395,8 +1404,8 @@ def d2013031119 : Doc := ⟨2013031119, 2013031119, "Brussels government order",
 def d2013031120 : Doc := ⟨2013031120, 2013031120, "Brussels government order", "2013-01-31", false, false, false,
   .leaf⟩
 
-def d2013031142 : Doc := ⟨2013031142, 2013031142, "Brussels government order", "2013-02-28", false, false, false,
-  .leaf⟩
+def d2013031142 : Doc := ⟨2013031142, 2013031142, "Brussels government order", "2013-02-28", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2013031149 : Doc := ⟨2013031149, 2013031149, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -1492,15 +1501,6 @@ def d2013031399 : Doc := ⟨2013031399, 2013031399, "Gazette publication", "", f
   .leaf⟩
 
 def d2013031409 : Doc := ⟨2013031409, 2013031409, "Brussels government order", "2013-05-16", false, false, false,
-  .leaf⟩
-
-def d2013031410 : Doc := ⟨2013031410, 2013031410, "Brussels government order", "2013-05-02", false, false, false,
-  .leaf⟩
-
-def d2013031413 : Doc := ⟨2013031413, 2013031413, "Brussels government order", "2013-05-16", false, false, false,
-  .leaf⟩
-
-def d2013031420 : Doc := ⟨2013031420, 2013031420, "Brussels government order", "2013-05-23", false, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

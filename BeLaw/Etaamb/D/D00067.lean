@@ -1407,11 +1407,11 @@ def d2012009529 : Doc := ⟨2012009529, 2012009529, "Gazette publication", "", f
 def d2012009534 : Doc := ⟨2012009534, 2012009534, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2012011001 : Doc := ⟨2012011001, 2012011001, "Federal ministerial decree", "2011-12-21", true, false, false,
-  .leaf⟩
+def d2012011001 : Doc := ⟨2012011001, 2012011001, "Federal ministerial decree", "2011-12-21", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
-def d2012011006 : Doc := ⟨2012011006, 2012011006, "Federal ministerial decree", "2011-12-28", true, false, false,
-  .leaf⟩
+def d2012011006 : Doc := ⟨2012011006, 2012011006, "Federal ministerial decree", "2011-12-28", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2012011007 : Doc := ⟨2012011007, 2012011007, "Gazette publication", "", false, false, false,
   .leaf⟩

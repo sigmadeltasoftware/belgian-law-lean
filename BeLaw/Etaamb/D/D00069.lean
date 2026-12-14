@@ -639,8 +639,8 @@ def d2012024419 : Doc := ⟨2012024419, 2012024419, "Gazette publication", "", f
 def d2012024420 : Doc := ⟨2012024420, 2012024420, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2012027029 : Doc := ⟨2012027029, 2012027029, "Wallonia government order", "2012-02-02", false, false, false,
-  .leaf⟩
+def d2012027029 : Doc := ⟨2012027029, 2012027029, "Wallonia government order", "2012-02-02", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, false, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, false, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, false, [], 0⟩ .leaf))) ⟨"article", "9", 9, 0, false, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "10", 10, 0, false, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, false, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, false, [], 0⟩ (.node .leaf ⟨"article", "13", 13, 0, false, [], 0⟩ .leaf)) ⟨"article", "14", 14, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "15", 15, 0, false, [], 0⟩ .leaf) ⟨"article", "16", 16, 0, false, [], 0⟩ (.node .leaf ⟨"article", "17", 17, 0, false, [], 0⟩ .leaf)))⟩
 
 def d2012027032 : Doc := ⟨2012027032, 2012027032, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -699,8 +699,8 @@ def d2012029287 : Doc := ⟨2012029287, 2012029287, "Gazette publication", "", f
 def d2012031033 : Doc := ⟨2012031033, 2012031033, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2012031040 : Doc := ⟨2012031040, 2012031040, "Brussels government order", "2011-10-29", false, false, false,
-  .leaf⟩
+def d2012031040 : Doc := ⟨2012031040, 2012031040, "Brussels government order", "2011-10-29", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2012031041 : Doc := ⟨2012031041, 2012031041, "Brussels government order", "2011-10-29", false, false, false,
   .leaf⟩
@@ -729,8 +729,8 @@ def d2012031053 : Doc := ⟨2012031053, 2012031053, "Brussels government order",
 def d2012031055 : Doc := ⟨2012031055, 2012031055, "Brussels government order", "2012-01-26", false, false, false,
   .leaf⟩
 
-def d2012031057 : Doc := ⟨2012031057, 2012031057, "Brussels government order", "2012-01-19", false, false, false,
-  .leaf⟩
+def d2012031057 : Doc := ⟨2012031057, 2012031057, "Brussels government order", "2012-01-19", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
 def d2012031059 : Doc := ⟨2012031059, 2012031059, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -1182,11 +1182,11 @@ def d2012200318 : Doc := ⟨2012200318, 2012200318, "Wallonia government order",
 def d2012200361 : Doc := ⟨2012200361, 2012200361, "German-speaking Community government order", "2011-12-08", false, false, false,
   .leaf⟩
 
-def d2012200362 : Doc := ⟨2012200362, 2012200362, "German-speaking Community decree", "2011-12-15", false, false, false,
-  .leaf⟩
+def d2012200362 : Doc := ⟨2012200362, 2012200362, "German-speaking Community decree", "2011-12-15", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
-def d2012200367 : Doc := ⟨2012200367, 2012200367, "German-speaking Community government order", "2011-11-24", false, false, false,
-  .leaf⟩
+def d2012200367 : Doc := ⟨2012200367, 2012200367, "German-speaking Community government order", "2011-11-24", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
 def d2012200368 : Doc := ⟨2012200368, 2012200368, "German-speaking Community government order", "2011-11-24", false, false, false,
   .leaf⟩

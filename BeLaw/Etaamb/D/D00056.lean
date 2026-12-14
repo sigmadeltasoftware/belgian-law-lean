@@ -39,8 +39,8 @@ def d2009014319 : Doc := ⟨2009014319, 2009014319, "Gazette publication", "", f
 def d2009014320 : Doc := ⟨2009014320, 2009014320, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2009014324 : Doc := ⟨2009014324, 2009014324, "Federal ministerial decree", "2009-12-10", true, false, false,
-  .leaf⟩
+def d2009014324 : Doc := ⟨2009014324, 2009014324, "Federal ministerial decree", "2009-12-10", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
 def d2009014329 : Doc := ⟨2009014329, 2009014329, "Gazette publication", "", false, false, false,
   .leaf⟩

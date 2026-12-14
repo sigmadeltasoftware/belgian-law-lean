@@ -474,8 +474,8 @@ def d2007011586 : Doc := ⟨2007011586, 2007011586, "Royal decree", "2007-12-06"
 def d2007011587 : Doc := ⟨2007011587, 2007011587, "Royal decree", "2007-12-11", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, false, [], 0⟩ .leaf)⟩
 
-def d2007011588 : Doc := ⟨2007011588, 2007011588, "Federal ministerial decree", "2007-12-18", true, false, false,
-  .leaf⟩
+def d2007011588 : Doc := ⟨2007011588, 2007011588, "Federal ministerial decree", "2007-12-18", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
 def d2007011590 : Doc := ⟨2007011590, 2007011590, "Gazette publication", "", false, false, false,
   .leaf⟩

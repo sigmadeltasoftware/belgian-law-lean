@@ -246,8 +246,8 @@ def d2011201041 : Doc := ⟨2011201041, 2011201041, "Wallonia government order",
 def d2011201104 : Doc := ⟨2011201104, 2011201104, "German-speaking Community government order", "2011-01-19", false, false, false,
   .leaf⟩
 
-def d2011201107 : Doc := ⟨2011201107, 2011201107, "German-speaking Community decree", "2011-01-19", false, false, false,
-  .leaf⟩
+def d2011201107 : Doc := ⟨2011201107, 2011201107, "German-speaking Community decree", "2011-01-19", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2011201170 : Doc := ⟨2011201170, 2011201170, "Royal decree", "2011-03-24", true, false, false,
   .leaf⟩
@@ -339,8 +339,8 @@ def d2011202125 : Doc := ⟨2011202125, 2011202125, "Gazette publication", "", f
 def d2011202132 : Doc := ⟨2011202132, 2011202132, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2011202133 : Doc := ⟨2011202133, 2011202133, "German-speaking Community government order", "2011-03-25", false, false, false,
-  .leaf⟩
+def d2011202133 : Doc := ⟨2011202133, 2011202133, "German-speaking Community government order", "2011-03-25", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
 def d2011202218 : Doc := ⟨2011202218, 2011202218, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -627,8 +627,8 @@ def d2011204447 : Doc := ⟨2011204447, 2011204447, "Wallonia government order",
 def d2011204473 : Doc := ⟨2011204473, 2011204473, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2011204474 : Doc := ⟨2011204474, 2011204474, "Wallonia government order", "2011-08-25", false, false, false,
-  .leaf⟩
+def d2011204474 : Doc := ⟨2011204474, 2011204474, "Wallonia government order", "2011-08-25", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2011204482 : Doc := ⟨2011204482, 2011204482, "Gazette publication", "", false, false, false,
   .leaf⟩

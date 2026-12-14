@@ -4905,6 +4905,29 @@
     ]
   },
   {
+    "identifier": "1998011169",
+    "date": "1998-04-30",
+    "published": "1998-06-04",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-30-avril-1998_n1998011169.html",
+    "sha256": "7536c15032cbebe4bf98ab0f07d225527ed7c89d1e83ec8bb74de58e8e1f33c6",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1998011175",
+    "date": "1998-05-14",
+    "published": "1998-06-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-14-mai-1998_n1998011175.html",
+    "sha256": "3c60030ede345f8a0acb8436638f0cb7c38442007780a00f885b2c5fc07ea340",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "1998012041",
     "date": "1998-02-02",
     "published": "1998-03-03",
@@ -5089,6 +5112,18 @@
     "published": "1998-05-15",
     "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-28-avril-1998_n1998012252.html",
     "sha256": "9ad9a2bfc1fc4165e1c30aae2bb0dde4e74cce6fc187e27246d909df78bd20ae",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1998012930",
+    "date": "1998-11-25",
+    "published": "1999-01-12",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-25-novembre-1998_n1998012930.html",
+    "sha256": "47625166c353f59bca98012876928fd976e2d5e6fc8157707497f8f20f539c2f",
     "articles": [
       "1",
       "2",
@@ -5402,6 +5437,17 @@
     ]
   },
   {
+    "identifier": "1998016328",
+    "date": "1998-11-19",
+    "published": "1999-01-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-19-novembre-1998_n1998016328.html",
+    "sha256": "2d1b0c83e9ec59a57d85f213c5feb3d21f46a588d280a5977e5bf77db70e5323",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "1998021019",
     "date": "1997-11-20",
     "published": "1998-02-20",
@@ -5626,6 +5672,18 @@
       "2",
       "3",
       "4"
+    ]
+  },
+  {
+    "identifier": "1998022210",
+    "date": "1998-01-22",
+    "published": "1998-06-04",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-22-janvier-1998_n1998022210.html",
+    "sha256": "982e0a53078cc25373b18b8bdd65f4bc0f17d4bcd1f946d39d0713e681a9c49e",
+    "articles": [
+      "1",
+      "2",
+      "3"
     ]
   },
   {
@@ -6014,6 +6072,20 @@
     ]
   },
   {
+    "identifier": "1998027505",
+    "date": "1998-07-23",
+    "published": "1998-09-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-23-juillet-1998_n1998027505.html",
+    "sha256": "3ce9f3356c088d3e87fafa354a477b86abea5210d21374dbe0e5967d3abc9238",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
     "identifier": "1998031070",
     "date": "1998-01-22",
     "published": "1998-03-25",
@@ -6070,6 +6142,18 @@
     ]
   },
   {
+    "identifier": "1998031224",
+    "date": "1998-01-15",
+    "published": "1998-06-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n1998031224.html",
+    "sha256": "4ccb8bf5fd1e202b2bb82d708c8e4630b2bf47546b18b77c0f749f7c869c64e0",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "1998031234",
     "date": "1998-04-02",
     "published": "1998-05-14",
@@ -6094,6 +6178,52 @@
     ]
   },
   {
+    "identifier": "1998031275",
+    "date": "1998-05-28",
+    "published": "1998-06-12",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n1998031275.html",
+    "sha256": "61f893add6525d7c63b2a4e9562fbb6927241ac7a8cfc3309874865f249d0439",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1998031579",
+    "date": "1998-12-17",
+    "published": "1999-02-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n1998031579.html",
+    "sha256": "f580fce29ce8ecc2d48a81259cd202831c21ec2a7c63ef607e8a596a8bd171a5",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1998033040",
+    "date": "1997-12-12",
+    "published": "1998-07-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-12-decembre-1997_n1998033040.html",
+    "sha256": "c6e15569f394b15ed7ffcdda49f9c69f8c188359f4f86d057f38a5fe390aec24",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1998033080",
+    "date": "1998-07-02",
+    "published": "1998-10-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-germanophone-d_n1998033080.html",
+    "sha256": "cd055e65a87c8190d8068f4429952b95fd31790d65f3db519fdbb008734c0d86",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "1999002016",
     "date": "1999-02-11",
     "published": "1999-02-27",
@@ -6108,6 +6238,18 @@
     ]
   },
   {
+    "identifier": "1999011412",
+    "date": "1999-11-16",
+    "published": "2000-01-01",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-16-novembre-1999_n1999011412.html",
+    "sha256": "d0672c0b97c66bd431bda471b5d6a06848d51ff875f42632d98287cb5ebfd029",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "1999014016",
     "date": "1998-12-07",
     "published": "1999-05-28",
@@ -6116,6 +6258,18 @@
     "articles": [
       "1",
       "2"
+    ]
+  },
+  {
+    "identifier": "1999014286",
+    "date": "1999-10-13",
+    "published": "2000-01-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-octobre-1999_n1999014286.html",
+    "sha256": "9c068918b0bdf10dc512c59cec48a3e881d9ff269fe2ab3a43c03ad6abc03f61",
+    "articles": [
+      "1",
+      "2",
+      "3"
     ]
   },
   {
@@ -6259,6 +6413,17 @@
     ]
   },
   {
+    "identifier": "1999027002",
+    "date": "1998-12-10",
+    "published": "1999-01-12",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-10-decembre-1998_n1999027002.html",
+    "sha256": "a7a7ac8c2cb33461a79844696c4e2d113caf2a0b091f2aca1262f2ff581a5e7e",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "1999027400",
     "date": "1999-04-22",
     "published": "1999-05-28",
@@ -6291,6 +6456,68 @@
       "1",
       "2",
       "3"
+    ]
+  },
+  {
+    "identifier": "1999033021",
+    "date": "1998-12-16",
+    "published": "1999-04-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-16-decembre-1998_n1999033021.html",
+    "sha256": "8e2c3703bfdb7af7476533486dcec5a0067c267cec767e03ea15e1d6af21e6f3",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1999033028",
+    "date": "1999-01-25",
+    "published": "1999-10-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-germanophone-d_n1999033028.html",
+    "sha256": "f0e3995abab795873921d1949716f399389719ed14dc1340d27b4749b87e15fa",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1999033040",
+    "date": "1999-03-10",
+    "published": "2000-03-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-10-mars-1999_n1999033040.html",
+    "sha256": "efc9877aa199d631c16588b03c524ca7fc86b061c29de4641f29fedcc0049f70",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2000007321",
+    "date": "2000-11-17",
+    "published": "2001-01-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-17-novembre-2000_n2000007321.html",
+    "sha256": "1199ab8b96af879e6ddb622414387d5f353c4b09991862ff531b6791b9f5130e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2000007328",
+    "date": "2000-11-28",
+    "published": "2001-01-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-28-novembre-2000_n2000007328.html",
+    "sha256": "434b7734d60c0784a1f153aca96bbd03646d85d2527aa5aa687abfa9d7d2005b",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
     ]
   },
   {
@@ -6365,6 +6592,19 @@
     ]
   },
   {
+    "identifier": "2000027079",
+    "date": "2000-02-10",
+    "published": "2000-03-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-10-fevrier-2000_n2000027079.html",
+    "sha256": "b30534618c652eba022cae4c54034449b298284e7a66ad8633c8c052db399402",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
     "identifier": "2000027212",
     "date": "2000-04-08",
     "published": "2000-05-26",
@@ -6378,6 +6618,44 @@
       "5",
       "6",
       "7"
+    ]
+  },
+  {
+    "identifier": "2000031358",
+    "date": "2000-10-07",
+    "published": "2000-11-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2000031358.html",
+    "sha256": "6f06f3551a966ac4bc7bf31b3e6bec3060c283f4dc6057bb0af1f4ad98032723",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2000033020",
+    "date": "2000-01-25",
+    "published": "2000-03-24",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-25-janvier-2000_n2000033020.html",
+    "sha256": "1ba2d1bd4315120d5b6715a195edefda394b749e81fbeba38d2b352ae5ec4daf",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2000033107",
+    "date": "2000-07-20",
+    "published": "2001-01-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-20-juillet-2000_n2000033107.html",
+    "sha256": "60ee053ad0841eedcf233cb28446db7475952d3e96add7522c0d1f27367b5113",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
     ]
   },
   {
@@ -6512,6 +6790,19 @@
     ]
   },
   {
+    "identifier": "2001012821",
+    "date": "2001-12-12",
+    "published": "2002-01-01",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2001_n2001012821.html",
+    "sha256": "666a735326dd5f957540e3f7d053f96583fa1a570df4817683dc40d324bc604b",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
     "identifier": "2001013048",
     "date": "2001-11-10",
     "published": "2001-11-27",
@@ -6601,6 +6892,18 @@
     ]
   },
   {
+    "identifier": "2001027148",
+    "date": "2001-02-15",
+    "published": "2001-03-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-15-fevrier-2001_n2001027148.html",
+    "sha256": "db39bf216d6e5f81ab0d8a914f1feb950848c4b2db6f1195ff81cfeeb99294c5",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2001027180",
     "date": "2001-03-07",
     "published": "2001-03-31",
@@ -6647,6 +6950,41 @@
     ]
   },
   {
+    "identifier": "2001031042",
+    "date": "2000-10-05",
+    "published": "2001-02-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2001031042.html",
+    "sha256": "97444fbc659f0304d87e29500de9cb38540fa50c51e9a0a0a2eeb8bb43f53539",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2001033042",
+    "date": "2001-04-13",
+    "published": "2001-07-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-13-avril-2001_n2001033042.html",
+    "sha256": "fc8c845280fa9135662f01c1532e91b47c7eb4f35c724543bb281031a496e5ee",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2001033097",
+    "date": "2001-10-12",
+    "published": "2002-01-04",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-12-octobre-2001_n2001033097.html",
+    "sha256": "a7d5dacb0f927dd320c1402c2906409a1465bf9427983e3d0e65d14a78df35dd",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2002000042",
     "date": "2001-11-16",
     "published": "2002-01-10",
@@ -6670,6 +7008,31 @@
       "1",
       "2",
       "3"
+    ]
+  },
+  {
+    "identifier": "2002003009",
+    "date": "2002-01-10",
+    "published": "2002-01-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-10-janvier-2002_n2002003009.html",
+    "sha256": "db5f8848cc0a3449586ad4d6cab755747efa45aca8d7d53575452457875f544c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2002009006",
+    "date": "1996-04-09",
+    "published": "2002-01-22",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-09-avril-1996_n2002009006.html",
+    "sha256": "b18558a991f30a3568037fa778aedc52aaad46fff74ac50ae4466269cab2f3e5",
+    "articles": [
+      "1"
     ]
   },
   {
@@ -6733,11 +7096,46 @@
     ]
   },
   {
+    "identifier": "2002011531",
+    "date": "2002-12-23",
+    "published": "2003-01-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-23-decembre-2002_n2002011531.html",
+    "sha256": "8a2828cb75c0b9188e3e05edb4a828083b977d4228d415c1b1932209b600342b",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "2002014013",
     "date": "2001-12-21",
     "published": "2002-02-01",
     "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-21-decembre-2001_n2002014013.html",
     "sha256": "de5103df16c9a07f78534c87530cd624c6235c14af4d7dfe90ad6e153992438a",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2002014291",
+    "date": "2002-10-11",
+    "published": "2003-01-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-11-octobre-2002_n2002014291.html",
+    "sha256": "9ac9501a26a6e8fda2d44577899f4c7b2af6572c65160b475a2b6c50e096281c",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2002027005",
+    "date": "2001-12-06",
+    "published": "2002-01-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-06-decembre-2001_n2002027005.html",
+    "sha256": "03456abc42bfcee9c2070173cf60fcbb0f7342702754f474225e836b4abd890a",
     "articles": [
       "1",
       "2",
@@ -6784,6 +7182,29 @@
     ]
   },
   {
+    "identifier": "2002031027",
+    "date": "2002-01-17",
+    "published": "2002-02-22",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2002031027.html",
+    "sha256": "022e3ac5537c8c4ebfb5e4fc1869408181ea61f4ccc945c789e98e74ea6435be",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2002031064",
+    "date": "2001-12-20",
+    "published": "2002-02-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2002031064.html",
+    "sha256": "e7fa59d44a51c0f233e7c4686c983d251b9d68f9425367059c7e338fba7bc9fc",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2002031517",
     "date": "2002-09-26",
     "published": "2002-11-15",
@@ -6792,6 +7213,57 @@
     "articles": [
       "1",
       "2"
+    ]
+  },
+  {
+    "identifier": "2002031639",
+    "date": "2002-12-19",
+    "published": "2003-01-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2002031639.html",
+    "sha256": "49ae78c569b5549d40f7984878881d546d77fa5f67f3f4c45956c89c80be37bb",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2002033091",
+    "date": "2002-07-18",
+    "published": "2002-11-22",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-germanophone-d_n2002033091.html",
+    "sha256": "3765a208788e0692750acde5aebd18878687f207ddd54818e03edecd3d7026ab",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2002033108",
+    "date": "2002-10-31",
+    "published": "2003-06-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-31-octobre-2002_n2002033108.html",
+    "sha256": "e264a9530c5c1b1689bf3cad3556e7a296d715d2c5a04609c871c6b31b3479be",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2003003001",
+    "date": "2003-01-07",
+    "published": "2003-01-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-07-janvier-2003_n2003003001.html",
+    "sha256": "d033b1ad8d1096d1138f9c15557b59f5ef6b12c423781e9564cd0f6624e24f42",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
     ]
   },
   {
@@ -6870,6 +7342,17 @@
     "published": "2003-06-16",
     "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-25-avril-2003_n2003014133.html",
     "sha256": "ec18466f86e5f9f512ab583b112eb03016a95b986c608cc674bcba67947cff93",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2003014294",
+    "date": "2003-12-16",
+    "published": "2004-01-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-16-decembre-2003_n2003014294.html",
+    "sha256": "83e927fec66faa4cce1df7913f940c57e7a5632458e55a95fe81ef7e6e66b3c1",
     "articles": [
       "1",
       "2"
@@ -7003,6 +7486,19 @@
       "1",
       "2",
       "3"
+    ]
+  },
+  {
+    "identifier": "2003027020",
+    "date": "2002-12-12",
+    "published": "2003-01-24",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-12-decembre-2002_n2003027020.html",
+    "sha256": "0276011e99ec3206acc757c7db244bdbfeee07cdc40f99441ea5a141b6fd8827",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
     ]
   },
   {
@@ -7145,6 +7641,31 @@
     ]
   },
   {
+    "identifier": "2003031633",
+    "date": "2003-12-18",
+    "published": "2004-01-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2003031633.html",
+    "sha256": "15ccf75161077f3b3b3ba74fa7b6c95c8f22fa2fdcd233d122630dbc9d18abbb",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2003033061",
+    "date": "2000-04-06",
+    "published": "2003-07-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-germanophone-d_n2003033061.html",
+    "sha256": "c0887de5099a9a7e07c54dde057fd05b6bf89a4dc215c24265edc110ed5a3445",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
     "identifier": "2003200822",
     "date": "2003-06-26",
     "published": "2003-09-17",
@@ -7168,6 +7689,18 @@
       "4",
       "5",
       "6"
+    ]
+  },
+  {
+    "identifier": "2003201136",
+    "date": "2003-12-09",
+    "published": "2004-01-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-decembre-2003_n2003201136.html",
+    "sha256": "2c061061cb5853f3f86931320b7fe0b0514c2888546ca1f74081bb2b686db707",
+    "articles": [
+      "1",
+      "2",
+      "3"
     ]
   },
   {
@@ -7260,6 +7793,18 @@
       "24",
       "25",
       "26"
+    ]
+  },
+  {
+    "identifier": "2004011552",
+    "date": "2004-12-20",
+    "published": "2005-01-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-decembre-2004_n2004011552.html",
+    "sha256": "de103a820e445074b40a771c3471aee30bd801b0accc3a63bafedf3df677b0d5",
+    "articles": [
+      "1",
+      "2",
+      "3"
     ]
   },
   {
@@ -7852,6 +8397,19 @@
     ]
   },
   {
+    "identifier": "2004027299",
+    "date": "2004-12-16",
+    "published": "2005-01-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-16-decembre-2004_n2004027299.html",
+    "sha256": "fd0e1c42de21930bacc64622692953de3086330ae4c3521dabc7b142dc9c8c77",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
     "identifier": "2004031324",
     "date": "2004-06-10",
     "published": "2004-07-15",
@@ -7874,6 +8432,31 @@
       "3",
       "4",
       "5"
+    ]
+  },
+  {
+    "identifier": "2004031571",
+    "date": "2004-12-22",
+    "published": "2005-01-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2004031571.html",
+    "sha256": "eeda2b9c3b75458bf1a7972d42b4499b39b76507dc16d6f1fdfa6c43fe69ef13",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2004033008",
+    "date": "2003-11-20",
+    "published": "2004-02-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-germanophone-d_n2004033008.html",
+    "sha256": "1000dafabd31494e1135a5c82474d479c75049391257bb810a09a701ebc29087",
+    "articles": [
+      "1",
+      "2",
+      "3"
     ]
   },
   {
@@ -7904,6 +8487,19 @@
       "6",
       "7",
       "8"
+    ]
+  },
+  {
+    "identifier": "2004200571",
+    "date": "2004-01-29",
+    "published": "2004-03-01",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-29-janvier-2004_n2004200571.html",
+    "sha256": "f1ea0f89a9b57752dc991f5c7cde697d3d6900d372b3a3518afd2828ee0aa641",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
     ]
   },
   {
@@ -8206,6 +8802,18 @@
     ]
   },
   {
+    "identifier": "2005009853",
+    "date": "2004-12-21",
+    "published": "2005-01-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-21-decembre-2004_n2005009853.html",
+    "sha256": "c75669609f7db27bd71fa14faef461d9f79aabb8bde5ac250f2061699139ec8e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2005011079",
     "date": "2005-02-13",
     "published": "2005-02-23",
@@ -8416,6 +9024,17 @@
     "published": "2006-02-14",
     "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012582.html",
     "sha256": "3bab821700069d531058bb258ef8e84fd1b1f288bd2460ea341fdb97564828c4",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012585",
+    "date": "2005-12-12",
+    "published": "2006-01-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012585.html",
+    "sha256": "13d36f50275d7a66def3942db6b45230a2f5ca6714e853acaa9146dc19a010ad",
     "articles": [
       "1",
       "2"
@@ -8802,6 +9421,17 @@
     ]
   },
   {
+    "identifier": "2005023121",
+    "date": "2005-12-05",
+    "published": "2006-01-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-05-decembre-2005_n2005023121.html",
+    "sha256": "e96bcd1fbb1415a0b61a12fbe63e7ff3006307656247b488b9f5e2138f6ab830",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "2005027048",
     "date": "2005-02-03",
     "published": "2005-02-23",
@@ -8840,6 +9470,43 @@
       "3",
       "4",
       "5"
+    ]
+  },
+  {
+    "identifier": "2005031467",
+    "date": "2005-12-08",
+    "published": "2006-01-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2005031467.html",
+    "sha256": "c4da81fef9a751ba1c20bc72fd66059925fda7b07b27eaf54ab3baca8acbbc6d",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005031468",
+    "date": "2005-12-08",
+    "published": "2006-01-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2005031468.html",
+    "sha256": "8e0fd8e0a0f4ba5f4d240ac3d8138ccb6b5a1d6e7e8ddd1ca7242c5910132b95",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2005033034",
+    "date": "2005-01-31",
+    "published": "2005-05-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-germanophone-d_n2005033034.html",
+    "sha256": "1c87feb1a40931f1fb7ab38fa8937ea695e2d46bd6d5b16c8aec83dc149c7956",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
     ]
   },
   {
@@ -9006,6 +9673,31 @@
     "published": "2005-12-13",
     "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-24-novembre-2005_n2005203305.html",
     "sha256": "804c0f435b0b2d9a8a0e98f10b732ca5de6dd665b939481a87ba40fabbe73422",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2005203433",
+    "date": "2005-12-22",
+    "published": "2006-01-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-decembre-2005_n2005203433.html",
+    "sha256": "39013e02a50aa8c5be34f00f847871ebbf0a9a52ba3177bcd4505c642850449a",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005203442",
+    "date": "2005-12-22",
+    "published": "2006-01-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-germanophone-d_n2005203442.html",
+    "sha256": "257c4afe2cba23d4a1f37f2ac9c0b883c2f246aa67dc59cd5ca3a21e9c339efa",
     "articles": [
       "1",
       "2",
@@ -9214,6 +9906,17 @@
     ]
   },
   {
+    "identifier": "2006011534",
+    "date": "2006-11-27",
+    "published": "2007-01-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-27-novembre-2006_n2006011534.html",
+    "sha256": "114afa8959d40f5fe17502498dc5fe814379e3c503b974a3a6896555b664d0b9",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "2006012020",
     "date": "2006-01-04",
     "published": "2006-02-02",
@@ -9306,11 +10009,36 @@
     ]
   },
   {
+    "identifier": "2006021367",
+    "date": "2006-12-18",
+    "published": "2007-01-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-18-decembre-2006_n2006021367.html",
+    "sha256": "27567312fd4c954807769e52c1c987745af3cc1769666811ed65f97506fd9be6",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
     "identifier": "2006022054",
     "date": "2006-01-08",
     "published": "2006-02-14",
     "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-08-janvier-2006_n2006022054.html",
     "sha256": "d696aa442733f0c56cf29dc5b050588112cfd487348a427fbee137f4c98a4796",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2006022119",
+    "date": "2006-01-20",
+    "published": "2006-01-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-janvier-2006_n2006022119.html",
+    "sha256": "c5ab35f2bf9ab91f75de1bcdc902a4a5a781a81695fc0368db147747829abeff",
     "articles": [
       "1",
       "2"
@@ -9534,6 +10262,20 @@
       "4",
       "5",
       "6"
+    ]
+  },
+  {
+    "identifier": "2006033114",
+    "date": "2006-10-19",
+    "published": "2007-01-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-19-octobre-2006_n2006033114.html",
+    "sha256": "e0779df26b17a4df004cde4f9064cc779e6f07e27732eeabdeee8b4ddf0f2d74",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
     ]
   },
   {
@@ -10120,6 +10862,17 @@
     ]
   },
   {
+    "identifier": "2006203056",
+    "date": "2006-10-02",
+    "published": "2007-01-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-02-octobre-2006_n2006203056.html",
+    "sha256": "1f6617f3d193a1c1a77c20aa4968a601e6e9bfdfa2ac809afb81fbfa3427e431",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "2006203162",
     "date": "2006-09-27",
     "published": "2007-02-15",
@@ -10592,6 +11345,19 @@
     ]
   },
   {
+    "identifier": "2007011588",
+    "date": "2007-12-18",
+    "published": "2008-01-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-18-decembre-2007_n2007011588.html",
+    "sha256": "1fea1c06b8b7add245423bb04e697242a2d877bcf4b037a7c83f225578b97620",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
     "identifier": "2007011596",
     "date": "2007-12-19",
     "published": "2008-01-16",
@@ -10752,6 +11518,17 @@
     "published": "2007-11-09",
     "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-21-octobre-2007_n2007012659.html",
     "sha256": "2fa6718c53bedd2d46cb8560ed797fcc90be64ec931e6dcf7480f808fcda918e",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2007012709",
+    "date": "2007-11-06",
+    "published": "2008-01-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-novembre-2007_n2007012709.html",
+    "sha256": "2b3f9c15c7e26cf388f2283daafce1235fa277979085e50d78e3e14816a62126",
     "articles": [
       "1",
       "2"
@@ -11479,6 +12256,17 @@
     ]
   },
   {
+    "identifier": "2007031008",
+    "date": "2006-11-21",
+    "published": "2007-01-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2007031008.html",
+    "sha256": "fa55f6febde47474a3cebc93db2b3723ae2497290d1bc115adc4f3fea15a3cf4",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "2007031056",
     "date": "2006-12-14",
     "published": "2007-02-06",
@@ -11530,6 +12318,17 @@
     "published": "2007-06-22",
     "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2007031271.html",
     "sha256": "6e9d95d658bf490dc41708d20c22b0664d87518896c363c4406f083492a3b3a2",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2007031573",
+    "date": "2007-05-10",
+    "published": "2008-01-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2007031573.html",
+    "sha256": "78d517f1993e4f09d2f92203cff8b13e52c3ea96b35625493210bc909bfb2ed6",
     "articles": [
       "1",
       "2"
@@ -11600,6 +12399,18 @@
     "articles": [
       "1",
       "2"
+    ]
+  },
+  {
+    "identifier": "2007200188",
+    "date": "2006-11-30",
+    "published": "2007-01-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-30-novembre-2006_n2007200188.html",
+    "sha256": "dc1dfbad4e8b4912eef8fa569dd5a6ce6ba90a74db02d6775ad176091a49e69f",
+    "articles": [
+      "1",
+      "2",
+      "3"
     ]
   },
   {
@@ -12210,6 +13021,22 @@
     ]
   },
   {
+    "identifier": "2008003017",
+    "date": "2008-01-10",
+    "published": "2008-01-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-10-janvier-2008_n2008003017.html",
+    "sha256": "956ebe4552b2eb4e234912e847588f55966127aecb20979584cca7fdec073743",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
     "identifier": "2008007127",
     "date": "2008-06-13",
     "published": "2008-07-07",
@@ -12479,6 +13306,17 @@
     ]
   },
   {
+    "identifier": "2008013329",
+    "date": "2008-09-18",
+    "published": "2009-01-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-18-septembre-2008_n2008013329.html",
+    "sha256": "5058414d31ee9fdbb1cb8c520049fcb85a3fe2dc669602c1e50cd0665f88bea9",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "2008014102",
     "date": "2008-03-17",
     "published": "2008-04-14",
@@ -12563,6 +13401,32 @@
     ]
   },
   {
+    "identifier": "2008024537",
+    "date": "2008-12-19",
+    "published": "2009-01-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-19-decembre-2008_n2008024537.html",
+    "sha256": "6f90ad01b0cedb041387851988c4d5e88ae1d01d065de8a906c39955b1cef0fe",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2008031004",
+    "date": "2007-09-13",
+    "published": "2008-01-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2008031004.html",
+    "sha256": "7250d3c40d1b87d314b899e42a900d300bdd43d8042842cc12d45fc27380b84b",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2008031140",
     "date": "2007-05-24",
     "published": "2008-04-07",
@@ -12573,6 +13437,44 @@
       "2",
       "3",
       "4"
+    ]
+  },
+  {
+    "identifier": "2008031661",
+    "date": "2008-12-18",
+    "published": "2009-01-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2008031661.html",
+    "sha256": "86153acafa1ded9f3b0c3f22b7345127c188e133827f10512fef1a9b318e6d70",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2008031663",
+    "date": "2008-12-11",
+    "published": "2009-01-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2008031663.html",
+    "sha256": "2ef93033a5532b133847f066b1c9daf1c2f6d48a440291a8cbe1aab36e4085e1",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2008033001",
+    "date": "2007-10-11",
+    "published": "2008-02-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-germanophone-d_n2008033001.html",
+    "sha256": "dd385a4b2fb6b79f8d833ccfff459ffbd2a6dc4bf6ed0e901c5a07f0262bde67",
+    "articles": [
+      "1",
+      "2",
+      "3"
     ]
   },
   {
@@ -12644,6 +13546,17 @@
       "2",
       "3",
       "4"
+    ]
+  },
+  {
+    "identifier": "2008200226",
+    "date": "2008-01-17",
+    "published": "2008-01-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-17-janvier-2008_n2008200226.html",
+    "sha256": "aca04a89affd19e22ad658456e0e66e611a29a8307ae8008c8e0513a331cc712",
+    "articles": [
+      "1",
+      "2"
     ]
   },
   {
@@ -12953,6 +13866,18 @@
     ]
   },
   {
+    "identifier": "2008204767",
+    "date": "2008-12-05",
+    "published": "2009-01-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-05-decembre-2008_n2008204767.html",
+    "sha256": "35827b050d949ad9a7179b0bcd5df96e8df7caae8cb1dda2c8d5303a7ace66c0",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2009003078",
     "date": "2009-03-04",
     "published": "2009-03-11",
@@ -13250,6 +14175,19 @@
     "articles": [
       "1",
       "2"
+    ]
+  },
+  {
+    "identifier": "2009014324",
+    "date": "2009-12-10",
+    "published": "2010-01-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-10-decembre-2009_n2009014324.html",
+    "sha256": "857b5bb3452721a20268ace1d06e967d8968a2b328972f6d69919a496329e40d",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
     ]
   },
   {
@@ -13641,6 +14579,18 @@
     ]
   },
   {
+    "identifier": "2009029914",
+    "date": "2009-11-13",
+    "published": "2010-01-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-germanophone-d_n2009029914.html",
+    "sha256": "0d6a8fe5240e705afdb7da30171402e6e6d88e39a463cf3c8ea6385887117bcb",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2009031088",
     "date": "2009-02-12",
     "published": "2009-03-06",
@@ -13787,6 +14737,17 @@
       "3",
       "4",
       "5"
+    ]
+  },
+  {
+    "identifier": "2009033023",
+    "date": "2009-01-08",
+    "published": "2009-03-18",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-08-janvier-2009_n2009033023.html",
+    "sha256": "916e5e007fb57aa73229abf1a764f983154e7557a0c6765d0e29c6adbca1234a",
+    "articles": [
+      "1",
+      "2"
     ]
   },
   {
@@ -14018,6 +14979,19 @@
     "articles": [
       "1",
       "2"
+    ]
+  },
+  {
+    "identifier": "2009201890",
+    "date": "2009-03-19",
+    "published": "2009-05-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-19-mars-2009_n2009201890.html",
+    "sha256": "611a0388261857b82284ea6250d5f13db55b30c51950e45acf72d6ed31966acf",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
     ]
   },
   {
@@ -14419,6 +15393,18 @@
     ]
   },
   {
+    "identifier": "2009206084",
+    "date": "2009-12-10",
+    "published": "2010-01-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-10-decembre-2009_n2009206084.html",
+    "sha256": "5b79fbe9627f1496e3267722dd83604642ca6077bc6958b408ff5449806539ea",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2010003308",
     "date": "2010-04-26",
     "published": "2010-05-14",
@@ -14451,6 +15437,20 @@
     "articles": [
       "1",
       "2"
+    ]
+  },
+  {
+    "identifier": "2010011421",
+    "date": "2010-10-19",
+    "published": "2011-01-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-octobre-2010_n2010011421.html",
+    "sha256": "11421263e5e1a8287e1a487d55be64b5a8b1a54d4b7650e675a915be525293c7",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
     ]
   },
   {
@@ -14633,6 +15633,31 @@
       "3",
       "4",
       "5"
+    ]
+  },
+  {
+    "identifier": "2010031003",
+    "date": "2009-12-17",
+    "published": "2010-01-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2010031003.html",
+    "sha256": "707fad7702f438357073d5e2989e33c44778a771872f872dfe75026dd089120f",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2010031064",
+    "date": "2010-01-21",
+    "published": "2010-02-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2010031064.html",
+    "sha256": "fc991d1aeb2d5219010ed4d49b0e58a15225a7b821efb4bc90e489b57984b535",
+    "articles": [
+      "1",
+      "2",
+      "3"
     ]
   },
   {
@@ -15068,6 +16093,20 @@
     ]
   },
   {
+    "identifier": "2010202635",
+    "date": "2010-04-22",
+    "published": "2010-06-01",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-22-avril-2010_n2010202635.html",
+    "sha256": "77250fe7613bde724c80c2be3d1281c8afe0e17651dc397c704ab43e6f5e6c0b",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
     "identifier": "2010203072",
     "date": "2010-05-27",
     "published": "2010-06-10",
@@ -15195,6 +16234,28 @@
     ]
   },
   {
+    "identifier": "2011031025",
+    "date": "2010-09-09",
+    "published": "2011-01-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2011031025.html",
+    "sha256": "ce0913c88bf4a2e22269eb7a24e89d23484bfb2fa2ba29fb4b5c847232049499",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2011031027",
+    "date": "2010-12-22",
+    "published": "2011-01-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2011031027.html",
+    "sha256": "4feac43e5eed138698cff0d8ff377c5729923e66c6bb64ae56573f2cdac2979e",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "2011031336",
     "date": "2011-05-19",
     "published": "2011-06-28",
@@ -15243,6 +16304,860 @@
       "3",
       "4",
       "5"
+    ]
+  },
+  {
+    "identifier": "2011201107",
+    "date": "2011-01-19",
+    "published": "2011-03-17",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-19-janvier-2011_n2011201107.html",
+    "sha256": "4c5ee803d4a8da675f76714d06f695507323d01ed439c2a9d201e45fbb65e9f9",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2011202133",
+    "date": "2011-03-25",
+    "published": "2011-05-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-25-mars-2011_n2011202133.html",
+    "sha256": "6f6ba1e1637b6bc1220a73a5c3455d3c020c5e5842f123c87df8555e584a18fe",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2011204474",
+    "date": "2011-08-25",
+    "published": "2011-09-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-25-aout-2011_n2011204474.html",
+    "sha256": "e377b657ab44c23d894c1f5cf1f80d9a426c802b714edcce4dd5148d6f3f292b",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2012011001",
+    "date": "2011-12-21",
+    "published": "2012-01-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-21-decembre-2011_n2012011001.html",
+    "sha256": "3013e8dc203072c1a3b5b2d5da7e5bcab7446f7b791440bffca986be7ae9ffc1",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2012011006",
+    "date": "2011-12-28",
+    "published": "2012-01-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-28-decembre-2011_n2012011006.html",
+    "sha256": "596b91838d768e6efbc40b21abfddf80b222790f64199978d22d8fad649b670e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2012027029",
+    "date": "2012-02-02",
+    "published": "2012-02-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-02-fevrier-2012_n2012027029.html",
+    "sha256": "49260127217b09eab41ffe82201580eff665b49c85a9977d91f5c42584626787",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+    ]
+  },
+  {
+    "identifier": "2012031040",
+    "date": "2011-10-29",
+    "published": "2012-02-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2012031040.html",
+    "sha256": "d2cb694cebaeb3e264956a65b52a33f74039d74edb8a19ca55b0e8c2b8916f60",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2012031057",
+    "date": "2012-01-19",
+    "published": "2012-02-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2012031057.html",
+    "sha256": "8391a2a73735d9dab036c4ce09027e5ec70b15cecf2ec5d42c717f54bc295380",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2012200362",
+    "date": "2011-12-15",
+    "published": "2012-02-06",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-15-decembre-2011_n2012200362.html",
+    "sha256": "cd7d7fcb3bc5f00f0cb3c53407ff3f080352b87cb9408cbeb37c3629ed990a20",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2012200367",
+    "date": "2011-11-24",
+    "published": "2012-02-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-24-novembre-2011_n2012200367.html",
+    "sha256": "2cb365bac4308b45fc74755b8c3eb0fd789aa5732de243541cf07b97c705e38a",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2012206594",
+    "date": "2012-10-22",
+    "published": "2012-11-27",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-22-octobre-2012_n2012206594.html",
+    "sha256": "ca50106794e30fd4295a939d2ae5a1cc28992cbd3fb6f681786b5ceaca6298d5",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2012207220",
+    "date": "2012-12-20",
+    "published": "2013-01-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-20-decembre-2012_n2012207220.html",
+    "sha256": "f33c5f63920dcc3b54f6f62b8b750fde20f601bb4c19854c2f875586a2573a86",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2012207584",
+    "date": "2012-12-13",
+    "published": "2013-01-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-13-decembre-2012_n2012207584.html",
+    "sha256": "560655b3196be48e6b247f974ac431b61ffaaa8b7ec0f29bb9039544e6987633",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2013022604",
+    "date": "2013-11-26",
+    "published": "2014-01-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-26-novembre-2013_n2013022604.html",
+    "sha256": "be6a4b6549b907feb286bb4120bbeeb59ea5e16ab8eb4a7499d02b087fd327bb",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2013031043",
+    "date": "2012-10-25",
+    "published": "2013-02-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2013031043.html",
+    "sha256": "a96e382552dbe0777c68356306c100de330df672470ae6473c6414d741812bab",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2013031142",
+    "date": "2013-02-28",
+    "published": "2013-03-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2013031142.html",
+    "sha256": "2b879a2864585051508747d80e34fb5cacf50fac8ecd7170721bfe80afcb5cc1",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2013032029",
+    "date": "2013-12-19",
+    "published": "2014-01-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2013032029.html",
+    "sha256": "9a24fe823286e61ad1adfde58bf223c192e2daed343ca73ded439034dc517d34",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2013032030",
+    "date": "2013-12-19",
+    "published": "2014-01-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2013032030.html",
+    "sha256": "9eef797eb8b00d38fe68c3c80d98e72fb3ab8b3865a40499c08d30f7d040b233",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2013202361",
+    "date": "2013-02-21",
+    "published": "2013-05-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-21-fevrier-2013_n2013202361.html",
+    "sha256": "1ceea56b9b3cac41e13d37792c60ce86fec4d7c7319a68ab981680e4f698c021",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "2013206942",
+    "date": "2013-11-20",
+    "published": "2014-01-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-20-novembre-2013_n2013206942.html",
+    "sha256": "c028f36626c1ea9d8c249680b349fc7e814ef8ebb130e2f48b486069297cb5a1",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2013207365",
+    "date": "2013-12-19",
+    "published": "2014-01-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-19-decembre-2013_n2013207365.html",
+    "sha256": "37255a8d57f4806a13f0ac4f0dbd8cfceff9ffb301672fc84897d48489bdcc90",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2014011004",
+    "date": "2013-12-24",
+    "published": "2014-01-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-24-decembre-2013_n2014011004.html",
+    "sha256": "88875752daa559b22dcf35811f39e6dd99ee6aa66725597d97fcacc9ac44d7d8",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2016024121",
+    "date": "2016-06-07",
+    "published": "2016-06-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-07-juin-2016_n2016024121.html",
+    "sha256": "3c66ceb935bc7833ef5c38e708c915d7e2c6f66d656625bc73fb4956418432f2",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2016031450",
+    "date": "2016-06-16",
+    "published": "2016-06-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2016031450.html",
+    "sha256": "6bf2cfaacefac4b3f5ba1ff2eb92a5044a6d7bf7ff4f043e002060002306073b",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "2016200157",
+    "date": "2015-11-26",
+    "published": "2016-02-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-26-novembre-2015_n2016200157.html",
+    "sha256": "c1bcaecc7d59763f899813138c8facbfd971ae6a8d93530f5d0c295c26ce89ff",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2016200444",
+    "date": "2016-01-21",
+    "published": "2016-02-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-21-janvier-2016_n2016200444.html",
+    "sha256": "52133a3882bde4296825ba21bee468e93ab57eaf8140465828bb1234f8e1db2c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2016203009",
+    "date": "2016-06-12",
+    "published": "2016-06-24",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-juin-2016_n2016203009.html",
+    "sha256": "7831d7861399392a7a9b386c5841194d81fc13198a23c7334aa6616131bc1d1d",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2017014363",
+    "date": "2017-12-20",
+    "published": "2018-01-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-decembre-2017_n2017014363.html",
+    "sha256": "ad16fef17ae259651d88758f4bdf4dbae5096d06c682fb8b632dac0760813122",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2017032205",
+    "date": "2017-12-14",
+    "published": "2018-01-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2017032205.html",
+    "sha256": "af91e7d23242edd786d41d328506f012d74cde7171d78310cee1931f437bf639",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2017040978",
+    "date": "2017-12-05",
+    "published": "2018-01-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-05-decembre-2017_n2017040978.html",
+    "sha256": "58af39af73c561ff2eb1c115a3fd6e3f1ddc6b6a37da18e2252a8c8f6cbdc01c",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2017206926",
+    "date": "2017-07-20",
+    "published": "2018-01-19",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-20-juillet-2017_n2017206926.html",
+    "sha256": "d881f9e0042332cb2881739084588af48218ecf6b3bb61636969a02a1e006191",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2018015660",
+    "date": "2018-11-22",
+    "published": "2019-01-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-novembre-2018_n2018015660.html",
+    "sha256": "d9cb4b0a4ca42b94e53749668c8050dae24085593cf722d6e2794cc4ccab33e2",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "2018015667",
+    "date": "2018-12-06",
+    "published": "2019-01-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-decembre-2018_n2018015667.html",
+    "sha256": "c5af4c492d37c3103ff07401b688decdb643c1035aef4f770f2b7d740b741629",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2018030137",
+    "date": "2017-12-22",
+    "published": "2018-01-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-22-decembre-2017_n2018030137.html",
+    "sha256": "c1662f64884e9499b273e52c3c3b219160a51e825083712b4513f12b6e974df4",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2018032555",
+    "date": "2018-12-06",
+    "published": "2019-01-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-06-decembre-2018_n2018032555.html",
+    "sha256": "2d7672187c93c3c8621fa65f36e6795b46ab4fb07a8e5246a5510548643a7215",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "2018200047",
+    "date": "2017-12-21",
+    "published": "2018-01-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-21-decembre-2017_n2018200047.html",
+    "sha256": "a0085955928e4684cd3635dd9784d28629fde63a3fb987604ccbfea261cc362d",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2018200754",
+    "date": "2017-11-16",
+    "published": "2018-02-27",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-16-novembre-2017_n2018200754.html",
+    "sha256": "57662116b40205723092161d0f14d0dc98554bac1e7fa01d7aa02115d82b8b7d",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2018206473",
+    "date": "2018-12-18",
+    "published": "2019-01-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-18-decembre-2018_n2018206473.html",
+    "sha256": "20fcb747996c23d4ddaeba07afc69b23addc30d5ba4daee816b86a81a70a9235",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "2019010158",
+    "date": "2018-12-21",
+    "published": "2019-01-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2019010158.html",
+    "sha256": "4b6c035405da323c8c357fb54d9e76d92fc3500a19d5b641db3980d81dad4d92",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2019015888",
+    "date": "2019-11-28",
+    "published": "2020-01-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2019015888.html",
+    "sha256": "7cd883c0accd857d368cd21453171fecd4a082bd0977f4998822ee2077ea3ea0",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2019040025",
+    "date": "2018-12-20",
+    "published": "2019-01-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2019040025.html",
+    "sha256": "60430ae06e8823f73e16d8622b17073c5ad077077552391ae2a1391447879e7f",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2019201691",
+    "date": "2019-02-26",
+    "published": "2019-04-26",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-26-fevrier-2019_n2019201691.html",
+    "sha256": "280ef44adb7f8dee5121e583a9b49589d81fcba2158632da0c9e4a0116905e83",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2019201694",
+    "date": "2019-01-18",
+    "published": "2019-04-26",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-18-janvier-2019_n2019201694.html",
+    "sha256": "87a8510d3190e7bb2ed74112e69588218bbd43a57f6b32edddc2effa4a4dc60c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2019205437",
+    "date": "2019-12-09",
+    "published": "2020-01-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-decembre-2019_n2019205437.html",
+    "sha256": "646b17685c6405fe6dab8bd1e333b428ccc215b20f1e1d84b7908efa0ff48eb7",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2019205837",
+    "date": "2019-12-16",
+    "published": "2020-01-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-16-decembre-2019_n2019205837.html",
+    "sha256": "11dbfdc80bf5ca32a9b2313a96961a9bc99daa63a0d641774ebf0682db75b672",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2020031721",
+    "date": "2020-12-24",
+    "published": "2021-01-12",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-decembre-2020_n2020031721.html",
+    "sha256": "b33fba84ce575c1fa8451fca5e7c4598515ec40df383fed90d86fa5a9935c383",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2020040027",
+    "date": "2019-12-12",
+    "published": "2020-01-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2020040027.html",
+    "sha256": "56a46c8aee8dd527655551f9f603f97d5a19b3aed806be2587e8dd2520cb8586",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2020044603",
+    "date": "2020-12-17",
+    "published": "2021-01-04",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2020044603.html",
+    "sha256": "964ce1ae9883a1e143b2b29154c861fecc11aa2dd477bf8849effd85d41defc0",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2020044696",
+    "date": "2020-12-23",
+    "published": "2021-01-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-23-decembre-2020_n2020044696.html",
+    "sha256": "f4ad4278bd06f851afc291049a817b57180f3eab5265f717488db5c0ffbf1755",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "2020200074",
+    "date": "2019-12-18",
+    "published": "2020-01-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-18-decembre-2019_n2020200074.html",
+    "sha256": "0c37acbb0884f6944dfd90dc8803c3a2238778c3100b512228fc332201fce935",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2020200165",
+    "date": "2019-10-31",
+    "published": "2020-01-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-31-octobre-2019_n2020200165.html",
+    "sha256": "9f843d2618fac9acdee764893ec465bf6ef4ce5589e516ebcd8332626f9040ab",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2020201311",
+    "date": "2020-02-27",
+    "published": "2020-03-10",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-27-fevrier-2020_n2020201311.html",
+    "sha256": "ff250f00f0559ae72ede1af8593dfe9f84faa0ab9b5ee0d0fdc09ad416acfbb0",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2020201340",
+    "date": "2020-02-19",
+    "published": "2020-03-11",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-19-fevrier-2020_n2020201340.html",
+    "sha256": "9f81f6def3ac19691bf0c9fa457ba39b5a9eba46bd39d176c7b5ee2534855161",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2021040190",
+    "date": "2021-01-21",
+    "published": "2021-01-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2021040190.html",
+    "sha256": "bd65c7970ae7e751ddbb85e9ebdb2d29efbef7212aac188e710303c2965912cc",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2021043646",
+    "date": "2021-12-19",
+    "published": "2022-01-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-decembre-2021_n2021043646.html",
+    "sha256": "f7d8d04a2940ff00b8f532f505a7676e515c16b4f0f21f4c11deb8e15d2e313c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "2021200137",
+    "date": "2020-12-10",
+    "published": "2021-01-22",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-10-decembre-2020_n2021200137.html",
+    "sha256": "a7fbc2e755478a47cee63d4c46962baa6e5007f4beb0e3d939f8c68470513c99",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2021200221",
+    "date": "2020-12-16",
+    "published": "2021-01-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-16-decembre-2020_n2021200221.html",
+    "sha256": "6882b4c57b619da412823b275b956f23dca7c4a3df7ca9c2d5b910dfc4453448",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2021201304",
+    "date": "2021-02-11",
+    "published": "2021-03-29",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-11-fevrier-2021_n2021201304.html",
+    "sha256": "5be9993be2dce4a915792abed4d867eaa0817e40bccf3b4b481f7781ed7344e2",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2021201327",
+    "date": "2021-02-25",
+    "published": "2021-04-07",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-25-fevrier-2021_n2021201327.html",
+    "sha256": "0cfeed335e24d5289147c1eb7e7a99c136ff7bf9c49efb2ba42c5a075e10923f",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2021204417",
+    "date": "2021-05-27",
+    "published": "2022-02-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-27-mai-2021_n2021204417.html",
+    "sha256": "cf9a6d7e5a2534fe9d712993e8f9afec654a05b0c0382b52f294679b662e2cb3",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2021205462",
+    "date": "2021-12-17",
+    "published": "2022-01-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-17-decembre-2021_n2021205462.html",
+    "sha256": "0acb2dab06f25656863bd9e5bccf371bb38dd8a06ebbaff51a3de1ce3c79c89c",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2022020002",
+    "date": "2021-12-23",
+    "published": "2022-01-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-23-decembre-2021_n2022020002.html",
+    "sha256": "9724f8fe1634947d7c82aa83118ab56f0538c9a76aeb7dfb99d0d2a2ae8c47c1",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2022020120",
+    "date": "2021-12-23",
+    "published": "2022-01-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2022020120.html",
+    "sha256": "fe3c83ed9fef52d806dc62282c36460bc986735ceee91c1013fb939a2f5b0f9d",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2022030180",
+    "date": "2021-12-23",
+    "published": "2022-01-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2022030180.html",
+    "sha256": "d04203a6f1f6ae34f2e6a371841aff0122c8ba3f9caa5ada36da2939fe8378f5",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2022202060",
+    "date": "2021-11-10",
+    "published": "2022-05-13",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-10-novembre-2021_n2022202060.html",
+    "sha256": "8f98c0a90ddaadb513df114f08e4ad53042b1d95d0951f3aa96ed7f1a0e914d2",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2022204048",
+    "date": "2022-04-14",
+    "published": "2022-08-29",
+    "url": "https://etaamb.openjustice.be/fr/decret-du-14-avril-2022_n2022204048.html",
+    "sha256": "5d83aaf3fe70cfed7a9741efec7b72e9553f33718c88b800e15b1f0058bc47eb",
+    "articles": [
+      "1",
+      "2",
+      "3"
     ]
   },
   {

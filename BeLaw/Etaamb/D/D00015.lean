@@ -1320,8 +1320,8 @@ def d2001027137 : Doc := ⟨2001027137, 2001027137, "Gazette publication", "", f
 def d2001027141 : Doc := ⟨2001027141, 2001027141, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2001027148 : Doc := ⟨2001027148, 2001027148, "Wallonia government order", "2001-02-15", false, false, false,
-  .leaf⟩
+def d2001027148 : Doc := ⟨2001027148, 2001027148, "Wallonia government order", "2001-02-15", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2001027170 : Doc := ⟨2001027170, 2001027170, "Gazette publication", "", false, false, false,
   .leaf⟩

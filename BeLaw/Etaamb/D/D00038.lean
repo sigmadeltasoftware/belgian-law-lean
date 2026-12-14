@@ -1137,8 +1137,8 @@ def d2006033105 : Doc := ⟨2006033105, 2006033105, "German-speaking Community g
 def d2006033113 : Doc := ⟨2006033113, 2006033113, "German-speaking Community government order", "2006-10-19", false, false, false,
   .leaf⟩
 
-def d2006033114 : Doc := ⟨2006033114, 2006033114, "German-speaking Community government order", "2006-10-19", false, false, false,
-  .leaf⟩
+def d2006033114 : Doc := ⟨2006033114, 2006033114, "German-speaking Community government order", "2006-10-19", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, false, [], 0⟩ .leaf)⟩
 
 def d2006033118 : Doc := ⟨2006033118, 2006033118, "German-speaking Community government order", "2006-11-09", false, false, false,
   .leaf⟩

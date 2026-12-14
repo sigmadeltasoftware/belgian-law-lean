@@ -840,8 +840,8 @@ def d2010202622 : Doc := ⟨2010202622, 2010202622, "Wallonia government order",
 def d2010202628 : Doc := ⟨2010202628, 2010202628, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2010202635 : Doc := ⟨2010202635, 2010202635, "German-speaking Community decree", "2010-04-22", false, false, false,
-  .leaf⟩
+def d2010202635 : Doc := ⟨2010202635, 2010202635, "German-speaking Community decree", "2010-04-22", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, false, [], 0⟩ .leaf)⟩
 
 def d2010202680 : Doc := ⟨2010202680, 2010202680, "Royal decree", "2010-07-16", true, false, false,
   .leaf⟩
