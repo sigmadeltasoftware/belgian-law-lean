@@ -579,11 +579,11 @@ def d2010011127 : Doc := ⟨2010011127, 2010011127, "Federal ministerial decree"
 def d2010011129 : Doc := ⟨2010011129, 2010011129, "Royal decree", "2010-03-11", true, false, false,
   .leaf⟩
 
-def d2010011130 : Doc := ⟨2010011130, 2010011130, "Federal ministerial decree", "2010-03-12", true, false, false,
-  .leaf⟩
+def d2010011130 : Doc := ⟨2010011130, 2010011130, "Federal ministerial decree", "2010-03-12", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
-def d2010011131 : Doc := ⟨2010011131, 2010011131, "Federal ministerial decree", "2010-03-11", true, false, false,
-  .leaf⟩
+def d2010011131 : Doc := ⟨2010011131, 2010011131, "Federal ministerial decree", "2010-03-11", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2010011133 : Doc := ⟨2010011133, 2010011133, "Federal ministerial decree", "2010-03-12", true, false, false,
   .leaf⟩
@@ -972,8 +972,8 @@ def d2010012016 : Doc := ⟨2010012016, 2010012016, "Gazette publication", "", f
 def d2010012019 : Doc := ⟨2010012019, 2010012019, "Federal ministerial decree", "2009-12-28", true, false, false,
   .leaf⟩
 
-def d2010012111 : Doc := ⟨2010012111, 2010012111, "Royal decree", "2010-04-28", true, false, false,
-  .leaf⟩
+def d2010012111 : Doc := ⟨2010012111, 2010012111, "Royal decree", "2010-04-28", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2010012122 : Doc := ⟨2010012122, 2010012122, "Gazette publication", "", false, false, false,
   .leaf⟩

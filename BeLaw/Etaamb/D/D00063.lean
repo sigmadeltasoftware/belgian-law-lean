@@ -702,8 +702,8 @@ def d2011003124 : Doc := ⟨2011003124, 2011003124, "Gazette publication", "", f
 def d2011003125 : Doc := ⟨2011003125, 2011003125, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2011003133 : Doc := ⟨2011003133, 2011003133, "Royal decree", "2011-04-05", true, false, false,
-  .leaf⟩
+def d2011003133 : Doc := ⟨2011003133, 2011003133, "Royal decree", "2011-04-05", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2011003144 : Doc := ⟨2011003144, 2011003144, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -732,8 +732,8 @@ def d2011003153 : Doc := ⟨2011003153, 2011003153, "Gazette publication", "", f
 def d2011003154 : Doc := ⟨2011003154, 2011003154, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2011003155 : Doc := ⟨2011003155, 2011003155, "Royal decree", "2011-04-05", true, false, false,
-  .leaf⟩
+def d2011003155 : Doc := ⟨2011003155, 2011003155, "Royal decree", "2011-04-05", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2011003156 : Doc := ⟨2011003156, 2011003156, "Royal decree", "2011-03-22", true, false, false,
   .leaf⟩
@@ -978,8 +978,8 @@ def d2011007071 : Doc := ⟨2011007071, 2011007071, "Gazette publication", "", f
 def d2011007072 : Doc := ⟨2011007072, 2011007072, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2011007074 : Doc := ⟨2011007074, 2011007074, "Federal ministerial decree", "2011-03-17", true, false, false,
-  .leaf⟩
+def d2011007074 : Doc := ⟨2011007074, 2011007074, "Federal ministerial decree", "2011-03-17", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2011007075 : Doc := ⟨2011007075, 2011007075, "Gazette publication", "", false, false, false,
   .leaf⟩
