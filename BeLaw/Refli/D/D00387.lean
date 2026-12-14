@@ -1224,7 +1224,7 @@ def d2020040501 : Doc := ⟨2020040501, 2020040501, "French Community government
 def d2020040509 : Doc := ⟨2020040509, 2020040509, "Law", "2018-02-04", false, false, false,
   .leaf⟩
 
-def d2020040519 : Doc := ⟨2020040519, 2020040519, "Order", "2020-03-02", false, false, false,
+def d2020040519 : Doc := ⟨2020040519, 2020040519, "Federal ministerial decree", "2020-03-02", true, false, false,
   .leaf⟩
 
 def d2020040522 : Doc := ⟨2020040522, 2020040522, "Federal ministerial decree", "2020-02-28", true, true, false,

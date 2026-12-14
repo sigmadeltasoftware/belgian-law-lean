@@ -1302,7 +1302,7 @@ def d2022203630 : Doc := ⟨2022203630, 2022203630, "Gazette publication", "2022
 def d2022203631 : Doc := ⟨2022203631, 2022203631, "Gazette publication", "2022-08-21", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2022203632 : Doc := ⟨2022203632, 2022203632, "Order", "2022-07-30", false, true, false,
+def d2022203632 : Doc := ⟨2022203632, 2022203632, "Royal decree", "2022-07-30", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d2022203638 : Doc := ⟨2022203638, 2022203638, "Gazette publication", "2022-07-05", false, true, false,

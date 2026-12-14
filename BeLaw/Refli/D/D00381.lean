@@ -922,7 +922,7 @@ def d2019201286 : Doc := ⟨2019201286, 2019201286, "Federal ministerial decree"
 def d2019201287 : Doc := ⟨2019201287, 2019201287, "German-speaking Community government order", "2019-01-31", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2019201288 : Doc := ⟨2019201288, 2019201288, "German-speaking Community order", "2019-01-31", false, true, false,
+def d2019201288 : Doc := ⟨2019201288, 2019201288, "German-speaking Community government order", "2019-01-31", false, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 8, 0, true, [], 0⟩ .leaf))⟩
 
 def d2019201289 : Doc := ⟨2019201289, 2019201289, "German-speaking Community government order", "2019-01-09", false, true, false,
@@ -934,7 +934,7 @@ def d2019201290 : Doc := ⟨2019201290, 2019201290, "German-speaking Community m
 def d2019201291 : Doc := ⟨2019201291, 2019201291, "German-speaking Community government order", "2019-01-09", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2019201292 : Doc := ⟨2019201292, 2019201292, "German-speaking Community order", "2019-01-10", false, false, false,
+def d2019201292 : Doc := ⟨2019201292, 2019201292, "German-speaking Community ministerial order", "2019-01-10", false, false, false,
   .leaf⟩
 
 def d2019201294 : Doc := ⟨2019201294, 2019201294, "German-speaking Community ministerial order", "2019-01-29", false, true, false,

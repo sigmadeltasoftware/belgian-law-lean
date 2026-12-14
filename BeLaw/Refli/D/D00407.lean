@@ -1403,7 +1403,7 @@ def d2022040201 : Doc := ⟨2022040201, 2022040201, "Royal decree", "2022-02-17"
 def d2022040203 : Doc := ⟨2022040203, 2022040203, "Royal decree", "2022-03-09", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2022040204 : Doc := ⟨2022040204, 2022040204, "French Community order", "2022-02-10", false, true, false,
+def d2022040204 : Doc := ⟨2022040204, 2022040204, "French Community government order", "2022-02-10", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 5, 0, true, [], 0⟩ .leaf)⟩
 
 def d2022040205 : Doc := ⟨2022040205, 2022040205, "Flanders government order", "2022-02-04", false, true, false,

@@ -21,7 +21,7 @@ def d2004011140 : Doc := ⟨2004011140, 2004011140, "Federal ministerial decree"
 def d2004011145 : Doc := ⟨2004011145, 2004011145, "Royal decree", "2004-03-19", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2004011146 : Doc := ⟨2004011146, 2004011146, "Order", "2004-03-19", false, true, false,
+def d2004011146 : Doc := ⟨2004011146, 2004011146, "Royal decree", "2004-03-19", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
 def d2004011147 : Doc := ⟨2004011147, 2004011147, "Royal decree", "2004-03-19", true, true, false,
@@ -180,7 +180,7 @@ def d2004011292 : Doc := ⟨2004011292, 2004011292, "Royal decree", "2004-06-23"
 def d2004011297 : Doc := ⟨2004011297, 2004011297, "Royal decree", "2004-06-10", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2004011301 : Doc := ⟨2004011301, 2004011301, "Order", "2004-07-04", false, true, false,
+def d2004011301 : Doc := ⟨2004011301, 2004011301, "Royal decree", "2004-07-04", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d2004011319 : Doc := ⟨2004011319, 2004011319, "Royal decree", "2004-07-05", true, true, false,

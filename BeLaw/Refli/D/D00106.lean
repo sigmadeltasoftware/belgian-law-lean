@@ -6,13 +6,13 @@ open BeLaw
 def d1977010606 : Doc := ⟨1977010606, 1977010606, "Royal decree", "1977-01-06", true, false, false,
   .leaf⟩
 
-def d1977010607 : Doc := ⟨1977010607, 1977010607, "Order", "1977-01-06", false, false, false,
+def d1977010607 : Doc := ⟨1977010607, 1977010607, "Ministerial order, issuer unclassified", "1977-01-06", false, false, false,
   .leaf⟩
 
 def d1977010701 : Doc := ⟨1977010701, 1977010701, "Royal decree", "1977-01-07", true, false, false,
   .leaf⟩
 
-def d1977010702 : Doc := ⟨1977010702, 1977010702, "Order", "1977-01-07", false, true, false,
+def d1977010702 : Doc := ⟨1977010702, 1977010702, "Royal decree", "1977-01-07", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
 def d1977010703 : Doc := ⟨1977010703, 1977010703, "Royal decree", "1977-01-07", true, false, false,
@@ -21,7 +21,7 @@ def d1977010703 : Doc := ⟨1977010703, 1977010703, "Royal decree", "1977-01-07"
 def d1977010704 : Doc := ⟨1977010704, 1977010704, "Royal decree", "1977-01-07", true, false, false,
   .leaf⟩
 
-def d1977010705 : Doc := ⟨1977010705, 1977010705, "Order", "1977-01-07", false, false, false,
+def d1977010705 : Doc := ⟨1977010705, 1977010705, "Royal decree", "1977-01-07", true, false, false,
   .leaf⟩
 
 def d1977010706 : Doc := ⟨1977010706, 1977010706, "Ministerial order, issuer unclassified", "1977-01-07", false, false, false,
@@ -39,16 +39,16 @@ def d1977010709 : Doc := ⟨1977010709, 1977010709, "Royal decree", "1977-01-07"
 def d1977010710 : Doc := ⟨1977010710, 1977010710, "Royal decree", "1977-01-07", true, false, false,
   .leaf⟩
 
-def d1977010750 : Doc := ⟨1977010750, 1977010750, "Order", "1977-01-07", false, false, false,
+def d1977010750 : Doc := ⟨1977010750, 1977010750, "Ministerial order, issuer unclassified", "1977-01-07", false, false, false,
   .leaf⟩
 
-def d1977010850 : Doc := ⟨1977010850, 1977010850, "Order", "1977-01-08", false, false, false,
+def d1977010850 : Doc := ⟨1977010850, 1977010850, "Royal decree", "1977-01-08", true, false, false,
   .leaf⟩
 
-def d1977011001 : Doc := ⟨1977011001, 1977011001, "Order", "1977-01-10", false, false, false,
+def d1977011001 : Doc := ⟨1977011001, 1977011001, "Royal decree", "1977-01-10", true, false, false,
   .leaf⟩
 
-def d1977011002 : Doc := ⟨1977011002, 1977011002, "Order", "1977-01-10", false, false, false,
+def d1977011002 : Doc := ⟨1977011002, 1977011002, "Royal decree", "1977-01-10", true, false, false,
   .leaf⟩
 
 def d1977011003 : Doc := ⟨1977011003, 1977011003, "Royal decree", "1977-01-10", true, false, false,
@@ -81,13 +81,13 @@ def d1977011013 : Doc := ⟨1977011013, 1977011013, "Ministerial order, issuer u
 def d1977011015 : Doc := ⟨1977011015, 1977011015, "Royal decree", "1977-01-10", true, false, false,
   .leaf⟩
 
-def d1977011101 : Doc := ⟨1977011101, 1977011101, "Order", "1977-01-11", false, false, false,
+def d1977011101 : Doc := ⟨1977011101, 1977011101, "Royal decree", "1977-01-11", true, false, false,
   .leaf⟩
 
 def d1977011102 : Doc := ⟨1977011102, 1977011102, "Royal decree", "1977-01-11", true, false, false,
   .leaf⟩
 
-def d1977011103 : Doc := ⟨1977011103, 1977011103, "Order", "1977-01-11", false, false, false,
+def d1977011103 : Doc := ⟨1977011103, 1977011103, "Royal decree", "1977-01-11", true, false, false,
   .leaf⟩
 
 def d1977011104 : Doc := ⟨1977011104, 1977011104, "Ministerial order, issuer unclassified", "1977-01-11", false, false, false,
@@ -96,28 +96,28 @@ def d1977011104 : Doc := ⟨1977011104, 1977011104, "Ministerial order, issuer u
 def d1977011105 : Doc := ⟨1977011105, 1977011105, "Royal decree", "1977-01-11", true, false, false,
   .leaf⟩
 
-def d1977011106 : Doc := ⟨1977011106, 1977011106, "Order", "1977-01-11", false, false, false,
+def d1977011106 : Doc := ⟨1977011106, 1977011106, "Ministerial order, issuer unclassified", "1977-01-11", false, false, false,
   .leaf⟩
 
-def d1977011201 : Doc := ⟨1977011201, 1977011201, "Order", "1977-01-12", false, false, false,
+def d1977011201 : Doc := ⟨1977011201, 1977011201, "Royal decree", "1977-01-12", true, false, false,
   .leaf⟩
 
-def d1977011202 : Doc := ⟨1977011202, 1977011202, "Order", "1977-01-12", false, false, false,
+def d1977011202 : Doc := ⟨1977011202, 1977011202, "Royal decree", "1977-01-12", true, false, false,
   .leaf⟩
 
-def d1977011203 : Doc := ⟨1977011203, 1977011203, "Order", "1977-01-12", false, true, false,
+def d1977011203 : Doc := ⟨1977011203, 1977011203, "Royal decree", "1977-01-12", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf))⟩
 
 def d1977011204 : Doc := ⟨1977011204, 1977011204, "Law", "1977-01-12", false, false, false,
   .leaf⟩
 
-def d1977011205 : Doc := ⟨1977011205, 1977011205, "Order", "1977-01-12", false, false, false,
+def d1977011205 : Doc := ⟨1977011205, 1977011205, "Royal decree", "1977-01-12", true, false, false,
   .leaf⟩
 
-def d1977011206 : Doc := ⟨1977011206, 1977011206, "Order", "1977-01-12", false, false, false,
+def d1977011206 : Doc := ⟨1977011206, 1977011206, "Royal decree", "1977-01-12", true, false, false,
   .leaf⟩
 
-def d1977011207 : Doc := ⟨1977011207, 1977011207, "Order", "1977-01-12", false, false, false,
+def d1977011207 : Doc := ⟨1977011207, 1977011207, "Ministerial order, issuer unclassified", "1977-01-12", false, false, false,
   .leaf⟩
 
 def d1977011209 : Doc := ⟨1977011209, 1977011209, "Royal decree", "1977-01-12", true, false, false,
@@ -126,61 +126,61 @@ def d1977011209 : Doc := ⟨1977011209, 1977011209, "Royal decree", "1977-01-12"
 def d1977011301 : Doc := ⟨1977011301, 1977011301, "Law", "1977-01-13", false, false, false,
   .leaf⟩
 
-def d1977011302 : Doc := ⟨1977011302, 1977011302, "Order", "1977-01-13", false, true, false,
+def d1977011302 : Doc := ⟨1977011302, 1977011302, "Royal decree", "1977-01-13", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf))⟩
 
-def d1977011303 : Doc := ⟨1977011303, 1977011303, "Order", "1977-01-13", false, false, false,
+def d1977011303 : Doc := ⟨1977011303, 1977011303, "Royal decree", "1977-01-13", true, false, false,
   .leaf⟩
 
-def d1977011304 : Doc := ⟨1977011304, 1977011304, "Order", "1977-01-13", false, false, false,
+def d1977011304 : Doc := ⟨1977011304, 1977011304, "Royal decree", "1977-01-13", true, false, false,
   .leaf⟩
 
-def d1977011306 : Doc := ⟨1977011306, 1977011306, "Order", "1977-01-13", false, false, false,
+def d1977011306 : Doc := ⟨1977011306, 1977011306, "Ministerial order, issuer unclassified", "1977-01-13", false, false, false,
   .leaf⟩
 
-def d1977011307 : Doc := ⟨1977011307, 1977011307, "Order", "1977-01-13", false, false, false,
+def d1977011307 : Doc := ⟨1977011307, 1977011307, "Ministerial order, issuer unclassified", "1977-01-13", false, false, false,
   .leaf⟩
 
-def d1977011401 : Doc := ⟨1977011401, 1977011401, "Order", "1977-01-14", false, false, false,
+def d1977011401 : Doc := ⟨1977011401, 1977011401, "Royal decree", "1977-01-14", true, false, false,
   .leaf⟩
 
-def d1977011402 : Doc := ⟨1977011402, 1977011402, "Order", "1977-01-14", false, false, false,
+def d1977011402 : Doc := ⟨1977011402, 1977011402, "Royal decree", "1977-01-14", true, false, false,
   .leaf⟩
 
-def d1977011403 : Doc := ⟨1977011403, 1977011403, "Order", "1977-01-14", false, false, false,
+def d1977011403 : Doc := ⟨1977011403, 1977011403, "Royal decree", "1977-01-14", true, false, false,
   .leaf⟩
 
-def d1977011404 : Doc := ⟨1977011404, 1977011404, "Order", "1977-01-14", false, false, false,
+def d1977011404 : Doc := ⟨1977011404, 1977011404, "Royal decree", "1977-01-14", true, false, false,
   .leaf⟩
 
 def d1977011405 : Doc := ⟨1977011405, 1977011405, "Royal decree", "1977-01-14", true, false, false,
   .leaf⟩
 
-def d1977011406 : Doc := ⟨1977011406, 1977011406, "Order", "1977-01-14", false, false, false,
+def d1977011406 : Doc := ⟨1977011406, 1977011406, "Royal decree", "1977-01-14", true, false, false,
   .leaf⟩
 
-def d1977011407 : Doc := ⟨1977011407, 1977011407, "Order", "1977-01-14", false, false, false,
+def d1977011407 : Doc := ⟨1977011407, 1977011407, "Royal decree", "1977-01-14", true, false, false,
   .leaf⟩
 
-def d1977011408 : Doc := ⟨1977011408, 1977011408, "Order", "1977-01-14", false, false, false,
+def d1977011408 : Doc := ⟨1977011408, 1977011408, "Ministerial order, issuer unclassified", "1977-01-14", false, false, false,
   .leaf⟩
 
-def d1977011409 : Doc := ⟨1977011409, 1977011409, "Order", "1977-01-14", false, false, false,
+def d1977011409 : Doc := ⟨1977011409, 1977011409, "Ministerial order, issuer unclassified", "1977-01-14", false, false, false,
   .leaf⟩
 
-def d1977011410 : Doc := ⟨1977011410, 1977011410, "Order", "1977-01-14", false, false, false,
+def d1977011410 : Doc := ⟨1977011410, 1977011410, "Ministerial order, issuer unclassified", "1977-01-14", false, false, false,
   .leaf⟩
 
-def d1977011411 : Doc := ⟨1977011411, 1977011411, "Order", "1977-01-14", false, false, false,
+def d1977011411 : Doc := ⟨1977011411, 1977011411, "Ministerial order, issuer unclassified", "1977-01-14", false, false, false,
   .leaf⟩
 
-def d1977011412 : Doc := ⟨1977011412, 1977011412, "Order", "1977-01-14", false, false, false,
+def d1977011412 : Doc := ⟨1977011412, 1977011412, "Ministerial order, issuer unclassified", "1977-01-14", false, false, false,
   .leaf⟩
 
 def d1977011414 : Doc := ⟨1977011414, 1977011414, "Royal decree", "1977-01-14", true, false, false,
   .leaf⟩
 
-def d1977011701 : Doc := ⟨1977011701, 1977011701, "Order", "1977-01-17", false, false, false,
+def d1977011701 : Doc := ⟨1977011701, 1977011701, "Royal decree", "1977-01-17", true, false, false,
   .leaf⟩
 
 def d1977011702 : Doc := ⟨1977011702, 1977011702, "Royal decree", "1977-01-17", true, false, false,
@@ -195,7 +195,7 @@ def d1977011704 : Doc := ⟨1977011704, 1977011704, "Royal decree", "1977-01-17"
 def d1977011705 : Doc := ⟨1977011705, 1977011705, "Royal decree", "1977-01-17", true, false, false,
   .leaf⟩
 
-def d1977011706 : Doc := ⟨1977011706, 1977011706, "Order", "1977-01-17", false, false, false,
+def d1977011706 : Doc := ⟨1977011706, 1977011706, "Royal decree", "1977-01-17", true, false, false,
   .leaf⟩
 
 def d1977011707 : Doc := ⟨1977011707, 1977011707, "Royal decree", "1977-01-17", true, false, false,
@@ -213,16 +213,16 @@ def d1977011710 : Doc := ⟨1977011710, 1977011710, "Royal decree", "1977-01-17"
 def d1977011711 : Doc := ⟨1977011711, 1977011711, "Royal decree", "1977-01-17", true, false, false,
   .leaf⟩
 
-def d1977011712 : Doc := ⟨1977011712, 1977011712, "Order", "1977-01-17", false, true, false,
+def d1977011712 : Doc := ⟨1977011712, 1977011712, "Royal decree", "1977-01-17", true, true, false,
   .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "5bis", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "6", 7, 0, true, [], 0⟩ .leaf))) ⟨"article", "7", 8, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 10, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 11, 0, true, [], 0⟩ .leaf)) ⟨"article", "10bis", 12, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "11", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 14, 0, true, [], 0⟩ .leaf))) ⟨"article", "13", 15, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "14", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "15", 17, 0, true, [], 0⟩ (.node .leaf ⟨"article", "16", 18, 0, true, [], 0⟩ .leaf)) ⟨"article", "17", 19, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "18", 20, 0, true, [], 0⟩ .leaf) ⟨"article", "19", 21, 0, true, [], 0⟩ .leaf)) ⟨"article", "20", 22, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "21", 23, 0, true, [], 0⟩ .leaf) ⟨"article", "22", 24, 0, true, [], 0⟩ (.node .leaf ⟨"article", "23", 25, 0, true, [], 0⟩ .leaf)) ⟨"article", "24", 26, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "25", 27, 0, true, [], 0⟩ .leaf) ⟨"article", "26", 28, 0, true, [], 0⟩ .leaf)))⟩
 
-def d1977011713 : Doc := ⟨1977011713, 1977011713, "Order", "1977-01-17", false, false, false,
+def d1977011713 : Doc := ⟨1977011713, 1977011713, "Royal decree", "1977-01-17", true, false, false,
   .leaf⟩
 
 def d1977011714 : Doc := ⟨1977011714, 1977011714, "Royal decree", "1977-01-17", true, false, false,
   .leaf⟩
 
-def d1977011715 : Doc := ⟨1977011715, 1977011715, "Order", "1977-01-17", false, false, false,
+def d1977011715 : Doc := ⟨1977011715, 1977011715, "Royal decree", "1977-01-17", true, false, false,
   .leaf⟩
 
 def d1977011716 : Doc := ⟨1977011716, 1977011716, "Law", "1977-01-17", false, false, false,
@@ -255,37 +255,37 @@ def d1977011725 : Doc := ⟨1977011725, 1977011725, "Law", "1977-01-17", false, 
 def d1977011727 : Doc := ⟨1977011727, 1977011727, "Ministerial order, issuer unclassified", "1977-01-17", false, false, false,
   .leaf⟩
 
-def d1977011801 : Doc := ⟨1977011801, 1977011801, "Order", "1977-01-18", false, false, false,
+def d1977011801 : Doc := ⟨1977011801, 1977011801, "Royal decree", "1977-01-18", true, false, false,
   .leaf⟩
 
-def d1977011802 : Doc := ⟨1977011802, 1977011802, "Order", "1977-01-18", false, false, false,
+def d1977011802 : Doc := ⟨1977011802, 1977011802, "Royal decree", "1977-01-18", true, false, false,
   .leaf⟩
 
-def d1977011803 : Doc := ⟨1977011803, 1977011803, "Order", "1977-01-18", false, false, false,
+def d1977011803 : Doc := ⟨1977011803, 1977011803, "Royal decree", "1977-01-18", true, false, false,
   .leaf⟩
 
-def d1977011804 : Doc := ⟨1977011804, 1977011804, "Order", "1977-01-18", false, false, false,
+def d1977011804 : Doc := ⟨1977011804, 1977011804, "Royal decree", "1977-01-18", true, false, false,
   .leaf⟩
 
-def d1977011805 : Doc := ⟨1977011805, 1977011805, "Order", "1977-01-18", false, true, false,
+def d1977011805 : Doc := ⟨1977011805, 1977011805, "Royal decree", "1977-01-18", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d1977011806 : Doc := ⟨1977011806, 1977011806, "Order", "1977-01-18", false, false, false,
+def d1977011806 : Doc := ⟨1977011806, 1977011806, "Royal decree", "1977-01-18", true, false, false,
   .leaf⟩
 
 def d1977011807 : Doc := ⟨1977011807, 1977011807, "Royal decree", "1977-01-18", true, false, false,
   .leaf⟩
 
-def d1977011808 : Doc := ⟨1977011808, 1977011808, "Order", "1977-01-18", false, false, false,
+def d1977011808 : Doc := ⟨1977011808, 1977011808, "Ministerial order, issuer unclassified", "1977-01-18", false, false, false,
   .leaf⟩
 
-def d1977011901 : Doc := ⟨1977011901, 1977011901, "Order", "1977-01-19", false, false, false,
+def d1977011901 : Doc := ⟨1977011901, 1977011901, "Royal decree", "1977-01-19", true, false, false,
   .leaf⟩
 
-def d1977011902 : Doc := ⟨1977011902, 1977011902, "Order", "1977-01-19", false, false, false,
+def d1977011902 : Doc := ⟨1977011902, 1977011902, "Ministerial order, issuer unclassified", "1977-01-19", false, false, false,
   .leaf⟩
 
-def d1977011903 : Doc := ⟨1977011903, 1977011903, "Order", "1977-01-19", false, false, false,
+def d1977011903 : Doc := ⟨1977011903, 1977011903, "Ministerial order, issuer unclassified", "1977-01-19", false, false, false,
   .leaf⟩
 
 def d1977011904 : Doc := ⟨1977011904, 1977011904, "Law", "1977-01-19", false, false, false,
@@ -294,19 +294,19 @@ def d1977011904 : Doc := ⟨1977011904, 1977011904, "Law", "1977-01-19", false, 
 def d1977011905 : Doc := ⟨1977011905, 1977011905, "Law", "1977-01-19", false, false, false,
   .leaf⟩
 
-def d1977011906 : Doc := ⟨1977011906, 1977011906, "Order", "1977-01-19", false, false, false,
+def d1977011906 : Doc := ⟨1977011906, 1977011906, "Ministerial order, issuer unclassified", "1977-01-19", false, false, false,
   .leaf⟩
 
 def d1977011907 : Doc := ⟨1977011907, 1977011907, "Royal decree", "1977-01-19", true, false, false,
   .leaf⟩
 
-def d1977012001 : Doc := ⟨1977012001, 1977012001, "Order", "1977-01-20", false, false, false,
+def d1977012001 : Doc := ⟨1977012001, 1977012001, "Royal decree", "1977-01-20", true, false, false,
   .leaf⟩
 
-def d1977012002 : Doc := ⟨1977012002, 1977012002, "Order", "1977-01-20", false, false, false,
+def d1977012002 : Doc := ⟨1977012002, 1977012002, "Royal decree", "1977-01-20", true, false, false,
   .leaf⟩
 
-def d1977012003 : Doc := ⟨1977012003, 1977012003, "Order", "1977-01-20", false, false, false,
+def d1977012003 : Doc := ⟨1977012003, 1977012003, "Royal decree", "1977-01-20", true, false, false,
   .leaf⟩
 
 def d1977012004 : Doc := ⟨1977012004, 1977012004, "Royal decree", "1977-01-20", true, false, false,
@@ -315,10 +315,10 @@ def d1977012004 : Doc := ⟨1977012004, 1977012004, "Royal decree", "1977-01-20"
 def d1977012005 : Doc := ⟨1977012005, 1977012005, "Royal decree", "1977-01-20", true, false, false,
   .leaf⟩
 
-def d1977012101 : Doc := ⟨1977012101, 1977012101, "Order", "1977-01-21", false, false, false,
+def d1977012101 : Doc := ⟨1977012101, 1977012101, "Royal decree", "1977-01-21", true, false, false,
   .leaf⟩
 
-def d1977012102 : Doc := ⟨1977012102, 1977012102, "Order", "1977-01-21", false, false, false,
+def d1977012102 : Doc := ⟨1977012102, 1977012102, "Royal decree", "1977-01-21", true, false, false,
   .leaf⟩
 
 def d1977012103 : Doc := ⟨1977012103, 1977012103, "Royal decree", "1977-01-21", true, false, false,
@@ -339,7 +339,7 @@ def d1977012107 : Doc := ⟨1977012107, 1977012107, "Royal decree", "1977-01-21"
 def d1977012108 : Doc := ⟨1977012108, 1977012108, "Royal decree", "1977-01-21", true, false, false,
   .leaf⟩
 
-def d1977012109 : Doc := ⟨1977012109, 1977012109, "Order", "1977-01-21", false, false, false,
+def d1977012109 : Doc := ⟨1977012109, 1977012109, "Ministerial order, issuer unclassified", "1977-01-21", false, false, false,
   .leaf⟩
 
 def d1977012110 : Doc := ⟨1977012110, 1977012110, "Law", "1977-01-21", false, false, false,
@@ -348,7 +348,7 @@ def d1977012110 : Doc := ⟨1977012110, 1977012110, "Law", "1977-01-21", false, 
 def d1977012111 : Doc := ⟨1977012111, 1977012111, "Law", "1977-01-21", false, false, false,
   .leaf⟩
 
-def d1977012401 : Doc := ⟨1977012401, 1977012401, "Order", "1977-01-24", false, false, false,
+def d1977012401 : Doc := ⟨1977012401, 1977012401, "Royal decree", "1977-01-24", true, false, false,
   .leaf⟩
 
 def d1977012403 : Doc := ⟨1977012403, 1977012403, "Royal decree", "1977-01-24", true, false, false,
@@ -357,10 +357,10 @@ def d1977012403 : Doc := ⟨1977012403, 1977012403, "Royal decree", "1977-01-24"
 def d1977012404 : Doc := ⟨1977012404, 1977012404, "Royal decree", "1977-01-24", true, false, false,
   .leaf⟩
 
-def d1977012406 : Doc := ⟨1977012406, 1977012406, "Order", "1977-01-24", false, false, false,
+def d1977012406 : Doc := ⟨1977012406, 1977012406, "Ministerial order, issuer unclassified", "1977-01-24", false, false, false,
   .leaf⟩
 
-def d1977012407 : Doc := ⟨1977012407, 1977012407, "Order", "1977-01-24", false, false, false,
+def d1977012407 : Doc := ⟨1977012407, 1977012407, "Ministerial order, issuer unclassified", "1977-01-24", false, false, false,
   .leaf⟩
 
 def d1977012408 : Doc := ⟨1977012408, 1977012408, "Ministerial order, issuer unclassified", "1977-01-24", false, false, false,
@@ -378,64 +378,64 @@ def d1977012411 : Doc := ⟨1977012411, 1977012411, "Royal decree", "1977-01-24"
 def d1977012412 : Doc := ⟨1977012412, 1977012412, "Royal decree", "1977-01-24", true, false, false,
   .leaf⟩
 
-def d1977012501 : Doc := ⟨1977012501, 1977012501, "Order", "1977-01-25", false, false, false,
+def d1977012501 : Doc := ⟨1977012501, 1977012501, "Royal decree", "1977-01-25", true, false, false,
   .leaf⟩
 
-def d1977012502 : Doc := ⟨1977012502, 1977012502, "Order", "1977-01-25", false, false, false,
+def d1977012502 : Doc := ⟨1977012502, 1977012502, "Royal decree", "1977-01-25", true, false, false,
   .leaf⟩
 
-def d1977012503 : Doc := ⟨1977012503, 1977012503, "Order", "1977-01-25", false, false, false,
+def d1977012503 : Doc := ⟨1977012503, 1977012503, "Royal decree", "1977-01-25", true, false, false,
   .leaf⟩
 
 def d1977012504 : Doc := ⟨1977012504, 1977012504, "Royal decree", "1977-01-25", true, false, false,
   .leaf⟩
 
-def d1977012505 : Doc := ⟨1977012505, 1977012505, "Order", "1977-01-25", false, false, false,
+def d1977012505 : Doc := ⟨1977012505, 1977012505, "Royal decree", "1977-01-25", true, false, false,
   .leaf⟩
 
-def d1977012601 : Doc := ⟨1977012601, 1977012601, "Order", "1977-01-26", false, false, false,
+def d1977012601 : Doc := ⟨1977012601, 1977012601, "Royal decree", "1977-01-26", true, false, false,
   .leaf⟩
 
-def d1977012602 : Doc := ⟨1977012602, 1977012602, "Order", "1977-01-26", false, false, false,
+def d1977012602 : Doc := ⟨1977012602, 1977012602, "Royal decree", "1977-01-26", true, false, false,
   .leaf⟩
 
-def d1977012603 : Doc := ⟨1977012603, 1977012603, "Order", "1977-01-26", false, false, false,
+def d1977012603 : Doc := ⟨1977012603, 1977012603, "Royal decree", "1977-01-26", true, false, false,
   .leaf⟩
 
-def d1977012604 : Doc := ⟨1977012604, 1977012604, "Order", "1977-01-26", false, false, false,
+def d1977012604 : Doc := ⟨1977012604, 1977012604, "Royal decree", "1977-01-26", true, false, false,
   .leaf⟩
 
-def d1977012605 : Doc := ⟨1977012605, 1977012605, "Order", "1977-01-26", false, false, false,
+def d1977012605 : Doc := ⟨1977012605, 1977012605, "Royal decree", "1977-01-26", true, false, false,
   .leaf⟩
 
 def d1977012607 : Doc := ⟨1977012607, 1977012607, "Ministerial order, issuer unclassified", "1977-01-26", false, false, false,
   .leaf⟩
 
-def d1977012608 : Doc := ⟨1977012608, 1977012608, "Order", "1977-01-26", false, false, false,
+def d1977012608 : Doc := ⟨1977012608, 1977012608, "Ministerial order, issuer unclassified", "1977-01-26", false, false, false,
   .leaf⟩
 
-def d1977012609 : Doc := ⟨1977012609, 1977012609, "Order", "1977-01-26", false, false, false,
+def d1977012609 : Doc := ⟨1977012609, 1977012609, "Ministerial order, issuer unclassified", "1977-01-26", false, false, false,
   .leaf⟩
 
-def d1977012610 : Doc := ⟨1977012610, 1977012610, "Order", "1977-01-26", false, false, false,
+def d1977012610 : Doc := ⟨1977012610, 1977012610, "Ministerial order, issuer unclassified", "1977-01-26", false, false, false,
   .leaf⟩
 
-def d1977012651 : Doc := ⟨1977012651, 1977012651, "Order", "1977-01-26", false, false, false,
+def d1977012651 : Doc := ⟨1977012651, 1977012651, "Ministerial order, issuer unclassified", "1977-01-26", false, false, false,
   .leaf⟩
 
-def d1977012701 : Doc := ⟨1977012701, 1977012701, "Order", "1977-01-27", false, false, false,
+def d1977012701 : Doc := ⟨1977012701, 1977012701, "Royal decree", "1977-01-27", true, false, false,
   .leaf⟩
 
-def d1977012702 : Doc := ⟨1977012702, 1977012702, "Order", "1977-01-27", false, false, false,
+def d1977012702 : Doc := ⟨1977012702, 1977012702, "Royal decree", "1977-01-27", true, false, false,
   .leaf⟩
 
-def d1977012703 : Doc := ⟨1977012703, 1977012703, "Order", "1977-01-27", false, false, false,
+def d1977012703 : Doc := ⟨1977012703, 1977012703, "Royal decree", "1977-01-27", true, false, false,
   .leaf⟩
 
 def d1977012705 : Doc := ⟨1977012705, 1977012705, "Ministerial order, issuer unclassified", "1977-01-27", false, false, false,
   .leaf⟩
 
-def d1977012706 : Doc := ⟨1977012706, 1977012706, "Order", "1977-01-27", false, false, false,
+def d1977012706 : Doc := ⟨1977012706, 1977012706, "Ministerial order, issuer unclassified", "1977-01-27", false, false, false,
   .leaf⟩
 
 def d1977012707 : Doc := ⟨1977012707, 1977012707, "Royal decree", "1977-01-27", true, false, false,
@@ -447,19 +447,19 @@ def d1977012708 : Doc := ⟨1977012708, 1977012708, "Ministerial order, issuer u
 def d1977012801 : Doc := ⟨1977012801, 1977012801, "Royal decree", "1977-01-28", true, false, false,
   .leaf⟩
 
-def d1977012802 : Doc := ⟨1977012802, 1977012802, "Order", "1977-01-28", false, false, false,
+def d1977012802 : Doc := ⟨1977012802, 1977012802, "Royal decree", "1977-01-28", true, false, false,
   .leaf⟩
 
-def d1977012803 : Doc := ⟨1977012803, 1977012803, "Order", "1977-01-28", false, false, false,
+def d1977012803 : Doc := ⟨1977012803, 1977012803, "Royal decree", "1977-01-28", true, false, false,
   .leaf⟩
 
-def d1977012804 : Doc := ⟨1977012804, 1977012804, "Order", "1977-01-28", false, false, false,
+def d1977012804 : Doc := ⟨1977012804, 1977012804, "Royal decree", "1977-01-28", true, false, false,
   .leaf⟩
 
-def d1977012805 : Doc := ⟨1977012805, 1977012805, "Order", "1977-01-28", false, false, false,
+def d1977012805 : Doc := ⟨1977012805, 1977012805, "Royal decree", "1977-01-28", true, false, false,
   .leaf⟩
 
-def d1977012806 : Doc := ⟨1977012806, 1977012806, "Order", "1977-01-28", false, false, false,
+def d1977012806 : Doc := ⟨1977012806, 1977012806, "Royal decree", "1977-01-28", true, false, false,
   .leaf⟩
 
 def d1977012807 : Doc := ⟨1977012807, 1977012807, "Law", "1977-01-28", false, false, false,
@@ -471,7 +471,7 @@ def d1977012809 : Doc := ⟨1977012809, 1977012809, "Decree", "1977-01-28", fals
 def d1977012810 : Doc := ⟨1977012810, 1977012810, "Royal decree", "1977-01-28", true, false, false,
   .leaf⟩
 
-def d1977012811 : Doc := ⟨1977012811, 1977012811, "Order", "1977-01-28", false, false, false,
+def d1977012811 : Doc := ⟨1977012811, 1977012811, "Royal decree", "1977-01-28", true, false, false,
   .leaf⟩
 
 def d1977012812 : Doc := ⟨1977012812, 1977012812, "Royal decree", "1977-01-28", true, false, false,
@@ -489,16 +489,16 @@ def d1977012815 : Doc := ⟨1977012815, 1977012815, "Ministerial order, issuer u
 def d1977012817 : Doc := ⟨1977012817, 1977012817, "Royal decree", "1977-01-28", true, false, false,
   .leaf⟩
 
-def d1977013101 : Doc := ⟨1977013101, 1977013101, "Order", "1977-01-31", false, true, false,
+def d1977013101 : Doc := ⟨1977013101, 1977013101, "Royal decree", "1977-01-31", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d1977013102 : Doc := ⟨1977013102, 1977013102, "Order", "1977-01-31", false, false, false,
+def d1977013102 : Doc := ⟨1977013102, 1977013102, "Royal decree", "1977-01-31", true, false, false,
   .leaf⟩
 
-def d1977013103 : Doc := ⟨1977013103, 1977013103, "Order", "1977-01-31", false, false, false,
+def d1977013103 : Doc := ⟨1977013103, 1977013103, "Royal decree", "1977-01-31", true, false, false,
   .leaf⟩
 
-def d1977013104 : Doc := ⟨1977013104, 1977013104, "Order", "1977-01-31", false, false, false,
+def d1977013104 : Doc := ⟨1977013104, 1977013104, "Royal decree", "1977-01-31", true, false, false,
   .leaf⟩
 
 def d1977013106 : Doc := ⟨1977013106, 1977013106, "Ministerial order, issuer unclassified", "1977-01-31", false, false, false,
@@ -507,13 +507,13 @@ def d1977013106 : Doc := ⟨1977013106, 1977013106, "Ministerial order, issuer u
 def d1977013107 : Doc := ⟨1977013107, 1977013107, "Royal decree", "1977-01-31", true, false, false,
   .leaf⟩
 
-def d1977020101 : Doc := ⟨1977020101, 1977020101, "Order", "1977-02-01", false, false, false,
+def d1977020101 : Doc := ⟨1977020101, 1977020101, "Royal decree", "1977-02-01", true, false, false,
   .leaf⟩
 
-def d1977020102 : Doc := ⟨1977020102, 1977020102, "Order", "1977-02-01", false, false, false,
+def d1977020102 : Doc := ⟨1977020102, 1977020102, "Royal decree", "1977-02-01", true, false, false,
   .leaf⟩
 
-def d1977020103 : Doc := ⟨1977020103, 1977020103, "Order", "1977-02-01", false, false, false,
+def d1977020103 : Doc := ⟨1977020103, 1977020103, "Royal decree", "1977-02-01", true, false, false,
   .leaf⟩
 
 def d1977020104 : Doc := ⟨1977020104, 1977020104, "Law", "1977-02-01", false, false, false,
@@ -534,7 +534,7 @@ def d1977020108 : Doc := ⟨1977020108, 1977020108, "Law", "1977-02-01", false, 
 def d1977020109 : Doc := ⟨1977020109, 1977020109, "Law", "1977-02-01", false, false, false,
   .leaf⟩
 
-def d1977020110 : Doc := ⟨1977020110, 1977020110, "Order", "1977-02-01", false, false, false,
+def d1977020110 : Doc := ⟨1977020110, 1977020110, "Royal decree", "1977-02-01", true, false, false,
   .leaf⟩
 
 def d1977020111 : Doc := ⟨1977020111, 1977020111, "Royal decree", "1977-02-01", true, false, false,
@@ -549,25 +549,25 @@ def d1977020113 : Doc := ⟨1977020113, 1977020113, "Royal decree", "1977-02-01"
 def d1977020115 : Doc := ⟨1977020115, 1977020115, "Royal decree", "1977-02-01", true, false, false,
   .leaf⟩
 
-def d1977020116 : Doc := ⟨1977020116, 1977020116, "Order", "1977-02-01", false, false, false,
+def d1977020116 : Doc := ⟨1977020116, 1977020116, "Royal decree", "1977-02-01", true, false, false,
   .leaf⟩
 
 def d1977020117 : Doc := ⟨1977020117, 1977020117, "Royal decree", "1977-02-01", true, false, false,
   .leaf⟩
 
-def d1977020118 : Doc := ⟨1977020118, 1977020118, "Order", "1977-02-01", false, false, false,
+def d1977020118 : Doc := ⟨1977020118, 1977020118, "Royal decree", "1977-02-01", true, false, false,
   .leaf⟩
 
 def d1977020119 : Doc := ⟨1977020119, 1977020119, "Ministerial order, issuer unclassified", "1977-02-01", false, false, false,
   .leaf⟩
 
-def d1977020120 : Doc := ⟨1977020120, 1977020120, "Order", "1977-02-01", false, false, false,
+def d1977020120 : Doc := ⟨1977020120, 1977020120, "Ministerial order, issuer unclassified", "1977-02-01", false, false, false,
   .leaf⟩
 
-def d1977020121 : Doc := ⟨1977020121, 1977020121, "Order", "1977-02-01", false, false, false,
+def d1977020121 : Doc := ⟨1977020121, 1977020121, "Ministerial order, issuer unclassified", "1977-02-01", false, false, false,
   .leaf⟩
 
-def d1977020122 : Doc := ⟨1977020122, 1977020122, "Order", "1977-02-01", false, false, false,
+def d1977020122 : Doc := ⟨1977020122, 1977020122, "Ministerial order, issuer unclassified", "1977-02-01", false, false, false,
   .leaf⟩
 
 def d1977020123 : Doc := ⟨1977020123, 1977020123, "Royal decree", "1977-02-01", true, false, false,
@@ -579,22 +579,22 @@ def d1977020124 : Doc := ⟨1977020124, 1977020124, "Ministerial order, issuer u
 def d1977020125 : Doc := ⟨1977020125, 1977020125, "Royal decree", "1977-02-01", true, false, false,
   .leaf⟩
 
-def d1977020201 : Doc := ⟨1977020201, 1977020201, "Order", "1977-02-02", false, false, false,
+def d1977020201 : Doc := ⟨1977020201, 1977020201, "Royal decree", "1977-02-02", true, false, false,
   .leaf⟩
 
-def d1977020202 : Doc := ⟨1977020202, 1977020202, "Order", "1977-02-02", false, false, false,
+def d1977020202 : Doc := ⟨1977020202, 1977020202, "Royal decree", "1977-02-02", true, false, false,
   .leaf⟩
 
-def d1977020203 : Doc := ⟨1977020203, 1977020203, "Order", "1977-02-02", false, false, false,
+def d1977020203 : Doc := ⟨1977020203, 1977020203, "Royal decree", "1977-02-02", true, false, false,
   .leaf⟩
 
-def d1977020204 : Doc := ⟨1977020204, 1977020204, "Order", "1977-02-02", false, false, false,
+def d1977020204 : Doc := ⟨1977020204, 1977020204, "Royal decree", "1977-02-02", true, false, false,
   .leaf⟩
 
-def d1977020205 : Doc := ⟨1977020205, 1977020205, "Order", "1977-02-02", false, false, false,
+def d1977020205 : Doc := ⟨1977020205, 1977020205, "Royal decree", "1977-02-02", true, false, false,
   .leaf⟩
 
-def d1977020206 : Doc := ⟨1977020206, 1977020206, "Order", "1977-02-02", false, false, false,
+def d1977020206 : Doc := ⟨1977020206, 1977020206, "Royal decree", "1977-02-02", true, false, false,
   .leaf⟩
 
 def d1977020301 : Doc := ⟨1977020301, 1977020301, "Royal decree", "1977-02-03", true, false, false,
@@ -603,40 +603,40 @@ def d1977020301 : Doc := ⟨1977020301, 1977020301, "Royal decree", "1977-02-03"
 def d1977020302 : Doc := ⟨1977020302, 1977020302, "Royal decree", "1977-02-03", true, false, false,
   .leaf⟩
 
-def d1977020303 : Doc := ⟨1977020303, 1977020303, "Order", "1977-02-03", false, false, false,
+def d1977020303 : Doc := ⟨1977020303, 1977020303, "Royal decree", "1977-02-03", true, false, false,
   .leaf⟩
 
-def d1977020310 : Doc := ⟨1977020310, 1977020310, "Order", "1977-02-03", false, false, false,
+def d1977020310 : Doc := ⟨1977020310, 1977020310, "Royal decree", "1977-02-03", true, false, false,
   .leaf⟩
 
-def d1977020311 : Doc := ⟨1977020311, 1977020311, "Order", "1977-02-03", false, true, false,
+def d1977020311 : Doc := ⟨1977020311, 1977020311, "Ministerial order, issuer unclassified", "1977-02-03", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d1977020312 : Doc := ⟨1977020312, 1977020312, "Order", "1977-02-03", false, false, false,
+def d1977020312 : Doc := ⟨1977020312, 1977020312, "Ministerial order, issuer unclassified", "1977-02-03", false, false, false,
   .leaf⟩
 
-def d1977020401 : Doc := ⟨1977020401, 1977020401, "Order", "1977-02-04", false, false, false,
+def d1977020401 : Doc := ⟨1977020401, 1977020401, "Royal decree", "1977-02-04", true, false, false,
   .leaf⟩
 
-def d1977020402 : Doc := ⟨1977020402, 1977020402, "Order", "1977-02-04", false, false, false,
+def d1977020402 : Doc := ⟨1977020402, 1977020402, "Royal decree", "1977-02-04", true, false, false,
   .leaf⟩
 
-def d1977020403 : Doc := ⟨1977020403, 1977020403, "Order", "1977-02-04", false, false, false,
+def d1977020403 : Doc := ⟨1977020403, 1977020403, "Royal decree", "1977-02-04", true, false, false,
   .leaf⟩
 
 def d1977020404 : Doc := ⟨1977020404, 1977020404, "Royal decree", "1977-02-04", true, false, false,
   .leaf⟩
 
-def d1977020405 : Doc := ⟨1977020405, 1977020405, "Order", "1977-02-04", false, false, false,
+def d1977020405 : Doc := ⟨1977020405, 1977020405, "Royal decree", "1977-02-04", true, false, false,
   .leaf⟩
 
-def d1977020406 : Doc := ⟨1977020406, 1977020406, "Order", "1977-02-04", false, false, false,
+def d1977020406 : Doc := ⟨1977020406, 1977020406, "Royal decree", "1977-02-04", true, false, false,
   .leaf⟩
 
-def d1977020407 : Doc := ⟨1977020407, 1977020407, "Order", "1977-02-04", false, false, false,
+def d1977020407 : Doc := ⟨1977020407, 1977020407, "Royal decree", "1977-02-04", true, false, false,
   .leaf⟩
 
-def d1977020408 : Doc := ⟨1977020408, 1977020408, "Order", "1977-02-04", false, false, false,
+def d1977020408 : Doc := ⟨1977020408, 1977020408, "Royal decree", "1977-02-04", true, false, false,
   .leaf⟩
 
 def d1977020409 : Doc := ⟨1977020409, 1977020409, "Law", "1977-02-04", false, false, false,
@@ -648,7 +648,7 @@ def d1977020410 : Doc := ⟨1977020410, 1977020410, "Law", "1977-02-04", false, 
 def d1977020411 : Doc := ⟨1977020411, 1977020411, "Royal decree", "1977-02-04", true, false, false,
   .leaf⟩
 
-def d1977020701 : Doc := ⟨1977020701, 1977020701, "Order", "1977-02-07", false, false, false,
+def d1977020701 : Doc := ⟨1977020701, 1977020701, "Royal decree", "1977-02-07", true, false, false,
   .leaf⟩
 
 def d1977020702 : Doc := ⟨1977020702, 1977020702, "Royal decree", "1977-02-07", true, false, false,
@@ -657,22 +657,22 @@ def d1977020702 : Doc := ⟨1977020702, 1977020702, "Royal decree", "1977-02-07"
 def d1977020703 : Doc := ⟨1977020703, 1977020703, "Royal decree", "1977-02-07", true, false, false,
   .leaf⟩
 
-def d1977020704 : Doc := ⟨1977020704, 1977020704, "Order", "1977-02-07", false, false, false,
+def d1977020704 : Doc := ⟨1977020704, 1977020704, "Ministerial order, issuer unclassified", "1977-02-07", false, false, false,
   .leaf⟩
 
-def d1977020705 : Doc := ⟨1977020705, 1977020705, "Order", "1977-02-07", false, false, false,
+def d1977020705 : Doc := ⟨1977020705, 1977020705, "Ministerial order, issuer unclassified", "1977-02-07", false, false, false,
   .leaf⟩
 
-def d1977020706 : Doc := ⟨1977020706, 1977020706, "Order", "1977-02-07", false, false, false,
+def d1977020706 : Doc := ⟨1977020706, 1977020706, "Ministerial order, issuer unclassified", "1977-02-07", false, false, false,
   .leaf⟩
 
-def d1977020707 : Doc := ⟨1977020707, 1977020707, "Order", "1977-02-07", false, false, false,
+def d1977020707 : Doc := ⟨1977020707, 1977020707, "Ministerial order, issuer unclassified", "1977-02-07", false, false, false,
   .leaf⟩
 
 def d1977020708 : Doc := ⟨1977020708, 1977020708, "Royal decree", "1977-02-07", true, false, false,
   .leaf⟩
 
-def d1977020709 : Doc := ⟨1977020709, 1977020709, "Order", "1977-02-07", false, false, false,
+def d1977020709 : Doc := ⟨1977020709, 1977020709, "Ministerial order, issuer unclassified", "1977-02-07", false, false, false,
   .leaf⟩
 
 def d1977020710 : Doc := ⟨1977020710, 1977020710, "Law", "1977-02-07", false, false, false,
@@ -681,22 +681,22 @@ def d1977020710 : Doc := ⟨1977020710, 1977020710, "Law", "1977-02-07", false, 
 def d1977020711 : Doc := ⟨1977020711, 1977020711, "Law", "1977-02-07", false, false, false,
   .leaf⟩
 
-def d1977020801 : Doc := ⟨1977020801, 1977020801, "Order", "1977-02-08", false, false, false,
+def d1977020801 : Doc := ⟨1977020801, 1977020801, "Royal decree", "1977-02-08", true, false, false,
   .leaf⟩
 
-def d1977020802 : Doc := ⟨1977020802, 1977020802, "Order", "1977-02-08", false, false, false,
+def d1977020802 : Doc := ⟨1977020802, 1977020802, "Royal decree", "1977-02-08", true, false, false,
   .leaf⟩
 
-def d1977020803 : Doc := ⟨1977020803, 1977020803, "Order", "1977-02-08", false, true, false,
+def d1977020803 : Doc := ⟨1977020803, 1977020803, "Royal decree", "1977-02-08", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d1977020804 : Doc := ⟨1977020804, 1977020804, "Order", "1977-02-08", false, false, false,
+def d1977020804 : Doc := ⟨1977020804, 1977020804, "Royal decree", "1977-02-08", true, false, false,
   .leaf⟩
 
 def d1977020805 : Doc := ⟨1977020805, 1977020805, "Royal decree", "1977-02-08", true, false, false,
   .leaf⟩
 
-def d1977020806 : Doc := ⟨1977020806, 1977020806, "Order", "1977-02-08", false, false, false,
+def d1977020806 : Doc := ⟨1977020806, 1977020806, "Royal decree", "1977-02-08", true, false, false,
   .leaf⟩
 
 def d1977020807 : Doc := ⟨1977020807, 1977020807, "Ministerial order, issuer unclassified", "1977-02-08", false, false, false,
@@ -708,7 +708,7 @@ def d1977020808 : Doc := ⟨1977020808, 1977020808, "Royal decree", "1977-02-08"
 def d1977020809 : Doc := ⟨1977020809, 1977020809, "Royal decree", "1977-02-08", true, false, false,
   .leaf⟩
 
-def d1977020810 : Doc := ⟨1977020810, 1977020810, "Order", "1977-02-08", false, false, false,
+def d1977020810 : Doc := ⟨1977020810, 1977020810, "Ministerial order, issuer unclassified", "1977-02-08", false, false, false,
   .leaf⟩
 
 def d1977020811 : Doc := ⟨1977020811, 1977020811, "Ministerial order, issuer unclassified", "1977-02-08", false, false, false,
@@ -744,19 +744,19 @@ def d1977020908 : Doc := ⟨1977020908, 1977020908, "Royal decree", "1977-02-09"
 def d1977020909 : Doc := ⟨1977020909, 1977020909, "Royal decree", "1977-02-09", true, false, false,
   .leaf⟩
 
-def d1977021001 : Doc := ⟨1977021001, 1977021001, "Order", "1977-02-10", false, false, false,
+def d1977021001 : Doc := ⟨1977021001, 1977021001, "Royal decree", "1977-02-10", true, false, false,
   .leaf⟩
 
 def d1977021002 : Doc := ⟨1977021002, 1977021002, "Royal decree", "1977-02-10", true, false, false,
   .leaf⟩
 
-def d1977021003 : Doc := ⟨1977021003, 1977021003, "Order", "1977-02-10", false, false, false,
+def d1977021003 : Doc := ⟨1977021003, 1977021003, "Royal decree", "1977-02-10", true, false, false,
   .leaf⟩
 
-def d1977021004 : Doc := ⟨1977021004, 1977021004, "Order", "1977-02-10", false, false, false,
+def d1977021004 : Doc := ⟨1977021004, 1977021004, "Royal decree", "1977-02-10", true, false, false,
   .leaf⟩
 
-def d1977021005 : Doc := ⟨1977021005, 1977021005, "Order", "1977-02-10", false, false, false,
+def d1977021005 : Doc := ⟨1977021005, 1977021005, "Royal decree", "1977-02-10", true, false, false,
   .leaf⟩
 
 def d1977021006 : Doc := ⟨1977021006, 1977021006, "Ministerial order, issuer unclassified", "1977-02-10", false, false, false,
@@ -765,13 +765,13 @@ def d1977021006 : Doc := ⟨1977021006, 1977021006, "Ministerial order, issuer u
 def d1977021007 : Doc := ⟨1977021007, 1977021007, "Ministerial order, issuer unclassified", "1977-02-10", false, false, false,
   .leaf⟩
 
-def d1977021008 : Doc := ⟨1977021008, 1977021008, "Order", "1977-02-10", false, false, false,
+def d1977021008 : Doc := ⟨1977021008, 1977021008, "Ministerial order, issuer unclassified", "1977-02-10", false, false, false,
   .leaf⟩
 
 def d1977021009 : Doc := ⟨1977021009, 1977021009, "Ministerial order, issuer unclassified", "1977-02-10", false, false, false,
   .leaf⟩
 
-def d1977021010 : Doc := ⟨1977021010, 1977021010, "Order", "1977-02-10", false, false, false,
+def d1977021010 : Doc := ⟨1977021010, 1977021010, "Ministerial order, issuer unclassified", "1977-02-10", false, false, false,
   .leaf⟩
 
 def d1977021011 : Doc := ⟨1977021011, 1977021011, "Law", "1977-02-10", false, false, false,
@@ -783,40 +783,40 @@ def d1977021012 : Doc := ⟨1977021012, 1977021012, "Law", "1977-02-10", false, 
 def d1977021014 : Doc := ⟨1977021014, 1977021014, "Royal decree", "1977-02-10", true, false, false,
   .leaf⟩
 
-def d1977021016 : Doc := ⟨1977021016, 1977021016, "Order", "1977-02-10", false, false, false,
+def d1977021016 : Doc := ⟨1977021016, 1977021016, "Ministerial order, issuer unclassified", "1977-02-10", false, false, false,
   .leaf⟩
 
-def d1977021017 : Doc := ⟨1977021017, 1977021017, "Order", "1977-02-10", false, false, false,
+def d1977021017 : Doc := ⟨1977021017, 1977021017, "Ministerial order, issuer unclassified", "1977-02-10", false, false, false,
   .leaf⟩
 
-def d1977021050 : Doc := ⟨1977021050, 1977021050, "Order", "1977-02-10", false, false, false,
+def d1977021050 : Doc := ⟨1977021050, 1977021050, "Ministerial order, issuer unclassified", "1977-02-10", false, false, false,
   .leaf⟩
 
-def d1977021101 : Doc := ⟨1977021101, 1977021101, "Order", "1977-02-11", false, false, false,
+def d1977021101 : Doc := ⟨1977021101, 1977021101, "Royal decree", "1977-02-11", true, false, false,
   .leaf⟩
 
 def d1977021102 : Doc := ⟨1977021102, 1977021102, "Royal decree", "1977-02-11", true, false, false,
   .leaf⟩
 
-def d1977021103 : Doc := ⟨1977021103, 1977021103, "Order", "1977-02-11", false, false, false,
+def d1977021103 : Doc := ⟨1977021103, 1977021103, "Royal decree", "1977-02-11", true, false, false,
   .leaf⟩
 
-def d1977021104 : Doc := ⟨1977021104, 1977021104, "Order", "1977-02-11", false, false, false,
+def d1977021104 : Doc := ⟨1977021104, 1977021104, "Royal decree", "1977-02-11", true, false, false,
   .leaf⟩
 
-def d1977021105 : Doc := ⟨1977021105, 1977021105, "Order", "1977-02-11", false, false, false,
+def d1977021105 : Doc := ⟨1977021105, 1977021105, "Royal decree", "1977-02-11", true, false, false,
   .leaf⟩
 
-def d1977021106 : Doc := ⟨1977021106, 1977021106, "Order", "1977-02-11", false, false, false,
+def d1977021106 : Doc := ⟨1977021106, 1977021106, "Royal decree", "1977-02-11", true, false, false,
   .leaf⟩
 
-def d1977021107 : Doc := ⟨1977021107, 1977021107, "Order", "1977-02-11", false, false, false,
+def d1977021107 : Doc := ⟨1977021107, 1977021107, "Royal decree", "1977-02-11", true, false, false,
   .leaf⟩
 
 def d1977021108 : Doc := ⟨1977021108, 1977021108, "Royal decree", "1977-02-11", true, false, false,
   .leaf⟩
 
-def d1977021109 : Doc := ⟨1977021109, 1977021109, "Order", "1977-02-11", false, false, false,
+def d1977021109 : Doc := ⟨1977021109, 1977021109, "Ministerial order, issuer unclassified", "1977-02-11", false, false, false,
   .leaf⟩
 
 def d1977021110 : Doc := ⟨1977021110, 1977021110, "Law", "1977-02-11", false, false, false,
@@ -825,43 +825,43 @@ def d1977021110 : Doc := ⟨1977021110, 1977021110, "Law", "1977-02-11", false, 
 def d1977021111 : Doc := ⟨1977021111, 1977021111, "Law", "1977-02-11", false, false, false,
   .leaf⟩
 
-def d1977021401 : Doc := ⟨1977021401, 1977021401, "Order", "1977-02-14", false, false, false,
+def d1977021401 : Doc := ⟨1977021401, 1977021401, "Royal decree", "1977-02-14", true, false, false,
   .leaf⟩
 
 def d1977021402 : Doc := ⟨1977021402, 1977021402, "Royal decree", "1977-02-14", true, false, false,
   .leaf⟩
 
-def d1977021403 : Doc := ⟨1977021403, 1977021403, "Order", "1977-02-14", false, false, false,
+def d1977021403 : Doc := ⟨1977021403, 1977021403, "Ministerial order, issuer unclassified", "1977-02-14", false, false, false,
   .leaf⟩
 
-def d1977021404 : Doc := ⟨1977021404, 1977021404, "Order", "1977-02-14", false, false, false,
+def d1977021404 : Doc := ⟨1977021404, 1977021404, "Ministerial order, issuer unclassified", "1977-02-14", false, false, false,
   .leaf⟩
 
-def d1977021405 : Doc := ⟨1977021405, 1977021405, "Order", "1977-02-14", false, false, false,
+def d1977021405 : Doc := ⟨1977021405, 1977021405, "Ministerial order, issuer unclassified", "1977-02-14", false, false, false,
   .leaf⟩
 
 def d1977021501 : Doc := ⟨1977021501, 1977021501, "Royal decree", "1977-02-15", true, false, false,
   .leaf⟩
 
-def d1977021502 : Doc := ⟨1977021502, 1977021502, "Order", "1977-02-15", false, false, false,
+def d1977021502 : Doc := ⟨1977021502, 1977021502, "Royal decree", "1977-02-15", true, false, false,
   .leaf⟩
 
-def d1977021503 : Doc := ⟨1977021503, 1977021503, "Order", "1977-02-15", false, false, false,
+def d1977021503 : Doc := ⟨1977021503, 1977021503, "Royal decree", "1977-02-15", true, false, false,
   .leaf⟩
 
 def d1977021504 : Doc := ⟨1977021504, 1977021504, "Royal decree", "1977-02-15", true, false, false,
   .leaf⟩
 
-def d1977021505 : Doc := ⟨1977021505, 1977021505, "Order", "1977-02-15", false, true, false,
+def d1977021505 : Doc := ⟨1977021505, 1977021505, "Royal decree", "1977-02-15", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf))⟩
 
-def d1977021506 : Doc := ⟨1977021506, 1977021506, "Order", "1977-02-15", false, false, false,
+def d1977021506 : Doc := ⟨1977021506, 1977021506, "Royal decree", "1977-02-15", true, false, false,
   .leaf⟩
 
 def d1977021507 : Doc := ⟨1977021507, 1977021507, "Royal decree", "1977-02-15", true, false, false,
   .leaf⟩
 
-def d1977021508 : Doc := ⟨1977021508, 1977021508, "Order", "1977-02-15", false, false, false,
+def d1977021508 : Doc := ⟨1977021508, 1977021508, "Royal decree", "1977-02-15", true, false, false,
   .leaf⟩
 
 def d1977021509 : Doc := ⟨1977021509, 1977021509, "Royal decree", "1977-02-15", true, false, false,
@@ -870,25 +870,25 @@ def d1977021509 : Doc := ⟨1977021509, 1977021509, "Royal decree", "1977-02-15"
 def d1977021510 : Doc := ⟨1977021510, 1977021510, "Royal decree", "1977-02-15", true, false, false,
   .leaf⟩
 
-def d1977021511 : Doc := ⟨1977021511, 1977021511, "Order", "1977-02-15", false, false, false,
+def d1977021511 : Doc := ⟨1977021511, 1977021511, "Royal decree", "1977-02-15", true, false, false,
   .leaf⟩
 
-def d1977021512 : Doc := ⟨1977021512, 1977021512, "Order", "1977-02-15", false, false, false,
+def d1977021512 : Doc := ⟨1977021512, 1977021512, "Royal decree", "1977-02-15", true, false, false,
   .leaf⟩
 
-def d1977021513 : Doc := ⟨1977021513, 1977021513, "Order", "1977-02-15", false, false, false,
+def d1977021513 : Doc := ⟨1977021513, 1977021513, "Royal decree", "1977-02-15", true, false, false,
   .leaf⟩
 
-def d1977021514 : Doc := ⟨1977021514, 1977021514, "Order", "1977-02-15", false, false, false,
+def d1977021514 : Doc := ⟨1977021514, 1977021514, "Royal decree", "1977-02-15", true, false, false,
   .leaf⟩
 
-def d1977021515 : Doc := ⟨1977021515, 1977021515, "Order", "1977-02-15", false, false, false,
+def d1977021515 : Doc := ⟨1977021515, 1977021515, "Royal decree", "1977-02-15", true, false, false,
   .leaf⟩
 
 def d1977021516 : Doc := ⟨1977021516, 1977021516, "Ministerial order, issuer unclassified", "1977-02-15", false, false, false,
   .leaf⟩
 
-def d1977021517 : Doc := ⟨1977021517, 1977021517, "Order", "1977-02-15", false, false, false,
+def d1977021517 : Doc := ⟨1977021517, 1977021517, "Ministerial order, issuer unclassified", "1977-02-15", false, false, false,
   .leaf⟩
 
 def d1977021518 : Doc := ⟨1977021518, 1977021518, "Royal decree", "1977-02-15", true, false, false,
@@ -900,16 +900,16 @@ def d1977021519 : Doc := ⟨1977021519, 1977021519, "Royal decree", "1977-02-15"
 def d1977021601 : Doc := ⟨1977021601, 1977021601, "Law", "1977-02-16", false, false, false,
   .leaf⟩
 
-def d1977021602 : Doc := ⟨1977021602, 1977021602, "Order", "1977-02-16", false, false, false,
+def d1977021602 : Doc := ⟨1977021602, 1977021602, "Royal decree", "1977-02-16", true, false, false,
   .leaf⟩
 
-def d1977021603 : Doc := ⟨1977021603, 1977021603, "Order", "1977-02-16", false, false, false,
+def d1977021603 : Doc := ⟨1977021603, 1977021603, "Royal decree", "1977-02-16", true, false, false,
   .leaf⟩
 
-def d1977021604 : Doc := ⟨1977021604, 1977021604, "Order", "1977-02-16", false, false, false,
+def d1977021604 : Doc := ⟨1977021604, 1977021604, "Royal decree", "1977-02-16", true, false, false,
   .leaf⟩
 
-def d1977021605 : Doc := ⟨1977021605, 1977021605, "Order", "1977-02-16", false, true, false,
+def d1977021605 : Doc := ⟨1977021605, 1977021605, "Royal decree", "1977-02-16", true, true, false,
   .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ (.node .leaf ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf)) ⟨"article", "15", 15, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "16", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "17", 17, 0, true, [], 0⟩ (.node .leaf ⟨"article", "18", 18, 0, true, [], 0⟩ .leaf)))⟩
 
 def d1977021606 : Doc := ⟨1977021606, 1977021606, "Law", "1977-02-16", false, false, false,
@@ -918,7 +918,7 @@ def d1977021606 : Doc := ⟨1977021606, 1977021606, "Law", "1977-02-16", false, 
 def d1977021608 : Doc := ⟨1977021608, 1977021608, "Law", "1977-02-16", false, false, false,
   .leaf⟩
 
-def d1977021609 : Doc := ⟨1977021609, 1977021609, "Order", "1977-02-16", false, false, false,
+def d1977021609 : Doc := ⟨1977021609, 1977021609, "Ministerial order, issuer unclassified", "1977-02-16", false, false, false,
   .leaf⟩
 
 def d1977021610 : Doc := ⟨1977021610, 1977021610, "Royal decree", "1977-02-16", true, false, false,
@@ -951,10 +951,10 @@ def d1977021618 : Doc := ⟨1977021618, 1977021618, "Royal decree", "1977-02-16"
 def d1977021619 : Doc := ⟨1977021619, 1977021619, "Royal decree", "1977-02-16", true, false, false,
   .leaf⟩
 
-def d1977021620 : Doc := ⟨1977021620, 1977021620, "Order", "1977-02-16", false, false, false,
+def d1977021620 : Doc := ⟨1977021620, 1977021620, "Ministerial order, issuer unclassified", "1977-02-16", false, false, false,
   .leaf⟩
 
-def d1977021701 : Doc := ⟨1977021701, 1977021701, "Order", "1977-02-17", false, false, false,
+def d1977021701 : Doc := ⟨1977021701, 1977021701, "Royal decree", "1977-02-17", true, false, false,
   .leaf⟩
 
 def d1977021702 : Doc := ⟨1977021702, 1977021702, "Royal decree", "1977-02-17", true, false, false,
@@ -966,10 +966,10 @@ def d1977021703 : Doc := ⟨1977021703, 1977021703, "Royal decree", "1977-02-17"
 def d1977021704 : Doc := ⟨1977021704, 1977021704, "Royal decree", "1977-02-17", true, false, false,
   .leaf⟩
 
-def d1977021705 : Doc := ⟨1977021705, 1977021705, "Order", "1977-02-17", false, false, false,
+def d1977021705 : Doc := ⟨1977021705, 1977021705, "Ministerial order, issuer unclassified", "1977-02-17", false, false, false,
   .leaf⟩
 
-def d1977021706 : Doc := ⟨1977021706, 1977021706, "Order", "1977-02-17", false, false, false,
+def d1977021706 : Doc := ⟨1977021706, 1977021706, "Ministerial order, issuer unclassified", "1977-02-17", false, false, false,
   .leaf⟩
 
 def d1977021707 : Doc := ⟨1977021707, 1977021707, "Royal decree", "1977-02-17", true, false, false,
@@ -978,7 +978,7 @@ def d1977021707 : Doc := ⟨1977021707, 1977021707, "Royal decree", "1977-02-17"
 def d1977021708 : Doc := ⟨1977021708, 1977021708, "Royal decree", "1977-02-17", true, false, false,
   .leaf⟩
 
-def d1977021709 : Doc := ⟨1977021709, 1977021709, "Order", "1977-02-17", false, false, false,
+def d1977021709 : Doc := ⟨1977021709, 1977021709, "Ministerial order, issuer unclassified", "1977-02-17", false, false, false,
   .leaf⟩
 
 def d1977021750 : Doc := ⟨1977021750, 1977021750, "Royal decree", "1977-02-17", true, false, false,
@@ -990,13 +990,13 @@ def d1977021802 : Doc := ⟨1977021802, 1977021802, "Law", "1977-02-18", false, 
 def d1977021803 : Doc := ⟨1977021803, 1977021803, "Law", "1977-02-18", false, false, false,
   .leaf⟩
 
-def d1977021804 : Doc := ⟨1977021804, 1977021804, "Order", "1977-02-18", false, false, false,
+def d1977021804 : Doc := ⟨1977021804, 1977021804, "Royal decree", "1977-02-18", true, false, false,
   .leaf⟩
 
-def d1977021805 : Doc := ⟨1977021805, 1977021805, "Order", "1977-02-18", false, false, false,
+def d1977021805 : Doc := ⟨1977021805, 1977021805, "Royal decree", "1977-02-18", true, false, false,
   .leaf⟩
 
-def d1977021806 : Doc := ⟨1977021806, 1977021806, "Order", "1977-02-18", false, false, false,
+def d1977021806 : Doc := ⟨1977021806, 1977021806, "Royal decree", "1977-02-18", true, false, false,
   .leaf⟩
 
 def d1977021809 : Doc := ⟨1977021809, 1977021809, "Royal decree", "1977-02-18", true, false, false,
@@ -1020,16 +1020,16 @@ def d1977021814 : Doc := ⟨1977021814, 1977021814, "Royal decree", "1977-02-18"
 def d1977021901 : Doc := ⟨1977021901, 1977021901, "Royal decree", "1977-02-19", true, false, false,
   .leaf⟩
 
-def d1977022101 : Doc := ⟨1977022101, 1977022101, "Order", "1977-02-21", false, false, false,
+def d1977022101 : Doc := ⟨1977022101, 1977022101, "Royal decree", "1977-02-21", true, false, false,
   .leaf⟩
 
-def d1977022102 : Doc := ⟨1977022102, 1977022102, "Order", "1977-02-21", false, false, false,
+def d1977022102 : Doc := ⟨1977022102, 1977022102, "Royal decree", "1977-02-21", true, false, false,
   .leaf⟩
 
-def d1977022103 : Doc := ⟨1977022103, 1977022103, "Order", "1977-02-21", false, false, false,
+def d1977022103 : Doc := ⟨1977022103, 1977022103, "Royal decree", "1977-02-21", true, false, false,
   .leaf⟩
 
-def d1977022104 : Doc := ⟨1977022104, 1977022104, "Order", "1977-02-21", false, false, false,
+def d1977022104 : Doc := ⟨1977022104, 1977022104, "Royal decree", "1977-02-21", true, false, false,
   .leaf⟩
 
 def d1977022105 : Doc := ⟨1977022105, 1977022105, "Ministerial order, issuer unclassified", "1977-02-21", false, false, false,
@@ -1053,55 +1053,55 @@ def d1977022110 : Doc := ⟨1977022110, 1977022110, "Ministerial order, issuer u
 def d1977022111 : Doc := ⟨1977022111, 1977022111, "Ministerial order, issuer unclassified", "1977-02-21", false, false, false,
   .leaf⟩
 
-def d1977022201 : Doc := ⟨1977022201, 1977022201, "Order", "1977-02-22", false, false, false,
+def d1977022201 : Doc := ⟨1977022201, 1977022201, "Royal decree", "1977-02-22", true, false, false,
   .leaf⟩
 
-def d1977022202 : Doc := ⟨1977022202, 1977022202, "Order", "1977-02-22", false, false, false,
+def d1977022202 : Doc := ⟨1977022202, 1977022202, "Royal decree", "1977-02-22", true, false, false,
   .leaf⟩
 
 def d1977022203 : Doc := ⟨1977022203, 1977022203, "Law", "1977-02-22", false, false, false,
   .leaf⟩
 
-def d1977022204 : Doc := ⟨1977022204, 1977022204, "Order", "1977-02-22", false, true, false,
+def d1977022204 : Doc := ⟨1977022204, 1977022204, "Royal decree", "1977-02-22", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d1977022205 : Doc := ⟨1977022205, 1977022205, "Royal decree", "1977-02-22", true, false, false,
   .leaf⟩
 
-def d1977022206 : Doc := ⟨1977022206, 1977022206, "Order", "1977-02-22", false, false, false,
+def d1977022206 : Doc := ⟨1977022206, 1977022206, "Ministerial order, issuer unclassified", "1977-02-22", false, false, false,
   .leaf⟩
 
-def d1977022207 : Doc := ⟨1977022207, 1977022207, "Order", "1977-02-22", false, false, false,
+def d1977022207 : Doc := ⟨1977022207, 1977022207, "Ministerial order, issuer unclassified", "1977-02-22", false, false, false,
   .leaf⟩
 
-def d1977022208 : Doc := ⟨1977022208, 1977022208, "Order", "1977-02-22", false, false, false,
+def d1977022208 : Doc := ⟨1977022208, 1977022208, "Ministerial order, issuer unclassified", "1977-02-22", false, false, false,
   .leaf⟩
 
 def d1977022301 : Doc := ⟨1977022301, 1977022301, "Royal decree", "1977-02-23", true, false, false,
   .leaf⟩
 
-def d1977022302 : Doc := ⟨1977022302, 1977022302, "Order", "1977-02-23", false, true, false,
+def d1977022302 : Doc := ⟨1977022302, 1977022302, "Royal decree", "1977-02-23", true, true, false,
   .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ (.node .leaf ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf)) ⟨"article", "15", 15, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "16", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf) ⟨"article", "18", 18, 0, true, [], 0⟩ (.node .leaf ⟨"article", "19", 19, 0, true, [], 0⟩ .leaf)))⟩
 
-def d1977022303 : Doc := ⟨1977022303, 1977022303, "Order", "1977-02-23", false, false, false,
+def d1977022303 : Doc := ⟨1977022303, 1977022303, "Royal decree", "1977-02-23", true, false, false,
   .leaf⟩
 
-def d1977022304 : Doc := ⟨1977022304, 1977022304, "Order", "1977-02-23", false, true, false,
+def d1977022304 : Doc := ⟨1977022304, 1977022304, "Royal decree", "1977-02-23", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d1977022305 : Doc := ⟨1977022305, 1977022305, "Order", "1977-02-23", false, false, false,
+def d1977022305 : Doc := ⟨1977022305, 1977022305, "Royal decree", "1977-02-23", true, false, false,
   .leaf⟩
 
 def d1977022306 : Doc := ⟨1977022306, 1977022306, "Law", "1977-02-23", false, false, false,
   .leaf⟩
 
-def d1977022308 : Doc := ⟨1977022308, 1977022308, "Order", "1977-02-23", false, false, false,
+def d1977022308 : Doc := ⟨1977022308, 1977022308, "Royal decree", "1977-02-23", true, false, false,
   .leaf⟩
 
-def d1977022309 : Doc := ⟨1977022309, 1977022309, "Order", "1977-02-23", false, false, false,
+def d1977022309 : Doc := ⟨1977022309, 1977022309, "Royal decree", "1977-02-23", true, false, false,
   .leaf⟩
 
-def d1977022320 : Doc := ⟨1977022320, 1977022320, "Order", "1977-02-23", false, false, false,
+def d1977022320 : Doc := ⟨1977022320, 1977022320, "Royal decree", "1977-02-23", true, false, false,
   .leaf⟩
 
 def d1977022321 : Doc := ⟨1977022321, 1977022321, "Ministerial order, issuer unclassified", "1977-02-23", false, false, false,
@@ -1110,64 +1110,64 @@ def d1977022321 : Doc := ⟨1977022321, 1977022321, "Ministerial order, issuer u
 def d1977022322 : Doc := ⟨1977022322, 1977022322, "Royal decree", "1977-02-23", true, false, false,
   .leaf⟩
 
-def d1977022323 : Doc := ⟨1977022323, 1977022323, "Order", "1977-02-23", false, false, false,
+def d1977022323 : Doc := ⟨1977022323, 1977022323, "Ministerial order, issuer unclassified", "1977-02-23", false, false, false,
   .leaf⟩
 
-def d1977022401 : Doc := ⟨1977022401, 1977022401, "Order", "1977-02-24", false, false, false,
+def d1977022401 : Doc := ⟨1977022401, 1977022401, "Royal decree", "1977-02-24", true, false, false,
   .leaf⟩
 
-def d1977022403 : Doc := ⟨1977022403, 1977022403, "Order", "1977-02-24", false, true, false,
+def d1977022403 : Doc := ⟨1977022403, 1977022403, "Royal decree", "1977-02-24", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d1977022405 : Doc := ⟨1977022405, 1977022405, "Order", "1977-02-24", false, false, false,
+def d1977022405 : Doc := ⟨1977022405, 1977022405, "Royal decree", "1977-02-24", true, false, false,
   .leaf⟩
 
-def d1977022406 : Doc := ⟨1977022406, 1977022406, "Order", "1977-02-24", false, false, false,
+def d1977022406 : Doc := ⟨1977022406, 1977022406, "Royal decree", "1977-02-24", true, false, false,
   .leaf⟩
 
-def d1977022408 : Doc := ⟨1977022408, 1977022408, "Order", "1977-02-24", false, true, false,
+def d1977022408 : Doc := ⟨1977022408, 1977022408, "Royal decree", "1977-02-24", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "4bis", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d1977022410 : Doc := ⟨1977022410, 1977022410, "Order", "1977-02-24", false, false, false,
+def d1977022410 : Doc := ⟨1977022410, 1977022410, "Royal decree", "1977-02-24", true, false, false,
   .leaf⟩
 
 def d1977022450 : Doc := ⟨1977022450, 1977022450, "Law", "1977-02-24", false, false, false,
   .leaf⟩
 
-def d1977022501 : Doc := ⟨1977022501, 1977022501, "Order", "1977-02-25", false, false, false,
+def d1977022501 : Doc := ⟨1977022501, 1977022501, "Royal decree", "1977-02-25", true, false, false,
   .leaf⟩
 
-def d1977022502 : Doc := ⟨1977022502, 1977022502, "Order", "1977-02-25", false, false, false,
+def d1977022502 : Doc := ⟨1977022502, 1977022502, "Royal decree", "1977-02-25", true, false, false,
   .leaf⟩
 
-def d1977022503 : Doc := ⟨1977022503, 1977022503, "Order", "1977-02-25", false, false, false,
+def d1977022503 : Doc := ⟨1977022503, 1977022503, "Royal decree", "1977-02-25", true, false, false,
   .leaf⟩
 
-def d1977022505 : Doc := ⟨1977022505, 1977022505, "Order", "1977-02-25", false, false, false,
+def d1977022505 : Doc := ⟨1977022505, 1977022505, "Ministerial order, issuer unclassified", "1977-02-25", false, false, false,
   .leaf⟩
 
-def d1977022507 : Doc := ⟨1977022507, 1977022507, "Order", "1977-02-25", false, false, false,
+def d1977022507 : Doc := ⟨1977022507, 1977022507, "Ministerial order, issuer unclassified", "1977-02-25", false, false, false,
   .leaf⟩
 
-def d1977022508 : Doc := ⟨1977022508, 1977022508, "Order", "1977-02-25", false, false, false,
+def d1977022508 : Doc := ⟨1977022508, 1977022508, "Ministerial order, issuer unclassified", "1977-02-25", false, false, false,
   .leaf⟩
 
 def d1977022509 : Doc := ⟨1977022509, 1977022509, "Ministerial order, issuer unclassified", "1977-02-25", false, false, false,
   .leaf⟩
 
-def d1977022801 : Doc := ⟨1977022801, 1977022801, "Order", "1977-02-28", false, false, false,
+def d1977022801 : Doc := ⟨1977022801, 1977022801, "Royal decree", "1977-02-28", true, false, false,
   .leaf⟩
 
-def d1977022802 : Doc := ⟨1977022802, 1977022802, "Order", "1977-02-28", false, false, false,
+def d1977022802 : Doc := ⟨1977022802, 1977022802, "Royal decree", "1977-02-28", true, false, false,
   .leaf⟩
 
-def d1977022803 : Doc := ⟨1977022803, 1977022803, "Order", "1977-02-28", false, true, false,
+def d1977022803 : Doc := ⟨1977022803, 1977022803, "Royal decree", "1977-02-28", true, true, false,
   .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ (.node .leaf ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf)) ⟨"article", "15", 15, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "16", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "17", 17, 0, true, [], 0⟩ (.node .leaf ⟨"article", "18", 18, 0, true, [], 0⟩ .leaf)))⟩
 
-def d1977022804 : Doc := ⟨1977022804, 1977022804, "Order", "1977-02-28", false, false, false,
+def d1977022804 : Doc := ⟨1977022804, 1977022804, "Royal decree", "1977-02-28", true, false, false,
   .leaf⟩
 
-def d1977022805 : Doc := ⟨1977022805, 1977022805, "Order", "1977-02-28", false, false, false,
+def d1977022805 : Doc := ⟨1977022805, 1977022805, "Royal decree", "1977-02-28", true, false, false,
   .leaf⟩
 
 def d1977022807 : Doc := ⟨1977022807, 1977022807, "Royal decree", "1977-02-28", true, false, false,
@@ -1176,28 +1176,28 @@ def d1977022807 : Doc := ⟨1977022807, 1977022807, "Royal decree", "1977-02-28"
 def d1977022808 : Doc := ⟨1977022808, 1977022808, "Ministerial order, issuer unclassified", "1977-02-28", false, false, false,
   .leaf⟩
 
-def d1977022809 : Doc := ⟨1977022809, 1977022809, "Order", "1977-02-28", false, false, false,
+def d1977022809 : Doc := ⟨1977022809, 1977022809, "Ministerial order, issuer unclassified", "1977-02-28", false, false, false,
   .leaf⟩
 
-def d1977022810 : Doc := ⟨1977022810, 1977022810, "Order", "1977-02-28", false, false, false,
+def d1977022810 : Doc := ⟨1977022810, 1977022810, "Ministerial order, issuer unclassified", "1977-02-28", false, false, false,
   .leaf⟩
 
-def d1977022812 : Doc := ⟨1977022812, 1977022812, "Order", "1977-02-28", false, false, false,
+def d1977022812 : Doc := ⟨1977022812, 1977022812, "Ministerial order, issuer unclassified", "1977-02-28", false, false, false,
   .leaf⟩
 
 def d1977022813 : Doc := ⟨1977022813, 1977022813, "Royal decree", "1977-02-28", true, false, false,
   .leaf⟩
 
-def d1977022815 : Doc := ⟨1977022815, 1977022815, "Order", "1977-02-28", false, false, false,
+def d1977022815 : Doc := ⟨1977022815, 1977022815, "Ministerial order, issuer unclassified", "1977-02-28", false, false, false,
   .leaf⟩
 
-def d1977030102 : Doc := ⟨1977030102, 1977030102, "Order", "1977-03-01", false, false, false,
+def d1977030102 : Doc := ⟨1977030102, 1977030102, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
 def d1977030103 : Doc := ⟨1977030103, 1977030103, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
-def d1977030104 : Doc := ⟨1977030104, 1977030104, "Order", "1977-03-01", false, false, false,
+def d1977030104 : Doc := ⟨1977030104, 1977030104, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
 def d1977030105 : Doc := ⟨1977030105, 1977030105, "Law", "1977-03-01", false, false, false,
@@ -1206,7 +1206,7 @@ def d1977030105 : Doc := ⟨1977030105, 1977030105, "Law", "1977-03-01", false, 
 def d1977030106 : Doc := ⟨1977030106, 1977030106, "Law", "1977-03-01", false, false, false,
   .leaf⟩
 
-def d1977030107 : Doc := ⟨1977030107, 1977030107, "Order", "1977-03-01", false, false, false,
+def d1977030107 : Doc := ⟨1977030107, 1977030107, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
 def d1977030108 : Doc := ⟨1977030108, 1977030108, "Law", "1977-03-01", false, false, false,
@@ -1218,43 +1218,43 @@ def d1977030109 : Doc := ⟨1977030109, 1977030109, "Law", "1977-03-01", false, 
 def d1977030110 : Doc := ⟨1977030110, 1977030110, "Law", "1977-03-01", false, false, false,
   .leaf⟩
 
-def d1977030111 : Doc := ⟨1977030111, 1977030111, "Order", "1977-03-01", false, false, false,
+def d1977030111 : Doc := ⟨1977030111, 1977030111, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
-def d1977030112 : Doc := ⟨1977030112, 1977030112, "Order", "1977-03-01", false, true, false,
+def d1977030112 : Doc := ⟨1977030112, 1977030112, "Royal decree", "1977-03-01", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 11, 0, true, [], 0⟩ .leaf))⟩
 
-def d1977030113 : Doc := ⟨1977030113, 1977030113, "Order", "1977-03-01", false, false, false,
+def d1977030113 : Doc := ⟨1977030113, 1977030113, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
-def d1977030114 : Doc := ⟨1977030114, 1977030114, "Order", "1977-03-01", false, false, false,
+def d1977030114 : Doc := ⟨1977030114, 1977030114, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
-def d1977030115 : Doc := ⟨1977030115, 1977030115, "Order", "1977-03-01", false, false, false,
+def d1977030115 : Doc := ⟨1977030115, 1977030115, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
-def d1977030116 : Doc := ⟨1977030116, 1977030116, "Order", "1977-03-01", false, false, false,
+def d1977030116 : Doc := ⟨1977030116, 1977030116, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
-def d1977030117 : Doc := ⟨1977030117, 1977030117, "Order", "1977-03-01", false, false, false,
+def d1977030117 : Doc := ⟨1977030117, 1977030117, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
-def d1977030118 : Doc := ⟨1977030118, 1977030118, "Order", "1977-03-01", false, false, false,
+def d1977030118 : Doc := ⟨1977030118, 1977030118, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
 def d1977030119 : Doc := ⟨1977030119, 1977030119, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
-def d1977030120 : Doc := ⟨1977030120, 1977030120, "Order", "1977-03-01", false, false, false,
+def d1977030120 : Doc := ⟨1977030120, 1977030120, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
 def d1977030121 : Doc := ⟨1977030121, 1977030121, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
-def d1977030122 : Doc := ⟨1977030122, 1977030122, "Order", "1977-03-01", false, false, false,
+def d1977030122 : Doc := ⟨1977030122, 1977030122, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
-def d1977030123 : Doc := ⟨1977030123, 1977030123, "Order", "1977-03-01", false, false, false,
+def d1977030123 : Doc := ⟨1977030123, 1977030123, "Royal decree", "1977-03-01", true, false, false,
   .leaf⟩
 
 def d1977030130 : Doc := ⟨1977030130, 1977030130, "Royal decree", "1977-03-01", true, false, false,
@@ -1272,31 +1272,31 @@ def d1977030137 : Doc := ⟨1977030137, 1977030137, "Royal decree", "1977-03-01"
 def d1977030138 : Doc := ⟨1977030138, 1977030138, "Ministerial order, issuer unclassified", "1977-03-01", false, false, false,
   .leaf⟩
 
-def d1977030201 : Doc := ⟨1977030201, 1977030201, "Order", "1977-03-02", false, false, false,
+def d1977030201 : Doc := ⟨1977030201, 1977030201, "Royal decree", "1977-03-02", true, false, false,
   .leaf⟩
 
-def d1977030202 : Doc := ⟨1977030202, 1977030202, "Order", "1977-03-02", false, false, false,
+def d1977030202 : Doc := ⟨1977030202, 1977030202, "Royal decree", "1977-03-02", true, false, false,
   .leaf⟩
 
-def d1977030204 : Doc := ⟨1977030204, 1977030204, "Order", "1977-03-02", false, false, false,
+def d1977030204 : Doc := ⟨1977030204, 1977030204, "Royal decree", "1977-03-02", true, false, false,
   .leaf⟩
 
-def d1977030205 : Doc := ⟨1977030205, 1977030205, "Order", "1977-03-02", false, false, false,
+def d1977030205 : Doc := ⟨1977030205, 1977030205, "Royal decree", "1977-03-02", true, false, false,
   .leaf⟩
 
-def d1977030206 : Doc := ⟨1977030206, 1977030206, "Order", "1977-03-02", false, false, false,
+def d1977030206 : Doc := ⟨1977030206, 1977030206, "Royal decree", "1977-03-02", true, false, false,
   .leaf⟩
 
-def d1977030207 : Doc := ⟨1977030207, 1977030207, "Order", "1977-03-02", false, false, false,
+def d1977030207 : Doc := ⟨1977030207, 1977030207, "Royal decree", "1977-03-02", true, false, false,
   .leaf⟩
 
-def d1977030208 : Doc := ⟨1977030208, 1977030208, "Order", "1977-03-02", false, false, false,
+def d1977030208 : Doc := ⟨1977030208, 1977030208, "Royal decree", "1977-03-02", true, false, false,
   .leaf⟩
 
 def d1977030209 : Doc := ⟨1977030209, 1977030209, "Royal decree", "1977-03-02", true, false, false,
   .leaf⟩
 
-def d1977030210 : Doc := ⟨1977030210, 1977030210, "Order", "1977-03-02", false, false, false,
+def d1977030210 : Doc := ⟨1977030210, 1977030210, "Royal decree", "1977-03-02", true, false, false,
   .leaf⟩
 
 def d1977030211 : Doc := ⟨1977030211, 1977030211, "Royal decree", "1977-03-02", true, false, false,
@@ -1305,13 +1305,13 @@ def d1977030211 : Doc := ⟨1977030211, 1977030211, "Royal decree", "1977-03-02"
 def d1977030212 : Doc := ⟨1977030212, 1977030212, "Royal decree", "1977-03-02", true, false, false,
   .leaf⟩
 
-def d1977030213 : Doc := ⟨1977030213, 1977030213, "Order", "1977-03-02", false, false, false,
+def d1977030213 : Doc := ⟨1977030213, 1977030213, "Royal decree", "1977-03-02", true, false, false,
   .leaf⟩
 
 def d1977030215 : Doc := ⟨1977030215, 1977030215, "Royal decree", "1977-03-02", true, false, false,
   .leaf⟩
 
-def d1977030216 : Doc := ⟨1977030216, 1977030216, "Order", "1977-03-02", false, false, false,
+def d1977030216 : Doc := ⟨1977030216, 1977030216, "Ministerial order, issuer unclassified", "1977-03-02", false, false, false,
   .leaf⟩
 
 def d1977030217 : Doc := ⟨1977030217, 1977030217, "Royal decree", "1977-03-02", true, false, false,
@@ -1323,40 +1323,40 @@ def d1977030218 : Doc := ⟨1977030218, 1977030218, "Ministerial order, issuer u
 def d1977030219 : Doc := ⟨1977030219, 1977030219, "Ministerial order, issuer unclassified", "1977-03-02", false, false, false,
   .leaf⟩
 
-def d1977030250 : Doc := ⟨1977030250, 1977030250, "Order", "1977-03-02", false, true, false,
+def d1977030250 : Doc := ⟨1977030250, 1977030250, "Royal decree", "1977-03-02", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf))⟩
 
-def d1977030303 : Doc := ⟨1977030303, 1977030303, "Order", "1977-03-03", false, false, false,
+def d1977030303 : Doc := ⟨1977030303, 1977030303, "Royal decree", "1977-03-03", true, false, false,
   .leaf⟩
 
-def d1977030304 : Doc := ⟨1977030304, 1977030304, "Order", "1977-03-03", false, false, false,
+def d1977030304 : Doc := ⟨1977030304, 1977030304, "Royal decree", "1977-03-03", true, false, false,
   .leaf⟩
 
-def d1977030305 : Doc := ⟨1977030305, 1977030305, "Order", "1977-03-03", false, false, false,
+def d1977030305 : Doc := ⟨1977030305, 1977030305, "Royal decree", "1977-03-03", true, false, false,
   .leaf⟩
 
-def d1977030306 : Doc := ⟨1977030306, 1977030306, "Order", "1977-03-03", false, false, false,
+def d1977030306 : Doc := ⟨1977030306, 1977030306, "Royal decree", "1977-03-03", true, false, false,
   .leaf⟩
 
-def d1977030307 : Doc := ⟨1977030307, 1977030307, "Order", "1977-03-03", false, false, false,
+def d1977030307 : Doc := ⟨1977030307, 1977030307, "Royal decree", "1977-03-03", true, false, false,
   .leaf⟩
 
-def d1977030308 : Doc := ⟨1977030308, 1977030308, "Order", "1977-03-03", false, true, false,
+def d1977030308 : Doc := ⟨1977030308, 1977030308, "Royal decree", "1977-03-03", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d1977030309 : Doc := ⟨1977030309, 1977030309, "Order", "1977-03-03", false, true, false,
+def d1977030309 : Doc := ⟨1977030309, 1977030309, "Royal decree", "1977-03-03", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d1977030352 : Doc := ⟨1977030352, 1977030352, "Order", "1977-03-03", false, false, false,
+def d1977030352 : Doc := ⟨1977030352, 1977030352, "Ministerial order, issuer unclassified", "1977-03-03", false, false, false,
   .leaf⟩
 
 def d1977030353 : Doc := ⟨1977030353, 1977030353, "Ministerial order, issuer unclassified", "1977-03-03", false, false, false,
   .leaf⟩
 
-def d1977030401 : Doc := ⟨1977030401, 1977030401, "Order", "1977-03-04", false, false, false,
+def d1977030401 : Doc := ⟨1977030401, 1977030401, "Royal decree", "1977-03-04", true, false, false,
   .leaf⟩
 
-def d1977030402 : Doc := ⟨1977030402, 1977030402, "Order", "1977-03-04", false, false, false,
+def d1977030402 : Doc := ⟨1977030402, 1977030402, "Royal decree", "1977-03-04", true, false, false,
   .leaf⟩
 
 def d1977030403 : Doc := ⟨1977030403, 1977030403, "Law", "1977-03-04", false, false, false,
@@ -1368,22 +1368,22 @@ def d1977030404 : Doc := ⟨1977030404, 1977030404, "Royal decree", "1977-03-04"
 def d1977030405 : Doc := ⟨1977030405, 1977030405, "Royal decree", "1977-03-04", true, false, false,
   .leaf⟩
 
-def d1977030406 : Doc := ⟨1977030406, 1977030406, "Order", "1977-03-04", false, false, false,
+def d1977030406 : Doc := ⟨1977030406, 1977030406, "Royal decree", "1977-03-04", true, false, false,
   .leaf⟩
 
-def d1977030407 : Doc := ⟨1977030407, 1977030407, "Order", "1977-03-04", false, false, false,
+def d1977030407 : Doc := ⟨1977030407, 1977030407, "Royal decree", "1977-03-04", true, false, false,
   .leaf⟩
 
-def d1977030408 : Doc := ⟨1977030408, 1977030408, "Order", "1977-03-04", false, false, false,
+def d1977030408 : Doc := ⟨1977030408, 1977030408, "Royal decree", "1977-03-04", true, false, false,
   .leaf⟩
 
-def d1977030409 : Doc := ⟨1977030409, 1977030409, "Order", "1977-03-04", false, false, false,
+def d1977030409 : Doc := ⟨1977030409, 1977030409, "Royal decree", "1977-03-04", true, false, false,
   .leaf⟩
 
-def d1977030410 : Doc := ⟨1977030410, 1977030410, "Order", "1977-03-04", false, false, false,
+def d1977030410 : Doc := ⟨1977030410, 1977030410, "Royal decree", "1977-03-04", true, false, false,
   .leaf⟩
 
-def d1977030411 : Doc := ⟨1977030411, 1977030411, "Order", "1977-03-04", false, false, false,
+def d1977030411 : Doc := ⟨1977030411, 1977030411, "Royal decree", "1977-03-04", true, false, false,
   .leaf⟩
 
 def d1977030412 : Doc := ⟨1977030412, 1977030412, "Royal decree", "1977-03-04", true, false, false,
@@ -1404,10 +1404,10 @@ def d1977030417 : Doc := ⟨1977030417, 1977030417, "Ministerial order, issuer u
 def d1977030418 : Doc := ⟨1977030418, 1977030418, "Royal decree", "1977-03-04", true, false, false,
   .leaf⟩
 
-def d1977030419 : Doc := ⟨1977030419, 1977030419, "Order", "1977-03-04", false, false, false,
+def d1977030419 : Doc := ⟨1977030419, 1977030419, "Ministerial order, issuer unclassified", "1977-03-04", false, false, false,
   .leaf⟩
 
-def d1977030420 : Doc := ⟨1977030420, 1977030420, "Order", "1977-03-04", false, false, false,
+def d1977030420 : Doc := ⟨1977030420, 1977030420, "Ministerial order, issuer unclassified", "1977-03-04", false, false, false,
   .leaf⟩
 
 def d1977030421 : Doc := ⟨1977030421, 1977030421, "Royal decree", "1977-03-04", true, false, false,
@@ -1416,7 +1416,7 @@ def d1977030421 : Doc := ⟨1977030421, 1977030421, "Royal decree", "1977-03-04"
 def d1977030601 : Doc := ⟨1977030601, 1977030601, "Royal decree", "1977-03-06", true, false, false,
   .leaf⟩
 
-def d1977030701 : Doc := ⟨1977030701, 1977030701, "Order", "1977-03-07", false, false, false,
+def d1977030701 : Doc := ⟨1977030701, 1977030701, "Royal decree", "1977-03-07", true, false, false,
   .leaf⟩
 
 def d1977030702 : Doc := ⟨1977030702, 1977030702, "Law", "1977-03-07", false, false, false,
@@ -1425,16 +1425,16 @@ def d1977030702 : Doc := ⟨1977030702, 1977030702, "Law", "1977-03-07", false, 
 def d1977030703 : Doc := ⟨1977030703, 1977030703, "Law", "1977-03-07", false, false, false,
   .leaf⟩
 
-def d1977030704 : Doc := ⟨1977030704, 1977030704, "Order", "1977-03-07", false, false, false,
+def d1977030704 : Doc := ⟨1977030704, 1977030704, "Royal decree", "1977-03-07", true, false, false,
   .leaf⟩
 
-def d1977030705 : Doc := ⟨1977030705, 1977030705, "Order", "1977-03-07", false, false, false,
+def d1977030705 : Doc := ⟨1977030705, 1977030705, "Royal decree", "1977-03-07", true, false, false,
   .leaf⟩
 
-def d1977030706 : Doc := ⟨1977030706, 1977030706, "Order", "1977-03-07", false, false, false,
+def d1977030706 : Doc := ⟨1977030706, 1977030706, "Royal decree", "1977-03-07", true, false, false,
   .leaf⟩
 
-def d1977030707 : Doc := ⟨1977030707, 1977030707, "Order", "1977-03-07", false, false, false,
+def d1977030707 : Doc := ⟨1977030707, 1977030707, "Royal decree", "1977-03-07", true, false, false,
   .leaf⟩
 
 def d1977030710 : Doc := ⟨1977030710, 1977030710, "Royal decree", "1977-03-07", true, false, false,
@@ -1449,7 +1449,7 @@ def d1977030712 : Doc := ⟨1977030712, 1977030712, "Ministerial order, issuer u
 def d1977030713 : Doc := ⟨1977030713, 1977030713, "Royal decree", "1977-03-07", true, false, false,
   .leaf⟩
 
-def d1977030714 : Doc := ⟨1977030714, 1977030714, "Order", "1977-03-07", false, false, false,
+def d1977030714 : Doc := ⟨1977030714, 1977030714, "Royal decree", "1977-03-07", true, false, false,
   .leaf⟩
 
 def d1977030715 : Doc := ⟨1977030715, 1977030715, "Royal decree", "1977-03-07", true, false, false,
@@ -1461,31 +1461,31 @@ def d1977030716 : Doc := ⟨1977030716, 1977030716, "Royal decree", "1977-03-07"
 def d1977030801 : Doc := ⟨1977030801, 1977030801, "Royal decree", "1977-03-08", true, false, false,
   .leaf⟩
 
-def d1977030802 : Doc := ⟨1977030802, 1977030802, "Order", "1977-03-08", false, false, false,
+def d1977030802 : Doc := ⟨1977030802, 1977030802, "Royal decree", "1977-03-08", true, false, false,
   .leaf⟩
 
-def d1977030803 : Doc := ⟨1977030803, 1977030803, "Order", "1977-03-08", false, false, false,
+def d1977030803 : Doc := ⟨1977030803, 1977030803, "Royal decree", "1977-03-08", true, false, false,
   .leaf⟩
 
-def d1977030804 : Doc := ⟨1977030804, 1977030804, "Order", "1977-03-08", false, false, false,
+def d1977030804 : Doc := ⟨1977030804, 1977030804, "Royal decree", "1977-03-08", true, false, false,
   .leaf⟩
 
-def d1977030805 : Doc := ⟨1977030805, 1977030805, "Order", "1977-03-08", false, false, false,
+def d1977030805 : Doc := ⟨1977030805, 1977030805, "Royal decree", "1977-03-08", true, false, false,
   .leaf⟩
 
 def d1977030806 : Doc := ⟨1977030806, 1977030806, "Royal decree", "1977-03-08", true, false, false,
   .leaf⟩
 
-def d1977030807 : Doc := ⟨1977030807, 1977030807, "Order", "1977-03-08", false, false, false,
+def d1977030807 : Doc := ⟨1977030807, 1977030807, "Royal decree", "1977-03-08", true, false, false,
   .leaf⟩
 
 def d1977030808 : Doc := ⟨1977030808, 1977030808, "Royal decree", "1977-03-08", true, false, false,
   .leaf⟩
 
-def d1977030809 : Doc := ⟨1977030809, 1977030809, "Order", "1977-03-08", false, false, false,
+def d1977030809 : Doc := ⟨1977030809, 1977030809, "Royal decree", "1977-03-08", true, false, false,
   .leaf⟩
 
-def d1977030810 : Doc := ⟨1977030810, 1977030810, "Order", "1977-03-08", false, false, false,
+def d1977030810 : Doc := ⟨1977030810, 1977030810, "Royal decree", "1977-03-08", true, false, false,
   .leaf⟩
 
 def d1977030811 : Doc := ⟨1977030811, 1977030811, "Ministerial order, issuer unclassified", "1977-03-08", false, false, false,

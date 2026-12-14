@@ -969,7 +969,7 @@ def d1999029077 : Doc := ⟨1999029077, 1999029077, "French Community government
 def d1999029078 : Doc := ⟨1999029078, 1999029078, "French Community government order", "1998-10-21", false, false, false,
   .leaf⟩
 
-def d1999029097 : Doc := ⟨1999029097, 1999029097, "French Community order", "1999-01-14", false, true, false,
+def d1999029097 : Doc := ⟨1999029097, 1999029097, "French Community government order", "1999-01-14", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
 def d1999029104 : Doc := ⟨1999029104, 1999029104, "French Community government order", "1999-01-27", false, true, false,

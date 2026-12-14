@@ -536,7 +536,7 @@ def d2004033072 : Doc := ⟨2004033072, 2004033072, "German-speaking Community g
 def d2004033074 : Doc := ⟨2004033074, 2004033074, "German-speaking Community government order", "2000-02-10", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2004033079 : Doc := ⟨2004033079, 2004033079, "German-speaking Community order", "2004-06-18", false, true, false,
+def d2004033079 : Doc := ⟨2004033079, 2004033079, "German-speaking Community government order", "2004-06-18", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2004033088 : Doc := ⟨2004033088, 2004033088, "German-speaking Community government order", "2004-08-26", false, false, false,

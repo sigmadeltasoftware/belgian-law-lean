@@ -1023,7 +1023,7 @@ def d2016000495 : Doc := ⟨2016000495, 2016000495, "Royal decree", "2016-05-26"
 def d2016000496 : Doc := ⟨2016000496, 2016000496, "Royal decree", "2016-05-26", true, false, false,
   .leaf⟩
 
-def d2016000498 : Doc := ⟨2016000498, 2016000498, "Order", "2016-08-29", false, true, false,
+def d2016000498 : Doc := ⟨2016000498, 2016000498, "Royal decree", "2016-08-29", true, true, false,
   .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d2016000499 : Doc := ⟨2016000499, 2016000499, "Royal decree", "2016-08-03", true, true, false,

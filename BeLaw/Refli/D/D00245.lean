@@ -1389,7 +1389,7 @@ def d2003003550 : Doc := ⟨2003003550, 2003003550, "Royal decree", "2003-11-09"
 def d2003003551 : Doc := ⟨2003003551, 2003003551, "Federal ministerial decree", "2003-12-08", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2003003553 : Doc := ⟨2003003553, 2003003553, "Order", "2003-12-11", false, true, false,
+def d2003003553 : Doc := ⟨2003003553, 2003003553, "Royal decree", "2003-12-11", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d2003003556 : Doc := ⟨2003003556, 2003003556, "Royal decree", "2003-11-30", true, true, false,

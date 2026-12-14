@@ -619,7 +619,7 @@ def d1999012436 : Doc := ⟨1999012436, 1999012436, "Federal ministerial decree"
 def d1999012438 : Doc := ⟨1999012438, 1999012438, "Royal decree", "1999-06-16", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d1999012439 : Doc := ⟨1999012439, 1999012439, "Order", "1999-06-09", false, true, false,
+def d1999012439 : Doc := ⟨1999012439, 1999012439, "Royal decree", "1999-06-09", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
 def d1999012440 : Doc := ⟨1999012440, 1999012440, "Royal decree", "1999-05-26", true, true, false,

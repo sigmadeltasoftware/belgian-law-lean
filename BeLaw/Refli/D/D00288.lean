@@ -544,13 +544,13 @@ def d2009021100 : Doc := ⟨2009021100, 2009021100, "Federal ministerial decree"
 def d2009021101 : Doc := ⟨2009021101, 2009021101, "Federal ministerial decree", "2009-10-01", true, false, false,
   .leaf⟩
 
-def d2009021114 : Doc := ⟨2009021114, 2009021114, "Order", "2009-11-25", false, true, false,
+def d2009021114 : Doc := ⟨2009021114, 2009021114, "Royal decree", "2009-11-25", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2009021115 : Doc := ⟨2009021115, 2009021115, "Order", "2009-11-25", false, true, false,
+def d2009021115 : Doc := ⟨2009021115, 2009021115, "Royal decree", "2009-11-25", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2009021116 : Doc := ⟨2009021116, 2009021116, "Order", "2009-11-25", false, true, false,
+def d2009021116 : Doc := ⟨2009021116, 2009021116, "Royal decree", "2009-11-25", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d2009021117 : Doc := ⟨2009021117, 2009021117, "Royal decree", "2009-11-24", true, true, false,
@@ -1135,7 +1135,7 @@ def d2009022481 : Doc := ⟨2009022481, 2009022481, "Royal decree", "2009-09-27"
 def d2009022482 : Doc := ⟨2009022482, 2009022482, "Royal decree", "2009-09-27", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2009022491 : Doc := ⟨2009022491, 2009022491, "Order", "2009-10-02", false, true, false,
+def d2009022491 : Doc := ⟨2009022491, 2009022491, "Royal decree", "2009-10-02", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2009022494 : Doc := ⟨2009022494, 2009022494, "Royal decree", "2009-09-27", true, true, false,

@@ -1,9 +1,36 @@
+from pathlib import Path
+import tempfile
 import unittest
+from unittest.mock import patch
 
 from tools.sources import iterata
+from tools.sources.refli import Catalog, Entry
 
 
 class Archive(unittest.TestCase):
+    def test_verified_order_type_refines_only_generic_classification(self):
+        types = (
+            ("Order", "Royal decree", "Royal decree"),
+            ("Order", "Ministerial order, issuer unclassified", "Ministerial order, issuer unclassified"),
+            ("Ministerial order, issuer unclassified", "Federal ministerial decree", "Federal ministerial decree"),
+            ("Wallonia order", "Wallonia government order", "Wallonia government order"),
+            ("Wallonia order", "Brussels government order", "Wallonia order"),
+            ("Brussels government order", "Wallonia government order", "Brussels government order"),
+            ("Order", "Gazette publication", "Order"),
+            ("Law", "Royal decree", "Law"),
+        )
+        entries = tuple(Entry(f"20240000{i:02}", "2024-01-05", old, "Original authority")
+                        for i, (old, _, _) in enumerate(types))
+        recovered = tuple((old.identifier, Entry(old.identifier, old.date, found, "Archive authority"))
+                          for old, (_, found, _) in zip(entries, types))
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "archive.tar.gz"
+            path.write_bytes(b"fixture")
+            with patch.object(iterata, "archive_entries", return_value=recovered):
+                result = iterata.merge_archive(Catalog("2024-01-05", (), entries), path, "archive", "2024-01-05")
+        self.assertEqual([(e.identifier, e.kind, e.authority) for e in result.entries],
+                         [(e.identifier, expected, e.authority) for e, (_, _, expected) in zip(entries, types)])
+
     def test_exact_identity_and_article_structure(self):
         text = """---
 url: https://www.ejustice.just.fgov.be/eli/arrete/2024/01/05/2024000042/justel

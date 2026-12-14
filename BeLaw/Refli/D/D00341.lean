@@ -1318,7 +1318,7 @@ def d2015031408 : Doc := ⟨2015031408, 2015031408, "Brussels order", "2014-11-2
 def d2015031417 : Doc := ⟨2015031417, 2015031417, "Brussels government order", "2015-03-19", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2015031433 : Doc := ⟨2015031433, 2015031433, "Brussels order", "2015-07-02", false, true, false,
+def d2015031433 : Doc := ⟨2015031433, 2015031433, "Brussels government order", "2015-07-02", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
 def d2015031434 : Doc := ⟨2015031434, 2015031434, "Brussels government order", "2015-07-02", false, true, false,

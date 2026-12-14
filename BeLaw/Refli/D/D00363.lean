@@ -524,7 +524,7 @@ def d2017203740 : Doc := ⟨2017203740, 2017203740, "Wallonia government order",
 def d2017203742 : Doc := ⟨2017203742, 2017203742, "Wallonia gazette publication", "2017-05-04", false, false, false,
   .leaf⟩
 
-def d2017203745 : Doc := ⟨2017203745, 2017203745, "Wallonia order", "2017-06-29", false, true, false,
+def d2017203745 : Doc := ⟨2017203745, 2017203745, "Wallonia government order", "2017-06-29", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2017203752 : Doc := ⟨2017203752, 2017203752, "Gazette publication", "", false, false, false,

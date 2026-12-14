@@ -744,7 +744,7 @@ def d2007022708 : Doc := ⟨2007022708, 2007022708, "Royal decree", "2007-04-27"
 def d2007022709 : Doc := ⟨2007022709, 2007022709, "Royal decree", "2007-04-27", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2007022710 : Doc := ⟨2007022710, 2007022710, "Order", "2007-04-27", false, true, false,
+def d2007022710 : Doc := ⟨2007022710, 2007022710, "Royal decree", "2007-04-27", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d2007022714 : Doc := ⟨2007022714, 2007022714, "Royal decree", "2007-04-26", true, true, false,

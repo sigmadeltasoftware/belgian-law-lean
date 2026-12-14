@@ -1074,7 +1074,7 @@ def d2010000659 : Doc := ⟨2010000659, 2010000659, "Law", "1983-06-21", false, 
 def d2010000660 : Doc := ⟨2010000660, 2010000660, "Federal ministerial decree", "2010-10-13", true, false, false,
   .leaf⟩
 
-def d2010000661 : Doc := ⟨2010000661, 2010000661, "Order", "2010-11-08", false, true, false,
+def d2010000661 : Doc := ⟨2010000661, 2010000661, "Federal ministerial decree", "2010-11-08", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d2010000662 : Doc := ⟨2010000662, 2010000662, "Law", "2002-12-20", false, false, false,

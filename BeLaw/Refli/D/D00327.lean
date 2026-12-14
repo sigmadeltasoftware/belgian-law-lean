@@ -1290,7 +1290,7 @@ def d2014003179 : Doc := ⟨2014003179, 2014003179, "Royal decree", "2014-04-10"
 def d2014003180 : Doc := ⟨2014003180, 2014003180, "Gazette publication", "2014-04-10", false, false, false,
   .leaf⟩
 
-def d2014003190 : Doc := ⟨2014003190, 2014003190, "Order", "2014-04-25", false, false, false,
+def d2014003190 : Doc := ⟨2014003190, 2014003190, "Royal decree", "2014-04-25", true, false, false,
   .leaf⟩
 
 def d2014003191 : Doc := ⟨2014003191, 2014003191, "Royal decree", "2014-04-25", true, true, false,

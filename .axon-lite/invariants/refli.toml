@@ -96,6 +96,25 @@ mutation = "Accept the page even if it reports another publication identifier."
 patch = { file = "tools/sources/refli.py", symbol = "read_evidence", find = "fields.get(\"Numéro\") != entry.identifier", replace = "False" }
 
 [[declarations]]
+id = "inv:refli:archive-order-type"
+rule = "A verified archive order can refine a generic or issuer-unclassified order type while preserving specific existing jurisdictions and unresolved publication identities."
+why = "Classifying orders from the published heading makes their type searchable and countable without moving records between authorities on weaker evidence."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/iterata.py"
+symbol = "merge_archive"
+
+[[declarations.proofs]]
+id = "proof:refli:archive-order-type"
+test = "tests.test_iterata.Archive.test_verified_order_type_refines_only_generic_classification"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Replace a specific classification with an archive classification from a different jurisdiction."
+patch = { file = "tools/sources/iterata.py", symbol = "merge_archive", find = "kind=record.kind if previous.kind in refinements else previous.kind", replace = "kind=record.kind" }
+
+[[declarations]]
 id = "inv:refli:archive-identity"
 rule = "A Markdown record supplies evidence only when its archive filename, declared number and federal source link identify the same publication."
 why = "A false identifier would assign another act's dossier and article labels to a citation."

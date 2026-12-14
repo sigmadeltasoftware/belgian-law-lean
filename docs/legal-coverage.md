@@ -350,11 +350,18 @@ publication, since citations to distinct acts may share a publication.
 
 | Scope | Public observation | Frozen Lex Iterata catalog |
 |---|---|---:|
-| Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 57,401 classified as royal decrees |
-| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 9,257 classified as federal ministerial decrees |
-| Walloon orders | Justel displayed 8,026 alongside `Besluit Waalse Gewest` | 6,680 classified as Walloon government orders |
-| Brussels orders | Justel displayed 5,453 alongside `Besluit (Brussel)` | 3,314 classified as Brussels government orders |
-| German-speaking Community | DGLex listed 966 records under `DG - Erlasse` and 626 under `DG - Dekrete`. The corresponding Justel lists ended at pages 59 and 37. | 1,367 classified as government orders and 1,094 as decrees |
+| Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 100,496 classified as royal decrees |
+| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 11,646 federal and 19,065 with issuer unclassified |
+| Walloon orders | Justel displayed 8,026 alongside `Besluit Waalse Gewest` | 8,656 classified as Walloon government orders |
+| Brussels orders | Justel displayed 5,453 alongside `Besluit (Brussel)` | 4,084 classified as Brussels government orders |
+| German-speaking Community | DGLex listed 966 records under `DG - Erlasse` and 626 under `DG - Dekrete`. The corresponding Justel lists ended at pages 59 and 37. | 1,931 classified as government orders and 1,094 as decrees |
+
+Verified headings refined the type of 65,518 existing publications, including
+43,095 royal decrees, 2,389 federal ministerial decrees, 1,963 Walloon
+government orders, 750 Brussels government orders and 562 German-speaking
+Community government orders. Each refinement preserves its Gazette number.
+The [refinement audit](../results/coverage/refli-order-type-refinements.csv.gz)
+records the previous and verified types.
 
 The four Justel figures appeared on result forms that also displayed the
 10,000-result cap. The Justel ministerial category spans authorities.

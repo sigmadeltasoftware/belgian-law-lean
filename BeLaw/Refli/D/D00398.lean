@@ -1060,7 +1060,7 @@ def d2021040509 : Doc := ⟨2021040509, 2021040509, "Federal ministerial decree"
 def d2021040511 : Doc := ⟨2021040511, 2021040511, "Royal decree", "2021-01-27", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2021040515 : Doc := ⟨2021040515, 2021040515, "Brussels order", "2021-01-14", false, true, false,
+def d2021040515 : Doc := ⟨2021040515, 2021040515, "Brussels government order", "2021-01-14", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
 def d2021040516 : Doc := ⟨2021040516, 2021040516, "Gazette publication", "", false, false, false,

@@ -315,7 +315,7 @@ def d2021031141 : Doc := ⟨2021031141, 2021031141, "Wallonia government order",
 def d2021031145 : Doc := ⟨2021031145, 2021031145, "Royal decree", "2021-04-18", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2021031157 : Doc := ⟨2021031157, 2021031157, "Order", "2021-04-02", false, true, false,
+def d2021031157 : Doc := ⟨2021031157, 2021031157, "Royal decree", "2021-04-02", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
 def d2021031162 : Doc := ⟨2021031162, 2021031162, "Royal decree", "2021-04-18", true, true, false,

@@ -246,7 +246,7 @@ def d2016206304 : Doc := ⟨2016206304, 2016206304, "Royal decree", "2016-11-24"
 def d2016206307 : Doc := ⟨2016206307, 2016206307, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2016206312 : Doc := ⟨2016206312, 2016206312, "Wallonia order", "2016-12-01", false, true, false,
+def d2016206312 : Doc := ⟨2016206312, 2016206312, "Wallonia government order", "2016-12-01", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 6, 0, true, [], 0⟩ .leaf)⟩
 
 def d2016206354 : Doc := ⟨2016206354, 2016206354, "Wallonia government order", "2016-12-15", false, true, false,

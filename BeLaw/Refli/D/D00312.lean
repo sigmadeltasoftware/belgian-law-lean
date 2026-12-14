@@ -1173,7 +1173,7 @@ def d2012035415 : Doc := ⟨2012035415, 2012035415, "Flanders government order",
 def d2012035416 : Doc := ⟨2012035416, 2012035416, "Flanders government order", "2012-03-16", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2012035418 : Doc := ⟨2012035418, 2012035418, "Order", "2012-03-26", false, true, false,
+def d2012035418 : Doc := ⟨2012035418, 2012035418, "Ministerial order, issuer unclassified", "2012-03-26", false, true, false,
   .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d2012035419 : Doc := ⟨2012035419, 2012035419, "Flanders government order", "2011-12-09", false, true, false,

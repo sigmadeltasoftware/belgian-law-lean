@@ -888,7 +888,7 @@ def d2008009820 : Doc := ⟨2008009820, 2008009820, "Royal decree", "2008-09-18"
 def d2008009821 : Doc := ⟨2008009821, 2008009821, "Royal decree", "2008-09-18", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf))⟩
 
-def d2008009827 : Doc := ⟨2008009827, 2008009827, "Order", "2008-09-18", false, true, false,
+def d2008009827 : Doc := ⟨2008009827, 2008009827, "Royal decree", "2008-09-18", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d2008009832 : Doc := ⟨2008009832, 2008009832, "Royal decree", "2008-09-18", true, true, false,

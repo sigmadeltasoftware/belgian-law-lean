@@ -637,7 +637,7 @@ def d2020201135 : Doc := ⟨2020201135, 2020201135, "Gazette publication", "2020
 def d2020201140 : Doc := ⟨2020201140, 2020201140, "Wallonia gazette publication", "", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2020201173 : Doc := ⟨2020201173, 2020201173, "Order", "2020-03-19", false, true, false,
+def d2020201173 : Doc := ⟨2020201173, 2020201173, "Royal decree", "2020-03-19", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2020201174 : Doc := ⟨2020201174, 2020201174, "Wallonia government order", "2020-02-20", false, true, false,

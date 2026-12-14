@@ -1284,7 +1284,7 @@ def d1999035293 : Doc := ⟨1999035293, 1999035293, "Flanders government order",
 def d1999035294 : Doc := ⟨1999035294, 1999035294, "Flanders government order", "1999-02-02", false, false, false,
   .leaf⟩
 
-def d1999035300 : Doc := ⟨1999035300, 1999035300, "Flanders order", "1998-12-08", false, false, false,
+def d1999035300 : Doc := ⟨1999035300, 1999035300, "Flanders government order", "1998-12-08", false, false, false,
   .leaf⟩
 
 def d1999035304 : Doc := ⟨1999035304, 1999035304, "Flanders ministerial order", "1999-03-10", false, false, false,

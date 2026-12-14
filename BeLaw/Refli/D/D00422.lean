@@ -726,7 +726,7 @@ def d2023204417 : Doc := ⟨2023204417, 2023204417, "German-speaking Community g
 def d2023204418 : Doc := ⟨2023204418, 2023204418, "German-speaking Community government order", "2023-07-20", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2023204420 : Doc := ⟨2023204420, 2023204420, "German-speaking Community order", "2023-07-06", false, true, false,
+def d2023204420 : Doc := ⟨2023204420, 2023204420, "German-speaking Community ministerial order", "2023-07-06", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d2023204425 : Doc := ⟨2023204425, 2023204425, "German-speaking Community government order", "2023-05-11", false, true, false,

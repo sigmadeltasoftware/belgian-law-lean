@@ -174,7 +174,7 @@ def d2016024304 : Doc := ⟨2016024304, 2016024304, "Royal decree", "2016-12-18"
 def d2016027001 : Doc := ⟨2016027001, 2016027001, "Wallonia government order", "2015-11-19", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2016027002 : Doc := ⟨2016027002, 2016027002, "Wallonia order", "2015-12-17", false, false, false,
+def d2016027002 : Doc := ⟨2016027002, 2016027002, "Wallonia government order", "2015-12-17", false, false, false,
   .leaf⟩
 
 def d2016027003 : Doc := ⟨2016027003, 2016027003, "Wallonia government order", "2015-12-17", false, false, false,

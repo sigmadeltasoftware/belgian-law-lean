@@ -195,7 +195,7 @@ def d2012022248 : Doc := ⟨2012022248, 2012022248, "Federal ministerial decree"
 def d2012022249 : Doc := ⟨2012022249, 2012022249, "Federal ministerial decree", "2012-06-18", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2012022250 : Doc := ⟨2012022250, 2012022250, "Order", "2012-06-18", false, true, false,
+def d2012022250 : Doc := ⟨2012022250, 2012022250, "Federal ministerial decree", "2012-06-18", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d2012022251 : Doc := ⟨2012022251, 2012022251, "Federal ministerial decree", "2012-06-18", true, true, false,

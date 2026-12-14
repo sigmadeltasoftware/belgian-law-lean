@@ -13,6 +13,12 @@ MARKDOWN = re.compile(r"(?:^|/)texts/[0-9]{4}/[0-9A-Z]{2}/(" + IDENTIFIER + r")\
 FRONT_FIELD = re.compile(r"^([a-z][a-z-]*):[ \t]*(.*)$", re.M)
 ARTICLE = re.compile(r"^\*\*Art(?:icle|\.)[ \t]+([^*\n]+)\*\*[ \t]*([^\n]*)", re.M)
 CATEGORIES_BY_ELI = {kind: category for category, kind in CATEGORIES.items()}
+ORDER_REFINEMENTS = {
+    "Royal decree": ("Order",),
+    "Federal ministerial decree": ("Order", "Ministerial order, issuer unclassified"),
+    "Ministerial order, issuer unclassified": ("Order",),
+}
+REGIONAL_ORDER = re.compile(r"(.+) (?:government|ministerial) order")
 
 
 def parse_markdown(identifier: str, text: str) -> Entry | None:
@@ -102,8 +108,12 @@ def merge_archive(catalog, path, revision, snapshot_date):
             if (previous.date and record.date and previous.date != record.date
                     or previous.dossier and record.dossier and previous.dossier != record.dossier):
                 raise ValueError(f"{path}: conflicting identity for publication {identifier}")
+            refinements = ORDER_REFINEMENTS.get(record.kind, ())
+            if regional := REGIONAL_ORDER.fullmatch(record.kind):
+                refinements = (f"{regional[1]} order",)
             record = replace(previous, date=record.date or previous.date, dossier=record.dossier or previous.dossier,
-                             articles=record.articles or previous.articles)
+                             articles=record.articles or previous.articles,
+                             kind=record.kind if previous.kind in refinements else previous.kind)
         entries[identifier] = record
     if not visited or unidentified == len(visited):
         raise ValueError(f"{path}: no identifiable publications")

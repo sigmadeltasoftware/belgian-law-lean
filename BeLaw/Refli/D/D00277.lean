@@ -886,7 +886,7 @@ def d2007031112 : Doc := ⟨2007031112, 2007031112, "Brussels ministerial order"
 def d2007031118 : Doc := ⟨2007031118, 2007031118, "Brussels government order", "2007-03-01", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2007031119 : Doc := ⟨2007031119, 2007031119, "Brussels order", "2006-12-21", false, false, false,
+def d2007031119 : Doc := ⟨2007031119, 2007031119, "Brussels government order", "2006-12-21", false, false, false,
   .leaf⟩
 
 def d2007031121 : Doc := ⟨2007031121, 2007031121, "Brussels government order", "2007-03-01", false, false, false,

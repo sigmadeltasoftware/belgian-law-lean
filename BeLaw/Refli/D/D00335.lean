@@ -282,7 +282,7 @@ def d2014201981 : Doc := ⟨2014201981, 2014201981, "Royal decree", "2014-04-19"
 def d2014201984 : Doc := ⟨2014201984, 2014201984, "German-speaking Community government order", "2013-09-26", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2014201985 : Doc := ⟨2014201985, 2014201985, "German-speaking Community order", "2014-02-20", false, true, false,
+def d2014201985 : Doc := ⟨2014201985, 2014201985, "German-speaking Community government order", "2014-02-20", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
 def d2014201989 : Doc := ⟨2014201989, 2014201989, "Gazette publication", "2014-04-28", false, true, false,

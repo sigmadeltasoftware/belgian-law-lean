@@ -426,7 +426,7 @@ def d2004201041 : Doc := ⟨2004201041, 2004201041, "Royal decree", "2004-05-12"
 def d2004201042 : Doc := ⟨2004201042, 2004201042, "Royal decree", "2004-05-12", true, false, false,
   .leaf⟩
 
-def d2004201043 : Doc := ⟨2004201043, 2004201043, "Order", "2004-05-12", false, false, false,
+def d2004201043 : Doc := ⟨2004201043, 2004201043, "Royal decree", "2004-05-12", true, false, false,
   .leaf⟩
 
 def d2004201045 : Doc := ⟨2004201045, 2004201045, "Royal decree", "2004-05-12", true, false, false,

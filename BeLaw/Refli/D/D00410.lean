@@ -955,7 +955,7 @@ def d2022201603 : Doc := ⟨2022201603, 2022201603, "Gazette publication", "", f
 def d2022201604 : Doc := ⟨2022201604, 2022201604, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2022201608 : Doc := ⟨2022201608, 2022201608, "Order", "2022-03-15", false, true, false,
+def d2022201608 : Doc := ⟨2022201608, 2022201608, "Royal decree", "2022-03-15", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d2022201617 : Doc := ⟨2022201617, 2022201617, "Wallonia ministerial order", "2022-03-09", false, true, false,

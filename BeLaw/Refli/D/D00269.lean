@@ -1221,7 +1221,7 @@ def d2006023390 : Doc := ⟨2006023390, 2006023390, "Royal decree", "2006-12-28"
 def d2006023397 : Doc := ⟨2006023397, 2006023397, "Royal decree", "2006-12-14", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2006023398 : Doc := ⟨2006023398, 2006023398, "Order", "2006-12-21", false, true, false,
+def d2006023398 : Doc := ⟨2006023398, 2006023398, "Royal decree", "2006-12-21", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2006023399 : Doc := ⟨2006023399, 2006023399, "Royal decree", "2006-12-13", true, true, false,

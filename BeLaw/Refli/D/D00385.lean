@@ -523,7 +523,7 @@ def d2020020053 : Doc := ⟨2020020053, 2020020053, "Federal ministerial decree"
 def d2020020054 : Doc := ⟨2020020054, 2020020054, "Federal ministerial decree", "2020-01-14", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2020020055 : Doc := ⟨2020020055, 2020020055, "Order", "2020-01-12", false, true, false,
+def d2020020055 : Doc := ⟨2020020055, 2020020055, "Royal decree", "2020-01-12", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2020020057 : Doc := ⟨2020020057, 2020020057, "Flanders order", "2020-01-03", false, false, false,
@@ -835,7 +835,7 @@ def d2020020413 : Doc := ⟨2020020413, 2020020413, "French Community government
 def d2020020418 : Doc := ⟨2020020418, 2020020418, "Federal ministerial decree", "2020-02-28", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2020020419 : Doc := ⟨2020020419, 2020020419, "Order", "2020-02-28", false, true, false,
+def d2020020419 : Doc := ⟨2020020419, 2020020419, "Federal ministerial decree", "2020-02-28", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d2020020422 : Doc := ⟨2020020422, 2020020422, "Royal decree", "2020-02-19", true, true, false,

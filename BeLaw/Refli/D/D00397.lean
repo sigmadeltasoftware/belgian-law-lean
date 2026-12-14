@@ -1444,7 +1444,7 @@ def d2021033898 : Doc := ⟨2021033898, 2021033898, "Federal ministerial decree"
 def d2021033901 : Doc := ⟨2021033901, 2021033901, "Federal ministerial decree", "2021-11-10", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2021033902 : Doc := ⟨2021033902, 2021033902, "Order", "2021-11-10", false, true, false,
+def d2021033902 : Doc := ⟨2021033902, 2021033902, "Federal ministerial decree", "2021-11-10", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2021033914 : Doc := ⟨2021033914, 2021033914, "Royal decree", "2021-11-15", true, true, false,
