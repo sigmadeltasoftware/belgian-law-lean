@@ -50,6 +50,38 @@ mutation = "Let semantic search ignore the selected document filters."
 patch = { file = "tools/search.py", symbol = "search", find = "semantic(query, candidates, allowed)", replace = "semantic(query, candidates, None)" }
 
 [[declarations]]
+id = "inv:search:ruling-text-embeddings"
+rule = "Semantic ruling evidence comes from the same indexed decision as its identifier and can surface even when the title has no topical wording."
+why = "Judgments with generic or docket-only titles need to be discoverable through their published summaries."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_vectors.py"
+symbol = "ruling_embedding_rows"
+
+[[declarations.targets]]
+file = "tools/search_vectors.py"
+symbol = "merge_semantic_ranks"
+
+[[declarations.proofs]]
+id = "proof:search:ruling-text-embeddings"
+test = "tests.test_search.LegalSearch.test_ruling_text_vectors_keep_the_document_identity"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Include legislation rows in the ruling text embeddings."
+patch = { file = "tools/search_vectors.py", symbol = "ruling_embedding_rows", find = '''"WHERE d.kind = 'Ruling' AND t.body <> ''"''', replace = '''"WHERE t.body <> ''"''' }
+
+[[declarations.proofs]]
+id = "proof:search:semantic-summary-ranking"
+test = "tests.test_search.LegalSearch.test_ruling_text_vectors_keep_the_document_identity"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Rank titles alone even when a ruling summary matches."
+patch = { file = "tools/search_vectors.py", symbol = "merge_semantic_ranks", find = "(ruling_rank, title_rank)", replace = "(title_rank,)" }
+
+[[declarations]]
 id = "inv:search:tradcas-identity"
 rule = "A court abstract is grouped under its dated docket heading and attributed only to an ECLI that confirms the printed date."
 why = "An incorrect ECLI could let a search hit cite another decision."

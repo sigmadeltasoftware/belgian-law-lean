@@ -10,6 +10,23 @@ from tools.search import SearchDocument, build_index, search
 
 
 class LegalSearch(unittest.TestCase):
+    def test_ruling_text_vectors_keep_the_document_identity(self):
+        from tools.search_vectors import merge_semantic_ranks, ruling_embedding_rows
+
+        target = SearchDocument("constitutional-court", "122/1998", "", "", "1998-12-03", "Ruling",
+                                "fr", "122/1998", "https://example.test/122", "Les parents d'accueil demandent à être entendus.")
+        other = replace(target, identifier="123/1998", kind="Legislation")
+        empty = replace(target, identifier="124/1998", body="")
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "search.sqlite"
+            build_index(path, (other, target, empty))
+            with closing(sqlite3.connect(path)) as db:
+                self.assertEqual(list(ruling_embedding_rows(db)), [(target.body, 2)])
+                chosen = search(db, "foster parents right to be heard", kind="Ruling", language="fr", limit=1,
+                                semantic=lambda _, limit, allowed: merge_semantic_ranks([3], [2], limit), keyword=False)
+                self.assertEqual([(hit["identifier"], hit["url"], hit["excerpt"]) for hit in chosen],
+                                 [(target.identifier, target.url, target.body)])
+
     def test_codex_refresh_removes_the_disproved_number_and_keeps_title_vectors(self):
         from tools.search import refresh_codex
         from tools.sources.codex import GazetteLink

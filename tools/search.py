@@ -276,11 +276,11 @@ def main():
         command.add_argument("--council-dir", type=Path, help="Curia case-law page and cached Council of State text")
         command.add_argument("--unia-dir", type=Path, help="cached Unia case-law catalog pages")
         command.add_argument("--labour-dir", type=Path, help="cached Terra Laboris decision topic pages")
-    for name in ("model", "embed"):
-        command = commands.add_parser(name, help="download the pinned encoder" if name == "model" else
-                                      "embed the indexed titles")
+    for name, description in (("model", "download the pinned encoder"), ("embed", "embed the indexed titles"),
+                              ("embed-rulings", "embed lead excerpts from indexed rulings")):
+        command = commands.add_parser(name, help=description)
         command.add_argument("--model-dir", type=Path, default=DEFAULT_MODEL)
-        if name == "embed":
+        if name != "model":
             command.add_argument("--threads", type=int, default=6)
     query = commands.add_parser("query", help="return ranked evidence as JSON")
     query.add_argument("query")
@@ -339,16 +339,20 @@ def open_index(args):
             return {"documents": dict(connection.execute("SELECT source, count(*) FROM documents GROUP BY source")),
                     "rulings": connection.execute("SELECT count(*) FROM documents WHERE kind='Ruling'").fetchone()[0],
                     "with_body": connection.execute("SELECT count(*) FROM document_text WHERE body != ''").fetchone()[0],
-                    "vector_file": str(args.db.with_suffix(".npz"))}
-        if args.command == "embed":
+                    "vector_file": str(args.db.with_suffix(".npz")),
+                    "ruling_vector_file": str(args.db.with_suffix(".rulings.npz"))}
+        if args.command in ("embed", "embed-rulings"):
             from tools.search_vectors import embed_index
-            return embed_index(connection, generation, args.db.with_suffix(".npz"), args.model_dir, args.threads)
+            rulings = args.command == "embed-rulings"
+            path = args.db.with_suffix(".rulings.npz" if rulings else ".npz")
+            return embed_index(connection, generation, path, args.model_dir, args.threads, rulings=rulings)
         semantic = None
         vector_path = args.db.with_suffix(".npz")
         if args.mode in ("hybrid", "semantic") or (args.mode == "auto" and vector_path.exists()):
             from tools.search_vectors import semantic_search
             try:
-                semantic = semantic_search(vector_path, generation, args.model_dir)
+                ruling_path = args.db.with_suffix(".rulings.npz") if args.kind != "Legislation" else None
+                semantic = semantic_search(vector_path, generation, args.model_dir, ruling_path=ruling_path)
             except (OSError, ValueError, ImportError) as error:
                 if args.mode != "auto":
                     raise

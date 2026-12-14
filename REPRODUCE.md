@@ -360,13 +360,15 @@ python3 -m tools.search build \
 
 The SQLite index supports exact identifiers and BM25 keyword search immediately.
 For hybrid topic search, use a Python environment that supports ONNX Runtime,
-download the checksum-pinned multilingual E5 model, and build vectors once.
+download the checksum-pinned multilingual E5 model, and build the title and
+ruling excerpt vectors.
 
 ```sh
 uv venv --python 3.13 cache/search-venv
 uv pip install --python cache/search-venv/bin/python -r tools/requirements-search.txt
 cache/search-venv/bin/python -m tools.search model
 cache/search-venv/bin/python -m tools.search embed
+cache/search-venv/bin/python -m tools.search embed-rulings
 cache/search-venv/bin/python -m tools.search status
 cache/search-venv/bin/python -m tools.search query "energy contract cancellation" --limit 5
 cache/search-venv/bin/python -m tools.search query "ECLI:BE:GHCC:2025:ARR.031" --kind Ruling
@@ -385,8 +387,11 @@ Terra Laboris contributes French summaries and links to the judgment PDFs. Its
 structured dockets can be looked up directly, for example `2024/AM/337`.
 `2015/AB/1.021` and `2015/AB/1021` resolve to the same docket.
 
-Keyword search covers the indexed text. Embedding search ranks titles and court keywords
-across languages. In hybrid mode, matches to only some query terms receive
+Keyword search covers the indexed text. Embedding search ranks titles and the lead excerpt
+of each text-bearing ruling across languages. This helps find decisions catalogued only
+by their docket number. After appending records, rerun both embedding commands to
+bind the vectors to the updated index. Both commands reuse verified existing vectors.
+In hybrid mode, matches to only some query terms receive
 less weight than complete keyword matches. Use `--source`, `--language`
 or `--kind Ruling` to narrow results.
 `--mode keyword` and `--mode semantic` select one ranking method.
