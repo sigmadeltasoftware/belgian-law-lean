@@ -1,0 +1,778 @@
+[
+  {
+    "identifier": "1921101950",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1014335/VolledigDocument",
+    "sha256": "c3bf25c346fda5adaf97019ffc1ffb99a3912b5825feee64defb4e2af4c0ca05",
+    "articles": [
+      "42"
+    ]
+  },
+  {
+    "identifier": "1959052901",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1000722/VolledigDocument",
+    "sha256": "9c4a03b803f34cca814059ea0b870095d87182525f3dcc60a3e7e375bea92337",
+    "articles": [
+      "12"
+    ]
+  },
+  {
+    "identifier": "1985010577",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1000389/VolledigDocument",
+    "sha256": "e7998bc9be45bb3fdb0b82040368d0cd5f6c565800de5f8aae2b23615c02e6a7",
+    "articles": [
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1988021111",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6749/1.html?doc=3125",
+    "sha256": "18218d4945098c6c1f7affe209bf63707ba6f2a8ea346a735f4db9d643cad8d4",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "7",
+      "8",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+    ]
+  },
+  {
+    "identifier": "1989029562",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1001931/VolledigDocument",
+    "sha256": "e9ecea09fed5ec7d8df1e85096d3a709f2a8d9aece15878c6afc3867deaf7af7",
+    "articles": [
+      "27",
+      "61"
+    ]
+  },
+  {
+    "identifier": "1990029980",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1000439/VolledigDocument",
+    "sha256": "52f210fb6bd32c232eb82401b10c53532b144fa8127631aa660582e3f52f77ca",
+    "articles": [
+      "11",
+      "12",
+      "61",
+      "85",
+      "87",
+      "104",
+      "105",
+      "106",
+      "167",
+      "168"
+    ]
+  },
+  {
+    "identifier": "1992025226",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8317/1.html?doc=428",
+    "sha256": "12f3656a13d2b83222b43a77ba9459d16823155e49d9be0c7068909a402c9de8",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "35",
+      "36",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "72"
+    ]
+  },
+  {
+    "identifier": "1993009679",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1993/07/21_1.pdf#page=4",
+    "sha256": "c6528b1b7c3b76e1de54c65d58529c18ea497178e420f543c39adfbd55760696",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "14",
+      "15",
+      "16",
+      "18"
+    ]
+  },
+  {
+    "identifier": "1993036556",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1000406/VolledigDocument",
+    "sha256": "4fbb7e65b960e721a6ab833377da966928dad1a9e46f863f5e5db306088d7bb6",
+    "articles": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "51",
+      "53",
+      "58",
+      "60",
+      "85",
+      "95",
+      "96",
+      "97"
+    ]
+  },
+  {
+    "identifier": "1997036111",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1005538/VolledigDocument",
+    "sha256": "8b10c8082ef889e5ad9dcbbc01cccd0fea3e2c4adf7e6bebac0dd546d709f417",
+    "articles": [
+      "7"
+    ]
+  },
+  {
+    "identifier": "1999035200",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1006532/VolledigDocument",
+    "sha256": "2a9fdf917132d088b0439d4a49527779ead0bb486637d79494a6536b8f347b31",
+    "articles": [
+      "47"
+    ]
+  },
+  {
+    "identifier": "1999035663",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1006671/VolledigDocument",
+    "sha256": "00afb8eb357c6aae862dd9e92ad55e40962b63aa6efa37663c6e4253b9b703d4",
+    "articles": [
+      "2"
+    ]
+  },
+  {
+    "identifier": "2004036047",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1013198/VolledigDocument",
+    "sha256": "782569b3cb6b821d795fab518bd91429d3784d3e090503df4957bbde52d13ee3",
+    "articles": [
+      "16"
+    ]
+  },
+  {
+    "identifier": "2005036342",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1014072/VolledigDocument",
+    "sha256": "a2de170e803829a5414691dd16ee90a4af86b909e5aec431bd2bdfed8821b203",
+    "articles": [
+      "89"
+    ]
+  },
+  {
+    "identifier": "2006202955",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-francaise-du-2_n2006202955.html",
+    "sha256": "c2f0b3007f82cc032425fafe05aceb6d43c4db40b53c22836934602c8547cf8f",
+    "articles": [
+      "69"
+    ]
+  },
+  {
+    "identifier": "2009035462",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1017965/VolledigDocument",
+    "sha256": "5624e6962cf9b0497c70a50df176663eb309d2654e700fa41dc74d449ba4c544",
+    "articles": [
+      "8"
+    ]
+  },
+  {
+    "identifier": "2009203647",
+    "url": "https://wallex.wallonie.be/eli/arrete/2009/05/27/2009203647/2009/07/01",
+    "sha256": "f9b5a3607aaa918133d65f26be124709b8794a8c3c0146831e144c2e91c961a1",
+    "articles": [
+      "22"
+    ]
+  },
+  {
+    "identifier": "2011035087",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1019989/VolledigDocument",
+    "sha256": "da8b696cb631bd3a1575793ba6128a639fd4e37b685876198a91628582682c7b",
+    "articles": [
+      "76"
+    ]
+  },
+  {
+    "identifier": "2011203358",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1020416/VolledigDocument",
+    "sha256": "adea09fd9d478616e069607fcc2927fdd33504a94cbd33ddf805f9c0297b34e1",
+    "articles": [
+      "45"
+    ]
+  },
+  {
+    "identifier": "2012035247",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1021327/VolledigDocument",
+    "sha256": "20876ede4e72cff2ba165556e1caf0bb86498306bbd4c69d07fd53720fb11815",
+    "articles": [
+      "18"
+    ]
+  },
+  {
+    "identifier": "2013035807",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1023238/VolledigDocument",
+    "sha256": "7e4a5308bab236c1072f1f5f3092a3c994e6eee0798fecbc3a894f25fcb8972c",
+    "articles": [
+      "47"
+    ]
+  },
+  {
+    "identifier": "2013036059",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1023405/VolledigDocument",
+    "sha256": "5b7f4287f1be8a202feefc277d800cf2735ee1f7ad1f03fb874005fcf62b090f",
+    "articles": [
+      "27"
+    ]
+  },
+  {
+    "identifier": "2015036620",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1026301/VolledigDocument",
+    "sha256": "d86e0c2f293c53e67b3433ebb677cbad4fbf8110ce6ccfc3d9d844f3c69cf2f0",
+    "articles": [
+      "12"
+    ]
+  },
+  {
+    "identifier": "2016036496",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1027530/VolledigDocument",
+    "sha256": "a3d1260baaf3f4f6de7133ed9cfd7ee74ebe8b2ef3712d522208cd601c2d17c7",
+    "articles": [
+      "3"
+    ]
+  },
+  {
+    "identifier": "2016036593",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1027643/VolledigDocument",
+    "sha256": "66680eed60f5c4cc3f5fcf63e9f0d9c0cfda37aab724ff0fbcafb7a255a4a5d4",
+    "articles": [
+      "217"
+    ]
+  },
+  {
+    "identifier": "2024006530",
+    "url": "https://refli.be/nl/lex/2024006530",
+    "sha256": "aff89ec37ee9334212e2e0488df73423fd73637da2e24f8ceb1376a55ce4ab37",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "2024011143",
+    "url": "https://refli.be/nl/lex/2024011143",
+    "sha256": "caad90d8de4766bd7b97f7c619022c32f3a12300d51e8feabaadca4cb523652f",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2024011345",
+    "url": "https://refli.be/nl/lex/2024011345",
+    "sha256": "e82ab0660dab104c1bbd48bb01cff621459e3108dd8c603dcf1ca73843d66239",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "2025203757",
+    "url": "https://refli.be/nl/lex/2025203757",
+    "sha256": "40d0c397c9e2b27dc44731007696f59e591082334dbc1df0f022caa0f3918d2d",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2026003040",
+    "url": "https://refli.be/nl/lex/2026003040",
+    "sha256": "3ae5f6c3fa3f2cbfa6de3157c8f4fbba963f2f50d94e41b9b68ccfc552bc97f4",
+    "articles": [
+      "246",
+      "247",
+      "248",
+      "249",
+      "251"
+    ]
+  },
+  {
+    "identifier": "2026004644",
+    "url": "https://refli.be/nl/lex/2026004644",
+    "sha256": "c2534d8e177b3d10315f186984794ea021dc3ff9eccc644316e74c112b573fd1",
+    "articles": [
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2026004716",
+    "url": "https://refli.be/nl/lex/2026004716",
+    "sha256": "fb97bc3a9e10a355dc5b1c9260d4772fa303b299c62b9c5ebc336ab6cf799b20",
+    "articles": [
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "100",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110"
+    ]
+  },
+  {
+    "identifier": "2026005828",
+    "url": "https://refli.be/nl/lex/2026005828",
+    "sha256": "278b39e347e18f72926f5e297b7e9e749008e497419b8e161e47cc6629c26d57",
+    "articles": [
+      "3",
+      "10",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "80",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "89",
+      "90",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98",
+      "99",
+      "100",
+      "101",
+      "103"
+    ]
+  },
+  {
+    "identifier": "2026005858",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1042245/VolledigDocument",
+    "sha256": "969b066f6906d7eeb3bc9b49dee33e99e9950cde0dec7109a0ca44726cb8d604",
+    "articles": [
+      "10"
+    ]
+  },
+  {
+    "identifier": "2026005858",
+    "url": "https://refli.be/nl/lex/2026005858",
+    "sha256": "fca82b687dd66c3d8a246473c16bd751ca87986f595a65abdca7d66efa7b99d1",
+    "articles": [
+      "10"
+    ]
+  },
+  {
+    "identifier": "2026005882",
+    "url": "https://refli.be/nl/lex/2026005882",
+    "sha256": "19196fc5ea910e234186cd31134496375838983b1cb56a47ecbedef5b9851a6e",
+    "articles": [
+      "1",
+      "4",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "76",
+      "77",
+      "78",
+      "79",
+      "80",
+      "81",
+      "83",
+      "84",
+      "86",
+      "87",
+      "88",
+      "89",
+      "90",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98",
+      "99",
+      "100",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113",
+      "114",
+      "115",
+      "116",
+      "117",
+      "118",
+      "119",
+      "121",
+      "122",
+      "123",
+      "124",
+      "125",
+      "126",
+      "127",
+      "128",
+      "129",
+      "130",
+      "131",
+      "132",
+      "134",
+      "135",
+      "136",
+      "137",
+      "138",
+      "139",
+      "140",
+      "144",
+      "145",
+      "146",
+      "147",
+      "148",
+      "149",
+      "150",
+      "151",
+      "152",
+      "153",
+      "154",
+      "155",
+      "156",
+      "157",
+      "158",
+      "159",
+      "162",
+      "163",
+      "165",
+      "166",
+      "167",
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "176",
+      "177",
+      "178",
+      "179",
+      "181",
+      "182",
+      "183",
+      "184",
+      "185",
+      "186",
+      "187",
+      "188",
+      "191",
+      "192",
+      "193",
+      "194",
+      "195",
+      "196",
+      "197",
+      "198",
+      "199",
+      "200",
+      "201",
+      "202",
+      "203",
+      "204",
+      "205",
+      "206",
+      "207",
+      "208",
+      "209",
+      "210",
+      "211",
+      "212",
+      "213",
+      "214",
+      "215",
+      "216",
+      "217",
+      "218",
+      "219",
+      "220",
+      "221",
+      "222",
+      "223",
+      "224",
+      "225",
+      "227",
+      "228",
+      "229",
+      "230",
+      "231",
+      "232",
+      "233",
+      "235",
+      "236",
+      "237",
+      "238",
+      "239",
+      "240",
+      "241",
+      "242",
+      "243",
+      "244",
+      "245",
+      "246",
+      "247",
+      "248",
+      "249",
+      "277",
+      "278",
+      "279",
+      "280",
+      "281",
+      "282",
+      "283",
+      "284",
+      "285",
+      "286",
+      "287",
+      "288",
+      "289",
+      "290",
+      "291",
+      "292",
+      "293",
+      "294",
+      "295",
+      "296",
+      "297",
+      "298",
+      "299",
+      "300",
+      "301",
+      "302",
+      "303",
+      "304",
+      "305",
+      "306",
+      "307",
+      "308",
+      "309",
+      "310",
+      "311",
+      "312",
+      "313",
+      "314",
+      "315",
+      "316",
+      "317",
+      "318",
+      "319",
+      "320",
+      "321",
+      "322",
+      "323",
+      "324",
+      "325",
+      "326",
+      "327",
+      "328",
+      "329",
+      "330",
+      "331",
+      "332",
+      "333"
+    ]
+  },
+  {
+    "identifier": "2026005970",
+    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1042259/VolledigDocument",
+    "sha256": "d8e4a823b2bbb7f8b8533ce4a3e1f371e7b9e311085417674d27166cf6b693cb",
+    "articles": [
+      "12",
+      "13",
+      "20"
+    ]
+  },
+  {
+    "identifier": "2026005970",
+    "url": "https://refli.be/nl/lex/2026005970",
+    "sha256": "dcd49b4d6e027ba6fc3b1c77c1e2bc483db7b2635ea4132bc25a78a10d607900",
+    "articles": [
+      "12",
+      "13",
+      "20"
+    ]
+  }
+]

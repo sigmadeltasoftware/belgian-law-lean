@@ -3,6 +3,15 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d100127205417248706 : Doc := ⟨100127205417248706, 0, "Law", "1939-11-30", false, false, false,
+  .leaf⟩
+
+def d100127205477714882 : Doc := ⟨100127205477714882, 0, "Law", "1939-11-30", false, false, false,
+  .leaf⟩
+
+def d100127429451103889 : Doc := ⟨100127429451103889, 0, "Law", "1964-05-21", false, false, false,
+  .leaf⟩
+
 def d100127501276533270 : Doc := ⟨100127501276533270, 0, "Order", "1971-10-29", false, false, false,
   .leaf⟩
 

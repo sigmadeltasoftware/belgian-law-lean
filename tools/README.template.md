@@ -144,6 +144,10 @@ Lex Iterata and reviewed official sources add **{{justel_refli_documents|,}}** c
 for which the imported text supplies the referenced article label. Reviewed corrections account
 for {{justel_reviewed_correction_relations|,}} restored relations and preserve the original citation
 kind. Each correction records its source in [the dossier corrections](data/justel-dossier-corrections.json).
+Additional headings are recorded with their source and checksum in the
+[article evidence](data/justel-article-evidence.json).
+The [unmatched citations](results/justel/unmatched_articles.csv.gz) list the
+{{justel_refli_unmatched_article_relations|,}} restored relations still awaiting article verification.
 
 - The combined Justel namespace holds {{justel_articles|,}} article nodes.
   {{justel_repeated_labels|,}} article headings repeat a label of the same act. The first one counts.
@@ -252,14 +256,18 @@ The [frozen inputs](data/refli.json.gz) preserve the original publication identi
 fingerprint. The [Codex crosswalk](results/refli/codex_links.csv.gz) contains
 {{refli_matched_codex_numacs|,}} exact NUMAC matches and includes the Justel dossier where verified.
 Catalog counts include separately indexed translations or corrections where the sources list them.
+The [official catalog comparison](docs/legal-coverage.md) explains the scope of the catalog
+counts and the exact NUMAC sample. The [official supplements](data/official-publications.json)
+record Brussels orders verified against that sample.
 
 ## Search for AI tools
 
 The local search command returns JSON with publication identifiers, dates, source links
 and excerpts. It accepts French, Dutch and English topic queries in hybrid mode. Exact
 NUMAC, dossier, Constitutional Court judgment numbers and ECLI queries use the indexed
-identifiers. The index searches the Belgian legal sources above and can include public
-Constitutional Court judgment metadata with the Court's own links.
+identifiers. The index searches legislation, Constitutional Court judgment descriptions,
+bilingual Court of Cassation abstracts and Brussels competition-appeal listings.
+Court hits include a link to the source record or the relevant page in the court's publication.
 
 ```sh
 cache/search-venv/bin/python -m tools.search query "privacy limits on passenger data retention" --kind Ruling

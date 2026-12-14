@@ -72,18 +72,41 @@ class Encoder:
         return vectors / np.linalg.norm(vectors, axis=1, keepdims=True)
 
 
+def append_prefix(connection, generation, previous, rowids, rows):
+    marker = connection.execute("SELECT value FROM metadata WHERE name=?", (f"append:{previous}",)).fetchone()
+    if marker is not None:
+        expected = [rowid for _, rowid in rows if rowid <= int(marker[0])]
+    elif previous == generation:
+        expected = [rowid for _, rowid in rows]
+    else:
+        return False
+    return sorted(expected) == sorted(rowids)
+
+
 def embed_index(connection, generation, path, model_dir, threads):
     encoder = Encoder(model_dir, threads)
     np = encoder.np
     # Group repeated titles and batch titles of roughly equal length to reduce padding.
     rows = sorted(connection.execute("SELECT title, rowid FROM documents"),
                   key=lambda row: (len(row[0]), row[0], row[1]))
-    titles = list(dict.fromkeys(title for title, _ in rows))
-    title_index = {title: i for i, title in enumerate(titles)}
-    vectors = np.empty((len(titles), DIMENSIONS), dtype=np.float16)
+    title_index = {}
+    previous_vectors = np.empty((0, DIMENSIONS), dtype=np.float16)
+    if path.exists():
+        with np.load(path, allow_pickle=False) as previous:
+            rowids = previous["rowids"]
+            if (previous["revision"].item() == REVISION
+                    and append_prefix(connection, generation, previous["generation"].item(), rowids.tolist(), rows)):
+                previous_positions = dict(zip(rowids.tolist(), previous["positions"].tolist()))
+                title_index = {title: previous_positions[rowid] for title, rowid in rows if rowid in previous_positions}
+                previous_vectors = previous["vectors"]
+    titles = [title for title in dict.fromkeys(title for title, _ in rows) if title not in title_index]
+    reused = len(previous_vectors)
+    title_index.update((title, i) for i, title in enumerate(titles, reused))
+    vectors = np.empty((reused + len(titles), DIMENSIONS), dtype=np.float16)
+    vectors[:reused] = previous_vectors
     for start in range(0, len(titles), BATCH_SIZE):
         batch = titles[start:start + BATCH_SIZE]
-        vectors[start:start + len(batch)] = encoder.encode(batch, "passage")
+        vectors[reused + start:reused + start + len(batch)] = encoder.encode(batch, "passage")
         if start % (32 * BATCH_SIZE) == 0:
             print(f"Embedded {start + len(batch):,}/{len(titles):,} distinct titles", file=sys.stderr, flush=True)
     rowids = np.array([rowid for _, rowid in rows], dtype=np.int64)
@@ -93,7 +116,8 @@ def embed_index(connection, generation, path, model_dir, threads):
         np.savez(temporary, generation=generation, revision=REVISION, rowids=rowids,
                  positions=positions, vectors=vectors)
         temporary.replace(path)
-    return {"documents": len(rows), "distinct_titles": len(titles), "encoder": MODEL, "vectors": str(path)}
+    return {"documents": len(rows), "distinct_titles": len(vectors), "reused_titles": reused,
+            "encoder": MODEL, "vectors": str(path)}
 
 
 def semantic_search(path, generation, model_dir):

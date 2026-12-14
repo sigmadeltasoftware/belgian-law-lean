@@ -39,3 +39,117 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Let semantic search ignore the selected document filters."
 patch = { file = "tools/search.py", symbol = "search", find = "semantic(query, candidates, allowed)", replace = "semantic(query, candidates, None)" }
+
+[[declarations]]
+id = "inv:search:tradcas-identity"
+rule = "A court abstract is grouped under its dated docket heading and attributed only to an ECLI that confirms the printed date."
+why = "An incorrect ECLI could let a search hit cite another decision."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "tradcas_documents"
+
+[[declarations.proofs]]
+id = "proof:search:tradcas-identity"
+test = "tests.test_search.LegalSearch.test_tradcas_summary_keeps_the_court_identity"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept the ECLI without confirming the date of the decision."
+patch = { file = "tools/search_sources.py", symbol = "tradcas_documents", find = 'ecli[2] == decided.strftime("%Y%m%d")', replace = "True" }
+
+[[declarations]]
+id = "inv:search:libercas-identity"
+rule = "A Libercas abstract is indexed only with the date and ECLI confirmed by the citation at the end of that abstract."
+why = "Consecutive abstracts in the monthly digest need separate evidence and official locators."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "libercas_documents"
+
+[[declarations.proofs]]
+id = "proof:search:libercas-identity"
+test = "tests.test_search.LegalSearch.test_libercas_summary_uses_its_own_citation"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore a mismatch between the case date and the ECLI date."
+patch = { file = "tools/search_sources.py", symbol = "libercas_documents", find = 'ecli[2] == decided.strftime("%Y%m%d")', replace = "True" }
+
+[[declarations]]
+id = "inv:search:append"
+rule = "Appending judgments preserves existing search row ownership and records the previous generation only when new rows were added."
+why = "Vectors and exact identifiers must stay attached to their original evidence."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "append_index"
+
+[[declarations.proofs]]
+id = "proof:search:append"
+test = "tests.test_search.LegalSearch.test_append_preserves_existing_vector_row_ownership"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Rotate the generation when nothing changed."
+patch = { file = "tools/search.py", symbol = "append_index", find = "if counts:", replace = "if True:" }
+
+[[declarations]]
+id = "inv:search:vector-prefix"
+rule = "An earlier vector sidecar can be reused only when its generation and row IDs match the unchanged portion of the index."
+why = "Foreign or displaced vectors would make semantic results cite the wrong publication."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_vectors.py"
+symbol = "append_prefix"
+
+[[declarations.proofs]]
+id = "proof:search:vector-prefix"
+test = "tests.test_search.LegalSearch.test_embeddings_reuse_only_the_verified_append_prefix"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Assume all recorded append prefixes have the correct row IDs."
+patch = { file = "tools/search_vectors.py", symbol = "append_prefix", find = "sorted(expected) == sorted(rowids)", replace = "True" }
+
+[[declarations]]
+id = "inv:search:competition-appeals"
+rule = "The competition authority's court listings remain identifiable as court records, while regulator decisions are excluded from the ruling feed."
+why = "Documents attached to a market appeal are often decisions of the competition regulator."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "market_court_documents"
+
+[[declarations.proofs]]
+id = "proof:search:competition-appeals"
+test = "tests.test_search.LegalSearch.test_competition_catalog_keeps_only_court_metadata"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Index every competition authority decision as a court listing."
+patch = { file = "tools/search_sources.py", symbol = "market_court_documents", find = "row[\"category\"] != \"Arrêts de la Cour d'appel de Bruxelles\"", replace = "False" }
+
+[[declarations]]
+id = "inv:search:constitutional-archive"
+rule = "A historical Constitutional Court serial is resolved only when the date and source filename identify the same ruling."
+why = "Early archives use plain numbers that repeat across modern catalog years."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "court_documents"
+
+[[declarations.proofs]]
+id = "proof:search:constitutional-archive"
+test = "tests.test_search.LegalSearch.test_constitutional_archive_confirms_early_serials"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore an inconsistent archive file path."
+patch = { file = "tools/search_sources.py", symbol = "court_documents", find = 'row["filePath"] != f"/public/{lang[0]}/{year}/{filename}{lang[0]}.pdf"', replace = "False" }

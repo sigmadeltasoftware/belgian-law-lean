@@ -293,6 +293,10 @@ def write_unresolved_dossiers(results: Path, rows: list):
     _gz_csv(results / "unresolved_dossiers.csv.gz", ["dossier", "kind", "relations"], rows)
 
 
+def write_unmatched_articles(results: Path, rows: list):
+    _gz_csv(results / "unmatched_articles.csv.gz", ["rid", "host", "dossier", "kind", "target", "article"], rows)
+
+
 def write_results(written: dict, results: Path):
     results = Path(results)
     results.mkdir(parents=True, exist_ok=True)

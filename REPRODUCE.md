@@ -150,23 +150,45 @@ and in the frozen snapshot.
 
 ## Local search index
 
-The search index reads source files and caches without changing the Lean corpus.
-Use the pinned Iterata archive described above, the Justel Markdown clone and the
-Codex and Gallilex caches. The optional court catalogs are the Constitutional
-Court's recent public judgment metadata. Download each annual list once per
-language and keep it in the local cache.
+The search index uses the pinned Iterata archive, the Justel Markdown clone and the
+Codex and Gallilex caches. It also reads the verified official publications in
+`data/official-publications.json`.
+
+The [Constitutional Court metadata API](https://fr.const-court.be/apis) supplies
+selected annual judgment lists. Cache each request and space requests out.
 
 ```sh
 for lang in fr nl; do
-  for year in 2025 2026; do
-    curl -fsSL "https://${lang}.const-court.be/api/v2/juris/judgments?lang=$lang&flat=1&year=$year" \
-      -o "cache/search-court-$lang-$year.json"
+  for year in 1985 2020 2025 2026; do
+    target="cache/search-court-$lang-$year.json"
+    if [ ! -s "$target" ]; then
+      curl -fsSL "https://${lang}.const-court.be/api/v2/juris/judgments?lang=$lang&flat=1&year=$year" \
+        -o "$target"
+      sleep 2
+    fi
   done
 done
+```
+
+Save Court of Cassation [TradCAS annual volumes](https://www.cass.be/Tradcas.html)
+as `cache/evidence/courts/tradcas-YYYY.pdf`. Save [Libercas issues](https://www.cass.be/Libercas.html)
+using names such as `lb-2024-01-fr.pdf` or `lb-2026-03-04-nl.pdf`.
+The indexed snapshot used the TradCAS volumes from 2010 through 2026 and the
+available French and Dutch Libercas issues for 2024 and 2026. Convert each PDF
+using Poppler and keep its page breaks.
+
+```sh
+for pdf in cache/evidence/courts/tradcas-*.pdf cache/evidence/courts/lb-*.pdf; do
+  pdftotext -layout "$pdf" "${pdf%.pdf}.txt"
+done
+curl -fsSL https://opendata.bma-abc.be/bma_abc_decisions.zip -o cache/evidence/courts/competition.zip
 
 python3 -m tools.search build \
   --archive cache/iterata.tar.gz \
   --justel-dir cache/legalize-be/be --codex-cache cache --gallilex-cache cache/gallilex \
+  --cassation-dir cache/evidence/courts --competition-catalog cache/evidence/courts/competition.zip \
+  --court-catalog cache/search-court-fr-1985.json --court-catalog cache/search-court-nl-1985.json \
+  --court-catalog cache/search-court-fr-2020.json --court-catalog cache/search-court-nl-2020.json \
   --court-catalog cache/search-court-fr-2025.json --court-catalog cache/search-court-nl-2025.json \
   --court-catalog cache/search-court-fr-2026.json --court-catalog cache/search-court-nl-2026.json
 ```
@@ -185,12 +207,20 @@ cache/search-venv/bin/python -m tools.search query "energy contract cancellation
 cache/search-venv/bin/python -m tools.search query "ECLI:BE:GHCC:2025:ARR.031" --kind Ruling
 ```
 
-Search uses available Markdown body text from Justel and Lex Iterata, Codex
-titles and headings, Gallilex titles, and Constitutional Court descriptions,
-keywords and available dispositions. The Court results link to the judgment
-and its PDF. This is coverage of the selected Court catalogs and the rulings
-found in the Gazette archive. Keyword search covers the indexed text, while
-embedding search ranks titles and court keywords across languages. Use
+Search uses Markdown body text from Justel and Lex Iterata, Codex titles and headings,
+Gallilex titles, Constitutional Court descriptions and dispositions, and published Court
+of Cassation abstracts. The [Belgian Competition Authority catalog](https://www.belgiancompetition.be/en/decisions)
+adds Brussels Court of Appeal listings with titles and official links. Entries in that
+catalog can carry the regulator's underlying decision as their text, so the search
+index uses the court listing metadata for those entries.
+
+Keyword search covers the indexed text. Embedding search ranks titles and court keywords
+across languages. Use
 `--source`, `--language` or `--kind Ruling` to narrow results.
 `--mode keyword` and `--mode semantic` select one ranking method.
-Rebuild the vectors after replacing the SQLite index.
+
+Use `append-rulings` with the same court input flags to add decisions to an existing index,
+or `append-publications` to add new verified records from the official publication manifest.
+Run `embed` afterward. The encoder reuses vectors from an append-only generation
+when the previous row IDs and encoder revision agree. A complete SQLite rebuild
+starts a new generation and requires a fresh vector build.

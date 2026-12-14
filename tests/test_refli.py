@@ -5,6 +5,68 @@ from tools.sources import legalize, refli
 
 
 class Coverage(unittest.TestCase):
+    def test_official_supplement_requires_the_same_numac_in_both_sources(self):
+        import json
+        from pathlib import Path
+        import tempfile
+
+        row = {"identifier": "2024011969", "date": "2024-12-12", "articles": ["1", "2"],
+               "kind": "Brussels government order", "authority": "Région de Bruxelles-Capitale",
+               "title": "Arrêté de désignation", "url": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?numac=2024011969",
+               "article_source": "https://etaamb.openjustice.be/fr/arrete_n2024011969.html"}
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "publications.json"
+            path.write_text(json.dumps([row]))
+            documents = list(refli.read_official_publications(path))
+            self.assertEqual(documents[0].entry.document().numac, 2024011969)
+            row["article_source"] = row["article_source"].replace("2024011969", "2024011971")
+            path.write_text(json.dumps([row]))
+            with self.assertRaisesRegex(ValueError, "publication identity"):
+                list(refli.read_official_publications(path))
+
+    def test_article_evidence_belongs_to_the_publication(self):
+        cited = legalize.dossier_code("2024-01-05/03")
+        primary = Document("justel", 2024000005, 2024000005, "loi", "", "2024-01-05",
+                           True, False, True, ())
+        entries = (
+            refli.Entry("2024000002", "2024-01-05", "Royal decree", "", "2024-01-05/03", ("1",)),
+            refli.Entry("2024000003", "2024-01-05", "Royal decree", ""),
+        )
+        relations = tuple(ArtRelation(i, primary.sid, 0, 1, "AR", target, 0, 0, label)
+                          for i, (target, label) in enumerate(
+                              ((cited, "1"), (cited, "2"), (cited, "3"), (primary.sid, "4")), 1))
+        base = Snapshot("justel", "2024-01-06", (primary.sid, cited), (primary,), (), relations, 3)
+        result = refli.attach_evidence(base, entries, article_evidence={
+            "2024000002": ("2", "1"), "2024000003": ("3",), "2024000005": ("4",),
+        })
+        self.assertEqual(result.documents[0], primary)
+        self.assertEqual([node.label for node in result.documents[1].nodes], ["1", "2"])
+        self.assertEqual([(r.target, r.art) for r in result.art_rels],
+                         [(2024000002, 1), (2024000002, 2), (2024000002, 0), (primary.sid, 0)])
+
+    def test_dutch_article_page_requires_confirmed_identity(self):
+        detail = """<dl><dt>Nummer</dt><dd>2024000042</dd>
+<dt>Tekst</dt><dd>Geconsolideerd, volgens Justel</dd></dl>
+<p id="art-1"><span class="article">Artikel 1.</span>Tekst</p>
+<p id="art-2"><span class="article">Art. 2.</span>(Opgeheven)</p>"""
+        self.assertEqual(refli.detail_articles("2024000042", detail, "nl"), ("1",))
+        self.assertEqual(refli.detail_articles("2024000042", detail.replace("Geconsolideerd,", "Origineel,"), "nl"), ())
+        with self.assertRaisesRegex(ValueError, "does not confirm"):
+            refli.detail_articles("2024000043", detail, "nl")
+
+    def test_wallex_original_has_to_match_the_gazette_locator(self):
+        from tools.sources.article_evidence import wallex_headings
+
+        page = """<div id="title" class="header"><span class="text">05 août 1992 -</span>
+<span class="text">Loi portant des dispositions relatives aux centres publics d'aide sociale</span></div>
+<p class="article-title">Art. &nbsp;1<sup>er</sup>.</p><p class="article-paragraph">Voir Art. 2.</p>
+<div>M.B. du 08/10/1992, p. 21595</div>"""
+        metadata = {"Numéro": "1992025226", "Publication": "08-10-1992", "Page": "21595",
+                    "title": "5 AOUT 1992. - Loi portant des dispositions relatives aux centres publics d'aide sociale"}
+        self.assertEqual(wallex_headings("1992025226", page, metadata), ("1",))
+        with self.assertRaisesRegex(ValueError, "Gazette locator"):
+            wallex_headings("1992025226", page.replace("21595", "21596"), metadata)
+
     def test_only_verified_dossiers_resolve(self):
         cited = legalize.dossier_code("2024-01-05/03")
         other = legalize.dossier_code("2024-01-05/04")

@@ -212,6 +212,8 @@ def main(argv=None) -> int:
     ap.add_argument("--refli", type=Path, help="frozen Refli catalog with verified dossier evidence")
     ap.add_argument("--dossier-corrections", type=Path, default=refli.DOSSIER_CORRECTIONS,
                     help="reviewed citation corrections to use with the catalog")
+    ap.add_argument("--article-evidence", type=Path, default=refli.ARTICLE_EVIDENCE,
+                    help="verified cross-source article headings to use with the catalog")
     ap.add_argument("--results", default="results/justel")
     a = ap.parse_args(argv)
     found = copy_commit(Path(a.dir).parent)
@@ -232,7 +234,8 @@ def main(argv=None) -> int:
         notices = ()
         if a.dossier_corrections.is_file():
             corrections, notices = refli.read_corrections(a.dossier_corrections)
-        snap = refli.attach_evidence(base, catalog.entries + notices, corrections)
+        articles = refli.read_article_evidence(a.article_evidence) if a.article_evidence.is_file() else {}
+        snap = refli.attach_evidence(base, catalog.entries + notices, corrections, article_evidence=articles)
     data_ids = {doc.sid for doc in snap.documents}
     missing = Counter((r.target, r.rtype_name) for r in snap.art_rels if r.target not in data_ids)
     coverage = {
@@ -242,15 +245,16 @@ def main(argv=None) -> int:
         "unresolved_cited_dossiers": len({dossier for dossier, _ in missing}),
     }
     if a.refli:
-        recovered = [after for before, after in zip(base.art_rels, snap.art_rels)
+        recovered = [(before, after) for before, after in zip(base.art_rels, snap.art_rels)
                      if before.target != after.target]
         coverage.update({
             "refli_snapshot_date": catalog.date,
             "reviewed_correction_relations": sum(
                 corrections.get((before.target, before.rtype_name)) == after.target
-                for before, after in zip(base.art_rels, snap.art_rels) if before.target != after.target),
-            "refli_restored_article_matches": sum(bool(r.art) for r in recovered),
-            "refli_restored_relations_by_cited_kind": dict(sorted(Counter(r.rtype_name for r in recovered).items())),
+                for before, after in recovered),
+            "refli_restored_article_matches": sum(bool(r.art) for _, r in recovered),
+            "refli_unmatched_article_relations": sum(not r.art for _, r in recovered),
+            "refli_restored_relations_by_cited_kind": dict(sorted(Counter(r.rtype_name for _, r in recovered).items())),
         })
     counts = generate.write_all(snap, Path(a.out), Path(a.results),
                                 extra={"source_copy": "legalize-be", "source_commit": commit,
@@ -261,6 +265,11 @@ def main(argv=None) -> int:
         (dossier_label(dossier), kind, total) for (dossier, kind), total in
         sorted(missing.items(), key=lambda item: (-item[1], item[0]))
     ])
+    if a.refli:
+        generate.write_unmatched_articles(Path(a.results), [
+            (after.rid, after.host, dossier_label(before.target), after.rtype_name, after.target, after.nr)
+            for before, after in recovered if not after.art
+        ])
     print({k: v for k, v in counts.items() if k != "relation_types"}, file=sys.stderr)
     return 0
 

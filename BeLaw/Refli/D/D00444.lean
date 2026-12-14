@@ -3,6 +3,15 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d2026200876 : Doc := ⟨2026200876, 2026200876, "Royal decree", "2026-03-16", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
+
+def d2026200892 : Doc := ⟨2026200892, 2026200892, "Gazette publication", "2026-05-25", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
+
+def d2026200893 : Doc := ⟨2026200893, 2026200893, "Gazette publication", "2026-05-25", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
+
 def d2026200894 : Doc := ⟨2026200894, 2026200894, "Gazette publication", "2026-05-25", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
@@ -1492,15 +1501,6 @@ def d100127205296316354 : Doc := ⟨100127205296316354, 0, "Law", "1939-11-30", 
   .leaf⟩
 
 def d100127205356782530 : Doc := ⟨100127205356782530, 0, "Law", "1939-11-30", false, false, false,
-  .leaf⟩
-
-def d100127205417248706 : Doc := ⟨100127205417248706, 0, "Law", "1939-11-30", false, false, false,
-  .leaf⟩
-
-def d100127205477714882 : Doc := ⟨100127205477714882, 0, "Law", "1939-11-30", false, false, false,
-  .leaf⟩
-
-def d100127429451103889 : Doc := ⟨100127429451103889, 0, "Law", "1964-05-21", false, false, false,
   .leaf⟩
 
 end BeLaw.Refli.D

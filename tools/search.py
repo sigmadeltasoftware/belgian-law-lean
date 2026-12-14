@@ -1,6 +1,7 @@
 """Build and query the local Belgian legal search index."""
 import argparse
 from collections import Counter
+from contextlib import closing
 from dataclasses import astuple, dataclass
 import json
 from pathlib import Path
@@ -12,8 +13,11 @@ from uuid import uuid4
 
 DEFAULT_INDEX = Path("cache/search.sqlite")
 DEFAULT_MODEL = Path("cache/search-model")
+DEFAULT_PUBLICATIONS = Path("data/official-publications.json")
 KINDS = ("Legislation", "Ruling", "Gazette notice", "Other")
-EXACT = re.compile(r"(?:[0-9]{4}[0-9A-Z]{6}|[0-9]{4}-[0-9]{2}-[0-9]{2}/[0-9A-Z]+|[0-9]+(?:/[0-9]{4})?|ECLI:[A-Z0-9:.]+)")
+EXACT = re.compile(r"(?:[0-9]{4}[0-9A-Z]{6}|[0-9]{4}-[0-9]{2}-[0-9]{2}/[0-9A-Z]+|"
+                   r"[0-9]+(?:/[0-9]{4})?|ECLI:[A-Z0-9:.]+|"
+                   r"[A-Z]\.[0-9]{2}\.[0-9]{4}\.[A-Z]@[0-9]{4}-[0-9]{2}-[0-9]{2})")
 STOP_WORDS = set("""a an and are as at by for from in is of on or the to with
                        au aux dans de des du en et la le les ou par pour sur un une
                        aan de den een en het in met naar of op te tot uit van voor""".split())
@@ -58,14 +62,7 @@ def build_index(path, documents):
         temporary = Path(directory) / "index.sqlite"
         with sqlite3.connect(temporary) as connection:
             connection.executescript(SCHEMA)
-            for doc in documents:
-                metadata = astuple(doc)[:9] + (doc.document_type, doc.ecli)
-                rowid = connection.execute(
-                    "INSERT INTO documents VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", metadata
-                ).lastrowid
-                connection.execute("INSERT INTO document_text(rowid, title, body) VALUES (?, ?, ?)",
-                                   (rowid, doc.title, doc.body))
-                counts[doc.source] += 1
+            counts = insert_documents(connection, documents)
             if not counts:
                 raise ValueError("the supplied sources contain no searchable documents")
             connection.execute("INSERT INTO document_text(document_text) VALUES ('optimize')")
@@ -73,6 +70,34 @@ def build_index(path, documents):
                                    [("generation", uuid4().hex), ("schema", "1")])
         connection.close()
         temporary.replace(path)
+    return dict(counts)
+
+
+def insert_documents(connection, documents, *, append=False):
+    insert = "INSERT INTO documents VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)"
+    if append:
+        insert += " ON CONFLICT(source, identifier, language) DO NOTHING"
+    counts = Counter()
+    for doc in documents:
+        metadata = astuple(doc)[:9] + (doc.document_type, doc.ecli)
+        row = connection.execute(insert + " RETURNING rowid", metadata).fetchone()
+        if row is not None:
+            connection.execute("INSERT INTO document_text(rowid, title, body) VALUES (?, ?, ?)",
+                               (row[0], doc.title, doc.body))
+            counts[doc.source] += 1
+    return counts
+
+
+def append_index(path, documents):
+    """Keep row ownership stable so a verified embedding sidecar can be extended."""
+    with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=rw", uri=True)) as connection, connection:
+        connection.execute("BEGIN IMMEDIATE")
+        generation = connection.execute("SELECT value FROM metadata WHERE name='generation'").fetchone()[0]
+        previous_end = connection.execute("SELECT max(rowid) FROM documents").fetchone()[0]
+        counts = insert_documents(connection, documents, append=True)
+        if counts:
+            connection.execute("INSERT INTO metadata VALUES (?, ?)", (f"append:{generation}", str(previous_end)))
+            connection.execute("UPDATE metadata SET value=? WHERE name='generation'", (uuid4().hex,))
     return dict(counts)
 
 
@@ -159,8 +184,15 @@ def main():
     build.add_argument("--justel-dir", type=Path)
     build.add_argument("--codex-cache", type=Path)
     build.add_argument("--gallilex-cache", type=Path)
-    build.add_argument("--court-catalog", type=Path, action="append", default=[],
-                       help="local Constitutional Court judgment metadata (can be repeated)")
+    build.add_argument("--official-publications", type=Path, default=DEFAULT_PUBLICATIONS)
+    notices = commands.add_parser("append-publications", help="add verified publications to the existing index")
+    notices.add_argument("--official-publications", type=Path, default=DEFAULT_PUBLICATIONS)
+    append = commands.add_parser("append-rulings", help="add new rulings to the existing index")
+    for command in (build, append):
+        command.add_argument("--court-catalog", type=Path, action="append", default=[],
+                             help="local Constitutional Court judgment metadata (can be repeated)")
+        command.add_argument("--cassation-dir", type=Path, help="directory with extracted Court of Cassation abstracts")
+        command.add_argument("--competition-catalog", type=Path, help="competition authority's public ZIP catalog")
     for name in ("model", "embed"):
         command = commands.add_parser(name, help="download the pinned encoder" if name == "model" else
                                       "embed the indexed titles")
@@ -171,7 +203,8 @@ def main():
     query.add_argument("query")
     query.add_argument("--limit", type=int, choices=range(1, 101), default=10, metavar="1..100")
     query.add_argument("--kind", choices=KINDS)
-    query.add_argument("--source", choices=("refli", "justel", "codex", "gallilex", "constitutional-court"))
+    query.add_argument("--source", choices=("refli", "justel", "codex", "gallilex",
+                                           "constitutional-court", "court-of-cassation", "brussels-court-of-appeal"))
     query.add_argument("--language", choices=("fr", "nl"))
     query.add_argument("--mode", choices=("auto", "hybrid", "semantic", "keyword"), default="auto")
     query.add_argument("--model-dir", type=Path, default=DEFAULT_MODEL)
@@ -181,6 +214,14 @@ def main():
         if args.command == "build":
             from tools.search_sources import local_documents
             result = build_index(args.db, local_documents(args))
+        elif args.command == "append-rulings":
+            from tools.search_sources import ruling_documents
+            if not (args.court_catalog or args.cassation_dir or args.competition_catalog):
+                raise ValueError("specify at least one source of rulings")
+            result = append_index(args.db, ruling_documents(args))
+        elif args.command == "append-publications":
+            from tools.search_sources import official_documents
+            result = append_index(args.db, official_documents(args.official_publications))
         elif args.command == "model":
             from tools.search_vectors import download_model
             result = download_model(args.model_dir)
@@ -192,7 +233,8 @@ def main():
 
 
 def open_index(args):
-    with sqlite3.connect(args.db.resolve().as_uri() + "?mode=ro", uri=True) as connection:
+    with closing(sqlite3.connect(args.db.resolve().as_uri() + "?mode=ro", uri=True)) as connection:
+        connection.execute("BEGIN")
         generation = connection.execute("SELECT value FROM metadata WHERE name='generation'").fetchone()[0]
         if args.command == "status":
             return {"documents": dict(connection.execute("SELECT source, count(*) FROM documents GROUP BY source")),

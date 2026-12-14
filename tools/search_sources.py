@@ -1,7 +1,9 @@
 """Read source metadata and cached text for the legal search index."""
 import hashlib
 import json
+from datetime import date
 import re
+import zipfile
 
 from tools.fetch import FetchError, Fetcher
 from tools.search import SearchDocument
@@ -14,14 +16,38 @@ ECLI = re.compile(r"\bECLI:[A-Z]{2}:[A-Z0-9.]+:[0-9]{4}:[A-Z0-9.]+\b", re.I)
 def local_documents(args):
     catalog = refli.read_catalog(args.catalog)
     yield from archive_documents(args.archive, catalog)
+    if args.official_publications.is_file():
+        archived = {entry.identifier for entry in catalog.entries}
+        yield from (document for document in official_documents(args.official_publications)
+                    if document.identifier not in archived)
     if args.justel_dir:
         yield from justel_documents(args.justel_dir)
     if args.codex_cache:
         yield from codex_documents(args.codex_cache)
     if args.gallilex_cache:
         yield from gallilex_documents(args.gallilex_cache)
+    yield from ruling_documents(args)
+
+
+def ruling_documents(args):
     for path in args.court_catalog:
         yield from court_documents(path)
+    if args.cassation_dir:
+        seen = set()
+        for doc in cassation_documents(args.cassation_dir):
+            key = (doc.identifier, doc.language)
+            if key not in seen:
+                seen.add(key)
+                yield doc
+    if args.competition_catalog:
+        yield from market_court_documents(args.competition_catalog)
+
+
+def official_documents(path):
+    for row in refli.read_official_publications(path):
+        entry = row.entry
+        yield SearchDocument("refli", entry.identifier, entry.identifier, entry.dossier, entry.date,
+                             "Legislation", "fr", row.title, row.url, "", entry.kind)
 
 
 def archive_documents(path, catalog):
@@ -114,11 +140,12 @@ def court_documents(path):
         raise ValueError(f"{path}: no judgments in the court catalog")
     for row in rows:
         number = row["nr"]
-        match = re.fullmatch(r"([0-9]{1,3})/([0-9]{4})", number)
+        match = re.fullmatch(r"([0-9]{1,3})(?:/([0-9]{4}))?", number)
         lang = row["pdfLang"]
-        if not match or lang not in {"fr", "nl"} or row["judgmentDateISO"][:4] != match[2]:
+        year = str(date.fromisoformat(row["judgmentDateISO"]).year)
+        if not match or lang not in {"fr", "nl"} or (match[2] is not None and year != match[2]):
             raise ValueError(f"{path}: unsupported judgment identity {number} ({lang})")
-        serial, year = int(match[1]), match[2]
+        serial = int(match[1])
         filename = f"{year}-{serial:03}"
         if row["fileName"] != filename or row["filePath"] != f"/public/{lang[0]}/{year}/{filename}{lang[0]}.pdf":
             raise ValueError(f"{path}: inconsistent court link for {number}")
@@ -127,6 +154,136 @@ def court_documents(path):
                          ("description", "availablePart", "keywords", "summary")).strip()
         ecli = f"ECLI:BE:GHCC:{year}:ARR.{serial:03}"
         url = f"https://{lang}.const-court.be/ARR/{serial}/{year}"
+        number = f"{serial}/{year}"
         yield SearchDocument("constitutional-court", number, "", "", row["judgmentDateISO"],
                              "Ruling", lang, f"{number} · {topic}" if topic else number, url, body,
                              row.get("courtVerdict") or "", ecli)
+
+
+DUTCH_MONTHS = ("januari", "februari", "maart", "april", "mei", "juni",
+                "juli", "augustus", "september", "oktober", "november", "december")
+DOCKET = r"[A-Z]\.[0-9]{2}\.[0-9]{4}\.[A-Z]"
+TRADCAS_HEADER = re.compile(
+    rf"^\s*(?P<docket>{DOCKET}(?:[ ;,/-]+{DOCKET})*)\s{{2,}}"
+    rf"(?P<day>\d{{1,2}}) (?P<month>{'|'.join(DUTCH_MONTHS)}) (?P<year>\d{{4}})(?:\s{{2,}}(?P<id_line>.*))?$")
+TRADCAS_ECLI = re.compile(r"ECLI:BE:CASS:(\d{4}):ARR\.(\d{8})(?:\.[0-9A-Z]+)+")
+TRADCAS_TOPIC = re.compile(r"^[A-ZÀ-ÖØ-Þ][A-ZÀ-ÖØ-Þ ’'(),/&-]{4,} - ")
+
+
+def tradcas_documents(text, url, year):
+    """Bind the Court's bilingual abstracts to their dated docket headings."""
+    header = None
+    paragraphs = []
+    seen = set()
+
+    def documents():
+        if header is None:
+            return
+        docket, decided, ecli, page = header
+        for language, index in (("fr", 1), ("nl", 0)):
+            body = "\n".join(pair[index] for pair in paragraphs).strip()
+            if not body:
+                continue
+            topic = next((pair[index] for pair in paragraphs if TRADCAS_TOPIC.match(pair[index])), "")
+            if not topic:
+                topic = " ".join(body.split())[:150]
+            identifier = ecli or f"{docket}@{decided}"
+            if (identifier, language) not in seen:
+                seen.add((identifier, language))
+                yield SearchDocument("court-of-cassation", identifier, "", "", decided, "Ruling", language,
+                                     f"{docket} · {topic}", f"{url}#page={page}", body, "TradCAS abstract", ecli)
+
+    for page, block in enumerate(text.split("\f"), 1):
+        for line in block.splitlines():
+            match = TRADCAS_HEADER.fullmatch(line)
+            if match:
+                yield from documents()
+                paragraphs.clear()
+                docket = re.findall(DOCKET, match["docket"])[0]
+                decided = date(int(match["year"]), DUTCH_MONTHS.index(match["month"]) + 1, int(match["day"]))
+                id_line = match["id_line"] or ""
+                ecli = TRADCAS_ECLI.search(id_line)
+                # Before ECLIs appeared in these volumes, the date and docket identify the ruling.
+                confirmed = (ecli[1] == str(decided.year) and ecli[2] == decided.strftime("%Y%m%d")
+                             if ecli else year < 2015 and "AC nr." in id_line)
+                header = (docket, decided.isoformat(), ecli[0] if ecli else "", page) if confirmed else None
+            elif header and not re.search(r"https?://|^\s*(?:AC nr\.|(?:(?:Pagina|Page) )?\d+)\s*$", line):
+                if len(line) - len(line.lstrip()) >= 36:
+                    paragraphs.append(("", line.strip()))
+                else:
+                    columns = re.split(r" {5,}", line.strip(), maxsplit=1)
+                    paragraphs.append((columns[0], columns[1] if len(columns) == 2 else ""))
+    yield from documents()
+
+
+def cassation_documents(directory):
+    paths = sorted(directory.glob("tradcas-*.txt"))
+    if not paths:
+        raise ValueError(f"{directory}: no TradCAS PDF text files")
+    for path in paths:
+        year = int(path.stem.removeprefix("tradcas-"))
+        name = f"Tradcas%20{year}" if year >= 2020 else f"tradcas_{year}"
+        url = f"https://www.cass.be/pdf/{name}.pdf"
+        yield from tradcas_documents(path.read_text(encoding="utf-8"), url, year)
+    for path in sorted(directory.glob("lb-*.txt")):
+        *edition, language = path.stem.split("-")[1:]
+        if language not in {"fr", "nl"} or not edition or not all(part.isdigit() for part in edition):
+            raise ValueError(f"{path}: invalid Libercas filename")
+        name = "%20".join(("LB", *edition, language.upper()))
+        yield from libercas_documents(path.read_text(encoding="utf-8"), f"https://www.cass.be/pdf/{name}.pdf", language)
+
+
+LIBERCAS_DATE = re.compile(
+    rf"^(?:Cass\.,?\s*)?(\d{{1,2}})(?:/(\d{{1,2}})/| ({'|'.join(DUTCH_MONTHS)}) )(\d{{4}})\b")
+
+
+def libercas_documents(text, url, language):
+    """Read abstracts followed by the Court's date and ECLI citation."""
+    paragraphs = []
+    seen = set()
+    topic = ""
+    for page, block in enumerate(text.split("\f")[1:], 2):
+        for line in block.splitlines():
+            line = line.strip()
+            citation = LIBERCAS_DATE.match(line)
+            if citation and ("ECLI:" in line or "Cass." in line):
+                ecli = TRADCAS_ECLI.search(line)
+                day, month, named_month, year = citation.groups()
+                decided = date(int(year), int(month) if month else DUTCH_MONTHS.index(named_month) + 1, int(day))
+                if (ecli and ecli[1] == year and ecli[2] == decided.strftime("%Y%m%d")
+                        and ecli[0] not in seen and paragraphs):
+                    seen.add(ecli[0])
+                    docket = re.search(DOCKET, line)
+                    subtitle = " ".join(next((content for content, _ in paragraphs if content != topic),
+                                             paragraphs[0][0]).split())[:130]
+                    title = " · ".join(filter(None, (docket[0] if docket else ecli[0], topic, subtitle)))
+                    start_page = paragraphs[0][1]
+                    body = "\n".join(content for content, _ in paragraphs)
+                    yield SearchDocument("court-of-cassation", ecli[0], "", "", decided.isoformat(), "Ruling",
+                                         language, title, f"{url}#page={start_page}", body, "Libercas abstract", ecli[0])
+                paragraphs.clear()
+            elif (line and not line.startswith("Libercas ") and "http" not in line
+                  and not re.fullmatch(rf"\d+\s*/\s*\d+|{DOCKET}", line)):
+                if re.fullmatch(r"[A-ZÀ-ÖØ-Þ][A-ZÀ-ÖØ-Þ ’'(),/&-]{2,}", line):
+                    topic = line
+                paragraphs.append((line, page))
+
+
+def market_court_documents(path):
+    """Use court listings from the competition dataset, whose text may be the decision under appeal."""
+    with zipfile.ZipFile(path) as archive, archive.open("bma_abc_decisions.json") as source:
+        rows = json.load(source)
+    for row in rows:
+        if row["category"] != "Arrêts de la Cour d'appel de Bruxelles":
+            continue
+        slug = row["slug"]
+        decided = date.fromisoformat(row["decision_date"]).isoformat()
+        for language in ("fr", "nl"):
+            metadata = row["translations"].get(language) or {}
+            title = metadata.get("title")
+            url = row.get(f"url_{language}")
+            if title and url:
+                # The public landing page explicitly distinguishes the judgment from the challenged decision.
+                title = " · ".join(filter(None, (title, metadata.get("case_type"), metadata.get("economic_sector"))))
+                yield SearchDocument("brussels-court-of-appeal", f"{slug}@{decided}", "", "", decided,
+                                     "Ruling", language, title, url, "", "Competition appeal listing")

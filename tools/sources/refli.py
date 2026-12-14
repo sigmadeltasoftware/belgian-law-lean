@@ -13,6 +13,7 @@ from pathlib import Path
 import re
 import tempfile
 import unicodedata
+from urllib.parse import parse_qs, urlsplit
 
 from tools.generate import DOC_DECLARATION, write_all
 from tools.records import Document, Node, Snapshot
@@ -21,6 +22,8 @@ from tools.sources.legalize import DOSSIER, dossier_code, norm_label
 BASE = "https://refli.be/fr/lex"
 SNAPSHOT = Path("data/refli.json.gz")
 DOSSIER_CORRECTIONS = Path("data/justel-dossier-corrections.json")
+ARTICLE_EVIDENCE = Path("data/justel-article-evidence.json")
+OFFICIAL_PUBLICATIONS = Path("data/official-publications.json")
 CATEGORIES = {"constitution": "constitution", "order": "arrete", "decree": "decret", "law": "loi", "ordinance": "ordonnance"}
 IDENTIFIER = r"[0-9]{4}[0-9A-Z]{6}"
 CODED_ID = 10**17
@@ -32,7 +35,7 @@ ELI_LINK = re.compile(
     r'(\d{4})/(\d\d)/(\d\d)/(' + IDENTIFIER + r')/(?:justel|moniteur)"')
 DETAIL_TITLE = re.compile(r'<h1 class="mb-title">(.*?)</h1>', re.S)
 FIELD = re.compile(r"<dt>([^<]+)</dt><dd>(.*?)</dd>", re.S)
-ARTICLE = re.compile(r'<p id="art-[^"]+"><span class="article">Art(?:icle|\.)\s+([^<]+)</span>([^<]*)')
+ARTICLE = re.compile(r'<p id="art-[^"]+"><span class="article">Art(?:icle|ikel|\.)\s+([^<]+)</span>([^<]*)')
 
 
 def plain(value: str) -> str:
@@ -97,6 +100,32 @@ class Entry:
                         bool(nodes), False, nodes)
 
 
+@dataclass(frozen=True)
+class OfficialPublication:
+    entry: Entry
+    title: str
+    url: str
+
+
+def read_official_publications(path: Path):
+    seen = set()
+    for row in json.loads(path.read_text(encoding="utf-8")):
+        identifier, labels = row["identifier"], tuple(row["articles"])
+        url = urlsplit(row["url"])
+        article_source = urlsplit(row["article_source"])
+        if (not re.fullmatch(IDENTIFIER, identifier) or identifier in seen or not row["title"] or not row["kind"]
+                or url.scheme != "https" or url.netloc != "www.ejustice.just.fgov.be"
+                or parse_qs(url.query).get("numac") != [identifier]
+                or article_source.scheme != "https" or article_source.netloc != "etaamb.openjustice.be"
+                or not re.fullmatch(rf"/fr/[^/]+_n{identifier}(?:\.html)?", article_source.path)
+                or any(not label or label != norm_label(label) for label in labels)):
+            raise ValueError(f"{path}: inconsistent publication identity or articles for {identifier}")
+        seen.add(identifier)
+        entry = Entry(identifier, date.fromisoformat(row["date"]).isoformat(), row["kind"], row["authority"],
+                      articles=tuple(dict.fromkeys(labels)))
+        yield OfficialPublication(entry, row["title"], row["url"])
+
+
 def parse_index(page: str, category: str, year: int) -> list[Entry]:
     if f'href="{BASE}/{category}/{year}"' not in page:
         raise ValueError(f"{category}/{year}: unexpected index page")
@@ -115,6 +144,27 @@ def parse_index(page: str, category: str, year: int) -> list[Entry]:
     return entries
 
 
+def detail_articles(identifier: str, page: str, language: str) -> tuple[str, ...]:
+    """Read article headings from a consolidated page that confirms the publication number."""
+    number, text, consolidated = {
+        "fr": ("Numéro", "Texte", "Consolidé,"),
+        "nl": ("Nummer", "Tekst", "Geconsolideerd,"),
+    }[language]
+    fields = {name: plain(value) for name, value in FIELD.findall(page)}
+    if fields.get(number) != identifier:
+        raise ValueError(f"{identifier}: detail page does not confirm the index identifier")
+    if not fields.get(text, "").startswith(consolidated):
+        return ()
+    labels = []
+    for label, following in ARTICLE.findall(page):
+        if re.match(r"\s*\(?(?:abrogé|opgeheven)\b", plain(following), re.I):
+            continue
+        label = norm_label(re.sub(r"^1ste\b", "1", plain(label), flags=re.I))
+        if label:
+            labels.append(label)
+    return tuple(dict.fromkeys(labels))
+
+
 def read_evidence(entry: Entry, page: str) -> Entry:
     fields = {name: plain(value) for name, value in FIELD.findall(page)}
     if fields.get("Numéro") != entry.identifier:
@@ -123,11 +173,7 @@ def read_evidence(entry: Entry, page: str) -> Entry:
     if not DOSSIER.fullmatch(dossier) or dossier.split("/")[0] != entry.date:
         return entry
     dossier_code(dossier)
-    articles = ()
-    if fields.get("Texte", "").startswith("Consolidé,"):
-        articles = tuple(dict.fromkeys(norm_label(label) for label, following in ARTICLE.findall(page)
-                                       if norm_label(label) and not re.match(r"\s*\(?abrogé\b", following, re.I)))
-    return replace(entry, dossier=dossier, articles=articles)
+    return replace(entry, dossier=dossier, articles=detail_articles(entry.identifier, page, "fr"))
 
 
 def entry_from_detail(identifier: str, page: str) -> Entry | None:
@@ -195,9 +241,25 @@ def read_corrections(path: Path) -> tuple[dict[tuple[int, str], int], tuple[Entr
     return corrections, tuple(notices.values())
 
 
-def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=None) -> Snapshot:
+def read_article_evidence(path: Path) -> dict[str, tuple[str, ...]]:
+    evidence = defaultdict(dict)
+    sources = set()
+    for row in json.loads(path.read_text(encoding="utf-8")):
+        identifier, url, labels = row["identifier"], row["url"], row["articles"]
+        if (not re.fullmatch(IDENTIFIER, identifier) or (identifier, url) in sources
+                or not re.fullmatch(r"https://[^\s]+", url) or not re.fullmatch(r"[a-f0-9]{64}", row["sha256"])
+                or not isinstance(labels, list) or not labels
+                or any(not isinstance(label, str) or not label or label != norm_label(label) for label in labels)):
+            raise ValueError(f"{path}: invalid article evidence for {identifier}")
+        sources.add((identifier, url))
+        evidence[identifier].update(dict.fromkeys(labels))
+    return {identifier: tuple(labels) for identifier, labels in evidence.items()}
+
+
+def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=None, *, article_evidence=None) -> Snapshot:
     """Resolve existing citation targets, leaving unverified dossier codes untouched."""
     corrections = corrections or {}
+    article_evidence = article_evidence or {}
     primary = {doc.sid: doc for doc in snapshot.documents}
     missing = {relation.target for relation in snapshot.art_rels if relation.target not in primary}
     evidence, supplemental = {}, {}
@@ -224,7 +286,9 @@ def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=
             if sid not in labels:
                 doc = primary.get(sid)
                 if doc is None:
-                    doc = (entry or supplemental[sid]).document()
+                    publication = entry or supplemental[sid]
+                    articles = publication.articles + article_evidence.get(publication.identifier, ())
+                    doc = replace(publication, articles=tuple(dict.fromkeys(articles))).document()
                     documents[sid] = doc
                 by_label = {}
                 for node in doc.nodes:
@@ -345,6 +409,7 @@ def main(argv=None):
     parser.add_argument("--date", type=date.fromisoformat)
     parser.add_argument("--archive", type=Path, help="Lex Iterata GitHub tar.gz to merge into the catalog")
     parser.add_argument("--archive-commit", help="40-character Git revision of the archive")
+    parser.add_argument("--official-publications", type=Path, default=OFFICIAL_PUBLICATIONS)
     args = parser.parse_args(argv)
     if args.freeze or args.archive:
         if not args.date:
@@ -359,10 +424,16 @@ def main(argv=None):
         write_catalog(catalog, args.snapshot)
         return
     catalog = read_catalog(args.snapshot)
-    entries = catalog.entries
+    official = {}
+    if args.official_publications.is_file():
+        archived = {entry.sid for entry in catalog.entries}
+        official = {row.entry.sid: row for row in read_official_publications(args.official_publications)
+                    if row.entry.sid not in archived}
+    entries = catalog.entries + tuple(row.entry for row in official.values())
     primary_ids = numac_ids(args.out / "BeLaw/Justel/D")
     additional = tuple(entry for entry in entries if entry.sid not in primary_ids)
-    documents = tuple(entry.document() for entry in additional)
+    documents = tuple(replace(entry.document(), title=official[entry.sid].title)
+                      if entry.sid in official else entry.document() for entry in additional)
     snapshot = Snapshot("refli", catalog.date, tuple(sorted(doc.sid for doc in documents)),
                         documents, (), (), 0)
     results = args.out / "results/refli"
@@ -377,6 +448,7 @@ def main(argv=None):
                               "mirror_index_rows": sum(count for _, count in catalog.indexes),
                               "matched_primary_numacs": len(entries) - len(additional),
                               "matched_codex_numacs": codex_matches,
+                              "official_supplemental_publications": len(official.keys() - primary_ids.keys()),
                               "verified_dossiers": sum(bool(entry.dossier) for entry in additional),
                               "documents_with_articles": sum(bool(entry.articles) for entry in additional),
                               "categories": dict(sorted(Counter(entry.kind for entry in additional).items()))})

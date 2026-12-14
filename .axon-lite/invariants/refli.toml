@@ -115,3 +115,79 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Accept an official link belonging to another dossier."
 patch = { file = "tools/sources/refli.py", symbol = "read_corrections", find = "official_link not in row[\"evidence\"]", replace = "False" }
+
+[[declarations]]
+id = "inv:refli:article-evidence"
+rule = "A citation can use an additional article heading only from the same publication, while primary records and existing headings retain their identities."
+why = "Identical article numbers in different acts cannot support one another's citations."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "attach_evidence"
+
+[[declarations.proofs]]
+id = "proof:refli:article-evidence"
+test = "tests.test_refli.Coverage.test_article_evidence_belongs_to_the_publication"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore the publication number when attaching proof."
+patch = { file = "tools/sources/refli.py", symbol = "attach_evidence", find = "article_evidence.get(publication.identifier, ())", replace = "tuple(label for labels in article_evidence.values() for label in labels)" }
+
+[[declarations]]
+id = "inv:refli:dutch-article-identity"
+rule = "A Dutch Refli heading is accepted only from a consolidated page confirming the number of the act."
+why = "A translated publication page may contain unrelated references and navigation links."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "detail_articles"
+
+[[declarations.proofs]]
+id = "proof:refli:dutch-article-identity"
+test = "tests.test_refli.Coverage.test_dutch_article_page_requires_confirmed_identity"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Trust the requested page number without confirming its contents."
+patch = { file = "tools/sources/refli.py", symbol = "detail_articles", find = "fields.get(number) != identifier", replace = "False" }
+
+[[declarations]]
+id = "inv:refli:wallex-identity"
+rule = "A Wallex original without a NUMAC must confirm the Gazette publication date, page and act title before it can supply article headings."
+why = "A nearby publication or article quoted inside an act cannot establish the target citation."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/article_evidence.py"
+symbol = "wallex_headings"
+
+[[declarations.proofs]]
+id = "proof:refli:wallex-identity"
+test = "tests.test_refli.Coverage.test_wallex_original_has_to_match_the_gazette_locator"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore the Gazette date and page for material without a NUMAC."
+patch = { file = "tools/sources/article_evidence.py", symbol = "wallex_headings", find = 'locator.groups() != (reference.get("Publication", "").replace("-", "/"), reference.get("Page"))', replace = "False" }
+
+[[declarations]]
+id = "inv:refli:official-catalog-match"
+rule = "A catalog supplement must bind its official publication link and article source to the same NUMAC."
+why = "An order found in a separate official inventory needs a traceable identity before import."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_official_publications"
+
+[[declarations.proofs]]
+id = "proof:refli:official-catalog-match"
+test = "tests.test_refli.Coverage.test_official_supplement_requires_the_same_numac_in_both_sources"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept articles from a mirror link naming a different publication."
+patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'not re.fullmatch(rf"/fr/[^/]+_n{identifier}(?:\.html)?", article_source.path)', replace = "False" }
