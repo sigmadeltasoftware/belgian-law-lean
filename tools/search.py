@@ -106,9 +106,28 @@ def append_index(path, documents):
         previous_end = connection.execute("SELECT max(rowid) FROM documents").fetchone()[0]
         counts = insert_documents(connection, documents, append=True)
         if counts:
+            next_generation = uuid4().hex
+            new_ruling = connection.execute(
+                "SELECT 1 FROM documents d JOIN document_text t ON d.rowid=t.rowid "
+                "WHERE d.rowid > ? AND d.kind='Ruling' AND t.body <> '' LIMIT 1", (previous_end,),
+            ).fetchone()
+            set_ruling_generation(connection, next_generation if new_ruling else ruling_generation(connection))
             connection.execute("INSERT INTO metadata VALUES (?, ?)", (f"append:{generation}", str(previous_end)))
-            connection.execute("UPDATE metadata SET value=? WHERE name='generation'", (uuid4().hex,))
+            connection.execute("UPDATE metadata SET value=? WHERE name='generation'", (next_generation,))
     return dict(counts)
+
+
+def ruling_generation(connection):
+    return connection.execute(
+        "SELECT value FROM metadata WHERE name IN ('generation', 'ruling_generation') ORDER BY name DESC LIMIT 1"
+    ).fetchone()[0]
+
+
+def set_ruling_generation(connection, generation):
+    connection.execute(
+        "INSERT INTO metadata VALUES ('ruling_generation', ?) ON CONFLICT(name) DO UPDATE SET value=excluded.value",
+        (generation,),
+    )
 
 
 def refresh_gallilex(path, documents):
@@ -119,22 +138,26 @@ def refresh_gallilex(path, documents):
 def refresh_metadata(path, source, documents):
     """Update text and publication metadata while preserving each row's title vector."""
     updated = 0
+    ruling_text_changed = False
     with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=rw", uri=True)) as connection, connection:
         connection.execute("BEGIN IMMEDIATE")
         for doc in documents:
             row = connection.execute(
-                "SELECT d.rowid, d.title, d.date, d.url, d.numac, d.document_type, t.body "
+                "SELECT d.rowid, d.title, d.date, d.url, d.numac, d.document_type, t.body, d.kind "
                 "FROM documents d JOIN document_text t ON d.rowid=t.rowid "
                 "WHERE source=? AND identifier=? AND language=?",
                 (source, doc.identifier, doc.language),
             ).fetchone()
             if doc.source != source or row is None or row[1:4] != (doc.title, doc.date, doc.url):
                 raise ValueError(f"{source} document identity changed for {doc.identifier}")
-            if row[4:] != (doc.numac, doc.document_type, doc.body):
+            if row[4:7] != (doc.numac, doc.document_type, doc.body):
                 connection.execute("UPDATE documents SET numac=?, document_type=? WHERE rowid=?",
                                    (doc.numac, doc.document_type, row[0]))
                 connection.execute("UPDATE document_text SET body=? WHERE rowid=?", (doc.body, row[0]))
+                ruling_text_changed |= row[7] == "Ruling" and row[6] != doc.body
                 updated += 1
+        if ruling_text_changed:
+            set_ruling_generation(connection, uuid4().hex)
     return {source: updated}
 
 
@@ -217,6 +240,8 @@ def search(connection, query, *, limit=10, kind=None, source=None, language=None
                 "SELECT d.rowid FROM documents d WHERE " + " AND ".join(condition), filters)]
         semantic_rank = semantic(query, candidates, allowed)
 
+    passage_offsets = semantic_rank if isinstance(semantic_rank, dict) else {}
+    complete_matches = set(keyword_rank[:complete_keyword_count])
     scores = Counter()
     for rank, rowid in enumerate(keyword_rank, 1):
         # Partial matches may reflect only a common word or a cross-language homograph.
@@ -235,6 +260,12 @@ def search(connection, query, *, limit=10, kind=None, source=None, language=None
         else:
             hit.pop("rowid")
             hit["match"] = "hybrid" if rowid in semantic_rank else "keyword"
+        offset = passage_offsets.get(rowid)
+        if offset is not None and rowid not in complete_matches:
+            from tools.search_vectors import PASSAGE_CHARS
+            hit["excerpt"] = connection.execute(
+                "SELECT substr(body, ?, ?) FROM document_text WHERE rowid=?", (offset + 1, PASSAGE_CHARS, rowid),
+            ).fetchone()[0]
         result.append(hit)
     return result
 
@@ -279,7 +310,7 @@ def main():
         command.add_argument("--unia-dir", type=Path, help="cached Unia case-law catalog pages")
         command.add_argument("--labour-dir", type=Path, help="cached Terra Laboris decision topic pages")
     for name, description in (("model", "download the pinned encoder"), ("embed", "embed the indexed titles"),
-                              ("embed-rulings", "embed lead excerpts from indexed rulings")):
+                              ("embed-rulings", "embed passages from indexed rulings")):
         command = commands.add_parser(name, help=description)
         command.add_argument("--model-dir", type=Path, default=DEFAULT_MODEL)
         if name != "model":
@@ -348,14 +379,16 @@ def open_index(args):
             from tools.search_vectors import embed_index
             rulings = args.command == "embed-rulings"
             path = args.db.with_suffix(".rulings.npz" if rulings else ".npz")
-            return embed_index(connection, generation, path, args.model_dir, args.threads, rulings=rulings)
+            vectors_generation = ruling_generation(connection) if rulings else generation
+            return embed_index(connection, vectors_generation, path, args.model_dir, args.threads, rulings=rulings)
         semantic = None
         vector_path = args.db.with_suffix(".npz")
         if args.mode in ("hybrid", "semantic") or (args.mode == "auto" and vector_path.exists()):
             from tools.search_vectors import semantic_search
             try:
                 ruling_path = args.db.with_suffix(".rulings.npz") if args.kind != "Legislation" else None
-                semantic = semantic_search(vector_path, generation, args.model_dir, ruling_path=ruling_path)
+                semantic = semantic_search(vector_path, generation, args.model_dir, ruling_path=ruling_path,
+                                           ruling_generation=ruling_generation(connection) if ruling_path else None)
             except (OSError, ValueError, ImportError) as error:
                 if args.mode != "auto":
                     raise

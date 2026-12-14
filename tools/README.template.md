@@ -274,9 +274,10 @@ identifiers. The index searches legislation, Constitutional Court judgment descr
 bilingual Court of Cassation abstracts, Brussels competition-appeal listings, Council of
 State decisions from CURIA, Belgian case summaries from Unia and labour-court summaries
 from Terra Laboris.
-The optional ruling vectors let topic queries match the opening text of an indexed
-decision, including rulings catalogued by number alone. Court hits include a link
-to the source record or the relevant page in the court's publication.
+The optional ruling vectors search overlapping passages across the available
+text of each indexed decision, including rulings catalogued by number alone.
+Semantic hits can return the passage that matched and link to the source record
+or the relevant page in the court's publication.
 
 ```sh
 cache/search-venv/bin/python -m tools.search query "privacy limits on passenger data retention" --kind Ruling

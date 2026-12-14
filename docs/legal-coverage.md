@@ -728,8 +728,10 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 372,842 rows, including 41,365 ruling records. The
-Gallilex input contributes 27,765 cards, of which 13,691 have searchable
+The local index has 433,984 rows, including 41,365 ruling records. Its semantic
+index uses overlapping passages from 39,655 rulings with searchable body text.
+Each passage comes from the decision text, summary or abstract available for that record.
+The Gallilex input contributes 27,765 cards, of which 13,691 have searchable
 keywords, expressions or themes. The excerpts for those cards show the
 publisher's topic metadata. The Constitutional Court's annual catalogs match
 by judgment number, date and ECLI

@@ -21,7 +21,7 @@ class LegalSearch(unittest.TestCase):
             path = Path(work) / "search.sqlite"
             build_index(path, (other, target, empty))
             with closing(sqlite3.connect(path)) as db:
-                self.assertEqual(list(ruling_embedding_rows(db)), [(target.body, 2)])
+                self.assertEqual(list(ruling_embedding_rows(db)), [(target.body, 2, 0)])
                 chosen = search(db, "foster parents right to be heard", kind="Ruling", language="fr", limit=1,
                                 semantic=lambda _, limit, allowed: merge_semantic_ranks([3], [2], limit), keyword=False)
                 self.assertEqual([(hit["identifier"], hit["url"], hit["excerpt"]) for hit in chosen],
@@ -30,6 +30,49 @@ class LegalSearch(unittest.TestCase):
         titles = [10, 11, 12, 13, 14, 15, 30, 31, 32]
         excerpts = [2, 20, 21, 22, 23, 24, 30, 31, 32]
         self.assertEqual(merge_semantic_ranks(titles, excerpts, 1), [2])
+
+    def test_ruling_passage_returns_text_at_the_matching_offset(self):
+        from tools.search_vectors import ruling_embedding_rows
+
+        holding = "De werknemer heeft recht op de vergoeding wegens een discriminerend ontslag."
+        target = SearchDocument("court-of-cassation", "C.25.0032.N", "", "", "2025-03-01", "Ruling", "nl",
+                                "C.25.0032.N", "https://example.test/decision", "Procédure et antécédents. " * 58 + holding)
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "search.sqlite"
+            build_index(path, [target])
+            with closing(sqlite3.connect(path)) as db:
+                passages = [row for row in ruling_embedding_rows(db) if holding in row[0]]
+                self.assertTrue(passages)
+                text, rowid, start = passages[-1]
+                self.assertGreater(start, 0)
+                self.assertEqual(text, target.body[start:start + len(text)])
+                hit, = search(db, "compensation for discriminatory dismissal", keyword=False,
+                              semantic=lambda _, limit, allowed: {rowid: start})
+                self.assertEqual((hit["identifier"], hit["url"], hit["excerpt"]), (target.identifier, target.url, text))
+
+    def test_ruling_vectors_age_only_when_the_ruling_corpus_changes(self):
+        from tools.search import append_index, refresh_metadata, ruling_generation
+
+        ruling = SearchDocument("court-of-cassation", "C.25.0032.N", "", "", "2025-03-01", "Ruling", "nl",
+                                "C.25.0032.N", "https://example.test/decision", "Oorspronkelijke samenvatting.")
+        law = replace(ruling, identifier="2025000123", kind="Legislation")
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "search.sqlite"
+            build_index(path, [ruling])
+            with closing(sqlite3.connect(path)) as db:
+                # The existing live index predates the independent ruling generation.
+                with db:
+                    db.execute("DELETE FROM metadata WHERE name='ruling_generation'")
+                original = ruling_generation(db)
+                append_index(path, [law, ruling])
+                self.assertEqual(ruling_generation(db), original)
+                append_index(path, [replace(ruling, identifier="C.25.0033.N")])
+                appended = ruling_generation(db)
+                self.assertNotEqual(appended, original)
+                refresh_metadata(path, ruling.source, [replace(ruling, document_type="Arrest")])
+                self.assertEqual(ruling_generation(db), appended)
+                refresh_metadata(path, ruling.source, [replace(ruling, body="Gewijzigde samenvatting.")])
+                self.assertNotEqual(ruling_generation(db), appended)
 
     def test_codex_refresh_removes_the_disproved_number_and_keeps_title_vectors(self):
         from tools.search import refresh_codex

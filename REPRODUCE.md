@@ -471,7 +471,7 @@ python3 -m tools.search build \
 The SQLite index supports exact identifiers and BM25 keyword search immediately.
 For hybrid topic search, use a Python environment that supports ONNX Runtime,
 download the checksum-pinned multilingual E5 model, and build the title and
-ruling excerpt vectors.
+ruling passage vectors.
 
 ```sh
 uv venv --python 3.13 cache/search-venv
@@ -497,10 +497,12 @@ Terra Laboris contributes French summaries and links to the judgment PDFs. Its
 structured dockets can be looked up directly, for example `2024/AM/337`.
 `2015/AB/1.021` and `2015/AB/1021` resolve to the same docket.
 
-Keyword search covers the indexed text. Embedding search ranks titles and the lead excerpt
-of each text-bearing ruling across languages. This helps find decisions catalogued only
-by their docket number. After appending records, rerun both embedding commands to
-bind the vectors to the updated index. Both commands reuse verified existing vectors.
+Keyword search covers the indexed text. Embedding search ranks titles and overlapping
+passages from the available body of each ruling across languages. Results can give the
+matching passage, even when it appears deep in the reasons or disposition. After
+appending records, rerun `embed` for the title vectors. Rerun `embed-rulings` when adding
+rulings with body text or changing an indexed ruling's text. Legislation imports keep
+the ruling vectors current. Both commands reuse verified existing vectors.
 In hybrid mode, matches to only some query terms receive
 less weight than complete keyword matches. Use `--source`, `--language`
 or `--kind Ruling` to narrow results.

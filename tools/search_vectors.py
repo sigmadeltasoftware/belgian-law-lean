@@ -1,4 +1,4 @@
-"""Optional multilingual E5 embeddings for titles and ruling excerpts."""
+"""Optional multilingual E5 embeddings for titles and ruling passages."""
 from collections import Counter
 import hashlib
 from pathlib import Path
@@ -15,6 +15,9 @@ FILES = {
 }
 BATCH_SIZE = 128
 DIMENSIONS = 384
+PASSAGE_CHARS = 640
+PASSAGE_OVERLAP = 160
+RULING_PROFILE = "ruling-passages"
 
 
 def file_hash(path):
@@ -85,34 +88,45 @@ def append_prefix(connection, generation, previous, rowids, rows):
 
 
 def ruling_embedding_rows(connection):
-    """Use a bounded lead excerpt while keeping the SQLite document row ID."""
-    return connection.execute(
-        "SELECT substr(t.body, 1, 1200), d.rowid FROM documents d JOIN document_text t ON d.rowid=t.rowid "
+    """Cover the ruling body with overlapping passages and their original character offsets."""
+    rows = connection.execute(
+        "SELECT t.body, d.rowid FROM documents d JOIN document_text t ON d.rowid=t.rowid "
         "WHERE d.kind = 'Ruling' AND t.body <> ''"
     )
+    step = PASSAGE_CHARS - PASSAGE_OVERLAP
+    for body, rowid in rows:
+        for offset in range(0, max(1, len(body) - PASSAGE_OVERLAP), step):
+            yield body[offset:offset + PASSAGE_CHARS], rowid, offset
 
 
 def embed_index(connection, generation, path, model_dir, threads, *, rulings=False):
     encoder = Encoder(model_dir, threads)
     np = encoder.np
-    profile = "ruling-lead" if rulings else "title"
+    profile = RULING_PROFILE if rulings else "title"
     # Group repeated texts and batch texts of roughly equal length to reduce padding.
-    source = ruling_embedding_rows(connection) if rulings else connection.execute("SELECT title, rowid FROM documents")
+    source = ruling_embedding_rows(connection) if rulings else connection.execute("SELECT title, rowid, 0 FROM documents")
     rows = sorted(source, key=lambda row: (len(row[0]), row[0], row[1]))
+    unique = dict.fromkeys(body for body, _, _ in rows)
+    passage_hashes = {body: hashlib.sha256(body.encode()).digest() for body in unique} if rulings else {}
     text_index = {}
     previous_vectors = np.empty((0, DIMENSIONS), dtype=np.float16)
     if path.exists():
         with np.load(path, allow_pickle=False) as previous:
-            rowids = previous["rowids"]
             if (previous["revision"].item() == REVISION
-                    and (previous["profile"].item() if "profile" in previous else "title") == profile
-                    and append_prefix(connection, generation, previous["generation"].item(), rowids.tolist(), rows)):
-                previous_positions = dict(zip(rowids.tolist(), previous["positions"].tolist()))
-                text_index = {body: previous_positions[rowid] for body, rowid in rows if rowid in previous_positions}
-                previous_vectors = previous["vectors"]
+                    and (previous["profile"].item() if "profile" in previous else "title") == profile):
+                if rulings:
+                    old_positions = {key.tobytes(): i for i, key in enumerate(previous["passage_hashes"])}
+                    matches = {body: old_positions[key] for body, key in passage_hashes.items() if key in old_positions}
+                    text_index = {body: i for i, body in enumerate(matches)}
+                    previous_vectors = previous["vectors"][list(matches.values())]
+                elif append_prefix(connection, generation, previous["generation"].item(), previous["rowids"].tolist(),
+                                   ((body, rowid) for body, rowid, _ in rows)):
+                    previous_positions = dict(zip(previous["rowids"].tolist(), previous["positions"].tolist()))
+                    text_index = {body: previous_positions[rowid] for body, rowid, _ in rows if rowid in previous_positions}
+                    previous_vectors = previous["vectors"]
     # Every input and its generation is fixed before releasing the SQLite read snapshot.
     connection.commit()
-    texts = [body for body in dict.fromkeys(body for body, _ in rows) if body not in text_index]
+    texts = [body for body in unique if body not in text_index]
     reused = len(previous_vectors)
     text_index.update((body, i) for i, body in enumerate(texts, reused))
     vectors = np.empty((reused + len(texts), DIMENSIONS), dtype=np.float16)
@@ -120,18 +134,24 @@ def embed_index(connection, generation, path, model_dir, threads, *, rulings=Fal
     for start in range(0, len(texts), BATCH_SIZE):
         batch = texts[start:start + BATCH_SIZE]
         vectors[reused + start:reused + start + len(batch)] = encoder.encode(
-            batch, "passage", max_length=128 if rulings else 48)
+            batch, "passage", max_length=192 if rulings else 48)
         if start % (32 * BATCH_SIZE) == 0:
             print(f"Embedded {start + len(batch):,}/{len(texts):,} distinct {profile} texts", file=sys.stderr, flush=True)
-    rowids = np.array([rowid for _, rowid in rows], dtype=np.int64)
-    positions = np.array([text_index[body] for body, _ in rows], dtype=np.int32)
+    rowids = np.array([rowid for _, rowid, _ in rows], dtype=np.int64)
+    positions = np.array([text_index[body] for body, _, _ in rows], dtype=np.int32)
+    extra = {}
+    if rulings:
+        extra["offsets"] = np.array([offset for _, _, offset in rows], dtype=np.int32)
+        extra["passage_hashes"] = np.frombuffer(b"".join(passage_hashes[body] for body in text_index),
+                                               dtype=np.uint8).reshape(len(vectors), 32)
     with tempfile.TemporaryDirectory(dir=path.parent, prefix=".vectors-") as directory:
         temporary = Path(directory) / "vectors.npz"
         np.savez(temporary, generation=generation, revision=REVISION, profile=profile, rowids=rowids,
-                 positions=positions, vectors=vectors)
+                 positions=positions, vectors=vectors, **extra)
         temporary.replace(path)
-    count_type = "excerpts" if rulings else "titles"
-    return {"documents": len(rows), f"distinct_{count_type}": len(vectors), f"reused_{count_type}": reused,
+    count_type = "passages" if rulings else "titles"
+    return {"documents": len(set(rowids.tolist())) if rulings else len(rows),
+            f"distinct_{count_type}": len(vectors), f"reused_{count_type}": reused,
             "encoder": MODEL, "vectors": str(path)}
 
 
@@ -143,7 +163,7 @@ def merge_semantic_ranks(title_rank, ruling_rank, limit):
     return [rowid for rowid, _ in scores.most_common(limit)]
 
 
-def semantic_search(path, generation, model_dir, *, ruling_path=None):
+def semantic_search(path, generation, model_dir, *, ruling_path=None, ruling_generation=None):
     import numpy as np
 
     with np.load(path, allow_pickle=False) as index:
@@ -154,25 +174,29 @@ def semantic_search(path, generation, model_dir, *, ruling_path=None):
     rulings = None
     if ruling_path is not None and ruling_path.is_file():
         with np.load(ruling_path, allow_pickle=False) as index:
-            if (index["generation"].item() == generation and index["revision"].item() == REVISION
-                    and "profile" in index and index["profile"].item() == "ruling-lead"):
-                rulings = index["vectors"].astype(np.float32), index["rowids"], index["positions"]
+            if (index["generation"].item() == (ruling_generation or generation) and index["revision"].item() == REVISION
+                    and "profile" in index and index["profile"].item() == RULING_PROFILE):
+                rulings = index["vectors"].astype(np.float32), index["rowids"], index["positions"], index["offsets"]
     encoder = Encoder(model_dir, threads=2)
 
-    def rank_rows(index, vector, limit, allowed):
+    def rank_rows(index, vector, allowed):
         matrix, rowids, positions = index
         scores = (matrix @ vector)[positions]
         candidate_rows = np.arange(len(rowids)) if allowed is None else np.flatnonzero(np.isin(rowids, allowed))
         if not len(candidate_rows):
             return []
-        best = candidate_rows[np.argsort(-scores[candidate_rows], kind="stable")[:limit]]
-        return rowids[best].tolist()
+        return candidate_rows[np.argsort(-scores[candidate_rows], kind="stable")]
 
     def rank(query, limit, allowed):
         vector = encoder.encode([query], "query")[0]
-        title_rank = rank_rows(titles, vector, limit, allowed)
+        title_rank = titles[1][rank_rows(titles, vector, allowed)[:limit]].tolist()
         if rulings is None:
             return title_rank
-        return merge_semantic_ranks(title_rank, rank_rows(rulings, vector, limit, allowed), limit)
+        passages = {}
+        for index in rank_rows(rulings[:3], vector, allowed):
+            passages.setdefault(int(rulings[1][index]), int(rulings[3][index]))
+            if len(passages) >= limit:
+                break
+        return {rowid: passages.get(rowid) for rowid in merge_semantic_ranks(title_rank, passages, limit)}
 
     return rank
