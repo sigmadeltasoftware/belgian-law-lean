@@ -1,5 +1,45 @@
 [
   {
+    "identifier": "1997000543",
+    "date": "1997-07-02",
+    "published": "1997-07-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-02-juillet-1997_n1997000543.html",
+    "sha256": "de0430927f76e2a023f2e58a26b8e7f02883b009c3d67740bfebb3f3c6e4528d",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997000545",
+    "date": "1997-07-02",
+    "published": "1997-07-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-02-juillet-1997_n1997000545.html",
+    "sha256": "c2334e269a38197ccd4603169d41d3b85469515e31c5cea5e98e52ec5febbe13",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997001255",
+    "date": "1997-08-08",
+    "published": "1997-09-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-08-aout-1997_n1997001255.html",
+    "sha256": "08dce99574bc39d5e41f74a85b2b8d44e04c7a36758595d83a079f403568e0df",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
     "identifier": "1997001616",
     "date": "1997-06-02",
     "published": "1997-06-25",
@@ -14,11 +54,109 @@
     ]
   },
   {
+    "identifier": "1997002058",
+    "date": "1997-07-14",
+    "published": "1997-07-19",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-14-juillet-1997_n1997002058.html",
+    "sha256": "045feaf8587fb85ed61f1b9205c87a5502c4934e18cbf9dba8f83c9adb8d3bdf",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "identifier": "1997002062",
+    "date": "1997-07-14",
+    "published": "1997-08-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-14-juillet-1997_n1997002062.html",
+    "sha256": "264706481bfd845f176b04cb256696ce7f991bf6c0dccc5f1900ede74ebc0540",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "1997002121",
+    "date": "1997-07-06",
+    "published": "1997-07-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-juillet-1997_n1997002121.html",
+    "sha256": "c70312cda0dc3390775ebab7f8310b1775f8cc0ce0982c0ff96456fd8dedc9ed",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
     "identifier": "1997002238",
     "date": "1997-04-03",
     "published": "1997-07-05",
     "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-03-avril-1997_n1997002238.html",
     "sha256": "2b77a965a00a82d6a60c99e6392cfd5c9288370b1c6a6fbffd5af216eedca3ac",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997003266",
+    "date": "1997-05-15",
+    "published": "1997-06-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-15-mai-1997_n1997003266.html",
+    "sha256": "593571add66c998f2cd64338b0ac4cbbaec99b7028b9e49610dff518a5785860",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1997003350",
+    "date": "1997-05-21",
+    "published": "1997-08-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-21-mai-1997_n1997003350.html",
+    "sha256": "e9e1f02ba0192451d20c44d2b5c4543ed2165a22cc89b158039c5b874a95d21a",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997003483",
+    "date": "1997-08-29",
+    "published": "1997-09-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-29-aout-1997_n1997003483.html",
+    "sha256": "c85c5b745af0e3a9aa52f0fc92b2cf490324b2564a8f8ed4419a80b5d17c7832",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997003484",
+    "date": "1997-08-29",
+    "published": "1997-09-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-29-aout-1997_n1997003484.html",
+    "sha256": "582a14d2e0750c9764fe7ba416444365d29306a9608ffad062b655da4f2d9f13",
     "articles": [
       "1",
       "2",
@@ -50,6 +188,84 @@
     ]
   },
   {
+    "identifier": "1997007120",
+    "date": "1997-05-14",
+    "published": "1997-07-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-14-mai-1997_n1997007120.html",
+    "sha256": "973b04f502a10403114caee8d4dee3ca22e62f50ea8752185820444e13da707a",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "1997007124",
+    "date": "1997-06-24",
+    "published": "1997-07-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-juin-1997_n1997007124.html",
+    "sha256": "af5062adbe541bf29cc039f0e81661ad47207567ae68d504f43d2efcdf13abf8",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997007125",
+    "date": "1997-06-24",
+    "published": "1997-07-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-24-juin-1997_n1997007125.html",
+    "sha256": "801f3538c6cbb68d3237d8890539f4c9086a4150669d4c4313006e0b660de2ef",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997007126",
+    "date": "1997-06-24",
+    "published": "1997-07-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-24-juin-1997_n1997007126.html",
+    "sha256": "2d2d24b4545a3baf4be0d825724496e12fdf29d82a27f4d6f48589e2c5f2acc2",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997007127",
+    "date": "1997-06-24",
+    "published": "1997-07-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-juin-1997_n1997007127.html",
+    "sha256": "814b86a8c5137f2224901b3b5cd29e22ad71ee088f106dda941fb2bdd04990bd",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997007137",
+    "date": "1997-07-04",
+    "published": "1997-07-31",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-04-juillet-1997_n1997007137.html",
+    "sha256": "bca78e37dbc5f68613539a5abaeae6c3cfc8c534bf1fae9c928a3be8fb8ad675",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
     "identifier": "1997011138",
     "date": "1997-04-02",
     "published": "1997-06-06",
@@ -62,11 +278,486 @@
     ]
   },
   {
+    "identifier": "1997011142",
+    "date": "1997-04-02",
+    "published": "1997-07-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-02-avril-1997_n1997011142.html",
+    "sha256": "ef028cc23d755d5a43542024d5b8da01e0dfca079d6507db7a3fa14b817a4cc5",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997011143",
+    "date": "1997-04-02",
+    "published": "1997-07-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-02-avril-1997_n1997011143.html",
+    "sha256": "94561be74f4aea1e5a5964613d0534bf4a907e3d1e6d800b9c00348d4c38c59c",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997011153",
+    "date": "1997-04-10",
+    "published": "1997-07-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-10-avril-1997_n1997011153.html",
+    "sha256": "49515165968ab5bfed98dae952f86c9fd2edb885bc15ef14ddb8525fcbd8c8d2",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997011162",
+    "date": "1997-04-21",
+    "published": "1997-06-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-21-avril-1997_n1997011162.html",
+    "sha256": "a2d4a9b29ccdcd58ac1e633dbfb3027e53086dea4a959c4980bba8d1389055a7",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1997011181",
+    "date": "1997-04-13",
+    "published": "1997-07-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-avril-1997_n1997011181.html",
+    "sha256": "751b2e0e8cc6e0fe70abd6573798ec53394d129546b6a1c348b2deb0ffb5a7cd",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997011182",
+    "date": "1997-04-13",
+    "published": "1997-07-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-avril-1997_n1997011182.html",
+    "sha256": "db0aa480ed599b61c9cdf94a433d809c4f3f0ee8213cff8d69fb0730e39a1439",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1997011183",
+    "date": "1997-04-13",
+    "published": "1997-07-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-avril-1997_n1997011183.html",
+    "sha256": "fa3cc2253c5c5f76db01c0680403dc21d0947cf52370ba9caa795e8cda9d52e9",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997011184",
+    "date": "1997-04-13",
+    "published": "1997-07-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-avril-1997_n1997011184.html",
+    "sha256": "c1c5a30385d167d789e34713284e15e8c007c6ebbeb931bcc135ccb973e69a82",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1997011185",
+    "date": "1997-04-13",
+    "published": "1997-07-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-avril-1997_n1997011185.html",
+    "sha256": "33cfca94b24d3b0cdba69390ac8f998af697f32eb24bd667a0be9315c58cd44b",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1997011186",
+    "date": "1997-04-13",
+    "published": "1997-07-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-avril-1997_n1997011186.html",
+    "sha256": "70be8cb62206e66bfddcfe0e2f301cc4bff569ff6a42d18afc2643bba379e2f4",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1997011187",
+    "date": "1997-04-13",
+    "published": "1997-07-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-avril-1997_n1997011187.html",
+    "sha256": "5793ecc0199794e571f54604cbcf01cffb62a788ddef928d7a2b23d1e02af356",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997011188",
+    "date": "1997-04-13",
+    "published": "1997-07-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-avril-1997_n1997011188.html",
+    "sha256": "bdd1214848edd27cc968a530949afb94ca15a18531260d28f73bd881ba5e5eb6",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1997011198",
+    "date": "1997-05-07",
+    "published": "1997-08-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-07-mai-1997_n1997011198.html",
+    "sha256": "434ffb1dff9d392df4b45aeed8bdff56d2d1b9f06dce82998bfabb1991017165",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997011203",
+    "date": "1997-04-17",
+    "published": "1997-07-01",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-17-avril-1997_n1997011203.html",
+    "sha256": "4486bfffd9dddd22130c248655b956154475c04edad1ed30a82a1ed6e4ff0d8e",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ]
+  },
+  {
+    "identifier": "1997011205",
+    "date": "1997-05-14",
+    "published": "1997-07-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-14-mai-1997_n1997011205.html",
+    "sha256": "87a9dd0148bf87111513e1f005077819a023ca195dec76bd3f0b3c9e5d7ad150",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997011216",
+    "date": "1997-05-21",
+    "published": "1997-06-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-21-mai-1997_n1997011216.html",
+    "sha256": "e14418a723bfc30650ee108b477253be02e927de0ab7ef8f22526ed5249e103a",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997011219",
+    "date": "1997-05-20",
+    "published": "1997-08-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-20-mai-1997_n1997011219.html",
+    "sha256": "da22052c74a2004f091792d2367753a9438374f22e8ee1930d1f29ab0034963a",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1997011232",
+    "date": "1997-05-20",
+    "published": "1997-07-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-20-mai-1997_n1997011232.html",
+    "sha256": "c3fbe6db9839aec72bbbf27cacaeda1e281e2eeafbff88a071a5ed4273be53b2",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997011239",
+    "date": "1997-05-28",
+    "published": "1997-07-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-28-mai-1997_n1997011239.html",
+    "sha256": "3069ea1bc530ebe986da9859a93cdb30485ed454ca6005e59d04aaeaba1d4adf",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1997011240",
+    "date": "1997-05-28",
+    "published": "1997-07-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-28-mai-1997_n1997011240.html",
+    "sha256": "dcaf491a065f9e26bbc921ad68fd350fb139ed952a05eed8535c4e7eb1c84f6d",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997011242",
+    "date": "1997-05-28",
+    "published": "1997-07-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-28-mai-1997_n1997011242.html",
+    "sha256": "ca1dd47acb07375e41f19d641e0d83ab995c08aedbc96b79654a4414ae8b4030",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997011243",
+    "date": "1997-05-28",
+    "published": "1997-07-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-28-mai-1997_n1997011243.html",
+    "sha256": "6ddbc55f3ff02c27d2a3a620eeda27712f33735c4a2341f90918b636d41a72f0",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997011253",
+    "date": "1997-06-25",
+    "published": "1997-07-12",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-25-juin-1997_n1997011253.html",
+    "sha256": "e015103bd733bbd6349f7566828ba3668777d933d866b7e249bcfffb76d31a06",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997011258",
+    "date": "1997-06-30",
+    "published": "1997-08-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-30-juin-1997_n1997011258.html",
+    "sha256": "cca6879fc3b24d22a839f97ff1b7d99304ad3d6504489d1134e69c5955c1cb6f",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997011259",
+    "date": "1997-06-30",
+    "published": "1997-08-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-30-juin-1997_n1997011259.html",
+    "sha256": "86aadca2069d005d19ab6d094a0756ebd0822deaedefbb5ad34fe68dd35d337c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "identifier": "1997011303",
+    "date": "1997-08-05",
+    "published": "1997-09-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-05-aout-1997_n1997011303.html",
+    "sha256": "85d389ab039d4f5507f793f01ee46dcaad83735494fcafedadbb235baee4d01b",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997011323",
+    "date": "1997-08-08",
+    "published": "1997-09-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-08-aout-1997_n1997011323.html",
+    "sha256": "1fa0c21a241bab43bea2fd6f309c9dc83d47db993a807cbc5eba60d09fd1d3a1",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
     "identifier": "1997012215",
     "date": "1997-05-02",
     "published": "1997-06-13",
     "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-02-mai-1997_n1997012215.html",
     "sha256": "fbe22a50984b6ee765d826b34a89c8325efcebce2ace56add51fcdf137370247",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997012250",
+    "date": "1997-05-27",
+    "published": "1997-09-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-mai-1997_n1997012250.html",
+    "sha256": "c94a5e0ace34fee5e58f910ca435dc31b4d767e177d092129842719346c1a3d8",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997012418",
+    "date": "1997-06-10",
+    "published": "1997-08-19",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-juin-1997_n1997012418.html",
+    "sha256": "8e2e173c629b5f6113426f47f89c355d662b213b01426ce970cc391cc094d47d",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997012452",
+    "date": "1997-06-16",
+    "published": "1997-08-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-16-juin-1997_n1997012452.html",
+    "sha256": "6e7f5edca557731c66f662923a70ab68d04ad6468fe641420a34007a406c900e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997012453",
+    "date": "1997-06-20",
+    "published": "1997-08-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-20-juin-1997_n1997012453.html",
+    "sha256": "c6211965d34eaef7e294555abb5d50b524e1ab0d9979b6d820c23d2f481e5218",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997012455",
+    "date": "1997-06-20",
+    "published": "1997-08-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-20-juin-1997_n1997012455.html",
+    "sha256": "535f02c380bcb56f1799c2d059f2d8a69188eaa540dd5bc95344fdd987a2e3da",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997012456",
+    "date": "1997-06-20",
+    "published": "1997-08-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-20-juin-1997_n1997012456.html",
+    "sha256": "8c8444280087a80b215dd68b31ebb694bbc4846fa2a6d367dab9d8a619168108",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997012505",
+    "date": "1997-07-08",
+    "published": "1997-08-19",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-08-juillet-1997_n1997012505.html",
+    "sha256": "3f4ac50b5f8ed7241142094648299ab5bfa3a75d846a8b84f9bc0c1d45eee3a8",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997012516",
+    "date": "1997-06-20",
+    "published": "1997-06-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-juin-1997_n1997012516.html",
+    "sha256": "008858739b87e5a4ecdabf8a457ced8e84379b21eaac72a9d52a91347e16f4dc",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997012520",
+    "date": "1997-07-16",
+    "published": "1997-08-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-16-juillet-1997_n1997012520.html",
+    "sha256": "7b7fd0740fcc25017aef925f0b8d397b2600fdadb30aa286de42666c20c8814b",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997014084",
+    "date": "1997-03-18",
+    "published": "1997-07-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-18-mars-1997_n1997014084.html",
+    "sha256": "89182c2457e833a701ee27c6e109340c879463ebce2d86c8ee8ad99ff994edc9",
     "articles": [
       "1",
       "2",
@@ -86,6 +777,31 @@
     ]
   },
   {
+    "identifier": "1997014092",
+    "date": "1997-03-21",
+    "published": "1997-07-31",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-21-mars-1997_n1997014092.html",
+    "sha256": "85b5de32b454a48d2ac4e9ed67dae509ee2328b46bf80f30811481a5f9333455",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997014107",
+    "date": "1997-04-14",
+    "published": "1997-08-19",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-14-avril-1997_n1997014107.html",
+    "sha256": "cfd55b1e54cb7a993c92dbc3bef5aba72c9817d3fa112e927736d0e1625bd325",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
     "identifier": "1997014111",
     "date": "1997-04-16",
     "published": "1997-06-13",
@@ -100,11 +816,60 @@
     ]
   },
   {
+    "identifier": "1997014120",
+    "date": "1997-04-13",
+    "published": "1997-08-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-avril-1997_n1997014120.html",
+    "sha256": "6f4c5e136175a4942c307327d4a9bd51b71fe3834f7da203954cb5cc02f338c7",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997014125",
+    "date": "1997-04-25",
+    "published": "1997-07-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-25-avril-1997_n1997014125.html",
+    "sha256": "cf0447547d58b287becdf791e23490cccc06ec0b25332512d0dda211b278ca8e",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
     "identifier": "1997014126",
     "date": "1997-04-29",
     "published": "1997-06-27",
     "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-29-avril-1997_n1997014126.html",
     "sha256": "bcda5c74aeec4299a307e614571c7503433152ba26c99d636c06735d086fb02d",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997014161",
+    "date": "1997-06-25",
+    "published": "1997-08-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-25-juin-1997_n1997014161.html",
+    "sha256": "bc415676cfd6fe14c84c6ee7375f94f2546e1592b36b40d144cbb4a9bf591a61",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997014162",
+    "date": "1997-06-25",
+    "published": "1997-08-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-25-juin-1997_n1997014162.html",
+    "sha256": "540bb845fadac0dc5957105432fdab2689f17c4c4dd505a8cc84bdd325c1060c",
     "articles": [
       "1",
       "2",
@@ -136,6 +901,205 @@
     ]
   },
   {
+    "identifier": "1997016081",
+    "date": "1997-03-21",
+    "published": "1997-07-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-21-mars-1997_n1997016081.html",
+    "sha256": "d7b55a6c1eb97d063d56a03fb0fc86d7e0f013cd7eb9f4067d6f3b8173f5777f",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997016112",
+    "date": "1997-04-24",
+    "published": "1997-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-24-avril-1997_n1997016112.html",
+    "sha256": "1697b18f88eb01cab02926c14959409bc31a79245d796dacb7c309b35d01af46",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1997016129",
+    "date": "1997-05-15",
+    "published": "1997-08-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-15-mai-1997_n1997016129.html",
+    "sha256": "342417e5ca1e8133234bd2954999fb96b317145ba52b7c830bcae82c8941d857",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1997016130",
+    "date": "1997-05-14",
+    "published": "1997-08-12",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-14-mai-1997_n1997016130.html",
+    "sha256": "45c480cd116303c81f187482c9e26fbfc9012dd2ed36848114fcae895d5c2750",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997016134",
+    "date": "1997-06-18",
+    "published": "1997-08-19",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-18-juin-1997_n1997016134.html",
+    "sha256": "b3291128942bea243f3f140e3a170defd6b3bb20523db4210d85ad54a4375600",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997016145",
+    "date": "1997-05-22",
+    "published": "1997-07-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-22-mai-1997_n1997016145.html",
+    "sha256": "f246f6b7004cd1068cbdd02dc8ca047b8301f36aca041f0c69fafeef8025f1af",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1997016146",
+    "date": "1997-05-22",
+    "published": "1997-07-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-22-mai-1997_n1997016146.html",
+    "sha256": "22642c752e56ea871e6e772cc590273e0606990807373b7a10b0bef3980d982f",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997016168",
+    "date": "1997-06-18",
+    "published": "1997-08-19",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-18-juin-1997_n1997016168.html",
+    "sha256": "3ea963ca838da66b09ee1c64583841e6c5ffd626e6f2c35b6920ef95a60e1f56",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1997021143",
+    "date": "1997-04-03",
+    "published": "1997-08-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-03-avril-1997_n1997021143.html",
+    "sha256": "b203527ba5d4849edf3621bd39c11713bc70d397ff4cd60f41b6aa5ce376e53e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997021144",
+    "date": "1997-04-03",
+    "published": "1997-08-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-03-avril-1997_n1997021144.html",
+    "sha256": "beeb065f80ecc2c9be1f95a62803b4cbab5467cd3704aaee85c882a20ca5a04a",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997021172",
+    "date": "1997-05-06",
+    "published": "1997-07-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-mai-1997_n1997021172.html",
+    "sha256": "035e652d07701918a98935773d65cf3c90d673f51d9ec5fa079fa3edcd4f7d90",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997021205",
+    "date": "1997-07-07",
+    "published": "1997-07-12",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-07-juillet-1997_n1997021205.html",
+    "sha256": "e4306f7b3d0e50bcbec408cc50c4fede36add36fd6c8a94ec9593b767de65fcb",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1997021228",
+    "date": "1997-08-08",
+    "published": "1997-08-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-08-aout-1997_n1997021228.html",
+    "sha256": "2a1857af0327c47f1c4e5b0d5b2825aba3879554e1fadff7ff1dd60b304ac904",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "identifier": "1997021229",
+    "date": "1997-08-08",
+    "published": "1997-08-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-08-aout-1997_n1997021229.html",
+    "sha256": "520616ae42abd43910898f36d5c1cb973607ed3950ccce56524d82def09ed24f",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997022183",
+    "date": "1997-03-03",
+    "published": "1997-06-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-03-mars-1997_n1997022183.html",
+    "sha256": "7da99782861a959e0345b7ef4bdcdfabb416376989c5e872b7b966f9927e5f6c",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997022191",
+    "date": "1997-02-27",
+    "published": "1997-07-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-27-fevrier-1997_n1997022191.html",
+    "sha256": "2d1dae3c0d0dd6708c54b41ede11a2bca5a3718bf688a9150b7554cfcaabf47d",
+    "articles": [
+      "1"
+    ]
+  },
+  {
     "identifier": "1997022198",
     "date": "1997-01-20",
     "published": "1997-06-14",
@@ -159,11 +1123,344 @@
     ]
   },
   {
+    "identifier": "1997022203",
+    "date": "1997-01-20",
+    "published": "1997-06-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-janvier-1997_n1997022203.html",
+    "sha256": "87dd645f7497d66841cd05877a8eca4e79abbda449129219f4ec18d32a2b417e",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1997022206",
+    "date": "1997-01-20",
+    "published": "1997-06-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-janvier-1997_n1997022206.html",
+    "sha256": "10dd9d76bcb3503009c71e14e9a2e038261cd60ceb047df8b1d35280e9ebdd2a",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997022207",
+    "date": "1997-01-20",
+    "published": "1997-06-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-janvier-1997_n1997022207.html",
+    "sha256": "facb8d20f5c13ba06fea56470cb94d1b974877554a397083b8af2ebad6137ae0",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997022208",
+    "date": "1997-01-20",
+    "published": "1997-06-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-janvier-1997_n1997022208.html",
+    "sha256": "a9d430948c1bde2ea101849d0259ad2978c78c92817953069e109bbccf3b43ce",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997022219",
+    "date": "1997-03-04",
+    "published": "1997-07-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-04-mars-1997_n1997022219.html",
+    "sha256": "364f23b4cedc618181a60ab798158c2bc0d174e644fcab8786df33185ccb37e4",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1997022221",
+    "date": "1997-02-25",
+    "published": "1997-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-25-fevrier-1997_n1997022221.html",
+    "sha256": "0bfa4c65126ee3f15926ca8a00a3107eed8678f453097da250b3c999479e97e0",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997022225",
+    "date": "1997-03-26",
+    "published": "1997-06-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-26-mars-1997_n1997022225.html",
+    "sha256": "091ae9af2b80be133e7fa1c47893ab1de3ecf70eab479fd5147149023df933da",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "1997022249",
+    "date": "1997-02-24",
+    "published": "1997-07-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-fevrier-1997_n1997022249.html",
+    "sha256": "6648c428e08c568bbca95cbc59c6be18f62b39ebff1670fb0d9b1379b06ee885",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997022250",
+    "date": "1997-03-11",
+    "published": "1997-06-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-11-mars-1997_n1997022250.html",
+    "sha256": "0b1d2e71917ba322a90e602f9c799ec7847993cc2499888e2adecb11029ee088",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997022285",
+    "date": "1997-03-19",
+    "published": "1997-07-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-mars-1997_n1997022285.html",
+    "sha256": "8956cf85dda8c70f6a97058db0c94630c9554200de56a90e6a7a395aeef0a70f",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997022363",
+    "date": "1997-04-18",
+    "published": "1997-06-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-18-avril-1997_n1997022363.html",
+    "sha256": "d754c736bbcebe0fae2e12ef713c9224f6a783db30ccab0617f2f283b4137436",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997022378",
+    "date": "1997-04-24",
+    "published": "1997-07-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-avril-1997_n1997022378.html",
+    "sha256": "a262a8c90932612c81b9de4bc707676c6b9ce01db09006dc2ce409ee85cd8be2",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997022379",
+    "date": "1997-04-24",
+    "published": "1997-07-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-24-avril-1997_n1997022379.html",
+    "sha256": "ba2699947dd960f0264924e438e6007e648a59df11d2026baed2d78e06fbadda",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997022423",
+    "date": "1997-06-02",
+    "published": "1997-07-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-02-juin-1997_n1997022423.html",
+    "sha256": "57feb7cfd205995982777bfcfe75fc179d629b2ab08e493f6db3ce6ba9d50531",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997022424",
+    "date": "1997-06-02",
+    "published": "1997-07-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-02-juin-1997_n1997022424.html",
+    "sha256": "97f4661a9e506261190504132fa8fc118019d9f88dff005712dd8b1ebcb09421",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997022468",
+    "date": "1997-05-20",
+    "published": "1997-08-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-20-mai-1997_n1997022468.html",
+    "sha256": "c46d859a27c526e311053d9e2c4f0d75648157860eb81f1bdb9c5d1659910bc2",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997022490",
+    "date": "1997-06-30",
+    "published": "1997-07-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-30-juin-1997_n1997022490.html",
+    "sha256": "eeeef088257bc89a6f00bad39e514625be90fafc0489d6a9522b348bc5a83563",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997022501",
+    "date": "1997-07-06",
+    "published": "1997-07-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-juillet-1997_n1997022501.html",
+    "sha256": "0bd5117d0c89a68905b58a165ec1792ae52d6343e424cecd16ba9d0354ea68eb",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997022508",
+    "date": "1997-07-07",
+    "published": "1997-08-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-07-juillet-1997_n1997022508.html",
+    "sha256": "0c771c283c6cefb23dd8d641373403d429266b4e9b9000abd481604bd111bb0c",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997022509",
+    "date": "1997-07-07",
+    "published": "1997-08-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-07-juillet-1997_n1997022509.html",
+    "sha256": "dfb1ee539860c5449bcfb4978deb455296254c28089279a4cf6e4b6b70aaf492",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997022513",
+    "date": "1997-06-30",
+    "published": "1997-09-04",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-30-juin-1997_n1997022513.html",
+    "sha256": "5a1b5df96906d84e79b469204b14b8c55811c153c6e632811989f0918107c4e3",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997022598",
+    "date": "1997-08-08",
+    "published": "1997-08-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-08-aout-1997_n1997022598.html",
+    "sha256": "9e7f3f103340be023763849512f9334c5e3fa906d704e6fc881a156dfa820e89",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "1997022606",
+    "date": "1997-07-16",
+    "published": "1997-09-12",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-16-juillet-1997_n1997022606.html",
+    "sha256": "40942f3e844a254ae5e669c5e7f91f67b2b761892ddedabeefd2a7f276ba5736",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997022648",
+    "date": "1997-08-19",
+    "published": "1997-09-12",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-aout-1997_n1997022648.html",
+    "sha256": "4c2a863553efe7d575296f0e756f16cc48ad2a2c93ffd6c88bcce8243d8ffd1b",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997027279",
+    "date": "1997-05-15",
+    "published": "1997-06-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-15-mai-1997_n1997027279.html",
+    "sha256": "9b476643e82a4b8b9104c3d3f37276b70a9a322fe2b1fde7991ee264c571036d",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997027288",
+    "date": "1997-05-15",
+    "published": "1997-06-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-15-mai-1997_n1997027288.html",
+    "sha256": "a9ae46a6c4c658e71cb918dfaf8f5d4be9de13dc4f75037a01e364e8c5ad7c5c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
     "identifier": "1997027316",
     "date": "1997-06-05",
     "published": "1997-06-26",
     "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-05-juin-1997_n1997027316.html",
     "sha256": "9a319731e192ed06b6f6d9ab45d20d515bd4155758942da5d02060d4c1638ca9",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1997027344",
+    "date": "1997-06-12",
+    "published": "1997-07-04",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-12-juin-1997_n1997027344.html",
+    "sha256": "cd4a5e663597c45c8283685c223d2934ac2f86afbb125203e9f968429b95c59e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997027356",
+    "date": "1997-06-12",
+    "published": "1997-07-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-12-juin-1997_n1997027356.html",
+    "sha256": "eddc8b6db35e3ca1dd7dc62d4005e8ab7c9652091226d1f17b0e9ded245251c0",
     "articles": [
       "1",
       "2"
@@ -190,6 +1487,19 @@
       "1",
       "2",
       "3"
+    ]
+  },
+  {
+    "identifier": "1997027406",
+    "date": "1997-07-10",
+    "published": "1997-08-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-10-juillet-1997_n1997027406.html",
+    "sha256": "2d1d3b5f7954ba774cccf87de7494d5a2029f59f524503b79768eabeb34ed7c8",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
     ]
   },
   {
@@ -222,6 +1532,18 @@
     "published": "1997-08-20",
     "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-17-juillet-1997_n1997027420.html",
     "sha256": "defc9e8a097821a84d347212de90297dcc01209b1961228a252b41f742f0ee6e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1997027437",
+    "date": "1997-07-24",
+    "published": "1997-08-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-24-juillet-1997_n1997027437.html",
+    "sha256": "8f02de700c70a9d7c0842762965817a6bfd62217624595a5eea5e410b7f816b5",
     "articles": [
       "1",
       "2",
@@ -284,6 +1606,18 @@
       "7",
       "8",
       "9"
+    ]
+  },
+  {
+    "identifier": "1997031392",
+    "date": "1997-07-03",
+    "published": "1997-09-12",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n1997031392.html",
+    "sha256": "311899e518948c8e2b099908e73afb4c94c739c15f316bbbccaadf75b2c7f666",
+    "articles": [
+      "1",
+      "2",
+      "3"
     ]
   },
   {
@@ -358,6 +1692,29 @@
       "1",
       "2",
       "3"
+    ]
+  },
+  {
+    "identifier": "1997033056",
+    "date": "1997-02-14",
+    "published": "1997-07-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-14-fevrier-1997_n1997033056.html",
+    "sha256": "c441c9dcc6a0bfad289e972afc09f594d9ca0f2cffc89b6aaa58a51e4d7ff168",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1997033057",
+    "date": "1997-04-29",
+    "published": "1997-06-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-29-avril-1997_n1997033057.html",
+    "sha256": "c3811915dc27e937e0b8fbf947f4e2e2d9216cf9f2fcfbc5a9cf62089b2b3e11",
+    "articles": [
+      "1"
     ]
   },
   {
@@ -1931,6 +3288,20 @@
     ]
   },
   {
+    "identifier": "2025002824",
+    "date": "2025-04-09",
+    "published": "2025-06-04",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-avril-2025_n2025002824.html",
+    "sha256": "cacc3f5361a27bae7de75c3bbc1ee865e2b164fc715accb4c6f9815a02bfe064",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
     "identifier": "2025002960",
     "date": "2025-03-31",
     "published": "2025-04-11",
@@ -2224,6 +3595,19 @@
     ]
   },
   {
+    "identifier": "2025003472",
+    "date": "2019-06-16",
+    "published": "2025-05-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-16-juin-2019_n2025003472.html",
+    "sha256": "a068d39cf60768a7832e6cb6537d795bd14f269fdf4727693e3026e2b111f0a2",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
     "identifier": "2025003473",
     "date": "2025-04-04",
     "published": "2025-05-07",
@@ -2422,6 +3806,32 @@
     ]
   },
   {
+    "identifier": "2025003735",
+    "date": "2025-05-05",
+    "published": "2025-05-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-05-mai-2025_n2025003735.html",
+    "sha256": "974351f276ba12e294e097af997ddbccf0f59a0835c9d1e376bb0990014c862d",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025003755",
+    "date": "2025-05-05",
+    "published": "2025-05-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-05-mai-2025_n2025003755.html",
+    "sha256": "6336aff6cfca734fc00833b7ff20fe3625b80ed4070a5d14189c7552d9e803da",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
     "identifier": "2025003770",
     "date": "2025-04-27",
     "published": "2025-05-19",
@@ -2462,6 +3872,190 @@
     ]
   },
   {
+    "identifier": "2025003882",
+    "date": "2025-05-05",
+    "published": "2025-05-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-05-mai-2025_n2025003882.html",
+    "sha256": "c246f31ae196e8e75bff7c37ada3990f503ed5de1c30b5e6af3a1cf438423199",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025003889",
+    "date": "2025-05-05",
+    "published": "2025-05-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-05-mai-2025_n2025003889.html",
+    "sha256": "325c26ca1a9ef76d80fd92e03220294032ee17d7d953e9fd32b1711d00b50b8a",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "2025003890",
+    "date": "2025-05-08",
+    "published": "2025-05-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-08-mai-2025_n2025003890.html",
+    "sha256": "bbaaa85e04a10e90fd5e07c5dd8385e5cb231f1343fe2728ff077c229ddaf80e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025003891",
+    "date": "2025-05-12",
+    "published": "2025-05-22",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-mai-2025_n2025003891.html",
+    "sha256": "e1d7f3ef3bf25129f2e2723340dc5dacb1807fb8c8bd0995bbdc6395e990d547",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2025003895",
+    "date": "2025-05-08",
+    "published": "2025-05-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-08-mai-2025_n2025003895.html",
+    "sha256": "9257d8b05d1b1a83777bf5ff4027d2912aa910db6dfe47dc532734477f681f12",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025003925",
+    "date": "2025-05-16",
+    "published": "2025-05-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-16-mai-2025_n2025003925.html",
+    "sha256": "55d44077ddfe906fc749d050768e368486eef7e9387ed3665a09471af62fbb8c",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025004018",
+    "date": "2025-04-11",
+    "published": "2025-05-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-11-avril-2025_n2025004018.html",
+    "sha256": "d295b1fac06114c630568fb7197c1e7f56dc65e04d2f11149c54e27a22329700",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2025004019",
+    "date": "2025-04-11",
+    "published": "2025-05-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-11-avril-2025_n2025004019.html",
+    "sha256": "e5f6f4e6bb5f7a387355cae617b9d888a9df091ca3638a789deef3919349c1c6",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2025004020",
+    "date": "2025-04-11",
+    "published": "2025-05-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-11-avril-2025_n2025004020.html",
+    "sha256": "ea4d186af0b1328561fa1082363b13333e8bd7fad8f41cefe830d720a9d73b65",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2025004021",
+    "date": "2025-05-05",
+    "published": "2025-05-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-05-mai-2025_n2025004021.html",
+    "sha256": "1896452afe919b5362615386ac98400b91159ea35948704eea84998e31baf975",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025004075",
+    "date": "2025-05-22",
+    "published": "2025-05-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-22-mai-2025_n2025004075.html",
+    "sha256": "2078a7fbeabe364eecb158a9caeddf37f73b6d487332e74895daf3b4a8ea41af",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025004076",
+    "date": "2025-03-04",
+    "published": "2025-05-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-04-mars-2025_n2025004076.html",
+    "sha256": "e7fd5b2c70a649810f1809e2b9597eda95d0671e8ebcc4e0ebee38c80af86132",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2025004083",
+    "date": "2025-05-22",
+    "published": "2025-05-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025004083.html",
+    "sha256": "538d249fbc797a3c7b5c5cb2ac8e7451623030aa94bb4f8fe75b1605c4323e30",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025004085",
+    "date": "2025-05-17",
+    "published": "2025-05-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-17-mai-2025_n2025004085.html",
+    "sha256": "2d1a7218928d8c7c3a98e647cf12d56eceec99622de1b5897eec07fa58375daa",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
     "identifier": "2025004150",
     "date": "2025-05-23",
     "published": "2025-06-03",
@@ -2470,6 +4064,58 @@
     "articles": [
       "1",
       "2"
+    ]
+  },
+  {
+    "identifier": "2025004154",
+    "date": "2025-05-22",
+    "published": "2025-05-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025004154.html",
+    "sha256": "0732f2c8f26c437c4cc59991ac93325902ce1afea04a8810042efe83d929dd24",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025004178",
+    "date": "2025-05-22",
+    "published": "2025-06-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-22-mai-2025_n2025004178.html",
+    "sha256": "c1200a37c8904335e8efda419e45f716e31c427d8d80f82322e45e391b97538c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2025004198",
+    "date": "2025-05-26",
+    "published": "2025-06-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-26-mai-2025_n2025004198.html",
+    "sha256": "586b28dcae5f9ef8da87ec4f45e6dad0951f0b54e2e5ab4c7cf5b1834e21e673",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025004199",
+    "date": "2025-05-26",
+    "published": "2025-06-04",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-26-mai-2025_n2025004199.html",
+    "sha256": "e38925ef54cef5d8619342a15ada99bb313efa2fd5736c9acbfdd59e03b4bca9",
+    "articles": [
+      "1",
+      "2",
+      "3"
     ]
   },
   {
@@ -2691,6 +4337,21 @@
     ]
   },
   {
+    "identifier": "2025201055",
+    "date": "2025-05-13",
+    "published": "2025-05-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-mai-2025_n2025201055.html",
+    "sha256": "85262ef66dab4abef619ce111fa27a17bfe425caaf65aa01a05714c1a41fc150",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
     "identifier": "2025201090",
     "date": "2025-04-06",
     "published": "2025-04-09",
@@ -2764,6 +4425,371 @@
       "2",
       "3",
       "4"
+    ]
+  },
+  {
+    "identifier": "2025201467",
+    "date": "2025-05-17",
+    "published": "2025-05-22",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-17-mai-2025_n2025201467.html",
+    "sha256": "02a2df1e8c134df0faec5bc9be14930627c3315941acf791adbf623f6111cf2c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2026003102",
+    "date": "2026-04-20",
+    "published": "2026-10-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-avril-2026_n2026003102.html",
+    "sha256": "0f491052c278202145ac4321d86431e3bca7b6a6f3550031e7c3e344b06db439",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2026006831",
+    "date": "2026-08-27",
+    "published": "2026-10-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-aout-2026_n2026006831.html",
+    "sha256": "f41159c7f4e7b9ecac210aba5c42e5a948ed76a17cb000144e2a4bde2d965bd8",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2026007073",
+    "date": "2026-09-10",
+    "published": "2026-10-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-septembre-2026_n2026007073.html",
+    "sha256": "2621181092411d08c0ac46d6b5a86339b490f17b531c2e94b956cabf8bffa9aa",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2026007132",
+    "date": "2026-09-24",
+    "published": "2026-10-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-24-septembre-2026_n2026007132.html",
+    "sha256": "d548c61d0e9768caa20dac0cc3847a88d6c19182f447a5e072dcd85406385454",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2026007191",
+    "date": "2026-09-16",
+    "published": "2026-10-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-16-septembre-2026_n2026007191.html",
+    "sha256": "cca8e766013bf2dc95bc3f551157957d1dd28990e296de2043f7eb8df5cf3b80",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2026007193",
+    "date": "2026-09-16",
+    "published": "2026-10-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-16-septembre-2026_n2026007193.html",
+    "sha256": "831beb1d45bbdd684477692dbef9a512d86d48bbbb76a364fb562923667eab72",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2026007205",
+    "date": "2026-08-27",
+    "published": "2026-10-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-aout-2026_n2026007205.html",
+    "sha256": "35bfbc8de2cf842b245ffe2147cda61cd623432cd1167ca645795db29f0522dd",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2026007222",
+    "date": "2026-09-22",
+    "published": "2026-10-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-22-septembre-2026_n2026007222.html",
+    "sha256": "c28856f15eb953e6ecd16bab9f39e645395503df1debadfcab698fa3eafcfb6a",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2026007223",
+    "date": "2026-09-22",
+    "published": "2026-10-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-22-septembre-2026_n2026007223.html",
+    "sha256": "10cae8f1d442fa3661bd6ae80e3ea1f2b780826ae5052c238e7d806defec3d2c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2026007330",
+    "date": "2026-09-30",
+    "published": "2026-10-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-30-septembre-2026_n2026007330.html",
+    "sha256": "782f55752ace95d151a3f35654654f2c28ecbdbef2893a3a8280cc04cd872654",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2026007720",
+    "date": "2026-10-08",
+    "published": "2026-10-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-08-octobre-2026_n2026007720.html",
+    "sha256": "ac9d0ac1bff6409f8b579ca5f880e97122d7bdfd49dee74ae9c8b02d47fb2fb7",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2026007774",
+    "date": "2026-10-12",
+    "published": "2026-10-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-12-octobre-2026_n2026007774.html",
+    "sha256": "705df82722d385f18e5a374e86b969dbd5fc12cc1c625bf6b9e38ae0bf38155d",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2026007917",
+    "date": "2026-10-20",
+    "published": "2026-11-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-octobre-2026_n2026007917.html",
+    "sha256": "645b4164fdf8a9e9d04804f7914837368fb8c3b5631907acc02e13fbfb325e9c",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2026007952",
+    "date": "2026-10-22",
+    "published": "2026-10-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-22-octobre-2026_n2026007952.html",
+    "sha256": "4b2098e7927cf1393f295f365c48e8696a975cdc44801804c297396663ec440f",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2026007953",
+    "date": "2026-10-22",
+    "published": "2026-10-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-22-octobre-2026_n2026007953.html",
+    "sha256": "d263e6ff04bfacb4fb9957ff6b79913f86c53c80c4ad68051576bae11c6ae293",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2026007983",
+    "date": "2026-10-22",
+    "published": "2026-11-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-22-octobre-2026_n2026007983.html",
+    "sha256": "9a95b0d061d1024b437279810d711717663b2be79320ad8fa360fa2b0f601923",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2026008281",
+    "date": "2026-10-22",
+    "published": "2026-11-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2026008281.html",
+    "sha256": "978d1aaf4751414f8789befc40d27873565e0ea7e4dc82c211afb1a17d84b0cc",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2026008349",
+    "date": "2026-11-09",
+    "published": "2026-11-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-09-novembre-2026_n2026008349.html",
+    "sha256": "ad3a4a2d3581263b421e902168ea7cb5a1c241ccdc7665143493b92a35eafb2a",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2026008460",
+    "date": "2026-11-05",
+    "published": "2026-11-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-05-novembre-2026_n2026008460.html",
+    "sha256": "d00226bd2e65b9247ebd5ae31397271da052cb5a1d4e92da24f42cca2c2a3d15",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "2026008521",
+    "date": "2026-11-05",
+    "published": "2026-11-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-05-novembre-2026_n2026008521.html",
+    "sha256": "127e2382f2558d657d0c0f9269b4d6ed331d80c9b403249e402feea8eb406bd0",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2026202547",
+    "date": "2026-10-22",
+    "published": "2026-11-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-22-octobre-2026_n2026202547.html",
+    "sha256": "04544b7b2d39041215ab9f5173784c323de233b7dbe523f42cea39e4b4bd4b5b",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "2026202615",
+    "date": "2026-09-27",
+    "published": "2026-10-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-septembre-2026_n2026202615.html",
+    "sha256": "407f6e21a1a31eba26fcd503960f707a5041fcbb96a91e9733fc848799c68136",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2026202620",
+    "date": "2026-10-18",
+    "published": "2026-10-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-18-octobre-2026_n2026202620.html",
+    "sha256": "555630ffe1001dc29c7545ad376403524e365b7ae15204a8f7486a6932f76688",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2026202745",
+    "date": "2026-10-11",
+    "published": "2026-10-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-11-octobre-2026_n2026202745.html",
+    "sha256": "bdf91a6c94144456a46b1f2b681c478c7402fbe26aedefc026cd72c8f9b0c0f6",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2026202769",
+    "date": "2026-10-28",
+    "published": "2026-11-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-28-octobre-2026_n2026202769.html",
+    "sha256": "53743bb3e8852446cc0f89e3259bba19523abf792fef7fbb3cf706cf09bee2e9",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2026202907",
+    "date": "2026-10-25",
+    "published": "2026-10-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-25-octobre-2026_n2026202907.html",
+    "sha256": "2dd4dad70da765202cdaef2d34f07ae68b20d00b3bbd94bf26d68d3939913cb9",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2026202999",
+    "date": "2026-10-27",
+    "published": "2026-11-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-octobre-2026_n2026202999.html",
+    "sha256": "7249a9fb1cd4a0178b8fc7a71ac74bc8240ab8cc17dc96de6f624a048008b5d8",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
     ]
   }
 ]

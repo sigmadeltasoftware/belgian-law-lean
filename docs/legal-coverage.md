@@ -228,22 +228,23 @@ German-speaking Community records in the March comparison lack an adoption date.
 [Etaamb calendar for March 2024](https://etaamb.openjustice.be/fr/pub/2024/03.html) ·
 [March day audit](../results/coverage/etaamb-2024-03-days.csv)
 
-The wider comparison covers 1,278 publication dates from June 1997 through
-June 2002 and 143 verified dates across 2025 and 2026. A further 253 dates
+The wider comparison covers 1,719 publication dates from June 1997 through
+March 2004 and 143 verified dates across 2025 and 2026. A further 253 dates
 in the recent calendar have unverified listings. Two additional sets come from
 original publication dates printed on Wallex cards. Across these comparisons,
-Lean adds 3,914 dated acts and 7,424 records with no confirmed adoption date.
-The dated acts include 1,814 royal decrees, 1,176 federal ministerial decrees,
-654 Walloon government orders, 204 Brussels government orders, 58
-German-speaking Community government orders and eight German-speaking
-Community decrees. The comparison retains 129 records with conflicting dates.
-Search has 11,582 source titles, including the available Dutch titles in the
-March 2024 input. For 212 publications, search also holds the signed
-operative text and Lean holds 859 headings from the
+Lean adds 4,929 dated acts and 9,713 records with no confirmed adoption date.
+The dated acts include 2,280 royal decrees, 1,518 federal ministerial decrees,
+778 Walloon government orders, 271 Brussels government orders, 73
+German-speaking Community government orders and nine German-speaking
+Community decrees. The comparison retains 133 records with conflicting dates.
+Search has 14,886 source titles, including the available Dutch titles in the
+March 2024 input. For 371 publications, search also holds the signed
+operative text and Lean holds 1,454 headings from the
 original Gazette editions.
 [1997–98 day audit](../results/coverage/etaamb-1997-06_1998-05-days.csv) ·
 [1998–2000 day audit](../results/coverage/etaamb-1998-06_2000-09-days.csv) ·
 [2000–02 day audit](../results/coverage/etaamb-2000-10_2002-06-days.csv) ·
+[2002–04 day audit](../results/coverage/etaamb-2002-07_2004-03-days.csv) ·
 [2025–26 day audit](../results/coverage/etaamb-2025-2026-days.csv) ·
 [Wallex edition audit](../results/coverage/etaamb-wallex-issue-days.csv) ·
 [Additional Wallex edition audit](../results/coverage/etaamb-wallex-remaining-issues.csv) ·

@@ -1053,6 +1053,13 @@ import BeLaw.Etaamb.D.D00019
 import BeLaw.Etaamb.D.D00020
 import BeLaw.Etaamb.D.D00021
 import BeLaw.Etaamb.D.D00022
+import BeLaw.Etaamb.D.D00023
+import BeLaw.Etaamb.D.D00024
+import BeLaw.Etaamb.D.D00025
+import BeLaw.Etaamb.D.D00026
+import BeLaw.Etaamb.D.D00027
+import BeLaw.Etaamb.D.D00028
+import BeLaw.Etaamb.D.D00029
 import BeLaw.Etaamb.Index
 import BeLaw.Gallilex.C.C00000
 import BeLaw.Gallilex.C.C00001
