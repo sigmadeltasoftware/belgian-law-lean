@@ -1314,5 +1314,16 @@
       "https://refli.be/fr/lex/2025003604"
     ],
     "reason": "The statute notes identify judgment 66/2025 of 24 April 2025 and Gazette page 50499. All agree with the publication."
+  },
+  {
+    "dossier": "1962-04-30/01",
+    "kind": "AR",
+    "identifier": "1962043050",
+    "evidence": [
+      "https://refli.be/fr/lex/1962043050",
+      "https://refli.be/fr/lex/1975011405",
+      "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1962.pdf#page=567"
+    ],
+    "reason": "Articles 46–48 of the 14 January 1975 law amend or insert articles 71, 15 and 71bis in the coordinated military-service laws. The coordinated text has its own Gazette identifier and dossier. The 30 April implementing order has only Articles 1–3."
   }
 ]

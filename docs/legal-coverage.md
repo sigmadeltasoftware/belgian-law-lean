@@ -5,11 +5,11 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,662 resolve to an article, nine to complete article ranges, 59 to a
+14,679 resolve to an article, nine to complete article ranges, 59 to a
 Constitutional Court disposition, and 54 to the passage announcing adjusted
 amounts in one of ten Gazette notices.
-The article total includes 48 links to provisions marked as historical because they were repealed or annulled.
-The remaining 200 relations across 170 publications retain their publication
+The article total includes 50 links to provisions marked as historical because they were repealed or annulled.
+The remaining 183 relations across 163 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -21,6 +21,16 @@ reprint names the same Gazette edition as the Conseil d'État catalogue and
 resolves five references from the employment-contract law.
 [KU Leuven's digitized reprint](https://bib.kuleuven.be/rbib/collectie/archieven/rnb/1985-2744.pdf#page=16) ·
 [Conseil d'État catalogue entry](http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=59384&lang=fr)
+
+Pasinomie supplies published article headings for the 1935 stamp duties
+order, the 1948 roads law and the 1953 tax law. The original 1989 Gazette
+shows where Articles 27 and 28 were inserted into the 1930
+telecommunications law. The three citations in Articles 46–48 of the
+1975 military discipline law now point to the 1962 coordinated laws under
+publication `1962043050`. Article 71 retains its historical status.
+[Pasinomie archive](https://bib.kuleuven.be/rbib/collectie/archieven/pasin) ·
+[1989 Gazette scan](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/07/08/17505.pdf#page=29) ·
+[Coordinated military-service laws](https://refli.be/fr/lex/1962043050)
 
 [The verified article ranges](../results/justel/article_ranges.csv.gz) record
 each numbered article in order. Lean checks the heading at every recorded

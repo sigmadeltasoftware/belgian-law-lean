@@ -5,6 +5,21 @@ from tools.sources import legalize, refli
 
 
 class Coverage(unittest.TestCase):
+    def test_primary_article_keeps_its_identity_when_verified_historical(self):
+        from tools.generate import classify
+
+        entry = refli.Entry("1962043050", "1962-04-30", "Law", "", articles=("15", "71", "71bis"))
+        primary = entry.document()
+        cited = legalize.dossier_code("1962-04-30/01")
+        relation = ArtRelation(1, primary.sid, 0, 1, "AR", cited, 0, 0, "71")
+        base = Snapshot("justel", "2026-12-14", (primary.sid, cited), (primary,), (), (relation,), 1)
+        reviewed = {entry.identifier: refli.ArticleEvidence(historical_articles=("71",))}
+        result = refli.attach_evidence(base, (), {(cited, "AR"): primary.sid}, article_evidence=reviewed)
+        self.assertEqual([(n.sid, n.label, n.live) for n in result.documents[0].nodes],
+                         [(1, "15", True), (2, "71", False), (3, "71bis", True)])
+        self.assertEqual((result.art_rels[0].target, result.art_rels[0].art), (primary.sid, 2))
+        self.assertEqual(classify(result)["art_not_live"], list(result.art_rels))
+
     def test_notice_locator_resolves_without_an_article_version(self):
         import json
         from pathlib import Path

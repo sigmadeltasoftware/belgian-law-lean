@@ -8,11 +8,45 @@
     ]
   },
   {
+    "identifier": "1930071950",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/07/08/17505.pdf#page=29",
+    "sha256": "2bb8cea17ed7a74f18ee4bb81b0cdd9ead28edee1796efe08c913486c3e47521",
+    "articles": [
+      "27",
+      "28"
+    ]
+  },
+  {
     "identifier": "1935022703",
     "url": "https://www.nbb.be/doc/ts/publications/economicreview/1935/1935.03.10-bull.pdf#page=27",
     "sha256": "a2ad28d97d9081d5e9f59481bef1840f15d0a450f3b646c024f0f979245981f7",
     "articles": [
       "1"
+    ]
+  },
+  {
+    "identifier": "1935022801",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1935.pdf#page=182",
+    "sha256": "4d1ccb28c79f2c9bc71d227c116d8da19cae7c50250cc7a52f21761c60440170",
+    "articles": [
+      "39",
+      "53"
+    ]
+  },
+  {
+    "identifier": "1935031850",
+    "url": "https://etaamb.openjustice.be/fr/loi-du-11-juillet-2018_n2018040362.html#document_text",
+    "sha256": "ad402820964e17a2e8b83cd2baf134229dec901d71ba3f28301dd95ae00d958f",
+    "historical_articles": [
+      "42bis"
+    ]
+  },
+  {
+    "identifier": "1935061350",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1935.pdf#page=379",
+    "sha256": "4d1ccb28c79f2c9bc71d227c116d8da19cae7c50250cc7a52f21761c60440170",
+    "articles": [
+      "4"
     ]
   },
   {
@@ -56,11 +90,47 @@
     ]
   },
   {
+    "identifier": "1948080901",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1948-2.pdf#page=97",
+    "sha256": "f794bb9b75642460b9c6a60e3463c83fcb373aab2c3f33c68d21e2b9da170237",
+    "articles": [
+      "1",
+      "4",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1953072710",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1953.pdf#page=432",
+    "sha256": "399194e9e157f7df5048f9c6f0950345903e741e0f5fe47fc15cdd8b15827a90",
+    "articles": [
+      "4",
+      "16",
+      "18"
+    ]
+  },
+  {
     "identifier": "1959052901",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1000722/VolledigDocument",
     "sha256": "9c4a03b803f34cca814059ea0b870095d87182525f3dcc60a3e7e375bea92337",
     "articles": [
       "12"
+    ]
+  },
+  {
+    "identifier": "1962043050",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1962.pdf#page=579",
+    "sha256": "f0127c737a27680062e59dc168222949f23e356b66072a485bcd19d12c36f6b5",
+    "historical_articles": [
+      "71"
+    ]
+  },
+  {
+    "identifier": "1962043050",
+    "url": "https://refli.be/fr/lex/1962043050",
+    "sha256": "2bc1f40f12412d0af309c9759de87b483d1762cde2dc7bfa6f98bcb49bcb0412",
+    "historical_articles": [
+      "71"
     ]
   },
   {

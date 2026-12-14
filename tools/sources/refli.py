@@ -337,6 +337,14 @@ def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=
     corrections = corrections or {}
     article_evidence = article_evidence or {}
     primary = {doc.sid: doc for doc in snapshot.documents}
+    for doc in snapshot.documents:
+        reviewed = article_evidence.get(str(doc.numac))
+        if reviewed and reviewed.historical_articles:
+            historical = set(reviewed.historical_articles)
+            primary[doc.sid] = replace(doc, nodes=tuple(
+                replace(node, live=False) if node.kind == "article" and node.label in historical else node
+                for node in doc.nodes
+            ))
     missing = {relation.target for relation in snapshot.art_rels if relation.target not in primary}
     evidence, supplemental = {}, {}
     correction_targets = set(corrections.values()) - primary.keys()
@@ -393,7 +401,7 @@ def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=
     replaced = {before.target for before, after in zip(snapshot.art_rels, relations)
                 if before.target != after.target}
     index = tuple(sorted((set(snapshot.index) - replaced) | all_docs | {r.target for r in relations}))
-    return replace(snapshot, documents=snapshot.documents + tuple(documents.values()), index=index,
+    return replace(snapshot, documents=tuple(primary.values()) + tuple(documents.values()), index=index,
                    art_rels=tuple(relations), not_fetched=sum(r.target not in all_docs for r in relations))
 
 

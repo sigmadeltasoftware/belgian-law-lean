@@ -150,7 +150,7 @@ patch = { file = "tools/sources/refli.py", symbol = "read_corrections", find = "
 
 [[declarations]]
 id = "inv:refli:article-evidence"
-rule = "A citation can use an additional article heading only from the same publication, while primary records and existing headings retain their identities."
+rule = "A citation can use an additional article heading only from the same publication. A verified historical article in the primary copy keeps its existing node identity and is marked historical."
 why = "Identical article numbers in different acts cannot support one another's citations."
 category = "behavioral"
 
@@ -175,6 +175,15 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Read the same alias table for every target publication."
 patch = { file = "tools/sources/refli.py", symbol = "attach_evidence", find = "aliases.get(sid, {}).get(canonical, canonical)", replace = "next((table[canonical] for table in aliases.values() if canonical in table), canonical)" }
+
+[[declarations.proofs]]
+id = "proof:refli:primary-historical-status"
+test = "tests.test_refli.Coverage.test_primary_article_keeps_its_identity_when_verified_historical"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Keep a verified historical article classified as live in the primary copy."
+patch = { file = "tools/sources/refli.py", symbol = "attach_evidence", find = "replace(node, live=False)", replace = "node" }
 
 [[declarations]]
 id = "inv:refli:locator-position"
