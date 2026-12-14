@@ -85,6 +85,20 @@ class Catalog(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "canonical"):
                 list(wallex_documents(path, root))
 
+    def test_numbered_versions_share_the_original_gazette_number(self):
+        act = wallex.Act(str(UUID(int=1)), date(1997, 11, 20), "/sites/wallex/contents/acts/10/10177/1")
+        template = '<div class="legal-text-status"><a href="{}">Arrêté</a></div>'
+        eli = "/eli/arrete/1997/11/20/1997027676/1997/12/23"
+        for variant in ("1", "2", "3"):
+            path = f"{eli}-{variant}"
+            details = wallex.compare_order(act, "listing", lambda _: template.format(path),
+                                           {"1997027676": "1997-11-20"})
+            self.assertEqual(details, ("1997027676", "Arrêté", wallex.BASE + path, "present"))
+        with self.assertRaisesRegex(ValueError, "inconsistent"):
+            wallex.listing_identity(act, template.format(eli + "-other"))
+        with self.assertRaisesRegex(ValueError, "inconsistent"):
+            wallex.listing_identity(act, template.format(eli.replace("/11/20/", "/11/21/") + "-2"))
+
     def test_catalog_overlap_requires_the_gazette_number_and_date(self):
         day = date(2026, 12, 3)
         act = wallex.Act(str(UUID(int=1)), day, "/sites/wallex/contents/acts/143/143610/1")
