@@ -598,7 +598,7 @@ def d1940042550 : Doc := ⟨1940042550, 1940042550, "Royal decree", "1940-04-25"
 def d1940043050 : Doc := ⟨1940043050, 1940043050, "Order", "1940-04-30", false, false, false,
   .leaf⟩
 
-def d1940111450 : Doc := ⟨1940111450, 1940111450, "Federal ministerial decree", "1940-11-14", true, false, false,
+def d1940111450 : Doc := ⟨1940111450, 1940111450, "Ministerial order, issuer unclassified", "1940-11-14", false, false, false,
   .leaf⟩
 
 def d1943120950 : Doc := ⟨1943120950, 1943120950, "Order", "1943-12-09", false, false, false,

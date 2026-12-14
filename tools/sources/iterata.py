@@ -48,7 +48,9 @@ def historical_ministerial_order(authority, act_date, title):
 
 def pre_reform_ministerial_order(fields, act_date, title, authority):
     published = fields.get("publication", "")
+    # The Belgian government in exile and the occupied administration issued parallel Gazettes.
     if (authority.strip() or fields.get("date") != act_date
+            or "1940-06-07" <= published <= "1944-09-03"
             or not act_date <= published < "1970-01-01"
             or GAZETTE_SUPPLEMENT.search(folded(title))):
         return False

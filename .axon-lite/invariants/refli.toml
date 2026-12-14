@@ -186,8 +186,8 @@ patch = { file = "tools/sources/iterata.py", symbol = "historical_ministerial_or
 
 [[declarations]]
 id = "inv:refli:pre-reform-ministerial-order"
-rule = "A ministerial order with an empty issuer is national when its verified ELI and Gazette dates place the original order before Belgium's first state reform."
-why = "A date and publication identity can establish national jurisdiction for a historic order even when the archive omits its ministry."
+rule = "Verified pre-reform ELI and publication dates can identify national ministerial orders outside the parallel wartime Gazettes when the issuer is absent."
+why = "The wartime publications name distinct issuing authorities and require separate evidence."
 category = "behavioral"
 
 [[declarations.targets]]
@@ -206,6 +206,15 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Allow the rule to infer an issuer for an order published after the pre-reform period."
 patch = { file = "tools/sources/iterata.py", symbol = "pre_reform_ministerial_order", find = 'act_date <= published < "1970-01-01"', replace = 'act_date <= published' }
+
+[[declarations.proofs]]
+id = "proof:refli:parallel-wartime-gazettes"
+test = "tests.test_iterata.Archive.test_parallel_wartime_gazettes_require_issuer_evidence"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow the rule to infer an issuer when the exile government and the occupied administration published parallel Gazettes."
+patch = { file = "tools/sources/iterata.py", symbol = "pre_reform_ministerial_order", find = '"1940-06-07" <= published <= "1944-09-03"', replace = "False" }
 
 [[declarations]]
 id = "inv:refli:archive-identity"

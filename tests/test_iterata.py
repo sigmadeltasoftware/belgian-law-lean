@@ -120,6 +120,19 @@ title-fr: "Arrêté ministériel fixant les tarifs"
         mismatched = original.replace("/1969122001/justel", "/1969122002/justel")
         self.assertIsNone(iterata.parse_markdown(identifier, mismatched))
 
+    def test_parallel_wartime_gazettes_require_issuer_evidence(self):
+        identifier = "1940111450"
+        record = """---
+url: https://www.ejustice.just.fgov.be/eli/arrete/1940/11/14/1940111450/justel
+number: 1940111450
+date: 1940-11-14
+publication: 1940-12-29
+title-fr: "Arrêté ministériel approuvant les listes des médicaments obligatoires"
+---
+"""
+        entry = iterata.parse_markdown(identifier, record)
+        self.assertEqual(entry.kind, "Ministerial order, issuer unclassified")
+
     def test_gazette_federal_order_requires_its_own_publication_evidence(self):
         identifier = "2024000042"
         royal = """---
