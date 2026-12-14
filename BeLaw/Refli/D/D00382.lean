@@ -639,8 +639,8 @@ def d2020020893 : Doc := ⟨2020020893, 2020020893, "Federal ministerial decree"
 def d2020020894 : Doc := ⟨2020020894, 2020020894, "Wallonia government order", "2020-04-30", false, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf))⟩
 
-def d2020020895 : Doc := ⟨2020020895, 2020020895, "Wallonia government order", "2020-05-04", false, false, false,
-  .leaf⟩
+def d2020020895 : Doc := ⟨2020020895, 2020020895, "Wallonia government order", "2020-05-04", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, false, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, false, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, false, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, false, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, false, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, false, [], 0⟩ .leaf))⟩
 
 def d2020020896 : Doc := ⟨2020020896, 2020020896, "Federal ministerial decree", "2020-05-12", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩

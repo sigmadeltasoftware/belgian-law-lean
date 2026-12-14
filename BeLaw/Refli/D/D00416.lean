@@ -502,8 +502,8 @@ def d2023047314 : Doc := ⟨2023047314, 2023047314, "Flanders government order",
 def d2023047315 : Doc := ⟨2023047315, 2023047315, "Gazette publication", "2023-11-30", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2023047320 : Doc := ⟨2023047320, 2023047320, "Wallonia government order", "2023-11-09", false, false, false,
-  .leaf⟩
+def d2023047320 : Doc := ⟨2023047320, 2023047320, "Wallonia government order", "2023-11-09", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2023047325 : Doc := ⟨2023047325, 2023047325, "Wallonia government order", "2023-09-27", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩

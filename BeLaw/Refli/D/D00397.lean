@@ -1490,8 +1490,8 @@ def d2021201399 : Doc := ⟨2021201399, 2021201399, "Wallonia government order",
 def d2021201410 : Doc := ⟨2021201410, 2021201410, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2021201431 : Doc := ⟨2021201431, 2021201431, "Wallonia government order", "2021-03-11", false, false, false,
-  .leaf⟩
+def d2021201431 : Doc := ⟨2021201431, 2021201431, "Wallonia government order", "2021-03-11", false, true, false,
+  .node (.node .leaf ⟨"article", "2", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2021201440 : Doc := ⟨2021201440, 2021201440, "Gazette publication", "", false, false, false,
   .leaf⟩

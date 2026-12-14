@@ -416,8 +416,8 @@ The search records have an empty Gazette number until independent evidence
 confirms one. [Local Wallex records](../data/wallex-local-orders.json) ·
 [Lean Wallex counts](../results/wallex/counts.json)
 
-The Refli namespace now includes 10,627 historical article headings across
-952 Walloon orders.
+The Refli namespace now includes 16,995 historical article headings across
+1,281 Walloon orders.
 Each heading comes from a verified Wallex page that explicitly identifies the
 displayed version as no longer applicable.
 [Historical Wallex article evidence](../data/wallex-article-evidence.json) ·
@@ -438,8 +438,8 @@ namespace includes 104 historical article headings verified in the archived
 Wallex versions.
 [Wallex and Gazette identification audit](../results/coverage/wallex-etaamb-catalog-comparison.csv)
 
-A further 418 Walloon orders have searchable provisions. The Lex Iterata
-archive independently confirms the title and printed Gazette locator for 348.
+A further 979 Walloon orders have searchable provisions. The Lex Iterata
+archive independently confirms the title and printed Gazette locator for 909.
 The Council of State catalogue confirms the Gazette number and printed
 locator for 52. The Gazette mirror confirms another 18 by number, date and
 title in the thirteen added editions. [Verified additional provisions](../results/coverage/wallex-new-provisions.csv)

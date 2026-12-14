@@ -153,14 +153,14 @@ def d2010206215 : Doc := ⟨2010206215, 2010206215, "Federal ministerial decree"
 def d2010206219 : Doc := ⟨2010206219, 2010206219, "Wallonia government order", "2010-12-01", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2010206222 : Doc := ⟨2010206222, 2010206222, "Wallonia government order", "2010-11-25", false, false, false,
-  .leaf⟩
+def d2010206222 : Doc := ⟨2010206222, 2010206222, "Wallonia government order", "2010-11-25", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, false, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, false, [], 0⟩ .leaf) ⟨"article", "6/1", 7, 0, false, [], 0⟩ .leaf) ⟨"article", "6/2", 8, 0, false, [], 0⟩ (.node .leaf ⟨"article", "7", 9, 0, false, [], 0⟩ .leaf))) ⟨"article", "8", 10, 0, false, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "9", 11, 0, false, [], 0⟩ .leaf) ⟨"article", "10", 12, 0, false, [], 0⟩ .leaf) ⟨"article", "10/1", 13, 0, false, [], 0⟩ (.node .leaf ⟨"article", "10/2", 14, 0, false, [], 0⟩ .leaf)) ⟨"article", "11", 15, 0, false, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "12", 16, 0, false, [], 0⟩ .leaf) ⟨"article", "13", 17, 0, false, [], 0⟩ .leaf) ⟨"article", "14", 18, 0, false, [], 0⟩ (.node .leaf ⟨"article", "15", 19, 0, false, [], 0⟩ .leaf)))⟩
 
 def d2010206225 : Doc := ⟨2010206225, 2010206225, "Wallonia government order", "2010-11-25", false, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d2010206226 : Doc := ⟨2010206226, 2010206226, "Wallonia government order", "2010-11-25", false, false, false,
-  .leaf⟩
+def d2010206226 : Doc := ⟨2010206226, 2010206226, "Wallonia government order", "2010-11-25", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, false, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, false, [], 0⟩ .leaf)⟩
 
 def d2010206227 : Doc := ⟨2010206227, 2010206227, "Wallonia government order", "2010-12-01", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩

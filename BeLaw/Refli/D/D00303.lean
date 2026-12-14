@@ -300,8 +300,8 @@ def d2011202449 : Doc := ⟨2011202449, 2011202449, "Wallonia government order",
 def d2011202450 : Doc := ⟨2011202450, 2011202450, "Wallonia government order", "2011-05-12", false, true, false,
   .node .leaf ⟨"article", "unique", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2011202451 : Doc := ⟨2011202451, 2011202451, "Wallonia government order", "2011-05-12", false, false, false,
-  .leaf⟩
+def d2011202451 : Doc := ⟨2011202451, 2011202451, "Wallonia government order", "2011-05-12", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2011202456 : Doc := ⟨2011202456, 2011202456, "Federal ministerial decree", "2011-06-06", true, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩

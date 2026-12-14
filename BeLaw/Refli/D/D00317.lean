@@ -1386,8 +1386,8 @@ def d2013027068 : Doc := ⟨2013027068, 2013027068, "Wallonia ministerial order"
 def d2013027069 : Doc := ⟨2013027069, 2013027069, "Wallonia ministerial order", "2013-01-03", false, false, false,
   .leaf⟩
 
-def d2013027070 : Doc := ⟨2013027070, 2013027070, "Wallonia government order", "2013-02-07", false, false, false,
-  .leaf⟩
+def d2013027070 : Doc := ⟨2013027070, 2013027070, "Wallonia government order", "2013-02-07", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
 def d2013027071 : Doc := ⟨2013027071, 2013027071, "Wallonia ministerial order", "2013-01-31", false, false, false,
   .leaf⟩

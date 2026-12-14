@@ -388,8 +388,8 @@ def d2020015525_n_55_108 : T Node :=
 def d2020015525 : Doc := ⟨2020015525, 2020015525, "French Community government order", "2020-09-03", false, true, false,
   .node d2020015525_n_0_54 ⟨"article", "55", 55, 0, true, [], 0⟩ d2020015525_n_55_108⟩
 
-def d2020015526 : Doc := ⟨2020015526, 2020015526, "Wallonia government order", "2020-07-16", false, false, false,
-  .leaf⟩
+def d2020015526 : Doc := ⟨2020015526, 2020015526, "Wallonia government order", "2020-07-16", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, false, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, false, [], 0⟩ .leaf)⟩
 
 def d2020015545 : Doc := ⟨2020015545, 2020015545, "Federal ministerial decree", "2020-09-14", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩

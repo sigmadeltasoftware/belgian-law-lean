@@ -594,8 +594,8 @@ def d2012027171 : Doc := ⟨2012027171, 2012027171, "Wallonia ministerial order"
 def d2012027172 : Doc := ⟨2012027172, 2012027172, "Wallonia ministerial order", "2012-11-22", false, false, false,
   .leaf⟩
 
-def d2012027173 : Doc := ⟨2012027173, 2012027173, "Wallonia government order", "2012-11-15", false, false, false,
-  .leaf⟩
+def d2012027173 : Doc := ⟨2012027173, 2012027173, "Wallonia government order", "2012-11-15", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
 def d2012027181 : Doc := ⟨2012027181, 2012027181, "Wallonia government order", "2012-11-29", false, false, false,
   .leaf⟩

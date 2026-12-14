@@ -1173,8 +1173,8 @@ def d2009200021 : Doc := ⟨2009200021, 2009200021, "Flanders government order",
 def d2009200028 : Doc := ⟨2009200028, 2009200028, "Flanders order", "2009-01-06", false, false, false,
   .leaf⟩
 
-def d2009200029 : Doc := ⟨2009200029, 2009200029, "Wallonia government order", "2008-12-12", false, false, false,
-  .leaf⟩
+def d2009200029 : Doc := ⟨2009200029, 2009200029, "Wallonia government order", "2008-12-12", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, false, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, false, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, false, [], 0⟩ .leaf))⟩
 
 def d2009200032 : Doc := ⟨2009200032, 2009200032, "Flanders government order", "2008-12-12", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
@@ -1191,8 +1191,8 @@ def d2009200052 : Doc := ⟨2009200052, 2009200052, "Flanders ministerial order"
 def d2009200059 : Doc := ⟨2009200059, 2009200059, "Flanders government order", "2008-12-12", false, false, false,
   .leaf⟩
 
-def d2009200062 : Doc := ⟨2009200062, 2009200062, "Wallonia government order", "2008-12-19", false, false, false,
-  .leaf⟩
+def d2009200062 : Doc := ⟨2009200062, 2009200062, "Wallonia government order", "2008-12-19", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2009200063 : Doc := ⟨2009200063, 2009200063, "Wallonia government order", "2008-12-05", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
