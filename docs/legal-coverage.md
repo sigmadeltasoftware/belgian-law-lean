@@ -558,10 +558,11 @@ for all five orders.
 [Brussels consultation commissions](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/08/05/113030.pdf#page=1) ·
 [German-speaking Community disability office](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/08/23/10219.pdf#page=1)
 
-The review of older Chrono records recovered 14 numbered Walloon planning
-notices published from 1991 to 1994. The notices cover 31 catalogue entries
-because a single Gazette publication can announce several orders. These
-publications are indexed as notices with summaries of the planning decisions.
+The review of older Chrono records recovered 24 numbered Walloon notices
+published from 1990 to 1994. The notices cover 46 catalogue entries because a
+single Gazette publication can announce several orders. Search includes summaries
+of the planning decisions and the notice establishing the Vallée de la Schwalm
+nature reserve in Bütgenbach.
 Another six original German-speaking Community scans from 1987 to 1989
 supplied five government orders, one budget decree and 32 verified article
 headings. These six records use the Council of State identifiers until their
@@ -571,6 +572,14 @@ summaries of their signed provisions.
 [Walloon plans published on 18 October 1991](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/10/18/2094.pdf#page=1) ·
 [German-speaking Community study grants](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/08/20/129360.pdf#page=1) ·
 [German-speaking Community budget decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/04/26/18952.pdf#page=1)
+
+The historical inventory compares 12,142 entries from 106 available Chrono
+adoption months before 1994. The archive matches 8,622 entries by title,
+adoption date, Gazette edition and page. The catalogue itself supplies a matching
+NUMAC and date for another 70. There are 2,705 entries with an archive locator
+and no confirmed title match. Another 451 have no archive locator match and
+190 lack an adoption date, published edition or printed page in the catalogue.
+[Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz)
 
 Five historical federal publications absent from the archive match the Gazette
 numbers and editions identified by Chrono. They include the two Council of
@@ -728,7 +737,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 433,984 rows, including 41,365 ruling records. Its semantic
+The local index has 433,994 rows, including 41,365 ruling records. Its semantic
 index uses overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 The Gallilex input contributes 27,765 cards, of which 13,691 have searchable
