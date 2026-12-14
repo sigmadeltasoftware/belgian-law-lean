@@ -96,8 +96,8 @@ def d1990027096 : Doc := ⟨1990027096, 1990027096, "Wallonia decree", "1989-12-
 def d1990027190 : Doc := ⟨1990027190, 1990027190, "Wallonia order", "1989-11-16", false, false, false,
   .leaf⟩
 
-def d1990027467 : Doc := ⟨1990027467, 1990027467, "French Community decree", "1990-03-12", false, false, false,
-  .leaf⟩
+def d1990027467 : Doc := ⟨1990027467, 1990027467, "French Community decree", "1990-03-12", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf))⟩
 
 def d1990027596 : Doc := ⟨1990027596, 1990027596, "Wallonia decree", "1990-03-15", false, false, false,
   .leaf⟩

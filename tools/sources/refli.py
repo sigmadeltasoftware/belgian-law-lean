@@ -306,15 +306,18 @@ def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=
 
     documents, labels, aliases, relations = {}, {}, {}, []
     for relation in snapshot.art_rels:
-        matches = evidence.get(relation.target)
-        entry = choose_evidence(matches, relation.rtype_name) if matches else None
         corrected = corrections.get((relation.target, relation.rtype_name))
-        sid = entry.sid if entry else corrected
+        if corrected is not None:
+            sid = corrected
+            publication = supplemental.get(sid)
+        else:
+            matches = evidence.get(relation.target)
+            publication = choose_evidence(matches, relation.rtype_name) if matches else None
+            sid = publication.sid if publication else None
         if sid is not None:
             if sid not in labels:
                 doc = primary.get(sid)
                 if doc is None:
-                    publication = entry or supplemental[sid]
                     reviewed = article_evidence.get(publication.identifier, ArticleEvidence())
                     articles = tuple(dict.fromkeys(publication.articles + reviewed.articles))
                     historical = tuple(label for label in reviewed.historical_articles if label not in articles)

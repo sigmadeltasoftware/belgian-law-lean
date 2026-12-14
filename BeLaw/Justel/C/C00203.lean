@@ -36,7 +36,7 @@ import BeLaw.Justel.D.D00317
 import BeLaw.Justel.D.D00327
 import BeLaw.Justel.D.S00013
 import BeLaw.Justel.D.S00015
-import BeLaw.Justel.D.S00031
+import BeLaw.Justel.D.S00030
 import BeLaw.Justel.D.S00035
 import BeLaw.Justel.D.S00037
 import BeLaw.Justel.D.S00038
@@ -292,9 +292,9 @@ def artRels : List ArtRel := [
   ⟨81444, 93943, 0, 2011031089, 1073, D.d2011031089, 18, 0, "18", 3⟩,
   ⟨81445, 93943, 0, 2011031089, 1073, D.d2011031089, 16, 0, "16", 21⟩,
   ⟨81446, 93943, 0, 2009031267, 4673, D.d2009031267, 0, 0, "60", 0⟩,
-  ⟨81447, 40141, 0, 2011031222, 3121, D.d2011031222, 0, 0, "16", 0⟩,
+  ⟨81447, 40141, 0, 2011031222, 3121, D.d2011031222, 1, 0, "16", 1⟩,
   ⟨81448, 93943, 0, 2009031267, 4673, D.d2009031267, 0, 0, "60", 0⟩,
-  ⟨81449, 40141, 0, 2011031222, 3121, D.d2011031222, 0, 0, "16", 0⟩,
+  ⟨81449, 40141, 0, 2011031222, 3121, D.d2011031222, 1, 0, "16", 1⟩,
   ⟨81450, 93943, 0, 2011031089, 1073, D.d2011031089, 5, 0, "5", 12⟩,
   ⟨81451, 93943, 0, 2011031089, 1073, D.d2011031089, 5, 0, "5", 12⟩,
   ⟨81452, 93943, 0, 2011031089, 1073, D.d2011031089, 6, 0, "6", 2⟩,
@@ -450,7 +450,7 @@ def artRels : List ArtRel := [
 theorem C00203_art_doc_faults_203 : artDocFaults index artRels = [] := by
   decide +kernel
 
-theorem C00203_art_no_content_203 : artNoContent index artRels = [81243, 81252, 81428, 81446, 81447, 81448, 81449] := by
+theorem C00203_art_no_content_203 : artNoContent index artRels = [81243, 81252, 81428, 81446, 81448] := by
   decide +kernel
 
 theorem C00203_art_faults_203 : artFaults index artRels = [] := by

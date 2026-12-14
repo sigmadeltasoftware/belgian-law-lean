@@ -117,6 +117,10 @@ for publications outside the archive.
 The article evidence manifest records source URLs and checksums for reviewed
 headings, repealed articles, judgment dispositions, and Gazette notices. Its aliases preserve
 the connection between the original Justel label and the verified heading.
+To refresh the article evidence manifest, save Etaamb transcriptions as
+`cache/evidence/articles/<identifier>-etaamb.html` and run
+`python3 -m tools.sources.article_evidence`. The importer checks the publication
+number and reads consecutive headings between the enacting formula and signature.
 The Justel generator writes a report of unresolved dossier-and-kind pairs.
 
 To regenerate the two affected Lean namespaces using the committed primary copy and supplement:

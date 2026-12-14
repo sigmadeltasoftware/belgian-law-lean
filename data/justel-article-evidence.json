@@ -107,6 +107,14 @@
     ]
   },
   {
+    "identifier": "1982001299",
+    "url": "https://data.legilux.public.lu/file/eli-etat-leg-memorial-1982-81-fr-pdf.pdf#page=6",
+    "sha256": "549df708a25cbc78d867d93e83b7043146683c06d2b5dbc053509ee0baa86b9a",
+    "articles": [
+      "1"
+    ]
+  },
+  {
     "identifier": "1983021112",
     "url": "https://wallex.wallonie.be/files/pdfs/15/1218_Loi_organisant_les_relations_entre_les_autorit%C3%A9s_publiques_et_les_syndicats_des_agents_relevant_de_ces_autorit%C3%A9s_01-12-1984-01-07-2004.pdf#page=3",
     "sha256": "b5e5647567e660626af9497f99f25d18405309f433f4bcceabd6d316f569c711",
@@ -411,6 +419,14 @@
       "11",
       "12",
       "13"
+    ]
+  },
+  {
+    "identifier": "1988004396",
+    "url": "https://www.lachambre.be/qrva/pdf/47/47-1989-90-117.pdf#page=33",
+    "sha256": "8de57cdb231754633d468d4be35cb3eaeed06e54f6d65454cf6652f01c20ae52",
+    "articles": [
+      "35"
     ]
   },
   {
@@ -758,6 +774,24 @@
     ]
   },
   {
+    "identifier": "1990027467",
+    "url": "https://gallilex.cfwb.be/sites/default/files/imports/20267_000.pdf#page=1",
+    "sha256": "c4770209762078c6938126e3b6a8a9913a96b8cd7f59d8db466027cc701fb567",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
     "identifier": "1990029980",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1000439/VolledigDocument",
     "sha256": "52f210fb6bd32c232eb82401b10c53532b144fa8127631aa660582e3f52f77ca",
@@ -1000,6 +1034,17 @@
     ]
   },
   {
+    "identifier": "1992011222",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-21-janvier-2000_n2000000033.html#document_text",
+    "sha256": "88460f60a2064e624bd61665ef7b19137ec9a2a62f1d5decde2a5b8fc41d2dd8",
+    "articles": [
+      "3",
+      "6",
+      "7",
+      "9"
+    ]
+  },
+  {
     "identifier": "1992012717",
     "url": "https://www.ejustice.just.fgov.be/mopdf/1992/08/07_1.pdf#page=3",
     "sha256": "e3d8c8d026a62e608626ea004853a239ad562da376a1cae7bf8c30ec87247dfa",
@@ -1136,6 +1181,27 @@
     "aliases": {
       "1": "unique"
     }
+  },
+  {
+    "identifier": "1992027565",
+    "url": "https://wallex.wallonie.be/sites/wallex/contents/acts/9/9515/1.html",
+    "sha256": "3f5fc7415cf6d6b7c7127d9fb7b3957c4fa31bc259a35d1ed97ef9c363ba3a16",
+    "articles": [
+      "3",
+      "4",
+      "5",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "1992027581",
+    "url": "https://wallex.wallonie.be/de/contents/acts/8/8196/1.html?doc=4784",
+    "sha256": "129e8f1e6592881249ac0542491d48e487bdf0a3a190a05b22907542cfcda752",
+    "articles": [
+      "2",
+      "5"
+    ]
   },
   {
     "identifier": "1992031284",
@@ -1291,6 +1357,14 @@
     ]
   },
   {
+    "identifier": "1993036019",
+    "url": "https://www.kustcodex.be/kustcodex-consult/plainWettekstServlet?lang=nl&wettekstId=700",
+    "sha256": "72e11f56c95cf6a0d50e18ece105d8dcf2492c1a38412936aaf5f5c75624118e",
+    "articles": [
+      "1"
+    ]
+  },
+  {
     "identifier": "1993036556",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1000406/VolledigDocument",
     "sha256": "4fbb7e65b960e721a6ab833377da966928dad1a9e46f863f5e5db306088d7bb6",
@@ -1377,11 +1451,44 @@
     ]
   },
   {
+    "identifier": "1997007148",
+    "url": "https://etaamb.openjustice.be/fr/1997007148.html#document_text",
+    "sha256": "152b32b09807853c40d14e093b5800d5fd9380148f319f74c37e8711a1dc63ac",
+    "articles": [
+      "6"
+    ]
+  },
+  {
     "identifier": "1997036111",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1005538/VolledigDocument",
     "sha256": "8b10c8082ef889e5ad9dcbbc01cccd0fea3e2c4adf7e6bebac0dd546d709f417",
     "articles": [
       "7"
+    ]
+  },
+  {
+    "identifier": "1998003310",
+    "url": "https://etaamb.openjustice.be/fr/1998003310.html#document_text",
+    "sha256": "3af2607b0268f27d97673b1c38d2f2974f74087d1078a88a6d6f9d19996ce868",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "1998021519",
+    "url": "https://etaamb.openjustice.be/fr/1998021519.html#document_text",
+    "sha256": "1f566ae23c5e870472a07851279fe2e4da7f8cffd4a844582e6edb5faef2247c",
+    "articles": [
+      "22"
+    ]
+  },
+  {
+    "identifier": "1999007154",
+    "url": "https://etaamb.openjustice.be/fr/1999007154.html#document_text",
+    "sha256": "2a01a9fd8b06759ed5822543805f4f3f97f8ae81e85ed2cc3275dd8f3b6e751c",
+    "articles": [
+      "47",
+      "54"
     ]
   },
   {
@@ -1409,6 +1516,15 @@
     ]
   },
   {
+    "identifier": "2001009091",
+    "url": "https://etaamb.openjustice.be/fr/2001009091.html#document_text",
+    "sha256": "4d3527137582e2b9e06b59d933a87d892de034e0c21901cde9e8da348ee633d5",
+    "articles": [
+      "222",
+      "224"
+    ]
+  },
+  {
     "identifier": "2001013006",
     "url": "https://etaamb.openjustice.be/fr/loi_n2001013006.html#document_text",
     "sha256": "c5718f11d6697072789bad3f60ca817798569abd7f2ae20d434b69b3e2cffff4",
@@ -1418,6 +1534,23 @@
     "aliases": {
       "M": "adaptation"
     }
+  },
+  {
+    "identifier": "2001013082",
+    "url": "https://etaamb.openjustice.be/fr/2001013082.html#document_text",
+    "sha256": "749a9bd229bcc1335cd88d6c6b72941f80aace92980bb229e6c674c382991cf9",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "2003200039",
+    "url": "https://etaamb.openjustice.be/fr/2003200039.html#document_text",
+    "sha256": "08917a5124f41848aa0517942364d5978dcd33855656f0f58235990958a225ca",
+    "articles": [
+      "49",
+      "52"
+    ]
   },
   {
     "identifier": "2004012347",
@@ -1431,11 +1564,29 @@
     }
   },
   {
+    "identifier": "2004014223",
+    "url": "https://etaamb.openjustice.be/fr/2004014223.html#document_text",
+    "sha256": "cfa5cf0fbcca2b87939c2a3b6eecbfe653ca495ecb1cd135ad47a214ab7c9eba",
+    "articles": [
+      "2"
+    ]
+  },
+  {
     "identifier": "2004036047",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1013198/VolledigDocument",
     "sha256": "782569b3cb6b821d795fab518bd91429d3784d3e090503df4957bbde52d13ee3",
     "articles": [
       "16"
+    ]
+  },
+  {
+    "identifier": "2004202027",
+    "url": "https://etaamb.openjustice.be/fr/2004202027.html#document_text",
+    "sha256": "40cda17038b42a409088310359bff6c4a410ed769343fda459fea8c7321c6601",
+    "articles": [
+      "29",
+      "30",
+      "31"
     ]
   },
   {
@@ -1458,11 +1609,37 @@
     }
   },
   {
+    "identifier": "2006014273",
+    "url": "https://etaamb.openjustice.be/fr/2006014273.html#document_text",
+    "sha256": "9339f2ccc8b653ad47f81e4d840725b52587cba5c98d06f127f00a860930edb4",
+    "articles": [
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2006202955",
+    "url": "https://etaamb.openjustice.be/fr/2006202955.html#document_text",
+    "sha256": "c2f0b3007f82cc032425fafe05aceb6d43c4db40b53c22836934602c8547cf8f",
+    "articles": [
+      "69"
+    ]
+  },
+  {
     "identifier": "2006202955",
     "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-francaise-du-2_n2006202955.html",
     "sha256": "c2f0b3007f82cc032425fafe05aceb6d43c4db40b53c22836934602c8547cf8f",
     "articles": [
       "69"
+    ]
+  },
+  {
+    "identifier": "2007011174",
+    "url": "https://etaamb.openjustice.be/fr/2007011174.html#document_text",
+    "sha256": "ee4aade54fdf2882418c726a774499d97b1cbda37e81dc509c97807cc2914df8",
+    "articles": [
+      "1",
+      "103"
     ]
   },
   {
@@ -1486,6 +1663,22 @@
     "aliases": {
       "M": "adaptation"
     }
+  },
+  {
+    "identifier": "2008203950",
+    "url": "https://etaamb.openjustice.be/fr/2008203950.html#document_text",
+    "sha256": "34a98eb162c81f90adc0b844f30cf4332f32bc9c9fe8c65ec8a1cbfceaa8ab21",
+    "articles": [
+      "18"
+    ]
+  },
+  {
+    "identifier": "2009014192",
+    "url": "https://etaamb.openjustice.be/fr/2009014192.html#document_text",
+    "sha256": "0a19aab8993a41225aaf99c32334b77fa41c7bfcf8b2aac268b389ce8a14d00a",
+    "articles": [
+      "7"
+    ]
   },
   {
     "identifier": "2009035462",
@@ -1526,6 +1719,14 @@
     }
   },
   {
+    "identifier": "2011031222",
+    "url": "https://etaamb.openjustice.be/fr/2011031222.html#document_text",
+    "sha256": "3f8c79335022654de764fcb3395ba670b9404eeddf71710cd8a4fcbae45eac3d",
+    "articles": [
+      "16"
+    ]
+  },
+  {
     "identifier": "2011035087",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1019989/VolledigDocument",
     "sha256": "da8b696cb631bd3a1575793ba6128a639fd4e37b685876198a91628582682c7b",
@@ -1553,11 +1754,46 @@
     }
   },
   {
+    "identifier": "2012003200",
+    "url": "https://etaamb.openjustice.be/fr/2012003200.html#document_text",
+    "sha256": "4efa163807d0604edc244f792f5dd759f8929e61a9612ad14c01fabfd8f57216",
+    "articles": [
+      "11"
+    ]
+  },
+  {
+    "identifier": "2012031635",
+    "url": "https://etaamb.openjustice.be/fr/2012031635.html#document_text",
+    "sha256": "b79d164bf194959c7ca5141a5a8acbb3fe1ebf8745a8c0867d161e85454c6a30",
+    "articles": [
+      "12"
+    ]
+  },
+  {
     "identifier": "2012035247",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1021327/VolledigDocument",
     "sha256": "20876ede4e72cff2ba165556e1caf0bb86498306bbd4c69d07fd53720fb11815",
     "articles": [
       "18"
+    ]
+  },
+  {
+    "identifier": "2012202003",
+    "url": "https://etaamb.openjustice.be/fr/2012202003.html#document_text",
+    "sha256": "f08efb211b2360188001a1f4d2a838137a470585e5720b7987efa240404b6933",
+    "articles": [
+      "12"
+    ]
+  },
+  {
+    "identifier": "2012205042",
+    "url": "https://etaamb.openjustice.be/fr/2012205042.html#document_text",
+    "sha256": "441f45d12b8fee39882c089fbec0922d6ba1acf79fbea648fcb3ee6e2e97a544",
+    "articles": [
+      "10",
+      "11",
+      "12",
+      "13"
     ]
   },
   {
@@ -1588,11 +1824,58 @@
     ]
   },
   {
+    "identifier": "2014011397",
+    "url": "https://etaamb.openjustice.be/fr/2014011397.html#document_text",
+    "sha256": "3ca60fe2678d67fbf86224df63f86c00d998f837a3c501ccd1292c4abb1950d7",
+    "articles": [
+      "2"
+    ]
+  },
+  {
+    "identifier": "2014011593",
+    "url": "https://etaamb.openjustice.be/fr/2014011593.html#document_text",
+    "sha256": "b1895f7cb564a89fe6c6984a906a495451856a96759311e5f1d41ecf6131535f",
+    "articles": [
+      "6"
+    ]
+  },
+  {
+    "identifier": "2015003358",
+    "url": "https://etaamb.openjustice.be/fr/2015003358.html#document_text",
+    "sha256": "0c465719a73f9f1dfac0e3d00c15937abf92b53e4e8c6e7baf0120f7f95ff6fa",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2015003359",
+    "url": "https://etaamb.openjustice.be/fr/2015003359.html#document_text",
+    "sha256": "aa5885491db9c6a42619025d28beb1daf7f8ff17bbe93269ca3ea47313e2eb46",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
     "identifier": "2015036620",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1026301/VolledigDocument",
     "sha256": "d86e0c2f293c53e67b3433ebb677cbad4fbf8110ce6ccfc3d9d844f3c69cf2f0",
     "articles": [
       "12"
+    ]
+  },
+  {
+    "identifier": "2015205788",
+    "url": "https://etaamb.openjustice.be/fr/2015205788.html#document_text",
+    "sha256": "c522f4a063127eafc59d93d589a487e595211ee242943f9bc0992983fdfdce12",
+    "articles": [
+      "1"
     ]
   },
   {
@@ -1609,6 +1892,14 @@
     "sha256": "66680eed60f5c4cc3f5fcf63e9f0d9c0cfda37aab724ff0fbcafb7a255a4a5d4",
     "articles": [
       "217"
+    ]
+  },
+  {
+    "identifier": "2019011582",
+    "url": "https://etaamb.openjustice.be/fr/2019011582.html#document_text",
+    "sha256": "59975a470318d98bf2d281c46632b7b33c47846abbc97b401f443233a2b188b1",
+    "articles": [
+      "7"
     ]
   },
   {
@@ -1643,6 +1934,41 @@
     "aliases": {
       "M": "dispositif"
     }
+  },
+  {
+    "identifier": "2022031247",
+    "url": "https://etaamb.openjustice.be/fr/2022031247.html#document_text",
+    "sha256": "26022ac256f0a79f9c83a4a74226968621ad081643045c60dcbc3298af1b092b",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2022032755",
+    "url": "https://etaamb.openjustice.be/fr/2022032755.html#document_text",
+    "sha256": "aeb84209413232eae9979431095213d7317c0e60acc88cf98a455aa63dea45eb",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "2022033385",
+    "url": "https://etaamb.openjustice.be/fr/2022033385.html#document_text",
+    "sha256": "c3ebfa1a006e3e2e5a048d1e89790cff5f5c5348cbc57a313d7286d419cc316e",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "2022033750",
+    "url": "https://etaamb.openjustice.be/fr/2022033750.html#document_text",
+    "sha256": "455046ccf16843ae84890c3e4ab3e78f910316b9108f460ac117a8793dbf146a",
+    "articles": [
+      "1",
+      "2"
+    ]
   },
   {
     "identifier": "2023201155",

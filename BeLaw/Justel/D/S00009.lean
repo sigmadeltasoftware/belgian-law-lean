@@ -129,8 +129,8 @@ def d1997000659 : Doc := ⟨1997000659, 1997000659, "Order", "1997-08-19", false
 def d1997003379 : Doc := ⟨1997003379, 1997003379, "Order", "1997-08-08", false, false, false,
   .leaf⟩
 
-def d1997007148 : Doc := ⟨1997007148, 1997007148, "Order", "1997-07-24", false, false, false,
-  .leaf⟩
+def d1997007148 : Doc := ⟨1997007148, 1997007148, "Order", "1997-07-24", false, true, false,
+  .node .leaf ⟨"article", "6", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1997010009 : Doc := ⟨1997010009, 1997010009, "Order", "1997-11-19", false, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf))⟩

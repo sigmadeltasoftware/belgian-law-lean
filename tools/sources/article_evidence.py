@@ -90,6 +90,10 @@ REVIEWED_PUBLICATIONS = {
     "1977021802": ("https://www.ejustice.just.fgov.be/mopdf/1977/03/12_1.pdf#page=7",
                    "70db155c9addaebd3cea4342056488bbc38b4cf23623ae02d4dea35aea088540",
                    ("10", "11", "12", "13")),
+    # Luxembourg published the Belgian customs decree verbatim in Mémorial
+    # A no. 81. Its Article 1 begins below the separate publishing order.
+    "1982001299": ("https://data.legilux.public.lu/file/eli-etat-leg-memorial-1982-81-fr-pdf.pdf#page=6",
+                   "549df708a25cbc78d867d93e83b7043146683c06d2b5dbc053509ee0baa86b9a", ("1",)),
     # Wallex attributes these changes to the 19 July 1983 public-service
     # union law in its historical version of the 1974 parent act.
     "1983021112": ("https://wallex.wallonie.be/files/pdfs/15/1218_Loi_organisant_les_relations_entre_"
@@ -161,6 +165,10 @@ REVIEWED_PUBLICATIONS = {
     "1987012577": ("https://www.ejustice.just.fgov.be/mopdf/1987/08/28_1.pdf#page=3",
                    "ced6572c03c5caa42b7bf4a9f5c4d696036d43600881f73bd9652dd75e8358e7",
                    tuple("2 4 5 6 8 11 16 17 18 19 20".split())),
+    # The finance minister's published answer identifies Article 35 of
+    # the 7 December 1988 tax reform as the repeal of Code Article 71 §1(2).
+    "1988004396": ("https://www.lachambre.be/qrva/pdf/47/47-1989-90-117.pdf#page=33",
+                   "8de57cdb231754633d468d4be35cb3eaeed06e54f6d65454cf6652f01c20ae52", ("35",)),
     # The farm-tenancy law starts at printed page 16847. The French and
     # Dutch columns confirm the cited headings through Article 44.
     "1988016201": ("https://www.ejustice.just.fgov.be/mopdf/1988/12/06_1.pdf#page=3",
@@ -219,6 +227,10 @@ REVIEWED_PUBLICATIONS = {
     # Election of the German-speaking Community Council, printed pages 14328–14355.
     "1990000342": ("https://www.ejustice.just.fgov.be/mopdf/1990/07/20_1.pdf#page=28",
                    "94345ffdb6a821e2fe44a63faa1443ab9a2e9173a6ff09074a63a298be2fd895", ("51", "52")),
+    # Gallilex prints the entire amendment in its original numbering.
+    "1990027467": ("https://gallilex.cfwb.be/sites/default/files/imports/20267_000.pdf#page=1",
+                   "c4770209762078c6938126e3b6a8a9913a96b8cd7f59d8db466027cc701fb567",
+                   tuple(map(str, range(1, 12)))),
     # The road-traffic law runs from printed page 21184 to its signature
     # in the 8 November 1990 issue.
     "1990014221": ("https://www.ejustice.just.fgov.be/mopdf/1990/11/08_1.pdf#page=4",
@@ -271,6 +283,10 @@ REVIEWED_PUBLICATIONS = {
     "1992012717": ("https://www.ejustice.just.fgov.be/mopdf/1992/08/07_1.pdf#page=3",
                    "e3d8c8d026a62e608626ea004853a239ad562da376a1cae7bf8c30ec87247dfa",
                    tuple("4 5 6 7 8 9 10 13 15 16 21".split())),
+    # The decree of 21 January 2000 publishes the whole official German
+    # translation of the 6 July 1992 consumer-credit amendment as its annex.
+    "1992011222": ("https://etaamb.openjustice.be/fr/arrete-royal-du-21-janvier-2000_n2000000033.html#document_text",
+                   "88460f60a2064e624bd61665ef7b19137ec9a2a62f1d5decde2a5b8fc41d2dd8", ("3", "6", "7", "9")),
     # The child-labour law starts at printed page 18860. Its own headings
     # are distinct from the replacement provisions quoted under Article 1.
     "1992012719": ("https://www.ejustice.just.fgov.be/mopdf/1992/08/28_1.pdf#page=4",
@@ -280,6 +296,13 @@ REVIEWED_PUBLICATIONS = {
     "1992027346": ("https://www.ejustice.just.fgov.be/mopdf/1992/08/28_1.pdf#page=21",
                    "9db62e3d6f99f23abc1f795b3fb09ebbc5e3f299fac66754c4eac9caa7106fb8",
                    tuple("1 2bis 3 3bis 4 7 7bis 8 10 12 12bis 13 14 15 16 18 19".split())),
+    # Wallex prints the original transport and waste-decree amendments,
+    # identified by their title, date, and Gazette pages 27256 and 27671.
+    "1992027565": ("https://wallex.wallonie.be/sites/wallex/contents/acts/9/9515/1.html",
+                   "3f5fc7415cf6d6b7c7127d9fb7b3957c4fa31bc259a35d1ed97ef9c363ba3a16",
+                   ("3", "4", "5", "9", "10")),
+    "1992027581": ("https://wallex.wallonie.be/de/contents/acts/8/8196/1.html?doc=4784",
+                   "129e8f1e6592881249ac0542491d48e487bdf0a3a190a05b22907542cfcda752", ("2", "5")),
     # The Brussels planning amendment runs from printed page 18218 to the promulgation.
     "1992031284": ("https://www.ejustice.just.fgov.be/mopdf/1992/08/19_1.pdf#page=26",
                    "a43659852c54c54351c18ee26c85e3d07e69861114b052183ffcfb00fd9fe5b9",
@@ -313,6 +336,9 @@ REVIEWED_PUBLICATIONS = {
     "1993031401": ("https://www.ejustice.just.fgov.be/mopdf/1993/11/26_1.pdf#page=9",
                    "d1474de88f9fefe66bd7bd2d936342a16da6421aebeb6e1f29d47465061e13a0",
                    tuple("7 8 9 13 15 16 17 18 21 25 27 28 29 30 31 32 33 34 35 36".split())),
+    # Kustcodex reproduces the operative Article 1 of the dunes decree.
+    "1993036019": ("https://www.kustcodex.be/kustcodex-consult/plainWettekstServlet?lang=nl&wettekstId=700",
+                   "72e11f56c95cf6a0d50e18ece105d8dcf2492c1a38412936aaf5f5c75624118e", ("1",)),
     # The 1997 Wallex text of the parent employment decree attributes
     # amendments to each of Articles 1–6 of the 4 November 1993 decree.
     "1994027058": ("https://wallex.wallonie.be/contents/acts/11/11374/4.html",
@@ -328,9 +354,15 @@ REVIEWED_PUBLICATIONS = {
     # Article 31 of the insurance decree is printed in an untagged paragraph.
     "1994011255": ("https://refli.be/fr/lex/1994011255",
                    "52d6b189ed28192282f6c120b8fce4f5707eb91f80c335fc04e745ebdc6ecc70", ("31",)),
+    # These two signed decrees quote newly inserted articles. The reviewed
+    # headings belong to the decrees themselves, outside the quoted text.
+    "2006014273": ("https://etaamb.openjustice.be/fr/2006014273.html#document_text",
+                   "9339f2ccc8b653ad47f81e4d840725b52587cba5c98d06f127f00a860930edb4", ("2", "3")),
     # Etaamb's transcription prints the publication identifier and the Article 69 heading.
     "2006202955": ("https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-francaise-du-2_n2006202955.html",
                    "c2f0b3007f82cc032425fafe05aceb6d43c4db40b53c22836934602c8547cf8f", ("69",)),
+    "2007011174": ("https://etaamb.openjustice.be/fr/2007011174.html#document_text",
+                   "ee4aade54fdf2882418c726a774499d97b1cbda37e81dc509c97807cc2914df8", ("1", "103")),
 }
 
 
@@ -350,6 +382,28 @@ def wallex_headings(identifier, page, reference):
     headings = re.findall(r'<p class="article-title">(.*?)</p>', page, re.S)
     return tuple(legalize.norm_label(m[1]) for heading in headings
                  if (m := re.fullmatch(r"Art\.\s+([0-9][0-9A-Za-z./-]*\.?)", refli.plain(heading))))
+
+
+def etaamb_headings(identifier, page):
+    """Read consecutive article headings inside the signed act in a Gazette transcription."""
+    identifiers = re.findall(r'<meta name="DC\.Identifier" content="([^"<>]+)"', page)
+    if identifiers != [identifier]:
+        raise ValueError(f"{identifier}: Gazette mirror does not confirm the publication identifier")
+    document = re.search(r'<div id="document_text"[^>]*>(.*?)</main>', page, re.S)
+    if not document:
+        return ()
+    body = document[1]
+    signature = re.search(r"\b(?:Donn[ée]|Fait) à [^<,]+,\s+le\s+\d|"
+                          r"<p>\s*(?:Promulguons\b|(?:Bruxelles|Namur|Eupen),\s+le\s+\d)", body)
+    if not signature:
+        return ()
+    signed_text = body[:signature.start()]
+    preamble = list(re.finditer(r"\b(?:arr[eê]tons|arr[eê]te|sanctionnons ce qui suit)\s*:", signed_text, re.I))
+    if not preamble:
+        return ()
+    headings = re.findall(r'<span class="p_article">([^<]+)</span>', signed_text[preamble[-1].end():])
+    labels = tuple(legalize.norm_label(refli.plain(heading)) for heading in headings)
+    return labels if labels == tuple(map(str, range(1, len(headings) + 1))) else ()
 
 
 def collect(source, catalog, corrections, refli_pages, codex_cache, wallex_pages):
@@ -385,6 +439,14 @@ def collect(source, catalog, corrections, refli_pages, codex_cache, wallex_pages
             historical = refli.detail_articles(identifier, page, language, historical=True)
             if row := evidence(identifier, f"https://refli.be/{language}/lex/{identifier}", raw, headings,
                                historical=historical):
+                yield row
+
+        path = refli_pages / f"{identifier}-etaamb.html"
+        if path.is_file():
+            raw = path.read_bytes()
+            headings = etaamb_headings(identifier, raw.decode("utf-8", errors="replace"))
+            if row := evidence(identifier, f"https://etaamb.openjustice.be/fr/{identifier}.html#document_text",
+                               raw, headings):
                 yield row
 
     for identifier, url in WALLEX.items():

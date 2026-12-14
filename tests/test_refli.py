@@ -141,6 +141,21 @@ class Coverage(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Gazette locator"):
             wallex_headings("1992025226", page.replace("21595", "21596"), metadata)
 
+    def test_gazette_mirror_only_accepts_the_signed_numbered_text(self):
+        from tools.sources.article_evidence import etaamb_headings
+
+        page = """<meta name="DC.Identifier" content="2007011174">
+<main><div id="document_text" ><div class="document_text">
+<p>Rapport au Roi : <span class="p_article">Art. 7.</span></p>
+<p>Nous avons arrêté et arrêtons : <span class="p_article">Article 1er.</span>Texte.
+<span class="p_article">Art. 2.</span>Texte.</p>
+<p>Donné à Bruxelles, le 21 avril 2007.</p>
+<p>Annexe : <span class="p_article">Art. 3.</span></p></div></div></main>"""
+        self.assertEqual(etaamb_headings("2007011174", page), ("1", "2"))
+        self.assertEqual(etaamb_headings("2007011174", page.replace("Art. 2.", "Art. 5.")), ())
+        with self.assertRaisesRegex(ValueError, "publication identifier"):
+            etaamb_headings("2007011175", page)
+
     def test_only_verified_dossiers_resolve(self):
         cited = legalize.dossier_code("2024-01-05/03")
         other = legalize.dossier_code("2024-01-05/04")
@@ -201,6 +216,16 @@ class Coverage(unittest.TestCase):
         corrected = refli.attach_evidence(base, (), {(cited, "L"): original.sid})
         self.assertEqual([r.target for r in corrected.art_rels], [original.sid, cited])
         self.assertEqual(corrected.documents, (original,))
+
+    def test_reviewed_correction_outranks_a_dossier_collision(self):
+        cited = legalize.dossier_code("1999-02-08/31")
+        relation = ArtRelation(1, 1997029343, 0, 1, "DCFR", cited, 0, 0, "35")
+        base = Snapshot("justel", "2026-12-14", (cited,), (), (), (relation,), 1)
+        royal = refli.Entry("1999000118", "1999-02-08", "Royal decree", "", "1999-02-08/31", ("35",))
+        school = refli.Entry("1999029177", "1999-02-08", "French Community decree", "", "1999-02-08/41", ("35",))
+        checked = refli.attach_evidence(base, (royal, school), {(cited, "DCFR"): school.sid})
+        self.assertEqual([(r.target, r.art) for r in checked.art_rels], [(school.sid, 1)])
+        self.assertEqual([doc.sid for doc in checked.documents], [school.sid])
 
     def test_browser_verified_record_must_link_the_cited_dossier(self):
         import json

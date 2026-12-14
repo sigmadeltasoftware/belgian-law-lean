@@ -23,6 +23,7 @@ import BeLaw.Justel.D.D00265
 import BeLaw.Justel.D.D00267
 import BeLaw.Justel.D.D00310
 import BeLaw.Justel.D.D00324
+import BeLaw.Justel.D.S00022
 import BeLaw.Justel.D.S00023
 import BeLaw.Justel.D.S00038
 import BeLaw.Justel.Index

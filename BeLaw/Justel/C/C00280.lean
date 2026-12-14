@@ -39,7 +39,6 @@ import BeLaw.Justel.D.D00354
 import BeLaw.Justel.D.S00032
 import BeLaw.Justel.D.S00033
 import BeLaw.Justel.D.S00034
-import BeLaw.Justel.D.S00035
 import BeLaw.Justel.D.S00036
 import BeLaw.Justel.D.S00037
 import BeLaw.Justel.D.S00038

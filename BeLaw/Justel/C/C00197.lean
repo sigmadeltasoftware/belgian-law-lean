@@ -63,7 +63,7 @@ import BeLaw.Justel.D.D00347
 import BeLaw.Justel.D.D00348
 import BeLaw.Justel.D.D00349
 import BeLaw.Justel.D.S00032
-import BeLaw.Justel.D.S00039
+import BeLaw.Justel.D.S00038
 import BeLaw.Justel.Index
 namespace BeLaw.Justel.C.C00197
 open BeLaw BeLaw.Justel

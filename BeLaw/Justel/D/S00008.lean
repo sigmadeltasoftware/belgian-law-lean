@@ -42,8 +42,8 @@ def d1993035904 : Doc := ⟨1993035904, 1993035904, "Flanders decree", "1993-06-
 def d1993035905 : Doc := ⟨1993035905, 1993035905, "Flanders decree", "1993-06-23", false, false, false,
   .leaf⟩
 
-def d1993036019 : Doc := ⟨1993036019, 1993036019, "Flanders decree", "1993-07-14", false, false, false,
-  .leaf⟩
+def d1993036019 : Doc := ⟨1993036019, 1993036019, "Flanders decree", "1993-07-14", false, true, false,
+  .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1993036041 : Doc := ⟨1993036041, 1993036041, "Flanders decree", "1993-07-14", false, false, false,
   .leaf⟩

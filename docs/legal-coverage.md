@@ -4,11 +4,11 @@ The public sources and the local snapshot were compared on 14 December 2026.
 
 ## Citation targets
 
-All 14,984 recovered amendment relations resolve to a publication. Of those,
-13,945 resolve to an article, 59 to a Constitutional Court disposition, and
+All 14,984 recovered amendment relations have a publication target. Of those,
+14,093 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 34 links to provisions explicitly marked as repealed.
-The remaining 926 relations across 358 publications retain their publication target and original
+The remaining 778 relations across 323 publications retain their publication target and original
 cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -41,6 +41,14 @@ employment, and insurance supervision. [Judicial Code amendment reprint](https:/
 
 Judgment 71/1988 identifies each cited article of royal decree no. 472,
 verifying 13 further links. [Judgment 71/1988](https://fr.const-court.be/public/f/1988/1988-071f.pdf#page=7)
+
+The Gazette mirror, official translations, regional archives and parliamentary
+records verified 145 more article links. A separate dossier correction moved
+three education references to Articles 17 and 35 of the 8 February 1999
+French Community decree. The same-day royal decree has a different subject.
+Other cases where the cited category differs from the publication record still
+need review. [Consumer-credit amendment in its official German translation](https://etaamb.openjustice.be/fr/arrete-royal-du-21-janvier-2000_n2000000033.html#document_text) ·
+[French Community decree](https://gallilex.cfwb.be/document/pdf/22992_000.pdf#page=7)
 
 ## Official catalog comparison
 
