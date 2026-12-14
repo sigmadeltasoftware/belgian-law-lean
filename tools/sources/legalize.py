@@ -55,6 +55,19 @@ def norm_label(s: str) -> str:
     return er.group(1) if er else word
 
 
+KIND_DIGITS = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
+
+
+def kind_id(kind: str) -> int:
+    """The relation type id of an act kind: the base-62 value of its name. It depends on the name
+    only, so a new kind in the copy changes no other id. A kind starts with a capital, so two
+    names never give one id."""
+    n = 0
+    for ch in kind:
+        n = n * 62 + KIND_DIGITS.index(ch)
+    return n
+
+
 def dossier_code(dossier: str) -> int:
     """A number for an act that is not in the copy: `2000-07-20/71` → 200007200071.
     A sequence with letters (`B5`) gets 1000 + its base-36 value. The code has twelve digits,
@@ -132,12 +145,11 @@ def load(md_dir: Path, snapshot_date: str) -> Snapshot:
         for node in doc.nodes:
             labels[sid].setdefault(node.label, node.sid)
 
-    kinds = sorted({kind for notes in cites.values() for kind, _, _ in notes})   # type id = position + 1
     rels = []
     for sid in sorted(docs):
         for kind, cited, nr in cites[sid]:
             target = by_dossier.get(cited) or dossier_code(cited)
-            rels.append(ArtRelation(rid=len(rels) + 1, host=sid, host_ver=0, rtype=kinds.index(kind) + 1, rtype_name=kind,
+            rels.append(ArtRelation(rid=len(rels) + 1, host=sid, host_ver=0, rtype=kind_id(kind), rtype_name=kind,
                                     target=target, art=labels.get(target, {}).get(nr, 0), ver=0, nr=nr))
     index = tuple(sorted(set(docs) | {r.target for r in rels}))
     return Snapshot(SOURCE, snapshot_date, index, tuple(docs[s] for s in sorted(docs)), (),

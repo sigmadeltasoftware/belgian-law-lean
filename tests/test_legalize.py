@@ -246,8 +246,14 @@ class Load(unittest.TestCase):
                                (5, 1867060850, "DRW", 2025205555, 1, "2"),
                                (6, 1867060850, "DRW", 2025205555, 2, "6")])
         self.assertTrue(all(r.host_ver == 0 and r.ver == 0 for r in self.snap.art_rels))
-        self.assertEqual({(r.rtype_name, r.rtype) for r in self.snap.art_rels}, {("AR", 1), ("DRW", 2), ("L", 3)},
-                         "one type id for each act kind, in the order of the kind names")
+        self.assertEqual({(r.rtype_name, r.rtype) for r in self.snap.art_rels},
+                         {(k, legalize.kind_id(k)) for k in ("AR", "DRW", "L")},
+                         "the type id of a kind does not depend on the other kinds of the copy")
+
+    def test_kind_id_is_fixed_and_keeps_case(self):
+        self.assertEqual((legalize.kind_id("L"), legalize.kind_id("AR")), (21, 10 * 62 + 27))
+        ids = {legalize.kind_id(k) for k in ("CCOM", "CCom", "DCFL", "DCFl", "CJUD", "Cjud", "AR114", "ARN")}
+        self.assertEqual(len(ids), 8, "kinds that differ only in case get two ids")
 
     def test_faults_on_a_plain_line_are_counted(self):
         with tempfile.TemporaryDirectory() as d:
