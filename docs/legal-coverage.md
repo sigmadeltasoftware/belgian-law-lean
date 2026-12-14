@@ -177,6 +177,21 @@ federations, hospital services, port employment and Walloon hunting law.
 
 ## Official catalog comparison
 
+The public Etaamb calendar supplies an independent Gazette mirror for
+21 publication dates in March 2024. The selected government order categories
+contained 592 distinct publication numbers, of which 317 were already in
+search. The comparison added 81 dated orders with verified identifiers
+and 194 Gazette records with an unknown adoption date. The new dated
+records include 22 royal decrees, 24 federal ministerial decrees, 27 Walloon
+government orders and eight Brussels government orders. Both missing
+German-speaking Community records lack an adoption date. Lean includes the
+275 publication records. Search has 519 French and Dutch titles linking to the
+mirror. These records carry publication metadata without verified provisions.
+[Etaamb calendar for March 2024](https://etaamb.openjustice.be/fr/pub/2024/03.html) ·
+[Day audit](../results/coverage/etaamb-2024-03-days.csv) ·
+[Identifier comparison](../data/etaamb-orders.csv.gz) ·
+[Lean counts](../results/etaamb/counts.json)
+
 The citation audit counts 110 distinct Flemish order publication targets
 absent from the original Justel copy. The Vlaamse Codex matches 109 by exact
 Gazette identifier and date after two repairs verified against the Dutch
@@ -361,7 +376,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 368,470 rows, including 41,365 ruling records. The
+The local index has 368,989 rows, including 41,365 ruling records. The
 Gallilex input contributes 27,765 cards, of which 13,691 have searchable
 keywords, expressions or themes. The excerpts for those cards show the
 publisher's topic metadata. The Constitutional Court's annual catalogs match

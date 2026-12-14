@@ -1,0 +1,41 @@
+schema_version = 4
+id = "etaamb-catalog"
+enforced = true
+
+[[declarations]]
+id = "inv:etaamb:publication-day-identity"
+rule = "A Gazette mirror card agrees with its publication URL, printed number, edition date and the displayed count for its type."
+why = "The search catalog needs a verified publication identity and must detect malformed or incomplete mirror listings."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/etaamb_catalog.py"
+symbol = "day_publications"
+
+[[declarations.proofs]]
+id = "proof:etaamb:publication-day-identity"
+test = "tests.test_etaamb_catalog.PublicCatalog.test_day_requires_the_printed_number_publication_date_and_count"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore an edition date that disagrees with the publication calendar."
+patch = { file = "tools/sources/etaamb_catalog.py", symbol = "day_publications", find = 'datetime.strptime(publication, "%d/%m/%Y").date().isoformat() != day', replace = "False" }
+
+[[declarations]]
+id = "inv:etaamb:supplement-date"
+rule = "A Gazette mirror supplement keeps uncertainty about its promulgation date and quarantines conflicting dates."
+why = "A numbered extract can have only a publication date, and an inconsistent date can point to a different act."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/etaamb_catalog.py"
+symbol = "compare_publications"
+
+[[declarations.proofs]]
+id = "proof:etaamb:supplement-date"
+test = "tests.test_etaamb_catalog.PublicCatalog.test_supplements_keep_unknown_dates_and_hold_back_conflicting_dates"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept an act date that comes after its Gazette edition."
+patch = { file = "tools/sources/etaamb_catalog.py", symbol = "compare_publications", find = " or (french.date and french.date > french.published)", replace = "" }

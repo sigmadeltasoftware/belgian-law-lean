@@ -1,0 +1,274 @@
+"""Read dated publication cards from the public Etaamb Gazette mirror."""
+
+import argparse
+from collections import Counter, defaultdict
+from contextlib import closing
+import csv
+from dataclasses import astuple, dataclass, fields, replace
+from datetime import date, datetime
+import gzip
+import hashlib
+import io
+from pathlib import Path
+import re
+import sqlite3
+from tempfile import TemporaryDirectory
+
+from tools.fetch import FetchError, Fetcher
+from tools.sources.refli import Entry, IDENTIFIER, classify_entry, folded, plain
+
+
+HOST = "https://etaamb.openjustice.be"
+CARD = re.compile(r'<a href="(' + re.escape(HOST) + r'/(fr|nl)/[^"/]+_n(' + IDENTIFIER
+                  + r')\.html)" class="doclink day_list">(.*?)</a>', re.S)
+TYPE_COUNT = re.compile(r'<li><a href="#[^"]+">(.*?) \(([1-9][0-9]*)\)</a></li>')
+MONTH_LINK = re.compile(r'<a href="' + re.escape(HOST) + r'/fr/pub/(\d{4})/(\d{2})\.html">')
+DAY_LINK = re.compile(r'<a href="' + re.escape(HOST) + r'/fr/pub/(\d{4})/(\d{2})/(\d{2})\.html">')
+ORDER_SCOPES = {
+    "Royal decree", "Federal ministerial decree", "Brussels government order",
+    "Wallonia government order", "German-speaking Community government order",
+}
+AUDIT_STATUSES = {"new-order", "new-undated", "date-conflict", "present", "present-identifier"}
+
+
+@dataclass(frozen=True)
+class Publication:
+    numac: str
+    date: str
+    published: str
+    language: str
+    kind: str
+    authority: str
+    title: str
+    url: str
+
+
+@dataclass(frozen=True)
+class Comparison:
+    publication: Publication
+    category: str
+    status: str
+
+
+def publication_url(day, language):
+    return f"{HOST}/{language}/pub/{day.replace('-', '/')}.html"
+
+
+def day_publications(page, day, language):
+    url = publication_url(day, language)
+    if f'<a href="{url}" class="selected_lang">' not in page or '<div id="day_table">' not in page:
+        raise ValueError(f"{url}: unexpected publication listing")
+    expected = Counter({plain(kind): int(count) for kind, count in TYPE_COUNT.findall(page)})
+    observed, identifiers, results = Counter(), set(), []
+    for link, lang, number, card in CARD.findall(page):
+        serials = re.findall(r'<span class="cell numac firstcol">(.*?)</span>', card)
+        dates = re.findall(r'<span class="cell date firstcol">(.*?)</span>', card)
+        kind = re.search(r'<span class="cell type firstcol">(.*?)</span>', card)
+        authority = re.search(r'<span class="source">(.*?)</span>', card)
+        title = re.search(r'<span class="cell maintitle">(.*?)</span>', card, re.S)
+        if (lang != language or number in identifiers or serials != [number]
+                or f'id="d_{number}"' not in card or len(dates) != 2 or not (kind and authority and title)):
+            raise ValueError(f"{url}: inconsistent publication card for {number}")
+        promulgation, publication = dates
+        if datetime.strptime(publication, "%d/%m/%Y").date().isoformat() != day:
+            raise ValueError(f"{url}: wrong publication date for {number}")
+        adopted = "" if promulgation == "--" else datetime.strptime(promulgation, "%d/%m/%Y").date().isoformat()
+        document_type = plain(kind[1])
+        identifiers.add(number)
+        observed[document_type] += 1
+        results.append(Publication(number, adopted, day, language, document_type, plain(authority[1]),
+                                   plain(title[1]), link))
+    if not results or expected != observed or page.count('class="doclink day_list"') != len(results):
+        raise ValueError(f"{url}: listing counts differ from the displayed totals ({expected} / {observed})")
+    return results
+
+
+def publication_days(fetcher, start, through):
+    home = fetcher.get_text(f"{HOST}/fr/")
+    months = sorted({(int(year), int(month)) for year, month in MONTH_LINK.findall(home)
+                     if (start.year, start.month) <= (int(year), int(month)) <= (through.year, through.month)})
+    for year, month in months:
+        prefix = f"{year:04d}/{month:02d}"
+        page = fetcher.get_text(f"{HOST}/fr/pub/{prefix}.html")
+        for day in sorted({date(*map(int, parts)) for parts in DAY_LINK.findall(page)}):
+            if (day.year, day.month) == (year, month) and start <= day <= through:
+                yield day.isoformat()
+
+
+def order_scope(publication):
+    kind = folded(publication.kind)
+    if kind == "arrete de la communaute germanophone":
+        return "German-speaking Community government order"
+    return classify_entry("order", publication.kind, publication.authority) if kind.startswith("arrete ") else ""
+
+
+def compare_publications(publications, existing):
+    by_numac = defaultdict(list)
+    for row in publications:
+        by_numac[row.numac].append(row)
+    for rows in by_numac.values():
+        french = next((row for row in rows if row.language == "fr"), None)
+        if french is None or (category := order_scope(french)) not in ORDER_SCOPES:
+            continue
+        prior = existing.get(french.numac, set())
+        dates = {(row.date, row.published) for row in rows}
+        if len(dates) != 1 or (french.date and french.date > french.published):
+            status = "date-conflict"
+        elif french.date and french.date in prior:
+            status = "present"
+        elif prior:
+            status = "date-conflict" if french.date and "" not in prior else "present-identifier"
+        else:
+            status = "new-order" if french.date else "new-undated"
+        yield from (Comparison(row, category, status) for row in rows)
+
+
+def read_publication(row):
+    publication = Publication(*(row[field.name] for field in fields(Publication)))
+    if (publication.language not in ("fr", "nl") or not re.fullmatch(IDENTIFIER, publication.numac)
+            or not re.fullmatch(rf"{re.escape(HOST)}/{publication.language}/[^/]+_n{publication.numac}\.html",
+                                publication.url)
+            or date.fromisoformat(publication.published).isoformat() != publication.published
+            or publication.date and date.fromisoformat(publication.date).isoformat() != publication.date
+            or not publication.title):
+        raise ValueError(f"{publication.url}: invalid Gazette catalog record")
+    return publication
+
+
+def compared_publications(path):
+    with gzip.open(path, "rt", encoding="utf-8", newline="") as stream:
+        seen = set()
+        for row in csv.DictReader(stream):
+            publication = read_publication(row)
+            category, status = row["category"], row["status"]
+            key = (publication.numac, publication.date, publication.published, publication.language)
+            if (category not in ORDER_SCOPES or status not in AUDIT_STATUSES or key in seen
+                    or status == "new-order" and not "" < publication.date <= publication.published
+                    or status == "new-undated" and publication.date
+                    or publication.language == "fr" and order_scope(publication) != category):
+                raise ValueError(f"{path}: inconsistent Gazette comparison for {publication.numac}")
+            seen.add(key)
+            yield Comparison(publication, category, status)
+
+
+def write_comparison(catalogs, database, output):
+    existing = defaultdict(set)
+    with closing(sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True)) as connection:
+        for number, day in connection.execute("SELECT numac, date FROM documents WHERE numac<>'' AND source!='etaamb'"):
+            existing[number].add(day)
+    publications = {}
+    for catalog in catalogs:
+        with catalog.open(encoding="utf-8", newline="") as stream:
+            for row in csv.DictReader(stream):
+                publication = read_publication(row)
+                key = (publication.numac, publication.date, publication.published, publication.language)
+                publications.setdefault(key, publication)
+    comparisons = list(compare_publications(publications.values(), existing))
+    if not comparisons:
+        raise ValueError("the supplied calendars contain no orders in the audited categories")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=output.parent) as temp:
+        temporary = Path(temp) / output.name
+        with temporary.open("wb") as file, gzip.GzipFile(filename="", fileobj=file, mode="wb", mtime=0) as zipped:
+            with io.TextIOWrapper(zipped, encoding="utf-8", newline="") as stream:
+                writer = csv.writer(stream, lineterminator="\n")
+                writer.writerow([field.name for field in fields(Publication)] + ["category", "status"])
+                for comparison in comparisons:
+                    writer.writerow((*astuple(comparison.publication), comparison.category, comparison.status))
+        list(compared_publications(temporary))
+        temporary.replace(output)
+    print(dict(Counter(row.status for row in comparisons if row.publication.language == "fr")))
+
+
+def generate_lean(comparison, output):
+    from tools.generate import write_all
+    from tools.records import Snapshot
+
+    documents, editions = {}, []
+    for row in compared_publications(comparison):
+        publication = row.publication
+        if row.status not in {"new-order", "new-undated"} or publication.language != "fr":
+            continue
+        kind = row.category if row.status == "new-order" else "Gazette publication"
+        entry = Entry(publication.numac, publication.date, kind, publication.authority)
+        documents[entry.sid] = replace(entry.document(), source="etaamb", title=publication.title)
+        editions.append(publication.published)
+    if not documents:
+        raise ValueError("the comparison contains no supplemental Gazette publications")
+    snapshot = Snapshot("etaamb", max(editions), tuple(sorted(documents)), tuple(documents.values()), (), (), 0)
+    results = output / "results/etaamb"
+    results.mkdir(parents=True, exist_ok=True)
+    counts = write_all(snapshot, output, results, docs_per_module=500)
+    print(f"Etaamb: {counts['documents_with_data']:,} additional identifiers")
+
+
+def collect(args):
+    fetcher = Fetcher(args.cache, min_interval=1)
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=args.out.parent) as temp:
+        output = Path(temp) / args.out.name
+        day_audit = output.with_suffix(".days.csv")
+        with (output.open("w", encoding="utf-8", newline="") as stream,
+              day_audit.open("w", encoding="utf-8", newline="") as audit):
+            writer = csv.writer(stream, lineterminator="\n")
+            writer.writerow(field.name for field in fields(Publication))
+            log = csv.writer(audit, lineterminator="\n")
+            log.writerow(("published", "language", "cards", "status", "page_sha256"))
+            seen, errors = set(), []
+            for day in publication_days(fetcher, args.start, args.through):
+                for language in args.language or ["fr", "nl"]:
+                    checksum = ""
+                    try:
+                        page = fetcher.get_text(publication_url(day, language))
+                        checksum = hashlib.sha256(page.encode()).hexdigest()
+                        documents = day_publications(page, day, language)
+                    except (FetchError, ValueError) as error:
+                        errors.append((day, language))
+                        log.writerow((day, language, 0, "unverified", checksum))
+                        print(f"{day} ({language}): {error}", flush=True)
+                        continue
+                    log.writerow((day, language, len(documents), "verified", checksum))
+                    for document in documents:
+                        identity = (document.numac, document.published, document.language)
+                        if identity not in seen:
+                            writer.writerow(astuple(document))
+                            seen.add(identity)
+                print(f"{day}: {len(seen):,} publication records", flush=True)
+        if not seen or (errors and not args.allow_incomplete):
+            raise SystemExit(f"Catalog incomplete: {len(seen):,} records, {len(errors):,} failed day pages")
+        output.replace(args.out)
+        day_audit.replace(args.out.with_suffix(".days.csv"))
+        print(f"{len(seen):,} verified records, {len(errors):,} unverified day pages", flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    action = parser.add_subparsers(dest="action", required=True)
+    scrape = action.add_parser("collect", help="cache and parse the dated public listings")
+    scrape.add_argument("--from", dest="start", type=date.fromisoformat, required=True)
+    scrape.add_argument("--through", type=date.fromisoformat, required=True)
+    scrape.add_argument("--cache", type=Path, default=Path("cache/etaamb-catalog"))
+    scrape.add_argument("--out", type=Path, required=True)
+    scrape.add_argument("--language", action="append", choices=("fr", "nl"))
+    scrape.add_argument("--allow-incomplete", action="store_true",
+                        help="save verified cards and list unverified dates in the day audit")
+    compare = action.add_parser("compare", help="freeze the overlap with indexed sources")
+    compare.add_argument("catalog", nargs="+", type=Path)
+    compare.add_argument("--db", type=Path, default=Path("cache/search.sqlite"))
+    compare.add_argument("--out", type=Path, required=True)
+    generate = action.add_parser("generate", help="generate Lean metadata from the comparison")
+    generate.add_argument("comparison", type=Path)
+    generate.add_argument("--out", type=Path, default=Path("."))
+    args = parser.parse_args()
+    if args.action == "collect":
+        if args.start > args.through:
+            parser.error("--from follows --through")
+        collect(args)
+    elif args.action == "compare":
+        write_comparison(args.catalog, args.db, args.out)
+    else:
+        generate_lean(args.comparison, args.out)
+
+
+if __name__ == "__main__":
+    main()

@@ -11,7 +11,7 @@ import zipfile
 
 from tools.fetch import FetchError, Fetcher
 from tools.search import LABOUR_DOCKET, SearchDocument, canonical_labour_docket
-from tools.sources import codex, gallilex, iterata, legalize, refli, wallex, wallex_legacy
+from tools.sources import codex, etaamb_catalog, gallilex, iterata, legalize, refli, wallex, wallex_legacy
 
 RULING = re.compile(r"^(?:arrêt(?!é)|jugement|vonnis|arrest|urteil)(?:\b|\s)", re.I)
 ECLI = re.compile(r"\bECLI:[A-Z]{2}:[A-Z0-9.]+:[0-9]{4}:[A-Z0-9.]+\b", re.I)
@@ -24,6 +24,8 @@ def local_documents(args):
         archived = {entry.identifier for entry in catalog.entries}
         yield from (document for document in official_documents(args.official_publications)
                     if document.identifier not in archived)
+    if args.etaamb_catalog.is_file():
+        yield from etaamb_documents(args.etaamb_catalog)
     if args.justel_dir:
         yield from justel_documents(args.justel_dir)
     if args.codex_cache:
@@ -70,6 +72,17 @@ def official_documents(path):
         kind = "Gazette notice" if entry.kind == "Gazette notice" else "Legislation"
         yield SearchDocument(source, entry.identifier, numac, entry.dossier, entry.date,
                              kind, "fr", row.title, row.url, row.body, document_type)
+
+
+def etaamb_documents(path):
+    for row in etaamb_catalog.compared_publications(path):
+        publication = row.publication
+        if row.status in {"new-order", "new-undated"}:
+            dated = row.status == "new-order"
+            yield SearchDocument("etaamb", publication.numac, publication.numac, "", publication.date,
+                                 "Legislation" if dated else "Other", publication.language,
+                                 publication.title, publication.url, "",
+                                 row.category if dated else "Undated Gazette publication")
 
 
 WALLEX_CANONICAL = re.compile(r'<meta property="og:url" content="([^"]+)"')

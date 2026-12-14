@@ -15,6 +15,7 @@ from uuid import uuid4
 DEFAULT_INDEX = Path("cache/search.sqlite")
 DEFAULT_MODEL = Path("cache/search-model")
 DEFAULT_PUBLICATIONS = Path("data/official-publications.json")
+DEFAULT_ETAAMB = Path("data/etaamb-orders.csv.gz")
 KINDS = ("Legislation", "Ruling", "Gazette notice", "Other")
 EXACT = re.compile(r"(?:[0-9]{4}[0-9A-Z]{6}|[0-9]{4}-[0-9]{2}-[0-9]{2}/[0-9A-Z]+|[0-9]{4}/[A-Z]{1,4}/[0-9]+|"
                    r"[0-9]+(?:/[0-9]{4})?|ECLI:[A-Z0-9:.]+|REFLEX[1-9][0-9]*|"
@@ -252,6 +253,7 @@ def main():
     commands.add_parser("refresh-codex", help="apply reviewed Gazette identifiers to the existing index")
     append = commands.add_parser("append-rulings", help="add new rulings to the existing index")
     for command in (build, notices):
+        command.add_argument("--etaamb-catalog", type=Path, default=DEFAULT_ETAAMB)
         command.add_argument("--wallex-orders", type=Path, default=Path("data/wallex-search-orders.json"))
         command.add_argument("--wallex-dir", type=Path, help="directory with the saved Wallex order pages")
     for command in (build, append):
@@ -274,7 +276,7 @@ def main():
     query.add_argument("query")
     query.add_argument("--limit", type=int, choices=range(1, 101), default=10, metavar="1..100")
     query.add_argument("--kind", choices=KINDS)
-    query.add_argument("--source", choices=("refli", "reflex-chrono", "justel", "codex", "gallilex", "wallex",
+    query.add_argument("--source", choices=("refli", "reflex-chrono", "justel", "codex", "gallilex", "wallex", "etaamb",
                                            "constitutional-court", "court-of-cassation", "brussels-court-of-appeal",
                                            "council-of-state", "unia", "terra-laboris"))
     query.add_argument("--language", choices=("fr", "nl", "en", "de"))
@@ -300,9 +302,10 @@ def main():
                 raise ValueError("specify at least one source of rulings")
             result = append_index(args.db, ruling_documents(args))
         elif args.command == "append-publications":
-            from tools.search_sources import official_documents, wallex_documents
+            from tools.search_sources import etaamb_documents, official_documents, wallex_documents
             regional = wallex_documents(args.wallex_orders, args.wallex_dir, args.wallex_archive) if args.wallex_dir else ()
-            result = append_index(args.db, chain(official_documents(args.official_publications), regional))
+            etaamb = etaamb_documents(args.etaamb_catalog) if args.etaamb_catalog.is_file() else ()
+            result = append_index(args.db, chain(official_documents(args.official_publications), regional, etaamb))
         elif args.command == "model":
             from tools.search_vectors import download_model
             result = download_model(args.model_dir)

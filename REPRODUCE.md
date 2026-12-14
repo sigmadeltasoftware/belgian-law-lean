@@ -204,6 +204,26 @@ python3 -m tools.sources.refli
 
 ## Local search index
 
+The public [Etaamb publication calendar](https://etaamb.openjustice.be/fr/index.html)
+supplies Gazette metadata for dated publication cards. The collector verifies
+the number, publication date and per-type counts against each listing. This
+example reproduces the March 2024 comparison after the other sources have
+been indexed.
+
+```sh
+python3 -m tools.sources.etaamb_catalog collect --from 2024-03-01 \
+  --through 2024-03-31 --out cache/etaamb-2024-03.csv
+python3 -m tools.sources.etaamb_catalog compare cache/etaamb-2024-03.csv \
+  --db cache/search.sqlite --out data/etaamb-orders.csv.gz
+python3 -m tools.sources.etaamb_catalog generate data/etaamb-orders.csv.gz
+```
+
+The collector also writes a day audit with page checksums. The
+`--allow-incomplete` option preserves verified cards when other calendar
+dates cannot be verified. Search reads the frozen comparison in builds and
+publication appends. The Lean namespace stores the additional publication
+records without article headings.
+
 The search index uses the pinned Iterata archive, the Justel Markdown clone and the
 Codex and Gallilex caches. It also reads the verified official publications in
 `data/official-publications.json`. For records confirmed by the Council of
