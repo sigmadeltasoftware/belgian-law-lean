@@ -4,6 +4,39 @@ from tools.sources import wallex_legacy
 
 
 class LegacyWallex(unittest.TestCase):
+    def test_only_archived_wallex_versions_add_historical_lean_headings(self):
+        import hashlib
+        import json
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+
+        from tools.sources import refli
+
+        with TemporaryDirectory() as work:
+            root = Path(work)
+            search_manifest = root / "search.json"
+            rows = []
+            for number, archived in (("1982000149", True), ("1982000150", False)):
+                url = f"https://wallex.wallonie.be/eli/arrete/1981/12/30/{number}/1982/01/01"
+                status = ("<div class=\"application-alert\">Attention, la version visualisée "
+                          "n'est plus applicable.</div>" if archived else "")
+                html = (f'<meta property="og:url" content="{url}"/>{status}'
+                        '<p class="article-title">Art. 1<sup>er</sup>.</p>'
+                        '<p class="article-title">Art. 2 <i>bis</i>.</p>'
+                        '<p class="article-title">Art. 3 à 5.</p>'
+                        '<p class="article-paragraph">Article 9. Texte cité.</p>')
+                (root / f"{number}.html").write_text(html, encoding="utf-8")
+                rows.append({"numac": number, "date": "1981-12-30", "url": url, "title": "Arrêté",
+                             "sha256": hashlib.sha256(html.encode()).hexdigest()})
+            search_manifest.write_text(json.dumps(rows))
+            evidence = list(wallex_legacy.archived_article_evidence(search_manifest, root, None))
+            self.assertEqual(evidence, [{"identifier": rows[0]["numac"], "url": rows[0]["url"],
+                                         "sha256": rows[0]["sha256"], "historical_articles": ["1", "2bis"]}])
+            entry = refli.Entry(rows[0]["numac"], "1981-12-30", "Wallonia government order", "Wallonie",
+                                articles=("1",))
+            document = entry.document(historical_articles=evidence[0]["historical_articles"])
+            self.assertEqual([(node.label, node.live) for node in document.nodes], [("1", True), ("2bis", False)])
+
     def test_requires_a_unique_same_title_and_gazette_locator(self):
         day = "1981-12-30"
         title = "Arrêté de l’Exécutif régional wallon portant création de trois cellules provisoires"

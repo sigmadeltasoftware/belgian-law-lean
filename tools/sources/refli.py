@@ -23,6 +23,7 @@ BASE = "https://refli.be/fr/lex"
 SNAPSHOT = Path("data/refli.json.gz")
 DOSSIER_CORRECTIONS = Path("data/justel-dossier-corrections.json")
 ARTICLE_EVIDENCE = Path("data/justel-article-evidence.json")
+WALLEX_ARTICLE_EVIDENCE = Path("data/wallex-article-evidence.json")
 OFFICIAL_PUBLICATIONS = Path("data/official-publications.json")
 CHRONO_IDENTIFIER = r"REFLEX([1-9][0-9]*)"
 CHRONO_RECORD = r"http://reflex\.raadvst-consetat\.be/reflex/index\.reflex\?docid=[1-9][0-9]*&lang=fr"
@@ -100,8 +101,11 @@ class Entry:
     def sid(self) -> int:
         return int(self.identifier) if self.identifier.isdigit() else CODED_ID + int(self.identifier, 36)
 
-    def document(self) -> Document:
-        nodes = tuple(Node(i, "article", label, 0, True, (), 0) for i, label in enumerate(self.articles, 1))
+    def document(self, *, historical_articles=()) -> Document:
+        active = set(self.articles)
+        history = tuple(label for label in historical_articles if label not in active)
+        nodes = tuple(Node(i, "article", label, 0, label in active, (), 0)
+                      for i, label in enumerate(self.articles + history, 1))
         return Document("refli", self.sid, int(self.identifier) if self.identifier.isdigit() else 0,
                         self.kind, "", self.date, self.kind in ("Royal decree", "Federal ministerial decree"),
                         bool(nodes), False, nodes)
@@ -360,9 +364,9 @@ def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=
                     historical = tuple(label for label in reviewed.historical_articles if label not in articles)
                     if set(reviewed.dispositions + reviewed.notices).intersection(articles + historical):
                         raise ValueError(f"{publication.identifier}: conflicting provision kinds")
-                    doc = replace(publication, articles=articles).document()
-                    kinds = [(kind, label) for kind, group in (("article", historical),
-                             ("disposition", reviewed.dispositions), ("notice", reviewed.notices)) for label in group]
+                    doc = replace(publication, articles=articles).document(historical_articles=historical)
+                    kinds = [(kind, label) for kind, group in (("disposition", reviewed.dispositions),
+                             ("notice", reviewed.notices)) for label in group]
                     nodes = doc.nodes + tuple(Node(i, kind, label, 0, False, (), 0) for i, (kind, label) in
                                               enumerate(kinds, len(doc.nodes) + 1))
                     doc = replace(doc, nodes=nodes, has_content=bool(nodes))
@@ -492,6 +496,7 @@ def main(argv=None):
     parser.add_argument("--archive", type=Path, help="Lex Iterata GitHub tar.gz to merge into the catalog")
     parser.add_argument("--archive-commit", help="40-character Git revision of the archive")
     parser.add_argument("--official-publications", type=Path, default=OFFICIAL_PUBLICATIONS)
+    parser.add_argument("--wallex-article-evidence", type=Path, default=WALLEX_ARTICLE_EVIDENCE)
     args = parser.parse_args(argv)
     if args.freeze or args.archive:
         if not args.date:
@@ -514,10 +519,14 @@ def main(argv=None):
     entries = catalog.entries + tuple(row.entry for row in official.values())
     primary_ids = numac_ids(args.out / "BeLaw/Justel/D")
     additional = tuple(entry for entry in entries if entry.sid not in primary_ids)
-    documents = tuple(replace(entry.document(), title=official[entry.sid].title)
-                      if entry.sid in official else entry.document() for entry in additional)
+    evidence = read_article_evidence(args.wallex_article_evidence) if args.wallex_article_evidence.is_file() else {}
+    documents = []
+    for entry in additional:
+        reviewed = evidence.get(entry.identifier)
+        document = entry.document(historical_articles=reviewed.historical_articles if reviewed else ())
+        documents.append(replace(document, title=official[entry.sid].title) if entry.sid in official else document)
     snapshot = Snapshot("refli", catalog.date, tuple(sorted(doc.sid for doc in documents)),
-                        documents, (), (), 0)
+                        tuple(documents), (), (), 0)
     results = args.out / "results/refli"
     results.mkdir(parents=True, exist_ok=True)
     codex_matches = write_codex_links(args.out, additional)
@@ -532,7 +541,9 @@ def main(argv=None):
                               "matched_codex_numacs": codex_matches,
                               "official_supplemental_publications": len(official.keys() - primary_ids.keys()),
                               "verified_dossiers": sum(bool(entry.dossier) for entry in additional),
-                              "documents_with_articles": sum(bool(entry.articles) for entry in additional),
+                              "documents_with_articles": sum(bool(doc.nodes) for doc in documents),
+                              "wallex_historical_articles": sum(len(doc.nodes) - len(entry.articles)
+                                                                for entry, doc in zip(additional, documents)),
                               "categories": dict(sorted(Counter(entry.kind for entry in additional).items()))})
     print(f"Refli: {counts['documents_with_data']:,} additional identifiers")
 

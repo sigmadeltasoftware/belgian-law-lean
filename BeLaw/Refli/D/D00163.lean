@@ -264,8 +264,8 @@ def d1989928134 : Doc := ⟨1989928134, 1989928134, "French Community order", "1
 def d1989928146 : Doc := ⟨1989928146, 1989928146, "French Community order", "1989-09-14", false, false, false,
   .leaf⟩
 
-def d1989928162 : Doc := ⟨1989928162, 1989928162, "Wallonia order", "1989-09-07", false, false, false,
-  .leaf⟩
+def d1989928162 : Doc := ⟨1989928162, 1989928162, "Wallonia order", "1989-09-07", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
 def d1989928323 : Doc := ⟨1989928323, 1989928323, "French Community order", "1989-11-03", false, false, false,
   .leaf⟩

@@ -272,6 +272,12 @@ provisions from Wallex.
 [Historical comparison](../results/coverage/wallex-legacy-first-900.csv) ·
 [Wallex search manifest](../data/wallex-search-orders.json)
 
+Lean now includes 2,953 historical article headings across 370 Walloon orders.
+Each heading comes from a verified Wallex page that explicitly identifies the
+displayed version as no longer applicable.
+[Historical Wallex article evidence](../data/wallex-article-evidence.json) ·
+[Lean coverage counts](../results/refli/counts.json)
+
 Some Wallex links use `1111111111` or a zero-padded local identifier. The
 comparison keeps these as locators. Wallex gives `1992202272` for the 9 April
 1992 dangerous-waste order, while the Council of State links its original

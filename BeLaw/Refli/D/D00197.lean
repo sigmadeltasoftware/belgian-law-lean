@@ -204,8 +204,8 @@ def d1995027211 : Doc := ⟨1995027211, 1995027211, "Wallonia order", "1995-03-1
 def d1995027213 : Doc := ⟨1995027213, 1995027213, "Wallonia order", "1995-02-09", false, false, false,
   .leaf⟩
 
-def d1995027217 : Doc := ⟨1995027217, 1995027217, "Wallonia order", "1995-05-11", false, false, false,
-  .leaf⟩
+def d1995027217 : Doc := ⟨1995027217, 1995027217, "Wallonia order", "1995-05-11", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, false, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, false, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, false, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, false, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, false, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, false, [], 0⟩ .leaf))⟩
 
 def d1995027218 : Doc := ⟨1995027218, 1995027218, "Wallonia order", "1995-05-11", false, false, false,
   .leaf⟩

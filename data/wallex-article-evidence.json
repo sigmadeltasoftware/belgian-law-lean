@@ -1,0 +1,5546 @@
+[
+  {
+    "identifier": "1982000149",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9629/14.html",
+    "sha256": "13a07d0b924947c03187c9f65e7e755a227c191ad2615cabf743a49c7d54c349",
+    "historical_articles": [
+      "1",
+      "2",
+      "2bis",
+      "2ter",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "19bis",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25"
+    ]
+  },
+  {
+    "identifier": "1982000671",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10768/1.html",
+    "sha256": "09f6bb03774be844999fb56861ff89fbc1b99334a6039ac79c412a8089323743",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1982000543",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9688/1.html",
+    "sha256": "3b7b0fbb0a320038466a66185a0b256c88a95211fe6482e2d526b9f08550040b",
+    "historical_articles": [
+      "unique"
+    ]
+  },
+  {
+    "identifier": "1982001239",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1438/2.html",
+    "sha256": "2297682c43c72ace023b28c1242a909427648dcb2ca2d095634912c742bd0163",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1982000776",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5964/1.html",
+    "sha256": "b028c187aaffc973eebadaea422de3aee3e1c84031577782afcf1fc090df344c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1982001144",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10472/1.html",
+    "sha256": "00fc8682c34d19ce2d6c2cf571a095f67a858ca1ffc5fe0691d4b7b2f273df3c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1982001338",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4236/1.html",
+    "sha256": "bfe012b37b8ff03fe44e469d0dfb57657269ed32b0153bf233389b2dc0102fdb",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1982001426",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7819/1.html",
+    "sha256": "4e2538f68192b370a5528186caaa6677c15473ca736b54b51074826abf164f23",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1982001425",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3177/1.html",
+    "sha256": "fdf9253c27d816f5fce436ee8b314dd81197e15e20fcf2e1cde432a91347418f",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1982001393",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3293/1.html",
+    "sha256": "45b8c7ff22d3e2d2e81c02d3d664acbbc4a474c498d55ff397c662470e697a8d",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1982001392",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5232/1.html",
+    "sha256": "1184928c4fa47d933b98f662aff47cd92ae1cd9bfb78c35cbf495e71f4dec084",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1982001637",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4080/1.html",
+    "sha256": "e9d610ff63abe652af963a56242059b174d52040df8dfb066598979dfd304f27",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1982001571",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8602/1.html",
+    "sha256": "5c751bb8356f7ff99d068530a5d4bb882b5ed05b6b760920947112c3ab74747e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ]
+  },
+  {
+    "identifier": "1982001714",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4466/1.html",
+    "sha256": "31d6fc553d3a7e9f4258e72198dee5b0ca172f869ece1487e46e1d0a7c14e222",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1982001910",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5539/1.html",
+    "sha256": "0786f89e6b7f0e66c590a5eec6a974207471d9580cfd4218f246b62c88e8d98a",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1982001911",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2531/1.html",
+    "sha256": "346b874ac4ef9795cbeef91b9bcf0fde76c7635b192079f7212926f0711ca6af",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "1982001843",
+    "url": "https://wallex.wallonie.be/contents/acts/0/348/2.html",
+    "sha256": "91a091ab591b6cd870af078e02cafc5e4e13c86e170f4701368e91f2c27fae06",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ]
+  },
+  {
+    "identifier": "1982001902",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5999/3.html",
+    "sha256": "2953d182d57f0963ccb960e0963947922fd5fdffd72759b36a5c01570047893c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1983023006",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11930/1.html",
+    "sha256": "efa6291d4ff722c131fda13dcd82606082a1916d51deba7801da4ad1047ec2f6",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ]
+  },
+  {
+    "identifier": "1983023079",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11803/1.html",
+    "sha256": "0eb6174132f9daaecd654bdf361fc45f13a3fcfeda7cc526c5801cfabbe85e5b",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1983023051",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5530/1.html",
+    "sha256": "8f00185c5be717f569a23fa5daba66aebf7035dc307f816df8f03d308c77c3ae",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1983000305",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11640/1.html",
+    "sha256": "d21b8b5b8c5c4553d079be264039e9537c796cc897a9d197c2fd0fa1f987f3f0",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "1983023083",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10851/1.html",
+    "sha256": "7bb4bc97175b3eafab1395f75d9e51f5d4bd52b94d5eec18cc1615cde498f24c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1983023148",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8140/1.html",
+    "sha256": "d464dbd9326cff1c2e7cee91828ee5acfbd5dc3cc554f1c69dd322f03143b7a4",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1983023147",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6436/1.html",
+    "sha256": "c2cb5611b7227c063f088395940b49afc174554791e942fe80540044eec7f207",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1983023270",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3961/2.html",
+    "sha256": "06377e7427e833db270a61cedec73a3adc4c9e97645451e35e7470f72cd9385e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ]
+  },
+  {
+    "identifier": "1983023190",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1540/1.html",
+    "sha256": "96d20ea928fb944094443593eecdd032e74d08895101ddcaa7ddcc68476bfd42",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1983023271",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1328/1.html",
+    "sha256": "3fb4a007335f821d90031172a6f0d9d463430a586c0cf9b38733057090ec2905",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1983023272",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1256/1.html",
+    "sha256": "46d14e4f55043d4d9090617016a4c833faf464525b3786cb980d07e5265ba7dc",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "1983023406",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6443/1.html",
+    "sha256": "0c31ff4e94f360f999d5a236ce2982ff5a676e0e0b498b3b65d80d2b3e673c0d",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1983023344",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1932/1.html",
+    "sha256": "4c13dbe13936b64b31a78688200b132def1772bbb616b1bb6cf11d08c44fbb02",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22"
+    ]
+  },
+  {
+    "identifier": "1983023345",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11311/9.html",
+    "sha256": "472e3f855c8cfdeee4ddb2a0cd75859ad1bba91c8e6b89dc308dff3018d8f2f3",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "9bis",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29"
+    ]
+  },
+  {
+    "identifier": "1983023228",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8174/1.html",
+    "sha256": "90246fdb137e2048d2307dc41256c5dc4ed87a939da2478bc55d69950eec5e51",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1983023370",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2008/2.html",
+    "sha256": "1b4b80ad7bf6e36fd29be480ddc2af4cfe7ba31efa928763abef15754fa3fa5e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1983023269",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5468/1.html",
+    "sha256": "6b00f818034f9b846896eb926a648bad75868599f390274a294f27ad69a8271a",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1983023428",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1607/1.html",
+    "sha256": "a38cfec84c2ce7456d2445f29e784b5dfe0bb9814c6060bc104ee558be3c2101",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1983023447",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8352/1.html",
+    "sha256": "0e9205dfaab00932767fa8335566e80b10c91c002f13602b88bb5ab1c90bc940",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1983023399",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11064/1.html",
+    "sha256": "246c8d03a7dddcf932940e241b9a2c6dc9966354b9810b15c779d0c8f7553f46",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1984023623",
+    "url": "https://wallex.wallonie.be/contents/acts/0/759/1.html",
+    "sha256": "50be6a535620596dbe4a9df952a5506a7ddc46366ad46ebd67aed19ac807289e",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1984023050",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9605/1.html",
+    "sha256": "c36d81fa73cdc04f7cbfb51c3248895a7c69d784f40478287b6afd0fb8728966",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36"
+    ]
+  },
+  {
+    "identifier": "1984023607",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1627/1.html",
+    "sha256": "c4aa94e94d07728b6da5ac0724b21a98f7353167f5906b026f0620c002ad347f",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1984023729",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9370/1.html",
+    "sha256": "a54993112055535f3a3c14d03cf07355a121094077914a17b1db03399f4f3fb3",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "1984023124",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11037/1.html",
+    "sha256": "b4a9f6cae4f8ac13c15f648ef487e0fab61e6f19c5e1bc52f3e8f313febe79be",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1984023125",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6024/1.html",
+    "sha256": "011a3e414f70de918d1b7667ad49e9a64102a6f4e3ba6ecf8991b7fa30a4c542",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1984023126",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7385/1.html",
+    "sha256": "941f4096ac15cfb000001204a0fd4fefd3278da442c0a8552b5fdf2b77262210",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36"
+    ]
+  },
+  {
+    "identifier": "1984923667",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8923/1.html",
+    "sha256": "2ee5ea5e597dd083f477493ec6c7145a4a85064bd5b4445e45e03a8d3ca8d4eb",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1984023627",
+    "url": "https://wallex.wallonie.be/contents/acts/0/404/1.html",
+    "sha256": "ad2bc062ae28e9b8d613b4d9dca8fec387122d5a918bc03d95d7bc6dabf7a94a",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1984023940",
+    "url": "https://wallex.wallonie.be/contents/acts/12/12084/1.html",
+    "sha256": "c1c59f591327deb06a32bb10bb853369111e7f30e7e99d951c738e2f47f32a59",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1984023775",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5109/1.html",
+    "sha256": "64760a96faf84e34cfd3248d561e1722f077208332c91363a4565ae4503c8c3d",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "1984023774",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2996/1.html",
+    "sha256": "b01a2799ad1ef277ecb48b88f34fb80a777af970b9c6056571564729a3474f6a",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1984023730",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6490/1.html",
+    "sha256": "2c437c7d037581d032d59c2bca360be3249daec69b6b2d1eca71e0d796994a4e",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1984024210",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1363/1.html",
+    "sha256": "1fd0ad20c684de70859e8ddb8a29944ea7c4bfab96abbe59cc1342e552242340",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1984024194",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10329/1.html",
+    "sha256": "4e22aef66c6c72c50de5b4bb45bd76cbbdb6d05d3f8a82bbcfbc4c0933a88f84",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1984024384",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3083/1.html",
+    "sha256": "271fb2f2e97ec680984bc87ced36283148460699aac49c06f6fc43a7c607227c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1984024333",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3752/1.html",
+    "sha256": "4b70a962f13e71a306238589353da53972323257b407aac6c299e24f29509c38",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1984024579",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1023/1.html",
+    "sha256": "99c9b76a7f083ccf043ec0e22a49b383382379710890b0e4ddfb16622934bc0e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1984024580",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2056/1.html",
+    "sha256": "91c9a4a0862da47a5483216c334eab358b28f3af0dea0bb43390b538dec0cfd1",
+    "historical_articles": [
+      "unique"
+    ]
+  },
+  {
+    "identifier": "1984024581",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8074/1.html",
+    "sha256": "8fb3ce090bc95abe22e2aafce470907df92cfbcb1c3f9bdc091d8c79b20ab18b",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1985025058",
+    "url": "https://wallex.wallonie.be/contents/acts/0/166/1.html",
+    "sha256": "428c95599ab320bf2141f2a968da18e6bf22cc9b9196fc0bb151af6738fba8d0",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1985023122",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11238/1.html",
+    "sha256": "8c6e2c1ce33d6f768f897a8e34d28d3a0043577d6ddbacc347695d0173e1424e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1985023135",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7556/1.html",
+    "sha256": "54b7d7ff1aea538f11c221242d157b620681ec1dc1bf27dd2060dfc2ba86d74e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1985023259",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5195/1.html",
+    "sha256": "c894dc0aeda2a313dd2713595e842052cd4ff63b2280a5e416f549e710b24ca2",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1985023445",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1167/1.html",
+    "sha256": "3c93731970fb05b4b1c2fcf3696847a836ccecbd27ca5285ee8911df6f621374",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1985023370",
+    "url": "https://wallex.wallonie.be/contents/acts/0/211/1.html",
+    "sha256": "20e1cfdc28bbd33acbe42dd3b8049e0f804cbc5b0ca10b0858458b914568a809",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1985023446",
+    "url": "https://wallex.wallonie.be/contents/acts/0/888/1.html",
+    "sha256": "2bccc267d4e52d36e71f3aa1c504ca8f7d4f8f6a9ebfb5a7c6f4477b3c395078",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1985023504",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7885/1.html",
+    "sha256": "7e61a5f96eebe6b2776c5974c3be3af06ab40d7caa22127b04e52e6f75db7336",
+    "historical_articles": [
+      "unique"
+    ]
+  },
+  {
+    "identifier": "1986027028",
+    "url": "https://wallex.wallonie.be/contents/acts/12/12214/2.html",
+    "sha256": "3d65d3fb1a21abd280d57841876da66f7f2faeee0cedf7e81b5284d02e1e7fdd",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "3bis",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1985023712",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9192/1.html",
+    "sha256": "41cfbe0fd7b75d35b7a856823f5a4eefb158ddf8398eac76d9680d6a39afc368",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1985023906",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2898/1.html",
+    "sha256": "e0a45d946381e14ad0e582e3725a83f5fad7f17ed80835cf843bf34f3ce6bcf2",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1985023991",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2779/1.html",
+    "sha256": "e6c8f1a30f02bbc37b8beef6f185748133428fe83125d1740cb8f879a528f2a9",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1985053026",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10643/1.html",
+    "sha256": "916d9dfdd995266ebbb9efaf9634898da3d046b5586ca3b17fad9d72870e363c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ]
+  },
+  {
+    "identifier": "1986027027",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6028/1.html",
+    "sha256": "159061b812f4f808a6352ac249e2a5ec1484548dd669cea8d58f5b7cc047ff6f",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1986027108",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7745/3.html",
+    "sha256": "47673ef76b1ea3726d15e15bc089a946c4adbba16946674ee47e745b26a6e10c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "6bis",
+      "7",
+      "8",
+      "8bis",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ]
+  },
+  {
+    "identifier": "1986027098",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6325/1.html",
+    "sha256": "96aa5e510893101929d2b21feb7ae1cd0683fcc36a76bf0e1b481177312b1602",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1986027109",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6265/1.html",
+    "sha256": "d713ebfdb1c824e1607e6b078d31eddb0d0374a8d1ffbb5515f86e9bf59be7fd",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1986023074",
+    "url": "https://wallex.wallonie.be/contents/acts/0/165/6.html",
+    "sha256": "08b1d3610fff7ff2bcd71d9ea7604720080c6feab38ef923a0b97e94b1672409",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "25bis",
+      "26",
+      "27",
+      "27bis",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34"
+    ]
+  },
+  {
+    "identifier": "1986027055",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11343/2.html",
+    "sha256": "90b0b3dd1fe62a02bd6ba9eea0bf35b1b9eb8149152d121ff8849681e986184f",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ]
+  },
+  {
+    "identifier": "1986027099",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8194/1.html",
+    "sha256": "cb94e3da10320d3fbd7cb44f66a105b965c3a640c2248cae8c55745d0191f438",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1988027154",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2417/1.html",
+    "sha256": "e4616bb81339fafcb0e430ff052e9e53ae35c6282aaca6a2180700452a9d5cc0",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1986027202",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9951/1.html",
+    "sha256": "ddda307970e3895abe8f8dc7e8b53fd5c45ab4a4e8fe3a3a0cac8c3215c9862c",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1986027273",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10091/1.html",
+    "sha256": "a08d8ca48cd36638e5f276e048c021c09605f9cd34842298fb04057dda1e0676",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1986027272",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10143/1.html",
+    "sha256": "e890797fd787451974c85c3ce42ac9a62fcf710a8d02e4898ae448b3a8b80681",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1987027996",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4111/2.html",
+    "sha256": "41b83cca8bc12abf3a7cf765f8cafa835a06ce8f42c31c481ea760928aadfaba",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23"
+    ]
+  },
+  {
+    "identifier": "1986027285",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2155/1.html",
+    "sha256": "939508e18690597f4bd7247025893a6b58f9627b0002ccfdb4dc6d39ee726ced",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1986027579",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4024/1.html",
+    "sha256": "161f54e138322ef57b4ceb9247a817f92f13668248c80eb1224cb0f115db8807",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1986027646",
+    "url": "https://wallex.wallonie.be/contents/acts/12/12206/1.html",
+    "sha256": "d1e3e7d58ad65ef8a1d5d2d8041b94d5386e933a4c65b24b1a8217720cb4f857",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1986027359",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4963/2.html",
+    "sha256": "5dfb965e4ca652d14e181dc12ce209ea86a36db97edccfd8d1955e1d2c596704",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1987027114",
+    "url": "https://wallex.wallonie.be/contents/acts/0/234/1.html",
+    "sha256": "94113470115ce95c44cfb663a8a28a2cd0c3a6899af820b9675ce756d3db2881",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1986027621",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5317/1.html",
+    "sha256": "7e287306dcfbf03b841ddf9ca8fc7d1f19fc4ad54cd9d877811c04e26670036c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1986027591",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7010/2.html",
+    "sha256": "d06c7a011cec50acfab4f6aa83c9143c91e9a43ee0cf1ca9243d8fca25d70ce8",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1986027606",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5225/1.html",
+    "sha256": "20bf2618c8b89b1c5960b120f789deba95dab4d5a8925d833bcdb9b8823c6dd8",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1986027623",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4345/1.html",
+    "sha256": "654f735a9ba404f5a916c9d56b5a7e73622a24a77149915002e113dc5eb22710",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1986027622",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2626/1.html",
+    "sha256": "56b9673b5b089aa36356e548925b455935ae852dc0ab7ad89d1ac4e1abc5644f",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1986027624",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8169/1.html",
+    "sha256": "3663144fa191e27ffe7dbcb24047cfacb0ce283aecd738b19d33a0abb7e31a52",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1986027603",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3498/1.html",
+    "sha256": "c4272de6bd13dc6587e7ad2e3284cae747f9ead35c3417320decc614f991162a",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1986027668",
+    "url": "https://wallex.wallonie.be/contents/acts/0/240/1.html",
+    "sha256": "76730647116eeea53bc8a9a955baf5d2368d82d219fcd8864a5a5821a0fb8f2b",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1986027790",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1666/2.html",
+    "sha256": "9a2469bb50a6bef924a51a0fe0c8071f1b6861bf74fbcebf621ba59261772cf5",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1986027774",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1525/1.html",
+    "sha256": "8562d964242880bf895bb48797dc3b47c48104ddab3147ac4642c2c53b351cbb",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1986027807",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3446/1.html",
+    "sha256": "bfd721a71650829ca363a457b0c80a57225926b5820ea152411971060bdeb19c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1987027046",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1053/1.html",
+    "sha256": "0e1f5c3c3b803695e1068ce3b62d93496081804027638fba945925971426c23f",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "1986028004",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3404/1.html",
+    "sha256": "6719a691cea7eea6ec7f556ecf5f66f2e757dba6bba333432e209ef40fd25b84",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1987027124",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5326/1.html",
+    "sha256": "5250a047f8b915eca7b2adb2f6caf51a8e737df82a69c844692cf605dd718432",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ]
+  },
+  {
+    "identifier": "1986027197",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9032/1.html",
+    "sha256": "3b884df83f418393fe1f871b389a914ff40d2fa0126d9a3e09785478b050293c",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1987027078",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4662/1.html",
+    "sha256": "b24bf503cbbceaf58f6eb6b7d63db6163cb91ff30caba77acd448ae2c59609cb",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1987027113",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4503/1.html",
+    "sha256": "0e541de7b949c479a8e1c4746be96253ac28c3da40897112f2246c4d67adad40",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1987027244",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9530/3.html",
+    "sha256": "b7e1a7556c95be05edfe3ac939bbacb5d69d85a5dde87221678f62e08bf0d464",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1987027054",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11964/1.html",
+    "sha256": "04de6d981b6f04cb298652d6f72b11cfd267adb690879c749563c516b4b6fbaf",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1987027252",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1316/1.html",
+    "sha256": "4039b9a78b42f584379b58bda5ea6ebfd11342565e39114e63563eaf0797f3b0",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "identifier": "1987027285",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1277/1.html",
+    "sha256": "d96e0778b8a32ac82b981ec048ff36924ac89d2fe7efeca375792bb1a03f661b",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1987027184",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10926/2.html",
+    "sha256": "db6a1a26e6152e75afd9124548aa96684b155116d4209b2b3bb353f83e96711e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ]
+  },
+  {
+    "identifier": "1987027348",
+    "url": "https://wallex.wallonie.be/contents/acts/0/195/1.html",
+    "sha256": "38108429848b218bcf5eb49343889da471c859f295c9fc354b614c8cfec32dc1",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1987027369",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6844/1.html",
+    "sha256": "8d7a58f87621eb65b12872b30097ebc696c17bc19b26619b50f1e6fd4fa174b3",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1987027463",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1421/1.html",
+    "sha256": "4e198cc981b99c9e7f698c3f59476c8d22b3c23ca97faf7893df29b4934f9420",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1987027423",
+    "url": "https://wallex.wallonie.be/contents/acts/0/834/1.html",
+    "sha256": "5cf88cf590ccd3510a40734cc07280de0cc1d63e81ec815974bf8919454462ba",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1987027543",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9613/1.html",
+    "sha256": "b9bc2f53a5fd8dfdac3a905545c4ce7e446636b00bf61e83bed4fbdda3e9a1b1",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1987027499",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3416/1.html",
+    "sha256": "0d4b26a22574ec976220fddd6ba539af63f5ce53abc34dcc1013c82b37d3da6e",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1987027547",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2250/1.html",
+    "sha256": "268be39745d1384c68075d66f76a73b43ffd9e8a76c789fe7a6d0bc9c83cdc2e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1987027546",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8362/1.html",
+    "sha256": "2083826409117d087f476ce7d577dce433fd2b83523b04372eb6a1d46b97d88d",
+    "historical_articles": [
+      "unique"
+    ]
+  },
+  {
+    "identifier": "1987027451",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7187/1.html",
+    "sha256": "aee24df0da1858ace2ed3dcf31cba9c3a7d2cd49be047eb359521e13ff3aeb71",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1987027381",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1128/1.html",
+    "sha256": "f8d15c2460fb88f003e7513ae8de1526d213122f0f4beef7a6fa56b1bbfad146",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1987027545",
+    "url": "https://wallex.wallonie.be/contents/acts/0/598/1.html",
+    "sha256": "310f5b2a26045d37db6206fe38cb0d4f33a3bbb6d3bff1b1b3fb57a2ee0e16be",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1987027557",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3974/1.html",
+    "sha256": "a3c69ffae036896a6284f2f3641854c39b88425843cbfccd215fc9edc6fa42b0",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1987027631",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4928/1.html",
+    "sha256": "70446103dee0402cf1b3631ab5935d5b1538fc91254db54a75d1e92ede68400c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1987027713",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11384/1.html",
+    "sha256": "0ef5032a12e2c682c3857bee34e0d873701e2216b0177bfb979bb03e7e4afb14",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1987027640",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5793/1.html",
+    "sha256": "006f0e6baa617690f01a11223c10bc684ef75adbb5a44a4fae01baae446b379e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1987027664",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11582/1.html",
+    "sha256": "98d9e5f899f982186366907ea9c66f29ff731ec23e70fedd163a575436154252",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1987027633",
+    "url": "https://wallex.wallonie.be/contents/acts/0/175/1.html",
+    "sha256": "26492fd41e2b2ee5ca6af6fcd152e8c2a81be6aed72afd42f7f1763c2edf99ea",
+    "historical_articles": [
+      "unique"
+    ]
+  },
+  {
+    "identifier": "1987027707",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6877/1.html",
+    "sha256": "795a479b473b84a5521ed45b8060887104a7ec866f6cec4328ec28d3b1ab73ee",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ]
+  },
+  {
+    "identifier": "1987027867",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7297/1.html",
+    "sha256": "b1054136a360f4ba5e6bec4d7738122eddcc6c3d61482d352eeb89acfea79969",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ]
+  },
+  {
+    "identifier": "1987027866",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7896/1.html",
+    "sha256": "4431f5a12f05819c660e36ef2ec6f64e26a436ca2bede91c020ca663f4b8e25b",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "1987027908",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10494/1.html",
+    "sha256": "fee9a905d53883045ffa094ca289f6c236aee51a4f7c394aecbee822f3020b81",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1987027852",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11774/1.html",
+    "sha256": "2d2c525de855ef252060cd6e1465d68fc0d4b41a15d05259a4d129d188ac449a",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1987027907",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7190/1.html",
+    "sha256": "7e6e7ca98bf92d32cd65281403c6fae79b53dc35d6b6729ed9590adfd56842d0",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1987027923",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4517/1.html",
+    "sha256": "13e6c0c76d097026e1cf41fb2cd8e1b7f2ea480057c39942e88124e2580e18cc",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1987027899",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3156/1.html",
+    "sha256": "ebda9d13b8769ec154d04512170da189a36383ba1f71a0e420ea186491627c8b",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1987027986",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2683/1.html",
+    "sha256": "632678544cd2ecbfa7e3d72b24561aa682677b2f393cda63ef1c79d27f729737",
+    "historical_articles": [
+      "unique"
+    ]
+  },
+  {
+    "identifier": "1987927994",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3098/1.html",
+    "sha256": "bf31802db4887ae5bce99f08749b6db09a4b7efbabbfd68196442f9d7b7594f9",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1987027993",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5114/1.html",
+    "sha256": "a901e40ee7bb9635706a49f2b4c7e6edfe9f5e59d3991c429a3f4af6065d1436",
+    "historical_articles": [
+      "unique"
+    ]
+  },
+  {
+    "identifier": "1987027979",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3725/1.html",
+    "sha256": "5e5c75c819a818af5989a139a67cb1a19abaa7295fcb2c5d00bd874a225c9300",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1987028011",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4043/1.html",
+    "sha256": "2b7d951f2530f10747e25ba41dd49bafb8cb14ba4ee63609d90bda443213eb74",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1987027980",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9679/1.html",
+    "sha256": "68fbcfe637b0a4db4fbabd718f1722e9c230694862db798adfe76e72daa80da0",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1987028097",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8012/1.html",
+    "sha256": "8514531c36f0de53536505243e0cc6f07d9bd2b85ff4ed712048d3dde2e605b3",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "1987028085",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7295/1.html",
+    "sha256": "eafd2d625b773c35b6b3321cefaba942639186d334aac525d058ad49fed9dd92",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1987028087",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1732/1.html",
+    "sha256": "a69ca29aaf613d2f6c9e40572a8d71087d9527ee87199bf3d7ecd22772346081",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1988028089",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8767/2.html",
+    "sha256": "13dddcfe73bfb062b4927345bc81fc21754b8a6cb7ae7e032c71651e1e4fa5c8",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ]
+  },
+  {
+    "identifier": "1987028059",
+    "url": "https://wallex.wallonie.be/contents/acts/0/558/1.html",
+    "sha256": "85539807d4fb4dc757c33cc8edb8dda7d825696f4f92b5093d5cda27efe9e946",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "1988028200",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8665/1.html",
+    "sha256": "b3d921dda835b55342e83e55cd4feeff473af171e82a49ba1cfcee1c89c9f64c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1988027076",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3354/1.html",
+    "sha256": "f5a617106def186882f22caf1d1035d9b099133ba384fa94d9a4d2c60be575ce",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1988027312",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8192/2.html",
+    "sha256": "cfd92fff02f692add7d78c4f9e69363135c27679d03e5337f16c2295da800174",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1988027224",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11868/5.html",
+    "sha256": "1a866d482f6fead7d94a3ab30d618f0e33fd1d162bbf506c0ebd1a394fb5a1c0",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ]
+  },
+  {
+    "identifier": "1988027273",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5449/1.html",
+    "sha256": "95feb821e39ffed5a59d3098e0dad7a963b308556b6a763aa5bef2248e09504f",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1988027226",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6976/1.html",
+    "sha256": "d84bd74d54c399715552130bb19459e0e71ff680c9a3284cdd221c8c93557ea2",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1988027234",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3198/1.html",
+    "sha256": "d43c5965d0226250b86c5fa2769777e398ec8aea2becbb4d15a0f1cd4163b8aa",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1990027455",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5575/1.html",
+    "sha256": "8659e321cf055fb997bdce472ff2a4ebcac4d419d380bc218cbe0aefd74f9577",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1990027454",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9040/1.html",
+    "sha256": "4602884043e97f7359f417629b043fcda2152a9fb729877393840d4148c7f8d0",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1988027331",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9830/1.html",
+    "sha256": "8f4c46a7ab0aea1c7b4cd568be0f5cd321b5443acbceec8d14f5a3dc35c6da44",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ]
+  },
+  {
+    "identifier": "1988027490",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11853/1.html",
+    "sha256": "515cf3ddc4fb09a8beed5f697d5c9e55186ebb12cabe7ddc48762373a695cc2c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ]
+  },
+  {
+    "identifier": "1988027579",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2602/1.html",
+    "sha256": "5eb586f027bc5f6a3c63dcfdf20362188cf992fe3b4f2a50f86612b039d28f08",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ]
+  },
+  {
+    "identifier": "1988027557",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2839/1.html",
+    "sha256": "ae37056992063214f29bf13a132aafcc37001daa3d694127cd636025750a2a38",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1988027620",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9298/1.html",
+    "sha256": "9c45859a866a3daee0e7258acaed7b2f7b7ce52c3e771bc3537094fa139fff79",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1989028128",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1912/1.html",
+    "sha256": "81d52f5876fb4683940d701ae3d4a48063edd6b931f517adb8e25edb11775fc7",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1988027682",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9918/1.html",
+    "sha256": "778647bc21c2a6c99c06925ca29d822fa6af3f1095410cba4cf204ed50f6583a",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1988027951",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2766/1.html",
+    "sha256": "41eb62f0815508a5f653395e6dfc4f5de869044101c2cbafd39ddca954441044",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1988028045",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1547/2.html",
+    "sha256": "2e1c93e03f319cb50ee7957e0b8104b77aabf4df99e206bd87016f6ae9d66600",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ]
+  },
+  {
+    "identifier": "1988027848",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9060/1.html",
+    "sha256": "78e8d69ae2193c2354a0f2cefeb09cda52d6b3038461ddb4cbda3afd71bd84b8",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1988027972",
+    "url": "https://wallex.wallonie.be/contents/acts/12/12082/1.html",
+    "sha256": "72aa9f0dd3e8ebf5baff1da0ddf216a9bda59986804355af03bff9cae9f8681b",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ]
+  },
+  {
+    "identifier": "1988028048",
+    "url": "https://wallex.wallonie.be/contents/acts/0/319/1.html",
+    "sha256": "6245a926abfddd33f9887eabc1e60134fa32b8f376b1f2567de7e43155337942",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "1988028021",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5415/1.html",
+    "sha256": "1ce22dad04e9267883f9c82cc0db5d607ad922d6458e89f08d7eac06a00928cf",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1989028159",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3844/1.html",
+    "sha256": "d089243bc7a51ca8d54accb54003af46a3bdbdea1290a3020e6d09ef89244aa8",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1989027377",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4128/1.html",
+    "sha256": "8e53630dda7eb61193b15f25ee5f3eed5d6ace1be005d2f65fc90675a4b11ec0",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "1989028161",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3606/1.html",
+    "sha256": "1a619a392d2a351ead0dd51743d8b1704cbf3f08ccc85c2ae13aa122ac6de2ca",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1989027077",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3478/1.html",
+    "sha256": "976a13d63dda0eca56685e99defed115343bd7cc15526a6c7214351fed4885be",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1989027711",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1860/1.html",
+    "sha256": "23e7806318a82a1d9910457ec9ceeaf84ffc171920928b0eb3db31dd63d8f718",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "1989027020",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6425/1.html",
+    "sha256": "6aca4567e3ae1cc6c18f008efbac9e5c7dad77410fc2aa49344b582bc84e90a1",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1989027021",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8637/2.html",
+    "sha256": "a859ae1675257b59c04db04c48480567ae41098adb9f7a846d495cac9aca4276",
+    "historical_articles": [
+      "unique",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1988028149",
+    "url": "https://wallex.wallonie.be/contents/acts/12/12045/1.html",
+    "sha256": "75854e5f0e4c75925d6eb61cac972ad677d306c56557b1ed41abc53bf7613f86",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25"
+    ]
+  },
+  {
+    "identifier": "1989027112",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6336/6.html",
+    "sha256": "4fdfb64f672c023c9f8e3e49732feb4954551de7fe00ef41ddace806e75ff929",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "6bis",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "identifier": "1987027675",
+    "url": "https://wallex.wallonie.be/contents/acts/0/848/1.html",
+    "sha256": "dd9cc36eaded68b73fd132f7a0ef0f465d886d64a56e90dc616c71f60f16a7ac",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1987027855",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3847/1.html",
+    "sha256": "6d6f52e1602ec03a63ecbb22f6f7ae967cb444714c159814da0c8a152c87d790",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1987027854",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1372/1.html",
+    "sha256": "8652e175f36f0ec4454abbdfa7f57bffd50b2fc66a9cdbb9dd3878db29f86ef4",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "1982001248",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9342/1.html",
+    "sha256": "c3c9fd772c524bc483da37e4062a5007916ed138e555de518c2bb574f43946d7",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ]
+  },
+  {
+    "identifier": "1982001424",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9352/2.html",
+    "sha256": "1b52444ebaf3b2bbff7dd8af0a50d89edc063a58f0dbe502472dc7d991259804",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ]
+  },
+  {
+    "identifier": "1982001823",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1724/1.html",
+    "sha256": "0eabebdebf0acd7a2c4859ffaeee1713f8054b9c0bc5eb3723d4520201b94908",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1983023209",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5706/5.html",
+    "sha256": "a74b0a3aeda4bae4eea582e31385b1148cdb8af6499a30bfe8c9871ca5034342",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ]
+  },
+  {
+    "identifier": "1983023241",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9337/2.html",
+    "sha256": "a74792a2f71cdf9f6f34bcdd3b0fd027c32e8102643dafc3a8b7e9d5b0b0e9a5",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "1983023239",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10485/2.html",
+    "sha256": "6d6f448b0f0366595c7b8a633a2eb37e586281963dd904f42bccc14a9b2cd36a",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1983023479",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1076/4.html",
+    "sha256": "687b5c0943ef2ff17cbdefc9fc91684cc7dbfe54fda5d0c6978385779193da88",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "1984023947",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5388/1.html",
+    "sha256": "6f381f915d5f1bc0a95593854d3a5b0fcbfe783d3a73f3d7c367aa0b23d81552",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1984023097",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9721/2.html",
+    "sha256": "91857bc033f6863864539c6014b3a99585378ca05971c4191c2fe3a1ac31df4c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1984023948",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8243/1.html",
+    "sha256": "5d9dfc27e00c0ee0d5d31a9a83df9fb4b8f9cfbab33eaaef3e5762a73a7e255c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1984024697",
+    "url": "https://wallex.wallonie.be/eli/arrete/1984/09/19/19840246/2021/03/11",
+    "sha256": "09c3fcc47ec0d6adfd165efd3d0398fdd5da821b8e1f94165fac5e453b5d8ee2",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1985023299",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2967/1.html",
+    "sha256": "f65aa3a6d26dcca4bdae5540d08ccb611cc29ca9b34c275ed5146d7afca2af71",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ]
+  },
+  {
+    "identifier": "1985023094",
+    "url": "https://wallex.wallonie.be/contents/acts/0/595/1.html",
+    "sha256": "596ebe3c21091d542643dc5fd11e5c0311cb31035286ff337fe6008f16d157c6",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "1985023520",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10976/1.html",
+    "sha256": "266e1f69be6319d0683a3170d7caf5a0cfb30573c0440739a8e58bc72acbdc9d",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1985023838",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8097/1.html",
+    "sha256": "3a3bcbf61a7cea5f4c90970e14e8d9832d19d28bade236ec7d84dab596206210",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "1985023952",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2049/2.html",
+    "sha256": "478befd1c92522e55a2ff67e833faaa25a3076b37167b9b785e7cca67c50f04f",
+    "historical_articles": [
+      "1",
+      "1bis",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1986027625",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3553/1.html",
+    "sha256": "ac86addbf0882c8c1f0324121d43bc2bd6e51c7c72564d0bf4136c0bc3e176b9",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1987027315",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5019/1.html",
+    "sha256": "fce0d8369f1c3b7599a5e2b8451a531f81ed59b0e6b11e8af5108ad38df036fa",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1987027218",
+    "url": "https://wallex.wallonie.be/contents/acts/0/468/3.html",
+    "sha256": "3955cc420acc1cc060b31e1e6b942577228d48b12bb53241354ccf86143a3e41",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "17"
+    ]
+  },
+  {
+    "identifier": "1987027317",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3139/1.html",
+    "sha256": "69b2b5d99076156fec6bbbf4f34ea04dc84f45d4bd176c98bed73d89770f2913",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1987027364",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10596/1.html",
+    "sha256": "d1159f08271b3617a402a5d95dc83b4e7b4eda6317e243a37d08a6cd08d9d7d6",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1987027591",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4863/1.html",
+    "sha256": "6ae5b2daa48d4094500a9029eb874d726d78af10f261c4577c12b9656f070296",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1987027851",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10692/1.html",
+    "sha256": "9cbd74b8e4f0e1d2b85da7675e6f8ebc1390c62a2813b7d56a4848ba39368960",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+    ]
+  },
+  {
+    "identifier": "1987027847",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1272/1.html",
+    "sha256": "4b37a7660842b2e7ce32cdd58877c4e2bfa1fd9ba125a5fc85a0e290c9260d35",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1987027846",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5928/3.html",
+    "sha256": "8b8f2443b098ed9ab3db56b7347c0020746d06db80b8ef195015a220322719e3",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+    ]
+  },
+  {
+    "identifier": "1987027804",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2630/10.html",
+    "sha256": "2eb16646153c5a818d85fae07d638e3c4abd9b1674c21e10ee786590feaba606",
+    "historical_articles": [
+      "1",
+      "2",
+      "17",
+      "18",
+      "18bis",
+      "19",
+      "19bis",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "57bis",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "80",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "88bis",
+      "89",
+      "90",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98",
+      "99",
+      "100",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113",
+      "114",
+      "115",
+      "116",
+      "116bis",
+      "117",
+      "118",
+      "119",
+      "120",
+      "121",
+      "122",
+      "123",
+      "128",
+      "129",
+      "130",
+      "131",
+      "132",
+      "133"
+    ]
+  },
+  {
+    "identifier": "1987028036",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2279/1.html",
+    "sha256": "5178166b4173a490220ec9af424718a95c30e70899a1b69a38d98fc856efc91a",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "1987928035",
+    "url": "https://wallex.wallonie.be/contents/acts/0/236/1.html",
+    "sha256": "8ce1053816ef6ee8eba56fdd3691361f5f085a42b68cc395e30bdb77f613e3be",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1987028048",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1779/1.html",
+    "sha256": "99822cc4c6cf810e1b6d60fff3c87069702b4c9d4d7e765cc71af8f423386bc2",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1987028060",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9368/2.html",
+    "sha256": "93444df9f45e68fc7d8eb7af306724b5120171a3e761d25a51ff73dda9f42f5e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ]
+  },
+  {
+    "identifier": "1988028225",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2081/1.html",
+    "sha256": "7d3cdae4fa61e57ae2006470e2c95d1183833dd91c2d3d62c73558c6f74d74dc",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ]
+  },
+  {
+    "identifier": "1988028215",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8493/1.html",
+    "sha256": "852dd907e12e9958d133a46847aa4647ac3740610d1e4d26d3f4e8858d2a23df",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1988028177",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9359/1.html",
+    "sha256": "166ba780bd25246839c9bc5e4d9cf562272dba55438bbc5f5575c8d026d5f3a7",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1988028216",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3873/1.html",
+    "sha256": "2954ad5f3a1ba17c20be7be05617945af829580c6e5b55715ce3a8139fa0515b",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1988027028",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8842/2.html",
+    "sha256": "1048ddf6902ad14703be33855513b8d0e5313587f06d4edfab0e85ef2917baa0",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ]
+  },
+  {
+    "identifier": "1988027770",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8771/1.html",
+    "sha256": "f4d5d98e3e539c6aef7fbbe344c59e93d1a39d468c09777107f0a27fb55d8974",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1988028047",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7072/2.html",
+    "sha256": "2026d4856544ccc5f14db2481df8783d55e08c8139d8f4a61fcf303e465cad2f",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1988028024",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2751/1.html",
+    "sha256": "5ed118e377f925e87d64ed4877f542cdf9d86ec3c60b79f5a2bc105c567241d2",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1989027095",
+    "url": "https://wallex.wallonie.be/contents/acts/0/178/2.html",
+    "sha256": "ec1180b82e728b9ae44924f9e9d61656e5406576fddf33d422974ea15d4bc15c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58"
+    ]
+  },
+  {
+    "identifier": "1995027217",
+    "url": "https://wallex.wallonie.be/eli/arrete/1995/05/11/0000027127/1995/07/01",
+    "sha256": "97a9e338d8339a852088c2c6d35b1089bf382621f1aa94517f27ed149634c8ff",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "1989027330",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5547/1.html",
+    "sha256": "1baa8c8eccfdd3e3d6888e40293614a28f9501c6e825dd5056415ce6668825d4",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+    ]
+  },
+  {
+    "identifier": "1989027162",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10640/4.html",
+    "sha256": "c18ad15959e3905799e3418ead6a6f2d8a96c8f4e4d4137bb306276fd4e017fc",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ]
+  },
+  {
+    "identifier": "1989027216",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9590/3.html",
+    "sha256": "19762c20462faaa59fb370170fa127f6c911be58d316815b0aa80c50ca627b72",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "15bis",
+      "16",
+      "17",
+      "18",
+      "19"
+    ]
+  },
+  {
+    "identifier": "1989027437",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4889/1.html",
+    "sha256": "fd3e84e2fc0a8fb0e8b88ee3f041bc90bc7b5fc668e7cfc76b439bf85ca3352c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1989027419",
+    "url": "https://wallex.wallonie.be/contents/acts/0/273/2.html",
+    "sha256": "f5c605de80b39190dee3e4c3b9f7b943ac020933ea1d31554d3aa97b6dfd5eea",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1989027453",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10212/1.html",
+    "sha256": "312dc913e1527a635bc162f699a0e60d5dd27d16a64e433ef3fff5a752f6cdcb",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ]
+  },
+  {
+    "identifier": "1989027489",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4543/1.html",
+    "sha256": "22387bff3b6aa1c247e9a64328e8df81c658c118a257b5153b97b9a62ff7d656",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1989027449",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5434/1.html",
+    "sha256": "be5220928184cc0c1d89424d6d4c1bff8be1569ba66413172232fac6a83fb1c8",
+    "historical_articles": [
+      "unique"
+    ]
+  },
+  {
+    "identifier": "1989027454",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3784/1.html",
+    "sha256": "afbfc46a4bbfcee792596ce100c43ec2d135fc6db8d5055e5380524134cd726d",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1989027476",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9478/1.html",
+    "sha256": "b1d964b516972df4d2738b94ace2e27da80ca84242e2b46ab2985d04914bb33d",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1989028066",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2448/1.html",
+    "sha256": "c6ff1443f033dbc6dd4cbbb88386b39b132f7b612e4d4b0aa0f0bc7a75088a27",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1989027622",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5283/1.html",
+    "sha256": "adee6ca7ad14146450ea0a31d547ba10419468da661d3ee117ff67d5636b545d",
+    "historical_articles": [
+      "unique"
+    ]
+  },
+  {
+    "identifier": "1989027621",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11125/1.html",
+    "sha256": "753d369472c7daa5520686cc6b18a6d89dd82f9d68677157b6d3b1e7f3e449fb",
+    "historical_articles": [
+      "unique"
+    ]
+  },
+  {
+    "identifier": "1989028069",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7186/1.html",
+    "sha256": "2af00290f409d292696183dd1121158f85f29ea099e4b5138dfb89e3ef9ba245",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1989027816",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6954/1.html",
+    "sha256": "47a1bc03980ab2d7dd289c1c5551503aa005695ead0de4624b56af4977b89a1a",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1990028393",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7421/1.html",
+    "sha256": "0138d34c54f8969778de3202cbd89f72e3394fac76ad6b904dc03146ea8ff483",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1989027815",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11902/1.html",
+    "sha256": "7c0460caa5584a14c8406b90c3e2b0a90feb65d7168ec5f36fa63b1075e42655",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1989027821",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3103/1.html",
+    "sha256": "2442dd37543052aeb195e776313104e3525aa9579edc049b3c9d602565e4e804",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1989027888",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10979/1.html",
+    "sha256": "d357940b7e2d5b407322dec400eb19861ddbbb9635eb4f188a2a2b6342a3b1b4",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1989027887",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2554/1.html",
+    "sha256": "05009343fb34ae2eb801f027946b8e84bb18108806f7b4c02ef3f76c9aede359",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1989027886",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6526/1.html",
+    "sha256": "af26d070781e3a68efaaaac510a9c6614e95b52e06a8f50fa9262af6b9009177",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ]
+  },
+  {
+    "identifier": "1989028065",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5424/1.html",
+    "sha256": "1fc1a0d4467d9f82ced296d114a3f3f2a2e83fbfd24f172317d54a1c606f78cf",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "identifier": "1989027974",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9374/1.html",
+    "sha256": "7378230675036694881e44f19cfc81b54b02dcc9d087b0c3403edfbc331aaaca",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34"
+    ]
+  },
+  {
+    "identifier": "1989027936",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4470/2.html",
+    "sha256": "e78ca8042848e4769ab827b51e322f62438477b1eab2317565b436a95ded7ee2",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ]
+  },
+  {
+    "identifier": "1989028165",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9655/1.html",
+    "sha256": "9a52c5987a152488da4ecb4f88322e5dd256c4ded2c5c63a22d45898efd240f2",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1990028439",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6973/2.html",
+    "sha256": "6ed700b371e0c90d5e1b57f23d7f3eebd9e2cea3beee5e34b4e9c93feb9d26d8",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "identifier": "1989028089",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5324/1.html",
+    "sha256": "efc65f1e6648d55a0cb489c1e3a9e95b8b215425b87f74c89fb138a9145062f7",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1989027918",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3091/1.html",
+    "sha256": "10f9a21cc31d0bf65b2597c924c935fcc6ed42a3070b9d87615a44e1e5eb2886",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1989028247",
+    "url": "https://wallex.wallonie.be/contents/acts/0/931/1.html",
+    "sha256": "a0cf0b77034dbff164e1518111e076a0a065179e38e1e79eacdae6497d559a1b",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27"
+    ]
+  },
+  {
+    "identifier": "1989028246",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1229/1.html",
+    "sha256": "c59a2028ccffbec41a3ebedd92fbfde0177dee186f5e2501a80d0810f3c3d2c5",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "identifier": "1989928162",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1949/1.html",
+    "sha256": "f3bff5e57e6efd41de79c363e25e8f2a1d2d6a1d6290b01d547b573b7d929dff",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1990027059",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6026/1.html",
+    "sha256": "d78cc87c0694eebdb54a7bdf5cc5636326007824a1d45bd4982e7d78ca8ad650",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1989028248",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5395/1.html",
+    "sha256": "bf40252ac3ca39ead969a445e3152b09d5e7ab8c2d0d2e5b4e967c7c016f8bb7",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1990027055",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7479/1.html",
+    "sha256": "24e6d4389f8039b8ad1c594c833885577cb495b457ac9d477f261e237185a9d8",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1990027056",
+    "url": "https://wallex.wallonie.be/contents/acts/12/12139/1.html",
+    "sha256": "3aa419a8d36d60aee02166d9eb795bb3e7b9d33a3018065ade8845a8d6f08dd2",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1990027071",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7472/1.html",
+    "sha256": "4fc37354ff8f73a22ed9f519cfc71dc0a259ad2a44586b6716a514b715c07b38",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22"
+    ]
+  },
+  {
+    "identifier": "1990027058",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6113/1.html",
+    "sha256": "a3ee0fe1f5fb0a792386be6b87371f329a12f7bf56d425e6c97402b647181559",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1989028209",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4115/1.html",
+    "sha256": "d81994ff5475dbaeaff69fea450faec53a4ddafb92aed422db6a497e33086c40",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1990027057",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3105/1.html",
+    "sha256": "3bc08ab42b1a1a3e0048660f8c1c18c3b63df415bcac9511fe3e2aa4da16674f",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1989028210",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5338/2.html",
+    "sha256": "768084dba3f0b612a0b1d5715393326aaf6540844de28197aa74f585d5fc3a21",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1989028208",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1322/1.html",
+    "sha256": "4e3b004d5046fab006637f3518f489d7cfa21cfaf04c32ec88fbe1037b8ddddf",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1989028211",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10915/2.html",
+    "sha256": "ca4abde03f116b4cdafbddecaba5721c37663722c8ab3b4be6f1da3a2192cca5",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1989028178",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11003/1.html",
+    "sha256": "861eb88424637710e66b9d30c68c7c8486020fa52c1c0db0e1f9acab2e7c5def",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1990027010",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2889/3.html",
+    "sha256": "9060d5946c8ac4f63fa5d1c75c641b3b511d53dfa1fe4614fe57cceab3770a9d",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1989028292",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7092/1.html",
+    "sha256": "f313024c7c109b151972c93274e4cc721a634651df5d4c17cc422caeb0d7fca8",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23"
+    ]
+  },
+  {
+    "identifier": "1990027702",
+    "url": "https://wallex.wallonie.be/eli/arrete/1989/10/16/1111111111/1988/01/01",
+    "sha256": "b290928a51252e94cea5ca592ae7e6a8f904e7ae82d0383a25a1d89059427127",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1989028298",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5923/1.html",
+    "sha256": "8d38818dc52a00cc267a25c8e0e8ca67a7c245acc162e2a7e8e03d5b02342b88",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1990027191",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3663/1.html",
+    "sha256": "193f019864604e8b3a284ba1fffa4175bcf9c33bf6b19ff86acaed558bfbaa0c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1990027219",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11909/1.html",
+    "sha256": "b44c3a0c9210cac90099380b6fccccc91e5d7c2bd7b787236ea6d08a7c404992",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+    ]
+  },
+  {
+    "identifier": "1990027007",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7732/1.html",
+    "sha256": "8861c4d8d2d506320beb1ece07bae3e5a5ec474054f531920916873bb9f0fc98",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1989028370",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8657/1.html",
+    "sha256": "3d0b1e12d59da5b2cf170d8b1d4cc7c70b8d560d8240acc0a1c53474955b5197",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ]
+  },
+  {
+    "identifier": "1990028411",
+    "url": "https://wallex.wallonie.be/contents/acts/12/12018/1.html",
+    "sha256": "886d2fd6b54469608f96bdf0856f74015403adb2133065d5dd7fc0b5f38a18f3",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1990027090",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7791/3.html",
+    "sha256": "98480198f5d6150ab6043adf93cc0262f2d5aaf6f2f3ab755cad7f131e30f768",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "identifier": "1990027396",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4327/1.html",
+    "sha256": "4f5c6e55638e8d49f80cddf608061b4664cf1fea2e53d03f4dd8862ea40a057d",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1990027218",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8815/1.html",
+    "sha256": "1cb4fb5b5b904bd24bdb3c12ab78d8bb00aba90fe0432eed4e8a46a98da9b320",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1990027452",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2198/1.html",
+    "sha256": "ccb321e2d2e102dec68c83e4b073e3df3e1fe8ccdfb36a8a45a7b285391a9167",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1990027404",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2759/1.html",
+    "sha256": "0ccf37ebbc87c9896e9078e714fc540688e0cb4b804a1da784ff17b8692f2c3b",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1990027382",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11108/1.html",
+    "sha256": "7c750a1efcabc8cc4cd05cfff6730c9e6d6c1459ccd1d2946a233ee788a734c5",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1990027447",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6706/5.html",
+    "sha256": "c81e46b77e0decec641c2656d47a768614858121279172e0d10583c087907296",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ]
+  },
+  {
+    "identifier": "1990027603",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5764/3.html",
+    "sha256": "d7c46502804013abfce7bd4e3e27d2566aa36b02d4685792101fd56f0749472c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
+    ]
+  },
+  {
+    "identifier": "1990027448",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9932/3.html",
+    "sha256": "6714f77695580be42fdb8afecc8e5f5bbd4618a53c3683637719c878980ef472",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25"
+    ]
+  },
+  {
+    "identifier": "1990027507",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1361/5.html",
+    "sha256": "f3d0824aca11434c96d0a8f09009c9184e3f387bddd713f4fca5cc886265e772",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ]
+  },
+  {
+    "identifier": "1990027594",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3786/2.html",
+    "sha256": "9a948f6716e7d4f826a7cfd004bcf760e32fb08c74f68c825c9906e8d176c917",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "1990027648",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1900/1.html",
+    "sha256": "cc7e87e5756f2911ddc3844bf6b752ddacc5d024870c6ffc385a03bf7db34c6f",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ]
+  },
+  {
+    "identifier": "1990027593",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3184/2.html",
+    "sha256": "b0e31494007599b247849c5450ed8874dd6a324d34ce52142a3c39e5aed80757",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1990027590",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6360/1.html",
+    "sha256": "5cf47a321f552e438fd284660411ee1f38092ecd37ead927174b0e091206a9f0",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "1990027445",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3147/2.html",
+    "sha256": "644ae1fd93cfc46a437dc8ba575694cd5a5a76bd4f27e05f9ea8224a74886236",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1990027735",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6020/1.html",
+    "sha256": "45918023edc6ac42a2aa9ca6ffe7c2152cc5a3654fa6e97166a99a63cb0a99c2",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1990027736",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6423/1.html",
+    "sha256": "a19deab04caf0407aba10e7deaf702eb9fff442872f251ca969f6319bc8c0c9e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1990027734",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4666/1.html",
+    "sha256": "4c8fa4ced6bc03cdc0b330af83cd0076f3f058ab900b369abdeaf2a14a8e0db7",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1990028250",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6674/1.html",
+    "sha256": "e686861b56742eea2e1f700000d6de8678a12ee83c731229204168fca9bd5a49",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23"
+    ]
+  },
+  {
+    "identifier": "1990028026",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3162/1.html",
+    "sha256": "303034dea609e71365b9f78ab3abf3e5389fdb91ee24d479d3be099f72474e40",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47"
+    ]
+  },
+  {
+    "identifier": "1990028043",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5456/1.html",
+    "sha256": "d81e76c6ee5f50540a957308aea16169f62bdcf89ef4218b9b77a809cf7a597e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "identifier": "1990028044",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3646/1.html",
+    "sha256": "9aed2472e748ae71572356ba4b83699ca8ceb0184ecbe9ba1fb331f848eb7d31",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ]
+  },
+  {
+    "identifier": "1990028007",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11814/1.html",
+    "sha256": "0d5004f59c56f2c1dd39ed2b88fc91a52c0c626e0d897f358559bc6c7f3610ba",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22"
+    ]
+  },
+  {
+    "identifier": "1990027882",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11851/1.html",
+    "sha256": "0ccc6c74924aea4af5165e9b0d9bd77a64d7d9422348fc18ab9606290b8e93a0",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1990027885",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5600/1.html",
+    "sha256": "159e27504cbb947fa8b7ccf88891e5efb3d9df5d765596d068e0d68745dccf88",
+    "historical_articles": [
+      "unique"
+    ]
+  },
+  {
+    "identifier": "1990028544",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6197/3.html",
+    "sha256": "839e0bb6a6ec9a4018f1a969a6a5fe420b310d5e6cfdb0b4b098f879b74b617e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52"
+    ]
+  },
+  {
+    "identifier": "1990027931",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11124/1.html",
+    "sha256": "779d5cb45ad85f786b64f7d93c43828eb051a9555a736783cd7fd2af389ec69b",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1990027969",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4786/1.html",
+    "sha256": "15e872b7f104ee348192f1984d37084b0409398b7738ee313908915be5d0c490",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1990027891",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1957/9.html",
+    "sha256": "f2081edc60b6a53e2e86f51b57492198efbef6526bb3e2c3badc22866c96892f",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "identifier": "1990027970",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1959/1.html",
+    "sha256": "03ed65cef92afc162ab127cc6ba7f29b3f9b3e9bf183b165ca91413ebc688bff",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1990027892",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1320/2.html",
+    "sha256": "76a526f5ebb8a997a7d076c93cffe8b9ca7ed691dbeb9c4d5c577168f2831522",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "23bis",
+      "23ter",
+      "23quater",
+      "23quinquies",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39"
+    ]
+  },
+  {
+    "identifier": "1990027978",
+    "url": "https://wallex.wallonie.be/contents/acts/0/168/5.html",
+    "sha256": "36e3a26384fa477e0c5dc3d213e733c616cad5d201f513d7c4beda1a822a0c38",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ]
+  },
+  {
+    "identifier": "1990028170",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3497/1.html",
+    "sha256": "9b24f2de548bae9f17e2f3f84bff8dce6c641bebc394609b446b0dbf6bfd9a5e",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1990028058",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5646/1.html",
+    "sha256": "e53beaee7e8b2d5ecdb2e55cb1a2e4f0a89164914a384bb9327842cf28f94500",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1990028199",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1818/1.html",
+    "sha256": "2b9be942548571803c1e4549ca4bd0527cd6dcc1fbdf42454c5ca7c58c420d37",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1990028065",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1998/1.html",
+    "sha256": "f06b7eae6e951308d6bdf39a957ebe4054cdb7959e4ad32d5f5e8e3b60b9c1db",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1990028259",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7304/1.html",
+    "sha256": "c5670338ef0c9c2f07fcf679e798b73b822fdde8b16bb798678eba1cefb61783",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1990028103",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7231/1.html",
+    "sha256": "0910c7b96e1349d34f4775cdee8bc69277a5fd9b1c360050edc4c08c5d1e5286",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1990028169",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2317/1.html",
+    "sha256": "eca6f200a5429e8160f7a99c5a425e5b6e3c16e7eea212178a463fe71d93443b",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1990028229",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1244/1.html",
+    "sha256": "9e4baea9f9019b59e3171c81ca167363098b11345b937f54f9b0814377ad2cdf",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "identifier": "1990028066",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8690/1.html",
+    "sha256": "29fbf212c55b9ab521530d96efdcb013ed146b0013055b5d59c3fbaf29a9fe43",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1990028093",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3133/1.html",
+    "sha256": "50377d516ad0a863670085b64113fab0c6d1ca17c6f8fe2598f3540227634a01",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1990028435",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10061/1.html",
+    "sha256": "fc2329ca783e5eb364706fa369ecc6f1924f89a2b96aae5dc2e39f8f63983ad6",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1990028321",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2690/1.html",
+    "sha256": "90c195c4526950c1d54f89c764a0e4b4b62a39c66c96315b2572e1cc0ff25771",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1990028440",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4269/1.html",
+    "sha256": "ffeac588137f22ebfe2c84ba7bc6710912a5ab09e4da80ca59e95af2f7e201b8",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1990028457",
+    "url": "https://wallex.wallonie.be/contents/acts/0/960/1.html",
+    "sha256": "74e26a32054e04bc0493d4c14b96f65137e730b12d4b29855c91a67a64a8499a",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1990028459",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6892/1.html",
+    "sha256": "35faaeeaa44c61d3d38cdfd2d9ef2c9ff6150f8a04821d0e296c4decf1c61fcb",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1991027044",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10060/1.html",
+    "sha256": "19394eea89cd4cc427048e216f9013d10395273650c0a8653cc719897c3d42d2",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1991028574",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1881/1.html",
+    "sha256": "f6536a1acaf60799b26aefa6c5d47e0a5d9aceb4546d90c4f5d0947611ef0a57",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1991027088",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7038/5.html",
+    "sha256": "386a399192aaf280de7848d81dfcd3a7234933f865e2af756a0577560110563b",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "1991027179",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7552/2.html",
+    "sha256": "07745755b6cbc06a317c15c1dee199f9053fcd84151dc6b805fcc0e945abb208",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1991028618",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6327/1.html",
+    "sha256": "2e6d32e2d7c584553192fb634a35632e658a6c4622c256e99a46a1988bcf809c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30"
+    ]
+  },
+  {
+    "identifier": "1991028648",
+    "url": "https://wallex.wallonie.be/contents/acts/0/902/1.html",
+    "sha256": "4bb53c67ea9e41566780ec8b4c29a53584b8f050a6510917769e0300e637816f",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1991027160",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7404/4.html",
+    "sha256": "7ba827eeb21fa78cb408f607ce80c1048a97842b529a81a43afaf4bfec8fc0db",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  {
+    "identifier": "1991027007",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5262/1.html",
+    "sha256": "dc47d49899791be9551bca525d091b827e285c9e45497ef2d0eef7a453258c64",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1991028658",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6673/1.html",
+    "sha256": "bd198c12f9587efec2426671300db5360c7fc5436c5a4bc611e8f2a35a9cd001",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1991027095",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9623/1.html",
+    "sha256": "09a5598fb6ccd933b57f7021924bb2c2f220197b1a9318a28b6066ee471f5328",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1991027035",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3220/2.html",
+    "sha256": "f27178133b8f63ccf5924d1401bf7dbbb76bd58bc72758cef9432ac78bc77e08",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1991027094",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8757/1.html",
+    "sha256": "060e6b86d287fd307a99ab23bc8bb195595c4239da5bbba1bf327c9c7c07473c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1991027043",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10627/1.html",
+    "sha256": "9b0283870aaf67f752310f3ad1c4f04f4a1f19878083c50e4447ddcf1bd70bf2",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1991028669",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1868/1.html",
+    "sha256": "fad02d0a3b4166ace013d894b573e36c081f1115a0ea70a626949671b8037536",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1991027061",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3360/1.html",
+    "sha256": "0a8e400968a26d73648e70f4f9e98a34a0e130b875db989b7f87e7a2fc24b981",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1991027081",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3872/1.html",
+    "sha256": "c10f2b622f91cce4e558cbaa582deac6e14af9e1aefbc6bf20d4a205f8a215a9",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "identifier": "1991027120",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1975/1.html",
+    "sha256": "fc4787e0d01f6cb898c7500269a2e1a0a305ad165759383fe6c528ee575e8ff9",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1991027097",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4755/1.html",
+    "sha256": "6423bc62f0922971c5bb9ff8024101eb1fa2d063b4b1caabfde354f1904a9981",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1991027189",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7043/1.html",
+    "sha256": "ad380c316faf091b2b3855924574380c92050bf9a56ca43c2fbf4caec68ae7e6",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1991027072",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10187/1.html",
+    "sha256": "2770c1f5a069d4dea8905703984a46bda5676ab7e12afdd986d8651435b3bac5",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1991027162",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8852/2.html",
+    "sha256": "42a5d0acb474f47d04ad227e54413189b26f62b7918eeaac1483d5cf4421f31a",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "15bis",
+      "15ter",
+      "16",
+      "17",
+      "18",
+      "19"
+    ]
+  },
+  {
+    "identifier": "1991027144",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9468/1.html",
+    "sha256": "cac2fba730982d697575ca22c64e5e2a5e166e535b1a25fff8e79f9c6030ef05",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1991027145",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9026/2.html",
+    "sha256": "8688c7d1de0499b9b603bc273b09a47e3ce941c808bd2d367df0c5907f4be3d9",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1991027143",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4412/2.html",
+    "sha256": "c378b9535bcbe2bf1a81cedd95afede7c8c8b65d3ecb81c8bebbe35b8554db3b",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1991027142",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10148/1.html",
+    "sha256": "62336af0a761b1b9afab989bea046402e0a22df21436a47994f85f9cf3c1fc3d",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1991027201",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1611/1.html",
+    "sha256": "372524e9d88c5f67323f27dc4962e9f75c264595216b47516fa04b51302f076d",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1991027194",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3370/1.html",
+    "sha256": "14c8895b14e10352be9b8a16c9adcf3c918d58de78c39bc58e66dbd9a85a393e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1991027177",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4342/1.html",
+    "sha256": "f680e99f98fd83d3d9ae03b95e2bb419b7ac0d88b85f7c016895dd650e7aae92",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1991027166",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1022/1.html",
+    "sha256": "007d5552668ae5ab9f41f199c97478090c8fe01c2ab0548f4f9c68ca517e917c",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1991027282",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7953/1.html",
+    "sha256": "b1779d9aad13c0a7ca3eaa1cab0bf42fcd9c33395114d1c45b459f1f939e4f1e",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "1991027328",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5389/1.html",
+    "sha256": "9a97fb2ab9ac87439c4f0a0f3c9e0214954640f8a5c8a278397814f0cdbef7eb",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "1991027332",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3648/1.html",
+    "sha256": "5802151864b12a6fe54d9e38527114024b9118ed7cd5fcfe85a6cb781182a542",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "1991027472",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11581/1.html",
+    "sha256": "b22234f7196fec5c2fe203ab22462fa5470df7755b5c6b261face99bd5e6bfa1",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "1991027313",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8346/1.html",
+    "sha256": "e9f3e50ee3983a71c4089d726e0b8333f0bb195447e88abca8da912e799a14c4",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1991027287",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8209/1.html",
+    "sha256": "743b891e10cd2432e4b9e4adc550eee13eaf89e28d4384ea4b6874d68b16d8c1",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "1991027333",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1736/1.html",
+    "sha256": "fd0373af6beeebd9c3e3628c8be1e3e681e76a39e91cbf8e2787c8ec1ab1e91a",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1991027343",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5245/1.html",
+    "sha256": "f70ee3b5da3a3ecd20051582f135fce0f047a2ba2a0ce08f3e44dc86168ef7a5",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1991027393",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2381/1.html",
+    "sha256": "4bc5ac257546571c6d4a8d7aaf300f0c879c146bda8e6eb4e47a06f0e297cf07",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "1991027482",
+    "url": "https://wallex.wallonie.be/contents/acts/0/828/7.html",
+    "sha256": "b1a97db97ed25e519ec3f464178b6ece8442ae809fcf06b5a6faa0bdf14397b4",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25"
+    ]
+  },
+  {
+    "identifier": "1991027440",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5825/14.html",
+    "sha256": "6b6007e572fe3e79d3d124265c13dc6862998f037057494d4794c11ec89d5d06",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "10bis",
+      "11",
+      "11bis",
+      "12",
+      "12bis",
+      "13",
+      "13bis",
+      "14",
+      "15",
+      "15bis",
+      "15ter",
+      "16",
+      "17",
+      "18",
+      "19",
+      "19bis",
+      "20"
+    ]
+  },
+  {
+    "identifier": "1991027527",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2943/1.html",
+    "sha256": "a744c9cc6e26cc2c91889f65eb50a0870afac74115a2b37efaf1ec127ec9ce0d",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1991027362",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4321/1.html",
+    "sha256": "88ee51b1adef034cc0a5881933c6940ea30073b075149227d65f7a272451e1cb",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1991027541",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6098/1.html",
+    "sha256": "db33e8c61bd48eff1fbdb13222d501162b0968c9c6ce1151d70c73d9700d8c70",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1991027456",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10658/2.html",
+    "sha256": "3d6b1b0f95d0a4188969424915fca9cdd009a1a40e72fe20911706dec3eeb3c0",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ]
+  },
+  {
+    "identifier": "1991027427",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11721/1.html",
+    "sha256": "26775289b86fe924d15f0a33006c2f8f14e4edf86566556d0de7cbe2a4adac52",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "1991027449",
+    "url": "https://wallex.wallonie.be/contents/acts/0/660/1.html",
+    "sha256": "2e4dcdc00a83b8ceab6872dd5648cf82a269a09565b3183bb29f01a73a793533",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1991027401",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11566/1.html",
+    "sha256": "d7b0b062c565fce9a85b374c60c57621cf906cf84c10e88697134b1006166edf",
+    "historical_articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1991027421",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8535/1.html",
+    "sha256": "457a527d0c40c2d0c84c728c692a5ff311db4d36217d12b799c915f2235ff92d",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "1991027433",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3641/1.html",
+    "sha256": "2016d47f6548db4f21c4e31e44340ece8c534b5c18f7444db293d2127b6d5092",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "1991027459",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1172/1.html",
+    "sha256": "51f04a53c60f3cc9f5e24d9555d7d33743185bd5bb7d92cc2171cc5cbf529263",
+    "historical_articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ]
+  },
+  {
+    "identifier": "1991027444",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7073/2.html",
+    "sha256": "6f2c5fedc9fb0cbb0b530900dcb1ea63fcea517d7ff40ce38e229b83eb496f04",
+    "historical_articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  }
+]

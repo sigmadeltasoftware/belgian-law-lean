@@ -192,6 +192,16 @@ python3 -m tools.sources.wallex_legacy --archive cache/iterata.tar.gz --limit 90
   --out results/coverage/wallex-legacy-first-900.csv
 ```
 
+After caching the search pages below, regenerate the historical Wallex headings
+from versions that Wallex explicitly marks as no longer applicable. The Refli
+Lean generator reads this manifest and preserves existing active headings.
+
+```sh
+python3 -m tools.sources.wallex_legacy --archive cache/iterata.tar.gz \
+  --article-evidence data/wallex-article-evidence.json
+python3 -m tools.sources.refli
+```
+
 ## Local search index
 
 The search index uses the pinned Iterata archive, the Justel Markdown clone and the

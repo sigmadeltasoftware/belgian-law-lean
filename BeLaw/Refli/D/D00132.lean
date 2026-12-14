@@ -1482,8 +1482,8 @@ def d1983000286 : Doc := ⟨1983000286, 1983000286, "Flanders decree", "1983-01-
 def d1983000294 : Doc := ⟨1983000294, 1983000294, "Order", "1982-12-22", false, false, false,
   .leaf⟩
 
-def d1983000305 : Doc := ⟨1983000305, 1983000305, "Wallonia order", "1983-01-27", false, false, false,
-  .leaf⟩
+def d1983000305 : Doc := ⟨1983000305, 1983000305, "Wallonia order", "1983-01-27", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, false, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, false, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, false, [], 0⟩ .leaf))⟩
 
 def d1983000319 : Doc := ⟨1983000319, 1983000319, "Order", "1983-03-01", false, false, false,
   .leaf⟩
