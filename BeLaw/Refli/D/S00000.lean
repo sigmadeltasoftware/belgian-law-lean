@@ -9,14 +9,56 @@ def d1990021089 : Doc := ⟨1990021089, 1990021089, "Council of Ministers order"
 def d1990021091 : Doc := ⟨1990021091, 1990021091, "Council of Ministers order", "1990-04-04", true, false, false,
   .leaf⟩
 
+def d1991027311 : Doc := ⟨1991027311, 1991027311, "Gazette notice", "1991-05-07", false, false, false,
+  .leaf⟩
+
+def d1991027414 : Doc := ⟨1991027414, 1991027414, "Gazette notice", "1991-07-18", false, false, false,
+  .leaf⟩
+
 def d1992015058 : Doc := ⟨1992015058, 1992015058, "Gazette notice", "1992-04-14", true, false, false,
   .leaf⟩
 
 def d1992022500 : Doc := ⟨1992022500, 1992022500, "Federal ministerial decision", "1992-12-18", true, false, false,
   .leaf⟩
 
+def d1992027027 : Doc := ⟨1992027027, 1992027027, "Gazette notice", "1992-01-23", false, false, false,
+  .leaf⟩
+
+def d1992027222 : Doc := ⟨1992027222, 1992027222, "Gazette notice", "1992-04-02", false, false, false,
+  .leaf⟩
+
+def d1992027366 : Doc := ⟨1992027366, 1992027366, "Gazette notice", "1992-07-02", false, false, false,
+  .leaf⟩
+
+def d1992027379 : Doc := ⟨1992027379, 1992027379, "Gazette notice", "1992-08-06", false, false, false,
+  .leaf⟩
+
+def d1992027558 : Doc := ⟨1992027558, 1992027558, "Gazette notice", "1992-12-17", false, false, false,
+  .leaf⟩
+
 def d1993015109 : Doc := ⟨1993015109, 1993015109, "Royal decree", "1993-06-14", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
+
+def d1993027003 : Doc := ⟨1993027003, 1993027003, "Gazette notice", "1992-10-01", false, false, false,
+  .leaf⟩
+
+def d1993027005 : Doc := ⟨1993027005, 1993027005, "Gazette notice", "1992-10-01", false, false, false,
+  .leaf⟩
+
+def d1993027061 : Doc := ⟨1993027061, 1993027061, "Gazette notice", "1992-12-23", false, false, false,
+  .leaf⟩
+
+def d1993027320 : Doc := ⟨1993027320, 1993027320, "Gazette notice", "1993-06-10", false, false, false,
+  .leaf⟩
+
+def d1993027340 : Doc := ⟨1993027340, 1993027340, "Gazette notice", "1993-06-10", false, false, false,
+  .leaf⟩
+
+def d1994027055 : Doc := ⟨1994027055, 1994027055, "Gazette notice", "1993-12-09", false, false, false,
+  .leaf⟩
+
+def d1994027157 : Doc := ⟨1994027157, 1994027157, "Gazette notice", "1993-12-16", false, false, false,
+  .leaf⟩
 
 def d1994027614 : Doc := ⟨1994027614, 1994027614, "Gazette notice", "1994-09-15", false, false, false,
   .leaf⟩

@@ -558,6 +558,20 @@ for all five orders.
 [Brussels consultation commissions](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/08/05/113030.pdf#page=1) ·
 [German-speaking Community disability office](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/08/23/10219.pdf#page=1)
 
+The review of older Chrono records recovered 14 numbered Walloon planning
+notices published from 1991 to 1994. The notices cover 31 catalogue entries
+because a single Gazette publication can announce several orders. These
+publications are indexed as notices with summaries of the planning decisions.
+Another six original German-speaking Community scans from 1987 to 1989
+supplied five government orders, one budget decree and 32 verified article
+headings. These six records use the Council of State identifiers until their
+NUMACs can be verified. Search links to the original scans and indexes French
+summaries of their signed provisions.
+[Regional publication audit](../results/coverage/reflex-chrono-1987-1994-regional-additions.csv) ·
+[Walloon plans published on 18 October 1991](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/10/18/2094.pdf#page=1) ·
+[German-speaking Community study grants](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/08/20/129360.pdf#page=1) ·
+[German-speaking Community budget decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/04/26/18952.pdf#page=1)
+
 Five historical federal publications absent from the archive match the Gazette
 numbers and editions identified by Chrono. They include the two Council of
 Ministers decisions on the King's incapacity to reign, a 1993 health-fee
