@@ -24,6 +24,7 @@ def local_documents(args):
         archived = {entry.identifier for entry in catalog.entries}
         yield from (document for document in official_documents(args.official_publications)
                     if document.identifier not in archived)
+    yield from pdg_gazette_documents(args.pdg_gazette)
     if args.etaamb_catalog.is_file():
         yield from etaamb_documents(args.etaamb_catalog, args.etaamb_text_dir, args.etaamb_signed_evidence)
     if args.justel_dir:
@@ -71,6 +72,14 @@ def official_documents(path):
         kind = "Gazette notice" if entry.kind == "Gazette notice" else "Legislation"
         yield SearchDocument(source, entry.identifier, numac, entry.dossier, entry.date,
                              kind, "fr", row.title, row.url, row.body, document_type)
+
+
+def pdg_gazette_documents(path):
+    if path.is_file():
+        for publication, _ in refli.read_pdg_gazette(path):
+            entry = publication.entry
+            yield SearchDocument("pdg-gazette", entry.identifier, entry.identifier, "", entry.date,
+                                 "Legislation", "de", publication.title, publication.url, "", entry.kind)
 
 
 def etaamb_documents(path, text_directory=None, signed_evidence=etaamb_catalog.SIGNED_EVIDENCE):

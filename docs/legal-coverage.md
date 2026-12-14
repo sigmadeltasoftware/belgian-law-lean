@@ -455,6 +455,23 @@ historical editions are a publication source for additional verification. An
 exhaustive comparison with the consolidated Justel inventory remains pending.
 [FPS Justice Gazette announcement](https://www.justice.belgium.be/fr/nouvelles/communiques_de_presse/le_moniteur_belge_se_dote_dun_tout_nouveau_site_web)
 
+The German-speaking Parliament’s weekly *Aktuelles aus den Institutionen*
+bulletins supply German titles and reproduce original Gazette pages. The audit
+covered 52 entries in issues 24–48 of 2026. Twenty-five matched the same act
+in the French Gazette listing after a title and adoption date check. The
+German and French texts can start on different printed pages. Four further
+publications were missing from Lean and search. Their reprinted Gazette pages
+verified their publication numbers and all 14 numbered articles. The four
+acts cover home education, sports doping controls, support for newly arrived
+students, and supervisor subsidies in the social economy. Search indexes all
+29 verified German titles and links to the bulletin that published them.
+Nineteen entries still need a printed number. Four errata appear in the audit
+with their separate publication status.
+[Bulletin and Gazette comparison](../results/coverage/pdg-gazette-2026.csv) ·
+[Parliamentary bulletins](https://pdg.be/desktopdefault.aspx/tabid-8098/13170_read-72506/) ·
+[Gazette reprints in issue 42](https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI42-26.pdf#page=12) ·
+[Gazette reprints in issue 48](https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI48-26.pdf#page=11)
+
 The Council of State's refLex Chrono returned 109 records for November 2026.
 The comparison covered 38 royal decrees, eleven federal ministerial decrees,
 eight Walloon government orders and two Brussels government orders. Forty-six

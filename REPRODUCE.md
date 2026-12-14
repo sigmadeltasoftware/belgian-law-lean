@@ -155,6 +155,17 @@ python3 -m tools.sources.refli --archive cache/iterata.tar.gz \
 The archive is read as a stream. The recorded SHA-256 appears in `results/refli/counts.json`
 and in the frozen snapshot.
 
+`data/pdg-gazette.json` supplies German Gazette titles and publication links
+from the German-speaking Parliament’s weekly bulletins. A reviewed record
+cites a same-day Gazette listing for the same act or includes the number
+printed on the original German publication. `python3 -m tools.sources.refli`
+includes acts recovered from the printed originals. A search build and
+`python3 -m tools.search append-publications` both include the German records.
+Run `python3 -m tools.search embed` to extend the existing title vectors. The
+[bulletin comparison](results/coverage/pdg-gazette-2026.csv) records the
+German printed page, the corresponding French link where available and
+any records whose publication number needs review.
+
 ## Wallex government order inventory
 
 The public Wallex search can enumerate records classified as Walloon government

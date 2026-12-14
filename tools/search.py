@@ -264,6 +264,7 @@ def main():
         command.add_argument("--etaamb-signed-evidence", type=Path, default=DEFAULT_ETAAMB_SIGNED)
         command.add_argument("--etaamb-text-dir", type=Path, required=command is etaamb_text)
     for command in (build, notices):
+        command.add_argument("--pdg-gazette", type=Path, default=Path("data/pdg-gazette.json"))
         command.add_argument("--wallex-orders", type=Path, default=Path("data/wallex-search-orders.json"))
         command.add_argument("--wallex-local-orders", type=Path, help="manifest for cached local Wallex listings")
         command.add_argument("--wallex-dir", type=Path, help="directory with the saved Wallex order pages")
@@ -287,7 +288,7 @@ def main():
     query.add_argument("query")
     query.add_argument("--limit", type=int, choices=range(1, 101), default=10, metavar="1..100")
     query.add_argument("--kind", choices=KINDS)
-    query.add_argument("--source", choices=("refli", "reflex-chrono", "justel", "codex", "gallilex", "wallex", "etaamb",
+    query.add_argument("--source", choices=("refli", "reflex-chrono", "justel", "codex", "gallilex", "wallex", "etaamb", "pdg-gazette",
                                            "constitutional-court", "court-of-cassation", "brussels-court-of-appeal",
                                            "council-of-state", "unia", "terra-laboris"))
     query.add_argument("--language", choices=("fr", "nl", "en", "de"))
@@ -317,11 +318,12 @@ def main():
                 raise ValueError("specify at least one source of rulings")
             result = append_index(args.db, ruling_documents(args))
         elif args.command == "append-publications":
-            from tools.search_sources import etaamb_documents, official_documents, wallex_index_documents
+            from tools.search_sources import etaamb_documents, official_documents, pdg_gazette_documents, wallex_index_documents
             regional = wallex_index_documents(args, args.wallex_archive)
             etaamb = (etaamb_documents(args.etaamb_catalog, args.etaamb_text_dir, args.etaamb_signed_evidence)
                       if args.etaamb_catalog.is_file() else ())
-            result = append_index(args.db, chain(official_documents(args.official_publications), regional, etaamb))
+            pdg = pdg_gazette_documents(args.pdg_gazette)
+            result = append_index(args.db, chain(official_documents(args.official_publications), regional, etaamb, pdg))
         elif args.command == "model":
             from tools.search_vectors import download_model
             result = download_model(args.model_dir)

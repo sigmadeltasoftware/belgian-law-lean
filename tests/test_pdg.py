@@ -1,0 +1,45 @@
+import json
+from pathlib import Path
+import tempfile
+import unittest
+
+from tools import search_sources
+from tools.sources import refli
+
+
+class Gazette(unittest.TestCase):
+    def test_german_publication_number_binds_the_search_and_lean_record(self):
+        data = {
+            "identifier": "2026007101", "date": "2026-09-10", "published": "2026-10-09",
+            "gazette_page": 54355, "kind": "German-speaking Community government order",
+            "title": "Erlass der Regierung zur Bestellung der Mitglieder der Hausunterrichtskommission",
+            "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI42-26.pdf#page=12",
+            "printed_number": "2026/007101", "articles": ["1", "2"], "supplement": True,
+        }
+        with tempfile.TemporaryDirectory() as work:
+            manifest = Path(work) / "pdg-gazette.json"
+            manifest.write_text(json.dumps([data]), encoding="utf-8")
+            record, = search_sources.pdg_gazette_documents(manifest)
+            self.assertEqual((record.source, record.language, record.numac, record.url),
+                             ("pdg-gazette", "de", data["identifier"], data["source"]))
+            lean, = refli.pdg_supplements(manifest, set())
+            self.assertEqual((lean.entry.identifier, lean.entry.articles), (record.numac, ("1", "2")))
+            self.assertEqual(list(refli.pdg_supplements(manifest, {lean.entry.sid})), [])
+
+            for invalid in (dict(data, printed_number="2026/007102"),
+                            dict(data, source="https://example.com/AADI42-26.pdf#page=12")):
+                manifest.write_text(json.dumps([invalid]), encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "publication identity"):
+                    list(search_sources.pdg_gazette_documents(manifest))
+
+            translated = dict(data, supplement=False, articles=[])
+            translated.pop("printed_number")
+            translated["mirror_url"] = ("https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr"
+                                        "&sum_date=2026-10-09&numac_search=2026007101")
+            manifest.write_text(json.dumps([translated]), encoding="utf-8")
+            self.assertEqual(len(list(search_sources.pdg_gazette_documents(manifest))), 1)
+            self.assertEqual(list(refli.pdg_supplements(manifest, set())), [])
+            translated["mirror_url"] = translated["mirror_url"].replace("2026-10-09", "2026-10-12")
+            manifest.write_text(json.dumps([translated]), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "publication identity"):
+                list(search_sources.pdg_gazette_documents(manifest))

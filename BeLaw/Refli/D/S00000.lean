@@ -30,4 +30,16 @@ def d1996015061 : Doc := ⟨1996015061, 1996015061, "Royal decree", "1996-04-22"
 def d1996027314 : Doc := ⟨1996027314, 1996027314, "Gazette notice", "1996-04-25", false, false, false,
   .leaf⟩
 
+def d2026007101 : Doc := ⟨2026007101, 2026007101, "German-speaking Community government order", "2026-09-10", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
+
+def d2026007187 : Doc := ⟨2026007187, 2026007187, "German-speaking Community government order", "2026-08-20", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
+
+def d2026008150 : Doc := ⟨2026008150, 2026008150, "German-speaking Community government order", "2026-10-21", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
+
+def d2026008438 : Doc := ⟨2026008438, 2026008438, "German-speaking Community ministerial order", "2026-10-15", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
+
 end BeLaw.Refli.D
