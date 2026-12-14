@@ -126,6 +126,40 @@ class DossierCode(unittest.TestCase):
             self.assertEqual(legalize.main(["--dir", d, "--date", SNAP, "--out", d, "--results", d]), 1)
 
 
+def git(*args, cwd):
+    """Git with an isolated environment: no global or system config of the user."""
+    import os, subprocess
+    env = {k: v for k, v in os.environ.items() if not k.startswith("GIT_")}
+    env.update(GIT_CONFIG_GLOBAL=os.devnull, GIT_CONFIG_NOSYSTEM="1", GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@t",
+               GIT_COMMITTER_NAME="t", GIT_COMMITTER_EMAIL="t@t", GIT_AUTHOR_DATE="2026-11-30T12:00:00Z",
+               GIT_COMMITTER_DATE="2026-11-30T12:00:00Z")
+    subprocess.run(["git", *args], cwd=cwd, env=env, check=True, capture_output=True)
+
+
+class CopyCommit(unittest.TestCase):
+    def test_copy_inside_another_repository_is_refused(self):
+        with tempfile.TemporaryDirectory() as d:
+            git("init", "-q", cwd=d)
+            git("commit", "-q", "--allow-empty", "-m", "parent", cwd=d)
+            be = Path(d) / "cache" / "legalize-be" / "be"
+            be.mkdir(parents=True)
+            for f in FIX.glob("*.md"):
+                shutil.copy(f, be)
+            self.assertIsNone(legalize.copy_commit(be.parent))
+            self.assertEqual(legalize.main(["--dir", str(be), "--out", d, "--results", d]), 1)
+
+    def test_clone_gives_its_commit_and_date(self):
+        with tempfile.TemporaryDirectory() as d:
+            be = Path(d) / "be"
+            be.mkdir()
+            shutil.copy(FIX / "1867060850.md", be)
+            git("init", "-q", cwd=d)
+            git("add", ".", cwd=d)
+            git("commit", "-q", "-m", "copy", cwd=d)
+            commit, date = legalize.copy_commit(Path(d))
+            self.assertEqual((len(commit), date), (40, "2026-11-30"))
+
+
 class ParseFile(unittest.TestCase):
     def setUp(self):
         self.doc, self.dossier, self.notes, self.tokens = legalize.parse_file(text("1867060850"))

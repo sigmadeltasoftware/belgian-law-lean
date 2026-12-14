@@ -163,23 +163,35 @@ def repeated_labels(snap: Snapshot) -> int:
     return sum(len(d.nodes) - len({n.label for n in d.nodes}) for d in snap.documents)
 
 
+def copy_commit(copy: Path):
+    """(commit, commit date) of the clone at `copy`, or None. A directory inside another
+    repository is not a clone: Git would report the commit of that other repository."""
+    def git(*args):
+        return subprocess.run(["git", "-C", str(copy), *args], capture_output=True, text=True).stdout.strip()
+    top = git("rev-parse", "--show-toplevel")
+    if not top or Path(top).resolve() != Path(copy).resolve():
+        return None
+    return git("rev-parse", "HEAD"), git("log", "-1", "--format=%cs")
+
+
 def main(argv=None) -> int:
     from tools import generate
     ap = argparse.ArgumentParser()
     ap.add_argument("--dir", default="cache/legalize-be/be")
-    ap.add_argument("--date", required=True, help="the date of the commit of the copy, YYYY-MM-DD")
+    ap.add_argument("--date", help="the snapshot date, YYYY-MM-DD; default: the date of the commit of the copy")
     ap.add_argument("--out", default=".")
     ap.add_argument("--results", default="results/justel")
     a = ap.parse_args(argv)
+    found = copy_commit(Path(a.dir).parent)
+    if not found:
+        print(f"error: {Path(a.dir).parent} is not the top of a Git clone; the commit of the copy is unknown",
+              file=sys.stderr)
+        return 1
+    commit, commit_date = found
     try:
-        snap = load(Path(a.dir), a.date)
+        snap = load(Path(a.dir), a.date or commit_date)
     except LegalizeError as e:
         print(f"error: {e}", file=sys.stderr)
-        return 1
-    commit = subprocess.run(["git", "-C", str(Path(a.dir).parent), "rev-parse", "HEAD"],
-                            capture_output=True, text=True).stdout.strip()
-    if not commit:
-        print(f"error: {Path(a.dir).parent} is not a Git clone; the commit of the copy is unknown", file=sys.stderr)
         return 1
     counts = generate.write_all(snap, Path(a.out), Path(a.results),
                                 extra={"source_copy": "legalize-be", "source_commit": commit,
