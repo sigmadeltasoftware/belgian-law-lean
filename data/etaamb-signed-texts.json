@@ -434,6 +434,31 @@
     ]
   },
   {
+    "identifier": "2024001645",
+    "date": "2024-02-29",
+    "published": "2024-03-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-29-fevrier-2024_n2024001645.html",
+    "sha256": "8de359758c0b364f28f799444546e8b31703d14af2d4723fd448482b29b17d74",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2024001768",
+    "date": "2024-02-25",
+    "published": "2024-03-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-25-fevrier-2024_n2024001768.html",
+    "sha256": "83c9a8fb8889ee4a1a76c692a4e20f657ab3fc1d07517d79eeb6973aaa9d829a",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2024001913",
     "date": "2024-02-22",
     "published": "2024-03-04",
@@ -468,6 +493,19 @@
       "1",
       "2",
       "3"
+    ]
+  },
+  {
+    "identifier": "2024001938",
+    "date": "2024-02-21",
+    "published": "2024-03-01",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-21-fevrier-2024_n2024001938.html",
+    "sha256": "a4841d47bcc246a3a19a28049120ce7f38dbcc6a1cbed58776ed0b4eb4d14360",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
     ]
   },
   {
@@ -508,6 +546,31 @@
     ]
   },
   {
+    "identifier": "2024002161",
+    "date": "2024-02-28",
+    "published": "2024-03-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-28-fevrier-2024_n2024002161.html",
+    "sha256": "5460ee2b05415937370ff06afd7ed0606fe734545f1d7e4e8a5c98312eefe43a",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2024002250",
+    "date": "2024-02-06",
+    "published": "2024-03-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-fevrier-2024_n2024002250.html",
+    "sha256": "3cf525ed5a33359cdea88e6289a6738700a40ff2f95d77ca6b732b3376b48497",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
     "identifier": "2024002386",
     "date": "2024-03-07",
     "published": "2024-03-21",
@@ -520,11 +583,55 @@
     ]
   },
   {
+    "identifier": "2024002396",
+    "date": "2024-02-28",
+    "published": "2024-03-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-28-fevrier-2024_n2024002396.html",
+    "sha256": "e1128e9983878c9d5f59c66b2244b59b94245bceadd9f502eacfdcd5cba14a0e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2024002428",
     "date": "2024-03-07",
     "published": "2024-03-27",
     "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-07-mars-2024_n2024002428.html",
     "sha256": "fbec13df4f6b8afebb4ee5047bc62f528ccb0d81e49478cc27301f47cf9c018c",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2024002436",
+    "date": "2024-03-06",
+    "published": "2024-03-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-mars-2024_n2024002436.html",
+    "sha256": "9d1fec5e7ea3afdad77b35a8a252a9a31e366d30a7ebd1bbc96af04b74473ff4",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2024002482",
+    "date": "2024-02-25",
+    "published": "2024-03-19",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-25-fevrier-2024_n2024002482.html",
+    "sha256": "f119607d5714d03230af8556bcf70ea1e30fb7a95cb942e78005b2d2bc291c3f",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "2024002572",
+    "date": "2024-03-12",
+    "published": "2024-03-22",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-12-mars-2024_n2024002572.html",
+    "sha256": "db6395261c6304cd171f8d2d166a546fcee66990d29d79847060e1f5ebbd4e20",
     "articles": [
       "1",
       "2"
@@ -546,6 +653,18 @@
     ]
   },
   {
+    "identifier": "2024002610",
+    "date": "2024-02-09",
+    "published": "2024-03-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-fevrier-2024_n2024002610.html",
+    "sha256": "aabd00f7df95bd7a9ce7451af02d8300160cc5a0f9b6e6a070a0fe27e684196e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2024002630",
     "date": "2024-03-13",
     "published": "2024-03-19",
@@ -555,6 +674,20 @@
       "1",
       "2",
       "3"
+    ]
+  },
+  {
+    "identifier": "2024002669",
+    "date": "2024-03-03",
+    "published": "2024-03-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-03-mars-2024_n2024002669.html",
+    "sha256": "56e3f2d39576ea3455ae499e8c62d18bb135dfdcb287117b4b9a341ce684fa20",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
     ]
   },
   {
@@ -579,6 +712,30 @@
     "articles": [
       "1",
       "2"
+    ]
+  },
+  {
+    "identifier": "2024002839",
+    "date": "2024-03-18",
+    "published": "2024-03-22",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-18-mars-2024_n2024002839.html",
+    "sha256": "8288458e3a1c0e87c96aa186b4e49bc0f6e0f72f6995d1aadd82a51fd19bfb84",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2024002906",
+    "date": "2024-02-08",
+    "published": "2024-03-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-08-fevrier-2024_n2024002906.html",
+    "sha256": "c259dd7f2bd2e11016e8eca14275e4cf6fcd57457a0763ceaa2d0d571bbb040a",
+    "articles": [
+      "1",
+      "2",
+      "3"
     ]
   },
   {
@@ -608,6 +765,68 @@
     ]
   },
   {
+    "identifier": "2024002989",
+    "date": "2024-03-22",
+    "published": "2024-03-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-22-mars-2024_n2024002989.html",
+    "sha256": "b3ab87600b4c80398cfa7e459e9ffe8dc56c1c4c62457c617d0c420ab87ce03b",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2024002991",
+    "date": "2024-03-22",
+    "published": "2024-03-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-22-mars-2024_n2024002991.html",
+    "sha256": "2f7a3fa5b83dd1a3e427459ddccab1cdbfd8a7c7098be39f33b311c199bef644",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2024002992",
+    "date": "2024-03-22",
+    "published": "2024-03-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-22-mars-2024_n2024002992.html",
+    "sha256": "8285f4f5a82e791fbe9abba143965ebbb486733acffd4dbc86a7cba1cead3a48",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2024002997",
+    "date": "2024-03-22",
+    "published": "2024-03-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-22-mars-2024_n2024002997.html",
+    "sha256": "2e2c013145230aa73e6b179893a1a72fa6aa3cef670429b16902acd30625fd43",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2024003012",
+    "date": "2024-03-22",
+    "published": "2024-03-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-22-mars-2024_n2024003012.html",
+    "sha256": "47c590b9b12285a9ccbb916ac442bcdd214da1acaa73ef7b7e1433a644fb971e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2024003044",
     "date": "2024-03-21",
     "published": "2024-03-29",
@@ -617,6 +836,96 @@
       "1",
       "2",
       "3"
+    ]
+  },
+  {
+    "identifier": "2024003098",
+    "date": "2024-03-25",
+    "published": "2024-03-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-25-mars-2024_n2024003098.html",
+    "sha256": "8e4f6786c6506997f993c60aaf3138ed9c73d6fc7b3b1221bdd8eebf93fa73a0",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2024003121",
+    "date": "2024-03-22",
+    "published": "2024-03-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-22-mars-2024_n2024003121.html",
+    "sha256": "a5ae7ba67bf91464fcc7c836e69feeef48d239cb38f533c99273558436ef39a0",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2024009664",
+    "date": "2024-10-03",
+    "published": "2025-04-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2024009664.html",
+    "sha256": "03c6498154f1502e40c275ed2fc18dec83ae2d0092f12c22de755a1c47081dd7",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2024011898",
+    "date": "2024-12-15",
+    "published": "2025-01-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-15-decembre-2024_n2024011898.html",
+    "sha256": "594be160e5019b739ce00413ef5c38cf3023c819b9804be6733777b327b3a0c0",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2024011899",
+    "date": "2024-12-05",
+    "published": "2025-01-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-05-decembre-2024_n2024011899.html",
+    "sha256": "8712b6f4ea1ccba4f5b17c284b82e93c6ff0c5d918f15abc199fa8d5e5c99498",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2024011918",
+    "date": "2024-12-18",
+    "published": "2025-01-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-18-decembre-2024_n2024011918.html",
+    "sha256": "abae2f67ab15d6cafc243d69d408487282b33aa1f21228c201c8af07f1f97ed0",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "2024011970",
+    "date": "2024-12-12",
+    "published": "2025-01-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2024011970.html",
+    "sha256": "9f37c1be010081c6f37cc999a18f7a11ba2aa2b886f3cecb4b64647550db00b2",
+    "articles": [
+      "1",
+      "2"
     ]
   },
   {
@@ -633,6 +942,61 @@
     ]
   },
   {
+    "identifier": "2024200969",
+    "date": "2024-03-03",
+    "published": "2024-03-22",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-03-mars-2024_n2024200969.html",
+    "sha256": "6c1b36ee9cfd1093bafa39a9195ac7e66abc351b7d48322b9d7820c71522d707",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "2024201108",
+    "date": "2024-02-21",
+    "published": "2024-03-01",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-21-fevrier-2024_n2024201108.html",
+    "sha256": "013a2057ba33ede643347ccc6f6e2c7f60b3af075a444166a2147b89cc9002f3",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2024201131",
+    "date": "2024-02-23",
+    "published": "2024-03-01",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-23-fevrier-2024_n2024201131.html",
+    "sha256": "827b2880577ec3a2fc70885ce3584be3085ea676359f114a7b6b9ee4e8b026ba",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2024201145",
+    "date": "2024-02-25",
+    "published": "2024-03-01",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-25-fevrier-2024_n2024201145.html",
+    "sha256": "b3ee1503fec0690bd7bec35738005e828b903a18b703d0976ab6695b0afa7bf7",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
     "identifier": "2024201355",
     "date": "2024-02-22",
     "published": "2024-03-11",
@@ -646,6 +1010,1458 @@
     ]
   },
   {
+    "identifier": "2024201696",
+    "date": "2024-03-19",
+    "published": "2024-03-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-19-mars-2024_n2024201696.html",
+    "sha256": "ffdadd1f329dce1e8fcf0ec68c2a7714551a92cf374a42bc30ed487c87e02bd7",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2024205835",
+    "date": "2025-01-30",
+    "published": "2025-02-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-30-janvier-2025_n2024205835.html",
+    "sha256": "5d298fcdac9671d6778701a5848d84f0ead38680fb0022c4f9fd2888387b20af",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2024206115",
+    "date": "2024-12-20",
+    "published": "2025-01-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-20-decembre-2024_n2024206115.html",
+    "sha256": "abdee6998b14c6213b2f781dcd16a485645d36df5695517f04f7655b2e39fad2",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025000016",
+    "date": "2024-12-20",
+    "published": "2025-01-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-decembre-2024_n2025000016.html",
+    "sha256": "c41a34260dbab277892f61c9deee4e797de07bbd4e089b772a1445e94b3f605f",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025000051",
+    "date": "2024-12-17",
+    "published": "2025-03-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-17-decembre-2024_n2025000051.html",
+    "sha256": "e64520d783daeb402cda96129b38287066f964418dcc5845ccf036ab466a9bf5",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025000199",
+    "date": "2025-01-08",
+    "published": "2025-01-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025000199.html",
+    "sha256": "b949193e46964e6f4e22ecc5b7a684efe3a66df8ca1a7b26b3810d71a4d50088",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025000299",
+    "date": "2025-01-07",
+    "published": "2025-01-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-07-janvier-2025_n2025000299.html",
+    "sha256": "b03de60440cf2cb2b8986170ec15afa813ea1408ab21119253a4627d6be96b83",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "2025000386",
+    "date": "2024-12-19",
+    "published": "2025-01-22",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-19-decembre-2024_n2025000386.html",
+    "sha256": "a4f803776a2968ae63212cfe14e628726dd1f45e7985a9f0aec1ed71a818cd76",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025000403",
+    "date": "2024-11-18",
+    "published": "2025-01-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-18-novembre-2024_n2025000403.html",
+    "sha256": "2e29368298514f57d88befcca29e10c68a7da7ee93bbe65aa739754e375190a6",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025000408",
+    "date": "2024-12-17",
+    "published": "2025-01-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-17-decembre-2024_n2025000408.html",
+    "sha256": "a7f8136754ef5a1d59e257c003c92c75a6b120abe5306f55733604bb5ad3bc3f",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2025000409",
+    "date": "2024-12-16",
+    "published": "2025-01-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-16-decembre-2024_n2025000409.html",
+    "sha256": "94c018a4e69ea885cb8d7a1bcc534c586440c14fc0eb56901be13405bc3cae88",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025000434",
+    "date": "2024-12-20",
+    "published": "2025-01-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-decembre-2024_n2025000434.html",
+    "sha256": "c3637e475d50b0faa67cfe01017707f83c8739eb56653cc4c5083051dfdfc3e1",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2025000436",
+    "date": "2024-12-25",
+    "published": "2025-01-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-25-decembre-2024_n2025000436.html",
+    "sha256": "af7e6d67b5634411f95a448ab713e07be41a9acce2d1a19841b4a2d0acab4a85",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025000510",
+    "date": "2025-01-15",
+    "published": "2025-01-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-15-janvier-2025_n2025000510.html",
+    "sha256": "f93ccf427f2d5b934f7e601ed7c54cdca87479117717ba59721ed656ad450338",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025000548",
+    "date": "2025-01-15",
+    "published": "2025-01-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-15-janvier-2025_n2025000548.html",
+    "sha256": "19aa24121fd3b17bca48f648dfcccd58325472c489ee7fd19060ae7c8b6a1087",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025000549",
+    "date": "2025-01-15",
+    "published": "2025-01-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-15-janvier-2025_n2025000549.html",
+    "sha256": "789b2d7506ed66aa00b99a241fffbd9f4f1b5f72fc882fc665c5fd9ba4e21197",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025000551",
+    "date": "2025-01-16",
+    "published": "2025-01-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025000551.html",
+    "sha256": "f62001ba4d60495cc67a9586335b588c59afa3c5accef73f6051b7985e9069b8",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025000662",
+    "date": "2025-01-17",
+    "published": "2025-01-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-17-janvier-2025_n2025000662.html",
+    "sha256": "e434cb188e7f4c58a70cafe1fb2c874076fa8152625c316d8053ee27587d94a2",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025000664",
+    "date": "2025-01-17",
+    "published": "2025-01-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-17-janvier-2025_n2025000664.html",
+    "sha256": "bf647a648ad08ee994809bef71f084c1edb477fc1316261186c2511a2722a533",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025000737",
+    "date": "2024-12-12",
+    "published": "2025-01-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025000737.html",
+    "sha256": "9758e29d4d4f43196b9f31658267491c1a50d66c87ba31e78c40be3239d356f5",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025000788",
+    "date": "2025-01-20",
+    "published": "2025-02-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-20-janvier-2025_n2025000788.html",
+    "sha256": "3d3c648cdd57db8127dbebbcc47e0bbf6719b718826aee903c2ccbe2fb409d36",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025000794",
+    "date": "2024-12-20",
+    "published": "2025-02-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-20-decembre-2024_n2025000794.html",
+    "sha256": "3522e5ec4f079de590fccbd3853d67de6d32c8980df2170c42738f57d2cb3779",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025000814",
+    "date": "2025-01-12",
+    "published": "2025-01-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-janvier-2025_n2025000814.html",
+    "sha256": "cdca8ca19e0ce94b7352f6e35e6587e11f53bc33526ed9495178208d4b58e900",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025000834",
+    "date": "2025-01-16",
+    "published": "2025-01-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025000834.html",
+    "sha256": "a863ac639f47b86eeb8b8347894fb2d0486aa9effde5ea93318c9556a97f2151",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025000835",
+    "date": "2025-01-16",
+    "published": "2025-01-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025000835.html",
+    "sha256": "285fa4a757641dddb5dd108fb3c891638a9339b8e19bd22a4d501fb30a54a7ba",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025000925",
+    "date": "2024-10-17",
+    "published": "2025-01-31",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-17-octobre-2024_n2025000925.html",
+    "sha256": "87aa9fa0c16cb2506d204aaf9808b3a234c8b28817617e48d1759387b89bcabe",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025001078",
+    "date": "2024-12-19",
+    "published": "2025-03-12",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-19-decembre-2024_n2025001078.html",
+    "sha256": "b9f28bf395b11675430e642cb0b4553ff6c35cc4fa1ccdb3871057fb9ec0e311",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025001106",
+    "date": "2025-01-30",
+    "published": "2025-02-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025001106.html",
+    "sha256": "b7f2e9b18da3bbe4c4e3600315efc564101869d7c1e52ca54bf6ab02975b48fa",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025001123",
+    "date": "2025-01-31",
+    "published": "2025-02-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-31-janvier-2025_n2025001123.html",
+    "sha256": "bd795b3014be7531c9bc9e2cb7e229b9bb54703d43500a2e3849cf1087d0ccbd",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "2025001124",
+    "date": "2025-01-31",
+    "published": "2025-02-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-31-janvier-2025_n2025001124.html",
+    "sha256": "79b81dbb0b909d35cb39837c61c56452b32618d7c3df2c100d05d5bcae59d3d8",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "2025001133",
+    "date": "2025-01-31",
+    "published": "2025-03-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-31-janvier-2025_n2025001133.html",
+    "sha256": "9b4e3983fc2f54727374929a6f674aa50b05927d997aabd083a90263a69e4225",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ]
+  },
+  {
+    "identifier": "2025001247",
+    "date": "2025-01-24",
+    "published": "2025-02-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-janvier-2025_n2025001247.html",
+    "sha256": "a2b6335d3fe61c8bf30bf04cdee73325c9ce6fa287107ec6e5ba24448ee6b56e",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025001323",
+    "date": "2025-03-13",
+    "published": "2025-03-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-mars-2025_n2025001323.html",
+    "sha256": "7cb1f57d6e66fe14501ad09d87db2bb02f287d2b60905a0188f8c0d91ae21b42",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025001337",
+    "date": "2025-01-30",
+    "published": "2025-02-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025001337.html",
+    "sha256": "6912c2c874a84c487428b46721780ee4d414994fed4bcc1aa0dde32658389a7d",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025001564",
+    "date": "2025-03-05",
+    "published": "2025-03-19",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-05-mars-2025_n2025001564.html",
+    "sha256": "65096635f3fefd42d6f1f2b1ef2d61b93ad7b7aa5266e352c721f91614516c2b",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025001591",
+    "date": "2025-02-07",
+    "published": "2025-02-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-07-fevrier-2025_n2025001591.html",
+    "sha256": "8338dcfeae1ae4e4000827b229d69723bf488ca95473a3dce9c3153b792e50f4",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025001616",
+    "date": "2025-02-13",
+    "published": "2025-02-19",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-13-fevrier-2025_n2025001616.html",
+    "sha256": "808277532d2c7293e875de96802fc1457c55f49df7f04071b6dfb23f4abe5688",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025001620",
+    "date": "2021-06-03",
+    "published": "2025-02-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025001620.html",
+    "sha256": "e973806ea5b743efd52e7d0f3ed7cff4da2276b2b5f4e52936edea5698ed7edf",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025001621",
+    "date": "2021-06-03",
+    "published": "2025-02-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025001621.html",
+    "sha256": "d19504154b2cea72780987340ac0bc20b19e1b68f11877d41597acc8cfa96bc3",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025001622",
+    "date": "2021-06-03",
+    "published": "2025-02-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025001622.html",
+    "sha256": "eeb9207fc01c3479454657c06ae6d43d23c6331098a497ad28a3938e6c1c0f7b",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025001623",
+    "date": "2021-06-03",
+    "published": "2025-02-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025001623.html",
+    "sha256": "92b01e0006dd6108aa6fc90937ad255b74ea3ffdb65cc2391a503296b81d237e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025001624",
+    "date": "2021-06-03",
+    "published": "2025-02-20",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025001624.html",
+    "sha256": "8e7181e4f169e7b7e77683b5830f6c95d72d7fcc7be02742f2fcb2d4b9fad6c8",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025001764",
+    "date": "2025-02-13",
+    "published": "2025-03-04",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025001764.html",
+    "sha256": "05825e80255e238aca06485ea213b2fc783aac3b374392631bccd6a0f7f69857",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025001765",
+    "date": "2025-02-19",
+    "published": "2025-03-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025001765.html",
+    "sha256": "47528a1375340685cd768617374ae453eb5709a53141c942318efd93f574a4d6",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025001767",
+    "date": "2025-02-19",
+    "published": "2025-03-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025001767.html",
+    "sha256": "9f926a02c50a3269e7264f1c99a4bad82e5e11f2af87a5e40029e017face7e9a",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025001798",
+    "date": "2025-02-19",
+    "published": "2025-02-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025001798.html",
+    "sha256": "af5c4815e289b0e47fa7956e1636231eb5fb962c7b4cf742f547ca7ea505d333",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025001881",
+    "date": "2025-02-21",
+    "published": "2025-02-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-21-fevrier-2025_n2025001881.html",
+    "sha256": "f61bd7e0ee4c1faf22ccd60b6a228c7295099f50bdd2ea8e69f1e1d181753c24",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025001957",
+    "date": "2025-02-27",
+    "published": "2025-03-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025001957.html",
+    "sha256": "b527120f1d23fb9c75a6e3b966e6c3ba1bbf0f260f366e73d459be6ba2d1ee77",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025002018",
+    "date": "2025-01-31",
+    "published": "2025-03-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-31-janvier-2025_n2025002018.html",
+    "sha256": "a887505f629db2bc96c4286cd299939c9de8bb0afa882bec633f758a9607927c",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025002021",
+    "date": "2025-02-25",
+    "published": "2025-03-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-25-fevrier-2025_n2025002021.html",
+    "sha256": "07bbd9a8db343ea0531cccbcd4de13891a42070e34a8fb9d5fde7d1a05cba100",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025002023",
+    "date": "2025-02-26",
+    "published": "2025-03-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-26-fevrier-2025_n2025002023.html",
+    "sha256": "765d414fe532c60d2815ce96387c86aeac1dc83a026ab9a069c10cc107859101",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025002024",
+    "date": "2025-02-26",
+    "published": "2025-03-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-26-fevrier-2025_n2025002024.html",
+    "sha256": "3505b0be2fb05ceb47a38bea116ebb9be4f3ed12949f732ed57b00100c911343",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025002025",
+    "date": "2025-02-26",
+    "published": "2025-03-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-26-fevrier-2025_n2025002025.html",
+    "sha256": "4f808bba89bdaf6fb347ba242a3de607e39e17dd978c143fa9a170e42b661777",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "2025002029",
+    "date": "2025-03-02",
+    "published": "2025-03-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-02-mars-2025_n2025002029.html",
+    "sha256": "c6e1c56e435654f54ae5c028333886c2120ffe8a08f7000fec4fec730291a160",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2025002037",
+    "date": "2025-03-02",
+    "published": "2025-03-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-02-mars-2025_n2025002037.html",
+    "sha256": "eb57d07372c663b719e9d590e59dfe15e2dd4fc4a615b561ba29381470dfcce1",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025002061",
+    "date": "2025-03-02",
+    "published": "2025-03-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-02-mars-2025_n2025002061.html",
+    "sha256": "e843f02262db96cef9db9b4d3fa7105e6012ae811dc2a8d7b4b6182a55a446e8",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025002062",
+    "date": "2025-03-02",
+    "published": "2025-03-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-02-mars-2025_n2025002062.html",
+    "sha256": "51b182a3dcb058f812e878075255d4b3186ff65a88ad0b74bdb63b18319753ec",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025002063",
+    "date": "2025-03-05",
+    "published": "2025-03-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-05-mars-2025_n2025002063.html",
+    "sha256": "019f270987621ab9c9263877886c3bb1b8c1db24bc130aab99c2f7cc15e14dac",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025002136",
+    "date": "2025-03-07",
+    "published": "2025-03-12",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-07-mars-2025_n2025002136.html",
+    "sha256": "d01248c63639cfca68f84cf0e29835c6a68468a216e16557f985d3002183e679",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025002204",
+    "date": "2025-03-07",
+    "published": "2025-04-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-07-mars-2025_n2025002204.html",
+    "sha256": "651091d82a283a3b4194d1ced9731a72e37ceecdf79a0a1b4263111a2ae58bce",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025002212",
+    "date": "2025-03-10",
+    "published": "2025-03-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-10-mars-2025_n2025002212.html",
+    "sha256": "2e2c4e6f43d26d9bc28e51b917494d18627a52e5e12784df715fcff6dc0bbf8c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "2025002323",
+    "date": "2025-03-13",
+    "published": "2025-03-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025002323.html",
+    "sha256": "3982b3e5872345286550853cc430fbfbe6486607c91a94eafa3f4d06f24f9e98",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025002391",
+    "date": "2025-02-27",
+    "published": "2025-03-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025002391.html",
+    "sha256": "9ffba828edc6f72b93e030ca246da16321588e3207f2963973a22efc5bc38a6f",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025002434",
+    "date": "2025-01-31",
+    "published": "2025-03-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-31-janvier-2025_n2025002434.html",
+    "sha256": "d525786eef3c0e48d85c0595bc7abf7f7783200ac8678357613efb234c88a368",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2025002468",
+    "date": "2025-03-16",
+    "published": "2025-03-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-16-mars-2025_n2025002468.html",
+    "sha256": "d88d14db2a98af12145ed0bb327105840b67280341d633c3a50d346157abdab6",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "2025002566",
+    "date": "2025-03-20",
+    "published": "2025-03-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-mars-2025_n2025002566.html",
+    "sha256": "fd914ece76bd8637af0350e95f45baabf5539ec13254d73631b0bf3e0ab6461a",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025002579",
+    "date": "2025-03-13",
+    "published": "2025-04-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-mars-2025_n2025002579.html",
+    "sha256": "58fffb4688a05917eb9a89983e742d5b17d6e241e439540f441a679d885defba",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025002580",
+    "date": "2025-03-13",
+    "published": "2025-03-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-mars-2025_n2025002580.html",
+    "sha256": "684d6aae32cc9b845e14f68edf236996e56a544a50738a7f9a47ac09330c7e67",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025002585",
+    "date": "2025-03-20",
+    "published": "2025-03-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025002585.html",
+    "sha256": "d08de907175ff6d2a3112240ac72b596674d694f393445332e527469cbef922d",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025002589",
+    "date": "2025-03-19",
+    "published": "2025-03-31",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-mars-2025_n2025002589.html",
+    "sha256": "0b3e2858b20ccddbdc3c0448a32c6dd6fe917921cda7d8343e18d272c0139e9e",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025002590",
+    "date": "2025-03-20",
+    "published": "2025-03-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025002590.html",
+    "sha256": "09780be01bd25f1655da8f68c7b3384fa88a750a712dc84b01563c16c4dbf676",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025002662",
+    "date": "2025-03-24",
+    "published": "2025-04-01",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-mars-2025_n2025002662.html",
+    "sha256": "0cd534bcb1fdac7342512bb59c7c3ed93572ab49a669b7b8d7385de5b395e995",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025002739",
+    "date": "2025-04-09",
+    "published": "2025-04-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-avril-2025_n2025002739.html",
+    "sha256": "34b1290bfdeb87e5a68c19b116d12f24370ce9bab38aa0f1f9b56bbb6b8cbc49",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025002960",
+    "date": "2025-03-31",
+    "published": "2025-04-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-31-mars-2025_n2025002960.html",
+    "sha256": "6d3cd9dadd7c320a789fadaa9fc9c6b5f62ed06c278a21022f96fd56fe302838",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025003043",
+    "date": "2025-03-20",
+    "published": "2025-04-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025003043.html",
+    "sha256": "d73d2aac42e74148f5c48e783f967e4142bbc45d03f86492aeafcd87bddab519",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025003045",
+    "date": "2025-03-20",
+    "published": "2025-04-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025003045.html",
+    "sha256": "ab5fa94ddea414019d00cd8719abfc892201b1fa5215ea3792cc98d597239bf5",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025003065",
+    "date": "2025-03-20",
+    "published": "2025-04-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025003065.html",
+    "sha256": "06ddf4e3eb322aac50496074c4ee3f5675913fda6cbf58514f64aa8eb8084042",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025003068",
+    "date": "2025-03-20",
+    "published": "2025-04-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025003068.html",
+    "sha256": "a432c529ec78cf6c772b377fe586666dee2fd44c9c90cf25cc5bf18bc4f3bd84",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025003071",
+    "date": "2025-03-29",
+    "published": "2025-04-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-29-mars-2025_n2025003071.html",
+    "sha256": "69ddfc98719385b5c65887b28cac554ebbf2acdb922184199d1106faac5c259a",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025003084",
+    "date": "2025-04-06",
+    "published": "2025-04-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-avril-2025_n2025003084.html",
+    "sha256": "9a16af75b16b4da9a6ab7825b7a6b02a83b8c1e77fff9a6d7147b5370c08547f",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2025003085",
+    "date": "2025-04-06",
+    "published": "2025-04-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-avril-2025_n2025003085.html",
+    "sha256": "0ae2e279c8070f0ad69ef283e9e73a72e93d40b92dc3de560f7fb816b02782ca",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025003087",
+    "date": "2025-04-06",
+    "published": "2025-04-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-avril-2025_n2025003087.html",
+    "sha256": "981998ead68f141946ded109840a277a47c224b2388bb6a41b0084f6f9a5c16e",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025003094",
+    "date": "2025-04-10",
+    "published": "2025-04-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025003094.html",
+    "sha256": "037d185aa918e397bfaea0bf6623068ea78bf304d356565b437afeea157ea904",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2025003115",
+    "date": "2025-04-04",
+    "published": "2025-04-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-04-avril-2025_n2025003115.html",
+    "sha256": "f26d58bb8124aac6eefb62ead4f164ea553eaf08353d51e63f553f365fbec725",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025003121",
+    "date": "2025-04-09",
+    "published": "2025-04-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-avril-2025_n2025003121.html",
+    "sha256": "20197ab3fd8b7992f9bfb5a0ffba1df1d4b41ed1050adf7701acee7fb78951cd",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025003164",
+    "date": "2025-04-09",
+    "published": "2025-04-22",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-avril-2025_n2025003164.html",
+    "sha256": "96d874a0e277d870618f4920b27fb5b2a5f1592762afe9a7c0e92d02e7816592",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025003194",
+    "date": "2025-04-16",
+    "published": "2025-04-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-16-avril-2025_n2025003194.html",
+    "sha256": "b247099e31aa6a5f184b7c66d71617a3cd3549d774e36a637d4ff3ae4cd3a01b",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025003248",
+    "date": "2025-04-08",
+    "published": "2025-04-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-08-avril-2025_n2025003248.html",
+    "sha256": "62b5e841b2c15c50a3bbabb92b121cd1172f5f8fbe5a55bb12c084c9fa6b66d4",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025003265",
+    "date": "2025-03-27",
+    "published": "2025-04-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-mars-2025_n2025003265.html",
+    "sha256": "ae8b51109a87942ee14f1055cdb13e78bbd9a1a5aa62d85c69656a0a31cac2b8",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025003372",
+    "date": "2025-04-15",
+    "published": "2025-05-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-15-avril-2025_n2025003372.html",
+    "sha256": "c2b5af7726b131c299626db6a7b53f36a7f817ec109d483791b629c782a91a17",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025003469",
+    "date": "2025-04-04",
+    "published": "2025-05-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-04-avril-2025_n2025003469.html",
+    "sha256": "f67c61744107357e6503f5041d2613f82056e1ffaf83e0c5391c0fb835b5804e",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025003471",
+    "date": "2025-04-04",
+    "published": "2025-05-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-04-avril-2025_n2025003471.html",
+    "sha256": "3c3d444b690439d76802b9f1aeafc6f4dd06774f8cfd132df82ba6a686b1af7c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58"
+    ]
+  },
+  {
+    "identifier": "2025003473",
+    "date": "2025-04-04",
+    "published": "2025-05-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-04-avril-2025_n2025003473.html",
+    "sha256": "8e4e8b0c2b74096cb5455b0803b74ad97bdc52cbabc9a80526a2021b615f2dad",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025003474",
+    "date": "2025-04-04",
+    "published": "2025-05-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-04-avril-2025_n2025003474.html",
+    "sha256": "7dbda37802c50eae49ea3f28384568ce34e7eb369bc7b60a26ed952c2fa2b223",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025003477",
+    "date": "2025-04-04",
+    "published": "2025-05-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-04-avril-2025_n2025003477.html",
+    "sha256": "49a4e36f304b07156dcb406a9246dd1ac9f4a075bd0b48c48107137e9a5e9f53",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025003480",
+    "date": "2025-04-04",
+    "published": "2025-05-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-04-avril-2025_n2025003480.html",
+    "sha256": "e551275e6b498816b48a4df3855dea75a51a68521079e04200c55edcef989e70",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025003483",
+    "date": "2025-04-04",
+    "published": "2025-05-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-04-avril-2025_n2025003483.html",
+    "sha256": "fafbb3d0e9e1263b3cb07949c11326e9f75c3705c76ba9b307a75b7833c2d804",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025003529",
+    "date": "2025-04-27",
+    "published": "2025-05-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-avril-2025_n2025003529.html",
+    "sha256": "a7bda4dbd5f09959a5eddbc1c982ce1febaead1aabe7846a3460dca28aeb0909",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ]
+  },
+  {
+    "identifier": "2025003530",
+    "date": "2025-04-27",
+    "published": "2025-05-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-avril-2025_n2025003530.html",
+    "sha256": "53a1f2f0c140963f263914ff5536aa91651aa26785d5d0d7a83ae639a5f3bad4",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29"
+    ]
+  },
+  {
+    "identifier": "2025003541",
+    "date": "2025-04-24",
+    "published": "2025-05-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-24-avril-2025_n2025003541.html",
+    "sha256": "3b4e80f0fcceebd5dfd24ba7ed179e0d3bf2089432c9cb48689a24687d6ac994",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025003542",
+    "date": "2025-04-24",
+    "published": "2025-05-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-24-avril-2025_n2025003542.html",
+    "sha256": "d0293d969cda0095207d5d6a4abd9de193e0160658a15d35bed36056d5e92060",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025003586",
+    "date": "2025-05-06",
+    "published": "2025-05-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-mai-2025_n2025003586.html",
+    "sha256": "a2585790afb3ee64554e882cf7e14ba13733c448a4b0778f3add860f09ca3801",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025003613",
+    "date": "2025-04-27",
+    "published": "2025-05-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-avril-2025_n2025003613.html",
+    "sha256": "d166c3514096e8f4b2d0beffa7fdbaf4d732e4ccc91d1516c1bea34aca03afe7",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2025003681",
+    "date": "2025-04-17",
+    "published": "2025-05-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-17-avril-2025_n2025003681.html",
+    "sha256": "48ce5a806579080617b6a7f77e5a87f7ec0a0e73118a68979c8e355883d39b18",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2025003700",
+    "date": "2025-04-30",
+    "published": "2025-05-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2025003700.html",
+    "sha256": "a60e847d40829f64ea68b555c3c09abb07b5793ae457a8cedf66e8a3faae9e12",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025003770",
+    "date": "2025-04-27",
+    "published": "2025-05-19",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-avril-2025_n2025003770.html",
+    "sha256": "b08877ee01262ea05db99b7d78643b1db4b60945cfbbca33105b43597aaa53af",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2025003774",
+    "date": "2025-05-12",
+    "published": "2025-05-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-12-mai-2025_n2025003774.html",
+    "sha256": "5cfa310877bbdfcbbb2174fdad2dfcbb38b2ab917f329c28cad8e921d4a72fc7",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025003799",
+    "date": "2025-05-08",
+    "published": "2025-05-19",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-08-mai-2025_n2025003799.html",
+    "sha256": "8cd14814b97a425e5c27af0e4be32216e91ab938431002758aeaa281e94fbdf5",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
     "identifier": "2025004150",
     "date": "2025-05-23",
     "published": "2025-06-03",
@@ -654,6 +2470,300 @@
     "articles": [
       "1",
       "2"
+    ]
+  },
+  {
+    "identifier": "2025200044",
+    "date": "2025-01-10",
+    "published": "2025-02-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-10-janvier-2025_n2025200044.html",
+    "sha256": "76b5ecdaca4a4b882a09ef9646e1d41a0f410e5962f25fe46110dc994d241aac",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025200055",
+    "date": "2025-01-19",
+    "published": "2025-02-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-janvier-2025_n2025200055.html",
+    "sha256": "1c22323a632a75073152cdd442fccc52a5d4f27a8394a5b45b2380c62aa3070e",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "2025200071",
+    "date": "2025-01-08",
+    "published": "2025-01-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-08-janvier-2025_n2025200071.html",
+    "sha256": "5fa2ddb75576520fdf61342ec1c1d0def8b56e2ba119091db163b9c30f4d5361",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025200156",
+    "date": "2024-12-08",
+    "published": "2025-01-22",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-08-decembre-2024_n2025200156.html",
+    "sha256": "a46fb5171750fae2ad365e09c4f7ebc59bb0af470c44d917e693352b9f86a18d",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025200167",
+    "date": "2025-01-30",
+    "published": "2025-02-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-30-janvier-2025_n2025200167.html",
+    "sha256": "025096eaa12e38a4b87622cd7a448c6cadea396859ad9f2bf9eff2e322e9fa69",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "2025200216",
+    "date": "2025-01-10",
+    "published": "2025-02-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-janvier-2025_n2025200216.html",
+    "sha256": "8291a7947bc1b904f1ca53f810382ac1d2e4c18b50a0f14d6863e368df1b11e5",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2025200302",
+    "date": "2025-02-02",
+    "published": "2025-03-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-02-fevrier-2025_n2025200302.html",
+    "sha256": "a035065f263024117653ba903306744d3916ef9c1d55e6d23bb74619e0b42c36",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025200303",
+    "date": "2025-01-31",
+    "published": "2025-03-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-31-janvier-2025_n2025200303.html",
+    "sha256": "3dbcf6947aa8856adcdedf4c0bedb31be017a241d091bbd4112508944e9b96fe",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025200307",
+    "date": "2025-01-26",
+    "published": "2025-02-03",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-26-janvier-2025_n2025200307.html",
+    "sha256": "149bf05dec5b252c3dfb0c8a5897306d6655b01f85eb192c0145632535e6b4a7",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025200617",
+    "date": "2025-02-20",
+    "published": "2025-02-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-fevrier-2025_n2025200617.html",
+    "sha256": "83bcd616e1cb74fea49885dd4735c093cc82f3bd8349c8754a61de224313617c",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025200646",
+    "date": "2025-02-21",
+    "published": "2025-02-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-21-fevrier-2025_n2025200646.html",
+    "sha256": "2afc22b117176f812f9805176572db006556ac672182a77b129cae60fa93912a",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025200647",
+    "date": "2025-02-21",
+    "published": "2025-02-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-21-fevrier-2025_n2025200647.html",
+    "sha256": "90eddad9724588a5d6fdf8b4999782276e1a5088326aa819e4d083cfb6ca50a6",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025200732",
+    "date": "2025-02-28",
+    "published": "2025-03-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-28-fevrier-2025_n2025200732.html",
+    "sha256": "44df1a22c9e0f058e7a6cd0d77b9a04d6bb46724c910d13050c1365bd0766a13",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025200806",
+    "date": "2025-03-10",
+    "published": "2025-03-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-10-mars-2025_n2025200806.html",
+    "sha256": "a0c4177d364cdf2b456839998333785527095f108d8158ecfc2fcf3be2d19dec",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "2025200859",
+    "date": "2025-03-13",
+    "published": "2025-03-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-13-mars-2025_n2025200859.html",
+    "sha256": "e40d6d1919ce6747d8ab69a57361f669eb2e8713d8e5f7d805e05600c83f664e",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025200881",
+    "date": "2025-04-06",
+    "published": "2025-05-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-avril-2025_n2025200881.html",
+    "sha256": "650ff4a5e6d350d6d2ad3a96aa88d532b8b04a9b1cebf7cc07063e2a47915d04",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025200962",
+    "date": "2025-04-08",
+    "published": "2025-05-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-08-avril-2025_n2025200962.html",
+    "sha256": "464f7d514881ba96da891f73adb5a1a6d5c9cdcb408bc8d2d85f3d6332e0cdda",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025201090",
+    "date": "2025-04-06",
+    "published": "2025-04-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-avril-2025_n2025201090.html",
+    "sha256": "5c3d93d158c5c995132eb87cf755ccb313e3e87a2b0be284b2eab77ed5b68a54",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025201117",
+    "date": "2025-04-03",
+    "published": "2025-04-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-03-avril-2025_n2025201117.html",
+    "sha256": "6f3b3683fb29d6c3f8153df3253b1f87ca393f7e2c434026f14a8671b37e6240",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2025201148",
+    "date": "2025-05-05",
+    "published": "2025-05-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-05-mai-2025_n2025201148.html",
+    "sha256": "ba8a0207adac27f4d80239f2488468736288b3af5f22509b3fab9d79cca76389",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2025201149",
+    "date": "2025-05-05",
+    "published": "2025-05-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-05-mai-2025_n2025201149.html",
+    "sha256": "6acb591f3c6a1287250140c6550a923be3e51865e8884cfab0f114a4c812cb95",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2025201342",
+    "date": "2025-04-27",
+    "published": "2025-05-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-avril-2025_n2025201342.html",
+    "sha256": "0191df20a9ef51a60c029fa4ce686fbd7163b6b36969bd3261f6d0999b12c360",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2025201445",
+    "date": "2025-04-28",
+    "published": "2025-05-12",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-28-avril-2025_n2025201445.html",
+    "sha256": "fbd7f64a923f0d10b334b7cc08689db8d74c5ada2c5312c5611cb6a174296b87",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
     ]
   }
 ]

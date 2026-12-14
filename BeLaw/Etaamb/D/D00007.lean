@@ -159,6 +159,9 @@ def d1999012617 : Doc := ⟨1999012617, 1999012617, "Gazette publication", "", f
 def d1999012627 : Doc := ⟨1999012627, 1999012627, "Royal decree", "1999-09-20", true, false, false,
   .leaf⟩
 
+def d1999012628 : Doc := ⟨1999012628, 1999012628, "Federal ministerial decree", "1999-09-14", true, false, false,
+  .leaf⟩
+
 def d1999012629 : Doc := ⟨1999012629, 1999012629, "Federal ministerial decree", "1999-09-14", true, false, false,
   .leaf⟩
 
@@ -1498,9 +1501,6 @@ def d1999022850 : Doc := ⟨1999022850, 1999022850, "Royal decree", "1999-08-31"
   .leaf⟩
 
 def d1999022853 : Doc := ⟨1999022853, 1999022853, "Royal decree", "1999-08-31", true, false, false,
-  .leaf⟩
-
-def d1999022854 : Doc := ⟨1999022854, 1999022854, "Royal decree", "1999-08-31", true, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

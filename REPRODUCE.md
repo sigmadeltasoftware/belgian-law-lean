@@ -237,6 +237,14 @@ python3 -m tools.sources.etaamb_catalog collect --from 1998-06-01 \
   --through 2000-09-30 --language fr --out cache/etaamb-1998-06_2000-09-fr.csv
 python3 -m tools.sources.etaamb_catalog compare cache/etaamb-1998-06_2000-09-fr.csv \
   --previous data/etaamb-orders.csv.gz --db cache/search.sqlite --out data/etaamb-orders.csv.gz
+python3 -m tools.sources.etaamb_catalog collect --from 2000-10-01 \
+  --through 2002-06-30 --language fr --out cache/etaamb-2000-10_2002-06-fr.csv
+cut -d, -f1 results/coverage/etaamb-wallex-remaining-issues.csv | tail -n +2 > cache/etaamb-wallex-remaining.txt
+python3 -m tools.sources.etaamb_catalog collect --dates-file cache/etaamb-wallex-remaining.txt \
+  --language fr --out cache/etaamb-wallex-remaining.csv
+python3 -m tools.sources.etaamb_catalog compare cache/etaamb-2000-10_2002-06-fr.csv \
+  cache/etaamb-wallex-remaining.csv --previous data/etaamb-orders.csv.gz \
+  --db cache/search.sqlite --out data/etaamb-orders.csv.gz
 python3 -m tools.sources.etaamb_catalog generate data/etaamb-orders.csv.gz
 ```
 
