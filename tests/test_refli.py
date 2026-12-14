@@ -103,6 +103,8 @@ class Coverage(unittest.TestCase):
         self.assertEqual((enriched.dossier, enriched.articles), ("2024-01-05/03", ("1",)))
         with self.assertRaisesRegex(ValueError, "does not confirm"):
             refli.read_evidence(entry, detail.replace("2024000042", "2024000043"))
+        with self.assertRaisesRegex(ValueError, "does not confirm"):
+            refli.read_evidence(entry, detail.replace("2024000042", "2024000043").replace("2024-01-05/03", ""))
         self.assertFalse(refli.read_evidence(entry, detail.replace("Consolidé,", "Original,")).articles)
 
     def test_shared_dossier_uses_cited_kind(self):
