@@ -58,3 +58,41 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Drop the issuing authority when classifying a decree."
 patch = { file = "tools/sources/etaamb_catalog.py", symbol = "publication_scope", find = 'classify_entry("decree", publication.title, publication.authority)', replace = 'classify_entry("decree", publication.title, "")' }
+
+[[declarations]]
+id = "inv:etaamb:frozen-comparison"
+rule = "An expanded Gazette comparison preserves earlier verified publication records and their provenance."
+why = "Adding a copy from another publisher should leave the earlier searchable publication intact."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/etaamb_catalog.py"
+symbol = "write_comparison"
+
+[[declarations.proofs]]
+id = "proof:etaamb:frozen-comparison"
+test = "tests.test_etaamb_catalog.PublicCatalog.test_expanding_a_snapshot_keeps_earlier_verified_publications"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Reclassify earlier supplemental records after their titles enter another source."
+patch = { file = "tools/sources/etaamb_catalog.py", symbol = "write_comparison", find = "prior.get(row.publication, row)", replace = "row" }
+
+[[declarations]]
+id = "inv:etaamb:wallex-historical-headings"
+rule = "A dated Gazette supplement retains historical headings verified for its exact publication by Wallex."
+why = "The Gazette calendar may identify an act whose original text and archived versions are supplied by another public source."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/etaamb_catalog.py"
+symbol = "generate_lean"
+
+[[declarations.proofs]]
+id = "proof:etaamb:wallex-historical-headings"
+test = "tests.test_etaamb_catalog.PublicCatalog.test_lean_supplement_keeps_verified_historical_headings"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Drop the archived article headings from the supplemental record."
+patch = { file = "tools/sources/etaamb_catalog.py", symbol = "generate_lean", find = "reviewed.historical_articles if reviewed else ()", replace = "()" }

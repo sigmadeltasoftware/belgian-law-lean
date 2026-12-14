@@ -1035,6 +1035,9 @@ import BeLaw.Etaamb.D.D00001
 import BeLaw.Etaamb.D.D00002
 import BeLaw.Etaamb.D.D00003
 import BeLaw.Etaamb.D.D00004
+import BeLaw.Etaamb.D.D00005
+import BeLaw.Etaamb.D.D00006
+import BeLaw.Etaamb.D.D00007
 import BeLaw.Etaamb.Index
 import BeLaw.Gallilex.C.C00000
 import BeLaw.Gallilex.C.C00001

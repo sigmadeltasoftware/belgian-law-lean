@@ -15,7 +15,7 @@ import sqlite3
 from tempfile import TemporaryDirectory
 
 from tools.fetch import FetchError, Fetcher
-from tools.sources.refli import Entry, IDENTIFIER, classify_entry, folded, plain
+from tools.sources.refli import Entry, IDENTIFIER, WALLEX_ARTICLE_EVIDENCE, classify_entry, folded, plain, read_article_evidence
 
 
 HOST = "https://etaamb.openjustice.be"
@@ -28,7 +28,7 @@ AUDITED_SCOPES = {
     "Royal decree", "Federal ministerial decree", "Brussels government order",
     "Wallonia government order", "German-speaking Community government order", "German-speaking Community decree",
 }
-AUDIT_STATUSES = {"new-order", "new-undated", "date-conflict", "present", "present-identifier"}
+AUDIT_STATUSES = {"new-order", "new-undated", "date-conflict", "present", "present-identifier", "incomplete-title"}
 
 
 @dataclass(frozen=True)
@@ -122,7 +122,7 @@ def compare_publications(publications, existing):
             status = "date-conflict" if french.date and "" not in prior else "present-identifier"
         else:
             status = "new-order" if french.date else "new-undated"
-        yield from (Comparison(row, category, status) for row in rows)
+        yield from (Comparison(row, category, status if row.title else "incomplete-title") for row in rows)
 
 
 def read_publication(row):
@@ -131,8 +131,7 @@ def read_publication(row):
             or not re.fullmatch(rf"{re.escape(HOST)}/{publication.language}/[^/]+_n{publication.numac}\.html",
                                 publication.url)
             or date.fromisoformat(publication.published).isoformat() != publication.published
-            or publication.date and date.fromisoformat(publication.date).isoformat() != publication.date
-            or not publication.title):
+            or publication.date and date.fromisoformat(publication.date).isoformat() != publication.date):
         raise ValueError(f"{publication.url}: invalid Gazette catalog record")
     return publication
 
@@ -145,6 +144,7 @@ def compared_publications(path):
             category, status = row["category"], row["status"]
             key = (publication.numac, publication.date, publication.published, publication.language)
             if (category not in AUDITED_SCOPES or status not in AUDIT_STATUSES or key in seen
+                    or status.startswith("new-") and not publication.title
                     or status == "new-order" and not "" < publication.date <= publication.published
                     or status == "new-undated" and publication.date
                     or publication.language == "fr" and publication_scope(publication) != category):
@@ -153,19 +153,20 @@ def compared_publications(path):
             yield Comparison(publication, category, status)
 
 
-def write_comparison(catalogs, database, output):
+def write_comparison(catalogs, database, output, *, previous=None):
     existing = defaultdict(set)
     with closing(sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True)) as connection:
         for number, day in connection.execute("SELECT numac, date FROM documents WHERE numac<>'' AND source!='etaamb'"):
             existing[number].add(day)
-    publications = {}
+    prior = {row.publication: row for row in compared_publications(previous)} if previous else {}
+    publications = {(row.numac, row.date, row.published, row.language): row for row in prior}
     for catalog in catalogs:
         with catalog.open(encoding="utf-8", newline="") as stream:
             for row in csv.DictReader(stream):
                 publication = read_publication(row)
                 key = (publication.numac, publication.date, publication.published, publication.language)
                 publications.setdefault(key, publication)
-    comparisons = list(compare_publications(publications.values(), existing))
+    comparisons = [prior.get(row.publication, row) for row in compare_publications(publications.values(), existing)]
     if not comparisons:
         raise ValueError("the supplied calendars contain no orders in the audited categories")
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -182,31 +183,40 @@ def write_comparison(catalogs, database, output):
     print(dict(Counter(row.status for row in comparisons if row.publication.language == "fr")))
 
 
-def generate_lean(comparison, output):
+def generate_lean(comparison, output, *, historical_evidence=WALLEX_ARTICLE_EVIDENCE):
     from tools.generate import write_all
     from tools.records import Snapshot
 
     documents, editions = {}, []
+    archived = read_article_evidence(historical_evidence) if historical_evidence.is_file() else {}
     for row in compared_publications(comparison):
         publication = row.publication
         if row.status not in {"new-order", "new-undated"} or publication.language != "fr":
             continue
         kind = row.category if row.status == "new-order" else "Gazette publication"
         entry = Entry(publication.numac, publication.date, kind, publication.authority)
-        documents[entry.sid] = replace(entry.document(), source="etaamb", title=publication.title)
+        reviewed = archived.get(publication.numac) if row.status == "new-order" else None
+        document = entry.document(historical_articles=reviewed.historical_articles if reviewed else ())
+        documents[entry.sid] = replace(document, source="etaamb", title=publication.title)
         editions.append(publication.published)
     if not documents:
         raise ValueError("the comparison contains no supplemental Gazette publications")
     snapshot = Snapshot("etaamb", max(editions), tuple(sorted(documents)), tuple(documents.values()), (), (), 0)
     results = output / "results/etaamb"
     results.mkdir(parents=True, exist_ok=True)
-    counts = write_all(snapshot, output, results, docs_per_module=500)
+    counts = write_all(snapshot, output, results, docs_per_module=500,
+                       extra={"wallex_historical_articles": sum(len(doc.nodes) for doc in documents.values())})
     print(f"Etaamb: {counts['documents_with_data']:,} additional identifiers")
 
 
 def collect(args):
     fetcher = Fetcher(args.cache, min_interval=1)
     args.out.parent.mkdir(parents=True, exist_ok=True)
+    if args.dates_file:
+        days = sorted({date.fromisoformat(line).isoformat()
+                       for line in args.dates_file.read_text().splitlines() if line.strip()})
+    else:
+        days = publication_days(fetcher, args.start, args.through)
     with TemporaryDirectory(dir=args.out.parent) as temp:
         output = Path(temp) / args.out.name
         day_audit = output.with_suffix(".days.csv")
@@ -217,7 +227,7 @@ def collect(args):
             log = csv.writer(audit, lineterminator="\n")
             log.writerow(("published", "language", "cards", "status", "page_sha256"))
             seen, errors = set(), []
-            for day in publication_days(fetcher, args.start, args.through):
+            for day in days:
                 for language in args.language or ["fr", "nl"]:
                     checksum = ""
                     try:
@@ -247,8 +257,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     action = parser.add_subparsers(dest="action", required=True)
     scrape = action.add_parser("collect", help="cache and parse the dated public listings")
-    scrape.add_argument("--from", dest="start", type=date.fromisoformat, required=True)
-    scrape.add_argument("--through", type=date.fromisoformat, required=True)
+    scrape.add_argument("--from", dest="start", type=date.fromisoformat)
+    scrape.add_argument("--through", type=date.fromisoformat)
+    scrape.add_argument("--dates-file", type=Path, help="read one known Gazette edition date per line")
     scrape.add_argument("--cache", type=Path, default=Path("cache/etaamb-catalog"))
     scrape.add_argument("--out", type=Path, required=True)
     scrape.add_argument("--language", action="append", choices=("fr", "nl"))
@@ -257,19 +268,24 @@ def main():
     compare = action.add_parser("compare", help="freeze the overlap with indexed sources")
     compare.add_argument("catalog", nargs="+", type=Path)
     compare.add_argument("--db", type=Path, default=Path("cache/search.sqlite"))
+    compare.add_argument("--previous", type=Path, help="retain the earlier frozen comparison when adding coverage")
     compare.add_argument("--out", type=Path, required=True)
     generate = action.add_parser("generate", help="generate Lean metadata from the comparison")
     generate.add_argument("comparison", type=Path)
     generate.add_argument("--out", type=Path, default=Path("."))
+    generate.add_argument("--historical-evidence", type=Path, default=WALLEX_ARTICLE_EVIDENCE)
     args = parser.parse_args()
     if args.action == "collect":
-        if args.start > args.through:
+        if (args.dates_file and (args.start or args.through)
+                or not args.dates_file and not (args.start and args.through)):
+            parser.error("collect requires --dates-file or both --from and --through")
+        if args.start and args.start > args.through:
             parser.error("--from follows --through")
         collect(args)
     elif args.action == "compare":
-        write_comparison(args.catalog, args.db, args.out)
+        write_comparison(args.catalog, args.db, args.out, previous=args.previous)
     else:
-        generate_lean(args.comparison, args.out)
+        generate_lean(args.comparison, args.out, historical_evidence=args.historical_evidence)
 
 
 if __name__ == "__main__":

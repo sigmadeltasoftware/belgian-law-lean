@@ -213,16 +213,18 @@ German-speaking Community records in the March comparison lack an adoption date.
 
 The wider comparison covers 249 publication dates from June 1997 through
 May 1998 and 143 verified dates across 2025 and 2026. A further 253 dates in
-the recent calendar have unverified listings. Across all three windows,
-Lean adds 998 dated acts and 1,231 records with no confirmed adoption date.
-The dated acts include 395 royal decrees, 302 federal ministerial decrees,
-210 Walloon government orders, 67 Brussels government orders, 16
-German-speaking Community government orders and eight German-speaking
-Community decrees. The comparison retains 61 records with conflicting dates.
-Search has 2,473 source titles for the added publications, including the
+the recent calendar have unverified listings. A separate set of 144 editions
+comes from the original publication dates printed on Wallex cards. Across
+these comparisons, Lean adds 1,824 dated acts and 2,053 records with no
+confirmed adoption date. The dated acts include 804 royal decrees, 462 federal
+ministerial decrees, 425 Walloon government orders, 104 Brussels government
+orders, 21 German-speaking Community government orders and eight
+German-speaking Community decrees. The comparison retains 63 records with
+conflicting dates. Search has 4,121 source titles, including the
 available Dutch titles in the March 2024 input.
 [1997–98 day audit](../results/coverage/etaamb-1997-06_1998-05-days.csv) ·
 [2025–26 day audit](../results/coverage/etaamb-2025-2026-days.csv) ·
+[Wallex edition audit](../results/coverage/etaamb-wallex-issue-days.csv) ·
 [Identifier comparison](../data/etaamb-orders.csv.gz) ·
 [Lean counts](../results/etaamb/counts.json)
 
@@ -373,6 +375,15 @@ searchable, including the orders for the Pays des Collines nature park and
 the Cornelysmillen nature reserve.
 [Wallex and Gazette comparison](../results/coverage/wallex-etaamb-confirmed-orders.csv)
 
+The wider Wallex comparison looked up 284 records in the Gazette editions
+identified on their Wallex pages. The mirror confirms the identifier,
+promulgation date and title for 129 records, including the five sampled
+first. The other 124 now also have
+searchable Wallex provisions. For 14 of these publications, the Etaamb Lean
+namespace includes 104 historical article headings verified in the archived
+Wallex versions.
+[Wallex and Gazette identification audit](../results/coverage/wallex-etaamb-catalog-comparison.csv)
+
 Some Wallex links use `1111111111` or a zero-padded local identifier. The
 comparison keeps these as locators. Wallex gives `1992202272` for the 9 April
 1992 dangerous-waste order, while the Council of State links its original
@@ -416,7 +427,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 371,070 rows, including 41,365 ruling records. The
+The local index has 372,842 rows, including 41,365 ruling records. The
 Gallilex input contributes 27,765 cards, of which 13,691 have searchable
 keywords, expressions or themes. The excerpts for those cards show the
 publisher's topic metadata. The Constitutional Court's annual catalogs match

@@ -1,5 +1,11 @@
 import unittest
 from dataclasses import replace
+import csv
+import gzip
+import json
+import sqlite3
+import tempfile
+from pathlib import Path
 
 from tools.sources import etaamb_catalog
 
@@ -59,3 +65,42 @@ class PublicCatalog(unittest.TestCase):
         self.assertEqual(results, [("German-speaking Community decree", "new-order")])
         other = replace(decree, authority="ministere de la communaute francaise")
         self.assertEqual(list(etaamb_catalog.compare_publications([other], {})), [])
+
+    def test_expanding_a_snapshot_keeps_earlier_verified_publications(self):
+        publication, = etaamb_catalog.day_publications(listing(), DAY, "fr")
+        with tempfile.TemporaryDirectory() as work:
+            root = Path(work)
+            catalog, database = root / "day.csv", root / "search.sqlite"
+            previous, expanded = root / "previous.csv.gz", root / "expanded.csv.gz"
+            with catalog.open("w", newline="") as stream:
+                writer = csv.DictWriter(stream, fieldnames=list(vars(publication)))
+                writer.writeheader()
+                writer.writerow(vars(publication))
+                writer.writerow(dict(vars(publication), numac="2024001233", kind="recrutement", title="",
+                                     url=publication.url.replace(publication.numac, "2024001233")))
+            with sqlite3.connect(database) as db:
+                db.execute("CREATE TABLE documents (numac TEXT, date TEXT, source TEXT)")
+            etaamb_catalog.write_comparison([catalog], database, previous)
+            with sqlite3.connect(database) as db:
+                db.execute("INSERT INTO documents VALUES (?, ?, 'wallex')", (publication.numac, publication.date))
+            etaamb_catalog.write_comparison([catalog], database, expanded, previous=previous)
+            self.assertEqual(list(etaamb_catalog.compared_publications(expanded)),
+                             [etaamb_catalog.Comparison(publication, "Royal decree", "new-order")])
+
+    def test_lean_supplement_keeps_verified_historical_headings(self):
+        publication, = etaamb_catalog.day_publications(listing(), DAY, "fr")
+        with tempfile.TemporaryDirectory() as work:
+            root = Path(work)
+            comparison = root / "comparison.csv.gz"
+            with gzip.open(comparison, "wt", encoding="utf-8", newline="") as stream:
+                writer = csv.DictWriter(stream, fieldnames=[*vars(publication), "category", "status"])
+                writer.writeheader()
+                writer.writerow(dict(vars(publication), category="Royal decree", status="new-order"))
+            evidence = root / "headings.json"
+            evidence.write_text(json.dumps([
+                {"identifier": publication.numac, "url": "https://example.test/archived",
+                 "sha256": "a" * 64, "historical_articles": ["2"]},
+            ]))
+            etaamb_catalog.generate_lean(comparison, root, historical_evidence=evidence)
+            text = (root / "BeLaw/Etaamb/D/D00000.lean").read_text()
+            self.assertIn('⟨"article", "2", 1, 0, false, [], 0⟩', text)
