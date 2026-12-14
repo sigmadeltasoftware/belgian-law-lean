@@ -157,9 +157,27 @@ def offline_fetcher(cache_dir: Path):
     return Fetcher(Path(cache_dir), min_interval=0.0, opener=_offline)
 
 
+def download(f, acts: list) -> list:
+    """Download each text page. A page that is not a text page (for example a bot challenge
+    with status 200) leaves the cache, so a later attempt asks for it again. Returns the
+    ids that failed."""
+    from tools.fetch import FetchError, text_path
+    failed = []
+    for n, sid in enumerate(acts):
+        if n % 500 == 0:
+            print(f"{n}/{len(acts)} texts, {f.requests_made} requests", file=sys.stderr, flush=True)
+        try:
+            parse_act(f.get_text(act_url(sid)), sid)
+        except (FetchError, GallilexError) as e:
+            text_path(f.cache_dir, act_url(sid)).unlink(missing_ok=True)
+            failed.append(sid)
+            print(f"error: {e}", file=sys.stderr, flush=True)
+    return failed
+
+
 def main(argv=None) -> int:
     import datetime
-    from tools.fetch import Fetcher, FetchError
+    from tools.fetch import Fetcher
     ap = argparse.ArgumentParser()
     ap.add_argument("--download", action="store_true", help="download the sitemap and each normative text")
     ap.add_argument("--generate", action="store_true", help="write the Lean data from the cache only")
@@ -181,15 +199,7 @@ def main(argv=None) -> int:
     f = Fetcher(Path(a.cache), min_interval=INTERVAL)
     ids = sitemap_ids(f)
     acts = ids[KIND]
-    failed = []
-    for n, sid in enumerate(acts):
-        if n % 500 == 0:
-            print(f"{n}/{len(acts)} texts, {f.requests_made} requests", file=sys.stderr, flush=True)
-        try:
-            f.get_text(act_url(sid))
-        except FetchError as e:
-            failed.append(sid)
-            print(f"error: {e}", file=sys.stderr, flush=True)
+    failed = download(f, acts)
     print(f"done: {len(acts) - len(failed)} of {len(acts)} texts, {len(failed)} failed", file=sys.stderr)
     return 1 if failed else 0
 

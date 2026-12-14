@@ -201,6 +201,22 @@ class SnapshotDate(unittest.TestCase):
             gallilex.snapshot_date(Path(d))
 
 
+class Download(unittest.TestCase):
+    def test_page_that_is_not_a_text_page_leaves_the_cache(self):
+        """A bot-challenge page arrives with status 200. It must not stay in the cache,
+        because the download never asks for a cached page again."""
+        import tempfile
+        from tests.test_fetch import make
+        good = tiny(5, [("Modifie", [("textes-normatifs", 8)])]).encode("utf-8")
+        challenge = b"<html><script>TSPD challenge</script></html>"
+        with tempfile.TemporaryDirectory() as d:
+            f, _, _ = make(d, [(200, good), (200, challenge)], min_interval=0.0)
+            failed = gallilex.download(f, [5, 8])
+            self.assertEqual(failed, [8])
+            self.assertTrue(f.cached_text(gallilex.act_url(5)))
+            self.assertFalse(f.cached_text(gallilex.act_url(8)), "a later attempt must ask for it again")
+
+
 class Offline(unittest.TestCase):
     def test_offline_fetcher_never_waits_and_never_downloads(self):
         import tempfile
