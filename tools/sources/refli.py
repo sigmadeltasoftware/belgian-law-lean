@@ -27,6 +27,7 @@ WALLEX_ARTICLE_EVIDENCE = Path("data/wallex-article-evidence.json")
 OFFICIAL_PUBLICATIONS = Path("data/official-publications.json")
 CHRONO_IDENTIFIER = r"REFLEX([1-9][0-9]*)"
 CHRONO_RECORD = r"http://reflex\.raadvst-consetat\.be/reflex/index\.reflex\?docid=[1-9][0-9]*&lang=fr"
+JOURNAL_RECORD = r"https://refli\.be/fr/lex/journal/(\d{4})/(\d{2})/(\d{2})"
 CHRONO_SCAN = (r"http://reflex\.raadvst-consetat\.be/reflex/pdf/Mbbs/"
                r"[0-9]{4}/[0-9]{2}/[0-9]{2}/[1-9][0-9]*\.pdf(?:#page=[1-9][0-9]*)?")
 GAZETTE_SCAN = (r"https://www\.ejustice\.just\.fgov\.be/mopdf/"
@@ -129,10 +130,12 @@ def read_official_publications(path: Path):
         body = row.get("body", "")
         summary = row.get("summary") is True
         chrono = re.fullmatch(CHRONO_IDENTIFIER, identifier)
+        journal = re.fullmatch(JOURNAL_RECORD, row.get("catalog_source", ""))
         pdf = row["url"] if chrono else row.get("gazette_source", "")
         chrono_scan = re.fullmatch(CHRONO_SCAN, pdf)
         invalid_url = (not re.fullmatch(IDENTIFIER, identifier) or url.scheme != "https"
-                       or url.netloc != "www.ejustice.just.fgov.be" or params.get("numac") != [identifier])
+                       or url.netloc != "www.ejustice.just.fgov.be"
+                       or params.get("numac_search" if journal else "numac") != [identifier])
         if "gazette_source" in row or chrono:
             if chrono:
                 invalid_url = not chrono_scan or Path(url.path).stem != chrono[1]
@@ -161,6 +164,15 @@ def read_official_publications(path: Path):
             invalid_source = (article_source.scheme != "https" or article_source.netloc != "etaamb.openjustice.be"
                               or not re.fullmatch(rf"/fr/[^/]+_n{identifier}(?:\.html)?", article_source.path)
                               or "catalog_source" in row or "catalog_sha256" in row or body)
+        elif journal:
+            journal_day = date(*map(int, journal.groups())).isoformat()
+            invalid_source = (bool(labels or body) or url.path != "/cgi/article.pl"
+                              or row.get("gazette_date") != journal_day
+                              or params.get("sum_date") != [row.get("gazette_date")]
+                              or not "" < row["date"] <= journal_day
+                              or type(row.get("gazette_issue")) is not int or row["gazette_issue"] < 1
+                              or type(row.get("gazette_page")) is not int or row["gazette_page"] < 1
+                              or not re.fullmatch(r"[a-f0-9]{64}", row.get("catalog_sha256", "")))
         else:
             invalid_source = not (not labels and not body and re.fullmatch(CHRONO_RECORD, row.get("catalog_source", ""))
                                   and re.fullmatch(r"[a-f0-9]{64}", row.get("catalog_sha256", "")))

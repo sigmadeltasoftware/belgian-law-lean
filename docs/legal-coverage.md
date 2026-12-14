@@ -229,8 +229,8 @@ German-speaking Community records in the March comparison lack an adoption date.
 [March day audit](../results/coverage/etaamb-2024-03-days.csv)
 
 The wider comparison covers 1,719 publication dates from June 1997 through
-March 2004 and 143 verified dates across 2025 and 2026. A further 253 dates
-in the recent calendar have unverified listings. Two additional sets come from
+March 2004 and 143 verified dates across 2025 and 2026. The Etaamb comparison
+left 253 recent editions unverified. Two additional sets come from
 original publication dates printed on Wallex cards. Across these comparisons,
 Lean adds 4,929 dated acts and 9,713 records with no confirmed adoption date.
 The dated acts include 2,280 royal decrees, 1,518 federal ministerial decrees,
@@ -250,6 +250,19 @@ original Gazette editions.
 [Additional Wallex edition audit](../results/coverage/etaamb-wallex-remaining-issues.csv) ·
 [Identifier comparison](../data/etaamb-orders.csv.gz) ·
 [Lean counts](../results/etaamb/counts.json)
+
+Refli's dated Gazette tables of contents cover those 253 editions and 15 more
+through 14 December 2026. Their 12,281 listing entries yielded 3,065 records
+in the selected categories. The comparison added 647 dated publications,
+including 235 royal decrees, 220 federal ministerial decrees, 130 Walloon
+government orders and 62 Brussels government orders. A further 2,413
+matches were already indexed. Three records lack a confirmed adoption date or
+printed page. Two share an existing Gazette number whose indexed date differs
+or is missing. Each new record preserves the issue date,
+issue number, printed page and link to the original publication.
+[Example Gazette table of contents](https://refli.be/fr/lex/journal/2026/12/14) ·
+[Refli edition audit](../results/coverage/refli-journal-days.csv) ·
+[Refli publication comparison](../results/coverage/refli-journal-comparison.csv.gz)
 
 The citation audit counts 110 distinct Flemish order publication targets
 absent from the original Justel copy. The Vlaamse Codex matches 109 by exact
@@ -310,8 +323,10 @@ already indexed. Its title gives 18 October, while Chrono's date field gives
 18 November, after its recorded publication on 6 November. The other 12
 publications appeared in the Gazette on 14 December. Eleven have searchable
 titles and Gazette links. The Dutch Chrono title confirms the subject of
-`2026009065`, whose French card has a damaged character. Both Chrono cards
-for `2026009066` lack a title. These records have no verified article headings.
+`2026009065`, whose French card has a damaged character. The 14 December
+Refli Gazette listing identifies `2026009066` as a royal decree of 29 November
+2026 on BELNET's language staffing framework, published on page 68724.
+The new records have verified titles and publication locators.
 Chrono selects acts for their relevance to the Council of State's work.
 [Council of State catalogue](http://reflex.raadvst-consetat.be/reflex/?page=chrono&c=list_get&d=list&year=2026&month=11&lang=fr) ·
 [Dutch card for 2026009065](http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=160349&lang=nl) ·

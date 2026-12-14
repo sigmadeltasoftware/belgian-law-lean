@@ -267,6 +267,21 @@ dates cannot be verified. Search reads the frozen comparison in builds and
 publication appends. The Lean namespace stores additional publications and
 their verified headings when available.
 
+The Refli Gazette comparison uses cached pages named `YYYY-MM-DD.html` in
+`cache/evidence/refli-journal/`. The edition audit lists each page's source
+URL and checksum. Run the comparison against the search index and official
+publication manifest from before the Refli Gazette supplement was added.
+
+```sh
+cut -d, -f1 results/coverage/refli-journal-days.csv | tail -n +2 > cache/refli-journal-dates.txt
+git show 3686059:data/official-publications.json > cache/official-publications-before-journal.json
+python3 -m tools.sources.refli_journal --directory cache/evidence/refli-journal \
+  --dates-file cache/refli-journal-dates.txt --previous cache/official-publications-before-journal.json \
+  --supplements data/official-publications.json \
+  --report results/coverage/refli-journal-comparison.csv.gz --days results/coverage/refli-journal-days.csv
+python3 -m tools.sources.refli
+```
+
 For signed Gazette text, save the source URLs from
 `data/etaamb-signed-texts.json` as `cache/evidence/etaamb-orders/<NUMAC>.html`.
 Search checks the checksum, printed dates, title and article headings before

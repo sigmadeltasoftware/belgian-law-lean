@@ -5,6 +5,57 @@ from tools.sources import legalize, refli
 
 
 class Coverage(unittest.TestCase):
+    def test_journal_links_confirm_the_printed_edition(self):
+        from tools.sources.refli_journal import day_records
+
+        day = "2026-12-14"
+        url = ("https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&amp;lg_txt=f"
+               f"&amp;sum_date={day}&amp;numac_search=2026009066")
+        card = ('<div class="mb-entry"><div class="mb-num"><p>1.</p></div><div class="mb-grow">'
+                '<p>29 novembre 2026. - Arrêté royal sur les cadres linguistiques</p>'
+                '<div class="mb-second-line mb-second-line--dense"><p>'
+                '<small>Page 68724 · Service public fédéral</small></p>'
+                f'<a href="{url}">Moniteur</a></div>')
+        page = '<h1>Moniteur belge du 14 décembre 2026</h1>' + card
+        record, = day_records(page, day)
+        self.assertEqual((record["identifier"], record["date"], record["gazette_page"], record["kind"]),
+                         ("2026009066", "2026-11-29", 68724, "Royal decree"))
+        bad = page.replace("sum_date=2026-12-14", "sum_date=2026-12-13")
+        with self.assertRaisesRegex(ValueError, "publication link"):
+            day_records(bad, day)
+        second = '<h4 id="section-2">Édition\u00a02 · Avis officiels</h4>' + card.replace("2026009066", "2026009067")
+        self.assertEqual([r["gazette_issue"] for r in day_records(page + second, day)], [1, 2])
+        unlabelled = card.replace("2026009066", "2026009068")
+        continuation = second.replace("<p>1.</p>", "<p>2.</p>")
+        try:
+            records = day_records(page + unlabelled + continuation, day)
+        except ValueError as error:
+            self.fail(f"The following section identifies the unlabelled edition: {error}")
+        self.assertEqual([r["gazette_issue"] for r in records], [1, 2, 2])
+
+    def test_journal_supplement_preserves_the_publication_day(self):
+        import json
+        from pathlib import Path
+        import tempfile
+
+        record = {
+            "identifier": "2026009066", "date": "2026-11-29", "title": "Arrêté royal sur les cadres linguistiques",
+            "kind": "Royal decree", "authority": "Autorité fédérale", "articles": [], "gazette_date": "2026-12-14",
+            "gazette_issue": 1, "gazette_page": 68724, "catalog_sha256": "a" * 64,
+            "catalog_source": "https://refli.be/fr/lex/journal/2026/12/14",
+            "url": "https://www.ejustice.just.fgov.be/cgi/article.pl?sum_date=2026-12-14&numac_search=2026009066",
+        }
+        with tempfile.TemporaryDirectory() as work:
+            manifest = Path(work) / "official.json"
+            manifest.write_text(json.dumps([record]))
+            published, = refli.read_official_publications(manifest)
+            self.assertEqual((published.entry.identifier, published.entry.date, published.url),
+                             (record["identifier"], record["date"], record["url"]))
+            record["catalog_source"] = record["catalog_source"].replace("/14", "/13")
+            manifest.write_text(json.dumps([record]))
+            with self.assertRaisesRegex(ValueError, "publication identity"):
+                list(refli.read_official_publications(manifest))
+
     def test_primary_article_keeps_its_identity_when_verified_historical(self):
         from tools.generate import classify
 
