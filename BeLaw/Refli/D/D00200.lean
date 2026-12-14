@@ -3,6 +3,15 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d1996007154 : Doc := ⟨1996007154, 1996007154, "Ministerial order, issuer unclassified", "1996-07-22", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
+
+def d1996007161 : Doc := ⟨1996007161, 1996007161, "Ministerial order, issuer unclassified", "1996-08-06", false, false, false,
+  .leaf⟩
+
+def d1996007178 : Doc := ⟨1996007178, 1996007178, "Royal decree", "1996-09-02", true, false, false,
+  .leaf⟩
+
 def d1996007185 : Doc := ⟨1996007185, 1996007185, "Ministerial order, issuer unclassified", "1996-09-13", false, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
@@ -1492,15 +1501,6 @@ def d1996012701 : Doc := ⟨1996012701, 1996012701, "Royal decree", "1996-10-04"
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d1996012702 : Doc := ⟨1996012702, 1996012702, "Royal decree", "1996-10-04", true, true, false,
-  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
-
-def d1996012703 : Doc := ⟨1996012703, 1996012703, "Royal decree", "1996-10-07", true, true, false,
-  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
-
-def d1996012704 : Doc := ⟨1996012704, 1996012704, "Royal decree", "1996-10-07", true, true, false,
-  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
-
-def d1996012710 : Doc := ⟨1996012710, 1996012710, "Royal decree", "1996-10-04", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
 end BeLaw.Refli.D

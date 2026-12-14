@@ -419,6 +419,18 @@ identifiers. The Brussels and two signed federal orders supply nine article head
 [Brussels hospital cooperation order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/05/27/9106.pdf#page=1) ·
 [Grouped planning notice](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/11/26/1909.pdf#page=1)
 
+The 1995 and 1996 Chrono listings include 2,820 records in the same scope.
+Adoption date, Gazette edition and printed page uniquely match 2,661 entries.
+The remaining review recovered 14 publications and 27 signed article headings,
+including two German-speaking Community disability commission orders, three
+federal orders and a Walloon forestry order. The grouped planning notice
+`1996027314` covers two orders adopted on 25 April 1996. Five of the recovered
+publications use Chrono identifiers while their NUMACs await verification.
+[1995–96 comparison](../results/coverage/reflex-chrono-1995-1996-comparison.csv.gz) ·
+[Reviewed records](../results/coverage/reflex-chrono-1995-1996-reviewed.csv) ·
+[German-speaking Community appeals commission](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1995/12/19/10410.pdf#page=1) ·
+[Decree recognising the Federal Republic of Yugoslavia](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1996/07/11/18192.pdf#page=1)
+
 The original Gazette scans in Chrono also supplied four historical Brussels
 government orders and one German-speaking Community government order absent
 from the frozen archive. Lean includes their 19 signed article headings.

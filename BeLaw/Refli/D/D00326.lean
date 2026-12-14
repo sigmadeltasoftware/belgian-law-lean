@@ -3,6 +3,27 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d2013206462 : Doc := ⟨2013206462, 2013206462, "Flanders order", "2013-11-13", false, false, false,
+  .leaf⟩
+
+def d2013206463 : Doc := ⟨2013206463, 2013206463, "Federal ministerial decree", "2013-11-22", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
+
+def d2013206478 : Doc := ⟨2013206478, 2013206478, "Wallonia ministerial order", "2013-11-05", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
+
+def d2013206479 : Doc := ⟨2013206479, 2013206479, "Wallonia government order", "2013-11-21", false, true, false,
+  .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
+
+def d2013206506 : Doc := ⟨2013206506, 2013206506, "Wallonia government order", "2013-11-21", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
+
+def d2013206525 : Doc := ⟨2013206525, 2013206525, "Gazette publication", "", false, true, false,
+  .node (.node .leaf ⟨"article", "3", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "4", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "5", 3, 0, true, [], 0⟩ .leaf)⟩
+
+def d2013206530 : Doc := ⟨2013206530, 2013206530, "Flanders ministerial order", "2013-11-04", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
+
 def d2013206541 : Doc := ⟨2013206541, 2013206541, "Royal decree", "2013-12-15", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
@@ -1521,26 +1542,5 @@ def d2014000450 : Doc := ⟨2014000450, 2014000450, "Law", "2014-01-06", false, 
 
 def d2014000451 : Doc := ⟨2014000451, 2014000451, "Gazette publication", "1992-04-10", false, false, false,
   .leaf⟩
-
-def d2014000452 : Doc := ⟨2014000452, 2014000452, "Law", "2013-12-21", false, false, false,
-  .leaf⟩
-
-def d2014000454 : Doc := ⟨2014000454, 2014000454, "Law", "2014-01-06", false, false, false,
-  .leaf⟩
-
-def d2014000455 : Doc := ⟨2014000455, 2014000455, "Royal decree", "2014-01-26", true, false, false,
-  .leaf⟩
-
-def d2014000456 : Doc := ⟨2014000456, 2014000456, "Law", "2014-01-06", false, false, false,
-  .leaf⟩
-
-def d2014000457 : Doc := ⟨2014000457, 2014000457, "Law", "2013-12-15", false, false, false,
-  .leaf⟩
-
-def d2014000458 : Doc := ⟨2014000458, 2014000458, "Law", "2007-01-26", false, false, false,
-  .leaf⟩
-
-def d2014000459 : Doc := ⟨2014000459, 2014000459, "Royal decree", "2014-04-25", true, true, false,
-  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
 end BeLaw.Refli.D

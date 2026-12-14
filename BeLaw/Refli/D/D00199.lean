@@ -3,6 +3,15 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d1995051653 : Doc := ⟨1995051653, 1995051653, "Ministerial order, issuer unclassified", "1995-05-16", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
+
+def d1995051654 : Doc := ⟨1995051654, 1995051654, "Flanders order", "1995-05-16", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
+
+def d1995051655 : Doc := ⟨1995051655, 1995051655, "Flanders order", "1995-05-16", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
+
 def d1995051656 : Doc := ⟨1995051656, 1995051656, "Flanders order", "1995-05-16", false, true, false,
   .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
@@ -1497,14 +1506,5 @@ def d1996007142 : Doc := ⟨1996007142, 1996007142, "Royal decree", "1996-06-19"
 
 def d1996007149 : Doc := ⟨1996007149, 1996007149, "Ministerial order, issuer unclassified", "1996-07-10", false, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
-
-def d1996007154 : Doc := ⟨1996007154, 1996007154, "Ministerial order, issuer unclassified", "1996-07-22", false, true, false,
-  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
-
-def d1996007161 : Doc := ⟨1996007161, 1996007161, "Ministerial order, issuer unclassified", "1996-08-06", false, false, false,
-  .leaf⟩
-
-def d1996007178 : Doc := ⟨1996007178, 1996007178, "Royal decree", "1996-09-02", true, false, false,
-  .leaf⟩
 
 end BeLaw.Refli.D

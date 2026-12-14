@@ -3,6 +3,15 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d1995031363 : Doc := ⟨1995031363, 1995031363, "Brussels government order", "1995-04-13", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
+
+def d1995031369 : Doc := ⟨1995031369, 1995031369, "Order", "1995-05-09", false, false, false,
+  .leaf⟩
+
+def d1995031370 : Doc := ⟨1995031370, 1995031370, "Order", "1995-05-09", false, false, false,
+  .leaf⟩
+
 def d1995031371 : Doc := ⟨1995031371, 1995031371, "Order", "1995-05-09", false, false, false,
   .leaf⟩
 
@@ -1501,14 +1510,5 @@ def d1995051551 : Doc := ⟨1995051551, 1995051551, "German-speaking Community g
 
 def d1995051652 : Doc := ⟨1995051652, 1995051652, "French Community government order", "1995-05-16", false, false, false,
   .leaf⟩
-
-def d1995051653 : Doc := ⟨1995051653, 1995051653, "Ministerial order, issuer unclassified", "1995-05-16", false, true, false,
-  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
-
-def d1995051654 : Doc := ⟨1995051654, 1995051654, "Flanders order", "1995-05-16", false, true, false,
-  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
-
-def d1995051655 : Doc := ⟨1995051655, 1995051655, "Flanders order", "1995-05-16", false, true, false,
-  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
 end BeLaw.Refli.D
