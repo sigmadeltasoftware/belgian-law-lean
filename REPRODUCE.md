@@ -292,6 +292,13 @@ python3 -m tools.sources.etaamb_catalog collect --from 2020-10-01 \
 python3 -m tools.sources.etaamb_catalog compare cache/etaamb-2012-06_2013-07-fr.csv \
   cache/etaamb-2020-10_2021-10-fr.csv \
   --previous data/etaamb-orders.csv.gz --db cache/search.sqlite --out data/etaamb-orders.csv.gz
+python3 -m tools.sources.etaamb_catalog collect --from 2013-08-01 \
+  --through 2014-06-30 --language fr --out cache/etaamb-2013-08_2014-06-fr.csv
+python3 -m tools.sources.etaamb_catalog collect --from 2021-11-01 \
+  --through 2022-08-31 --language fr --out cache/etaamb-2021-11_2022-08-fr.csv
+python3 -m tools.sources.etaamb_catalog compare cache/etaamb-2013-08_2014-06-fr.csv \
+  cache/etaamb-2021-11_2022-08-fr.csv \
+  --previous data/etaamb-orders.csv.gz --db cache/search.sqlite --out data/etaamb-orders.csv.gz
 python3 -m tools.sources.etaamb_catalog generate data/etaamb-orders.csv.gz
 ```
 
