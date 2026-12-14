@@ -9,7 +9,7 @@ Belgian law as Lean 4 data:
   Flemish law, with their typed relations, as they were on 2026-12-09.
 - **[Gallilex](https://gallilex.cfwb.be)**, the legislation of the French Community:
   27,765 normative texts, with their typed relations.
-- **[Lex Iterata](https://refli.be/fr/lex)**: 222,995 publication identifiers
+- **[Lex Iterata](https://refli.be/fr/lex)**: 222,996 publication identifiers
   beyond the Justel primary-legislation copy. The catalog includes federal, regional and community
   orders and decrees.
 
@@ -169,7 +169,7 @@ The adapter is `tools/sources/legalize.py`.
 The copy contributes **17,744** acts. Verified dossiers from
 Lex Iterata and reviewed official sources add **2,109** citation targets with
 **14,984** relations. Verified locators resolve
-**14,554** to an article and
+**14,577** to an article and
 **59** to a judgment disposition and
 **54** to a Gazette notice passage. Reviewed corrections account
 for 565 restored relations and preserve the original citation
@@ -177,9 +177,9 @@ kind. Each correction records its source in [the dossier corrections](data/juste
 Additional headings are recorded with their source and checksum in the
 [article evidence](data/justel-article-evidence.json).
 The [unmatched citations](results/justel/unmatched_articles.csv.gz) list the
-317 restored relations still awaiting a verified provision.
+294 restored relations still awaiting a verified provision.
 
-- The combined Justel namespace holds 379,977 article nodes.
+- The combined Justel namespace holds 379,992 article nodes.
   3,263 article headings repeat a label of the same act. The first one counts.
 - A Justel act has one machine-readable reference: the amendment note, for example
   `<L 2003-01-23/42, art. 62, …>`. It cites an act by its dossier number and one article of that
@@ -196,7 +196,7 @@ The [unmatched citations](results/justel/unmatched_articles.csv.gz) list the
 | Class | Relations |
 |---|---:|
 | Target act is not in the index | **0** |
-| Target act has no imported article structure | 950 |
+| Target act has no imported article structure | 927 |
 | No such article in the target act | **1,566** |
 
 **Most entries of "no such article" are not errors in the law.** Justel shows an amending act
@@ -276,7 +276,7 @@ and with the number that the source states.
 0 archive records lack a confirmed publication identifier.
 The [category counts](results/refli/counts.json) include federal, regional and community orders.
 
-The catalog has 126,423 verified dossiers and 108,622
+The catalog has 126,423 verified dossiers and 108,795
 publications with article headings. Confirmed ELI records use the ELI act date. Gazette records
 with an unknown act date leave that field empty. The `inForce` flag remains false because the
 import establishes publication and article structure. For alphanumeric identifiers,

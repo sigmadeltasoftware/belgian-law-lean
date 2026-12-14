@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,554 resolve to an article, 59 to a Constitutional Court disposition, and
+14,577 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 48 links to provisions marked as historical because they were repealed or annulled.
-The remaining 317 relations across 224 publications retain their publication
+The remaining 294 relations across 214 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -166,6 +166,14 @@ foreign workers. The 1999 law expressly repealed that decree.
 [1993 amendments](https://refli.be/fr/lex/1993012317) ·
 [1999 repeal](https://etaamb.openjustice.be/fr/loi-du-30-avril-1999_n1999012338.html) ·
 [1985 judicial service amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1985/06/12/23959.pdf#page=1)
+
+Nine original Gazette scans and an original Wallex order verified another
+23 citations. The texts include amendments on provincial clerks, peripheral
+federations, hospital services, port employment and Walloon hunting law.
+[Provincial clerks](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1973/05/16/39166.pdf#page=3) ·
+[Peripheral federations](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1976/01/23/37017.pdf#page=2) ·
+[Hospital services](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1982/07/27/29211.pdf#page=4) ·
+[Walloon hunting order](https://wallex.wallonie.be/contents/acts/2/2817/1.html)
 
 ## Official catalog comparison
 
