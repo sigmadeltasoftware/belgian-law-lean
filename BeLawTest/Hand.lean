@@ -49,4 +49,12 @@ theorem art_nr_faults : artNrFaults index artRels = [16] := by decide +kernel
 theorem art_not_live : artNotLive index artRels = [17] := by decide +kernel
 theorem art_old_ver : artOldVer index artRels = [15, 18] := by decide +kernel
 
+def disposition : Node := ⟨"disposition", "1.a", 9, 0, false, [], 0⟩
+def judgment : Doc := ⟨20, 2000000020, "Judgment", "2009-05-08", false, true, false,
+  .node .leaf disposition .leaf⟩
+def judgmentRef : ArtRel := ⟨21, 5, 0, 20, 1, judgment, 9, 0, "1.a", 1⟩
+
+example : artFaults index [judgmentRef] = [] ∧ artNrFaults index [judgmentRef] = [] ∧
+    artNotLive index [judgmentRef] = [] := by decide +kernel
+
 end BeLawTest

@@ -8,11 +8,47 @@
     ]
   },
   {
+    "identifier": "1935070950",
+    "url": "https://refli.be/fr/lex/1935070950",
+    "sha256": "17bfe3c8ce08ecb20f09a82bf7e1d3417bc7eef0c0970afab0086f033bf0b537",
+    "historical_articles": [
+      "14",
+      "26",
+      "34"
+    ]
+  },
+  {
     "identifier": "1959052901",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1000722/VolledigDocument",
     "sha256": "9c4a03b803f34cca814059ea0b870095d87182525f3dcc60a3e7e375bea92337",
     "articles": [
       "12"
+    ]
+  },
+  {
+    "identifier": "1967102410",
+    "url": "https://refli.be/fr/lex/1967102410",
+    "sha256": "fc7f84b71e8d37c24ad7eb4d9071674961fb0fcec46e6d05a43084141d63afac",
+    "historical_articles": [
+      "4",
+      "5",
+      "5bis",
+      "6",
+      "10",
+      "11",
+      "12",
+      "13",
+      "18",
+      "22ter",
+      "37bis"
+    ]
+  },
+  {
+    "identifier": "1967111030",
+    "url": "https://refli.be/fr/lex/1967111030",
+    "sha256": "db8a0e5f0e7450cce71a75680b82d22a7835afd9e1cb2736608fbec8baa1f7fd",
+    "historical_articles": [
+      "42"
     ]
   },
   {
@@ -32,6 +68,25 @@
       "11",
       "12",
       "13"
+    ]
+  },
+  {
+    "identifier": "1978102310",
+    "url": "https://refli.be/fr/lex/1978102310",
+    "sha256": "bbee5c7dedb4350c9518ee0aa4b6fb33ac8e0ae2066e047a2f82d7d60115beed",
+    "historical_articles": [
+      "11bis",
+      "12bis",
+      "15bis",
+      "15ter"
+    ]
+  },
+  {
+    "identifier": "1983021335",
+    "url": "https://refli.be/fr/lex/1983021335",
+    "sha256": "f6adda92630e56ef9c21013b37bfe7485839027c960e6a5392910aa16763cb4f",
+    "historical_articles": [
+      "6"
     ]
   },
   {
@@ -352,6 +407,22 @@
       "15",
       "19",
       "22"
+    ]
+  },
+  {
+    "identifier": "1988029456",
+    "url": "https://refli.be/fr/lex/1988029456",
+    "sha256": "3a7a34c15b5da1b5df586a6f5a195597e85adc79dc07963ec11f7822d43b62a1",
+    "historical_articles": [
+      "2"
+    ]
+  },
+  {
+    "identifier": "1988029458",
+    "url": "https://refli.be/fr/lex/1988029458",
+    "sha256": "07bd07916db2fdf6fb03d2e34f31f229be9055b93a4e3f07d968fecefa37b1bf",
+    "historical_articles": [
+      "3"
     ]
   },
   {
@@ -870,6 +941,17 @@
     ]
   },
   {
+    "identifier": "1992027347",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1992/08/28_1.pdf#page=30",
+    "sha256": "9db62e3d6f99f23abc1f795b3fb09ebbc5e3f299fac66754c4eac9caa7106fb8",
+    "articles": [
+      "unique"
+    ],
+    "aliases": {
+      "1": "unique"
+    }
+  },
+  {
     "identifier": "1992031284",
     "url": "https://www.ejustice.just.fgov.be/mopdf/1992/08/19_1.pdf#page=26",
     "sha256": "a43659852c54c54351c18ee26c85e3d07e69861114b052183ffcfb00fd9fe5b9",
@@ -1074,6 +1156,14 @@
     ]
   },
   {
+    "identifier": "1999035663",
+    "url": "https://refli.be/fr/lex/1999035663",
+    "sha256": "d409ba945a35db2748d64e1863da18beae89cf3eb8e92bd8996aaede65400525",
+    "historical_articles": [
+      "2"
+    ]
+  },
+  {
     "identifier": "2004036047",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1013198/VolledigDocument",
     "sha256": "782569b3cb6b821d795fab518bd91429d3784d3e090503df4957bbde52d13ee3",
@@ -1178,6 +1268,40 @@
     ]
   },
   {
+    "identifier": "2021205921",
+    "url": "https://fr.const-court.be/public/f/2021/2021-177f.pdf#page=116",
+    "sha256": "870016076d08773f4269792fa262a70ac065d802b73373bece86ba980fb6e638",
+    "dispositions": [
+      "dispositif"
+    ],
+    "aliases": {
+      "M": "dispositif"
+    }
+  },
+  {
+    "identifier": "2021206151",
+    "url": "https://fr.const-court.be/public/f/2021/2021-187f.pdf#page=28",
+    "sha256": "5cc9c45e630b56c33ad6c7568b42f5d8f7dff5830f382034b6e1e5833196abcd",
+    "dispositions": [
+      "dispositif"
+    ],
+    "aliases": {
+      "M": "dispositif"
+    }
+  },
+  {
+    "identifier": "2023201155",
+    "url": "https://fr.const-court.be/public/f/2023/2023-026f.pdf#page=143",
+    "sha256": "42aea930fd4cfcc6aecd39b9d19e09a98288c717ebb352a788395dc68e393a5b",
+    "dispositions": [
+      "dispositif",
+      "1.a"
+    ],
+    "aliases": {
+      "M": "dispositif"
+    }
+  },
+  {
     "identifier": "2024006530",
     "url": "https://refli.be/nl/lex/2024006530",
     "sha256": "aff89ec37ee9334212e2e0488df73423fd73637da2e24f8ceb1376a55ce4ab37",
@@ -1202,6 +1326,50 @@
     "articles": [
       "1"
     ]
+  },
+  {
+    "identifier": "2025001125",
+    "url": "https://fr.const-court.be/public/f/2025/2025-003f.pdf#page=36",
+    "sha256": "c76692be7d0b079b87b64dd2be62416789675b05cbd5ab6ba577383501ea7d28",
+    "dispositions": [
+      "annule"
+    ],
+    "aliases": {
+      "1": "annule"
+    }
+  },
+  {
+    "identifier": "2025001607",
+    "url": "https://fr.const-court.be/public/f/2025/2025-008f.pdf#page=27",
+    "sha256": "9e2209e3e2d63d6f95aa49026766b82e224a1469baf669244873a51daf748bfc",
+    "dispositions": [
+      "dispositif"
+    ],
+    "aliases": {
+      "M": "dispositif"
+    }
+  },
+  {
+    "identifier": "2025002691",
+    "url": "https://fr.const-court.be/public/f/2025/2025-045f.pdf#page=17",
+    "sha256": "4269974ed6db37703da5aec8f64b8bfc7682f9b620bf77e4b712f8b225551ea0",
+    "dispositions": [
+      "dispositif"
+    ],
+    "aliases": {
+      "M": "dispositif"
+    }
+  },
+  {
+    "identifier": "2025003604",
+    "url": "https://fr.const-court.be/public/f/2025/2025-066f.pdf#page=13",
+    "sha256": "5ddc0defa617cad9828d6f4e76da839f2ed692780e89a4bcc5435df7c1ceb18c",
+    "dispositions": [
+      "dispositif"
+    ],
+    "aliases": {
+      "M": "dispositif"
+    }
   },
   {
     "identifier": "2025203757",

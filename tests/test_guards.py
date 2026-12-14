@@ -297,7 +297,7 @@ class Readme(unittest.TestCase):
             self.assertIn("8092d7344a39", justel, "the commit of the copy")
             self.assertIn("amending articles", justel, "the README explains the art_faults class of Justel")
             self.assertIn("plain line", justel, "the README names the entries that come from the copy")
-            self.assertIn("0 restored relations still awaiting article verification", justel)
+            self.assertIn("0 restored relations still awaiting a verified provision", justel)
             self.assertNotIn("cannot tell", justel)
             gallilex = out.split("## Gallilex")[1].split("\n## ")[0]
             self.assertIn("10 seconds", gallilex)

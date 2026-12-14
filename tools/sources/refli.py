@@ -144,7 +144,7 @@ def parse_index(page: str, category: str, year: int) -> list[Entry]:
     return entries
 
 
-def detail_articles(identifier: str, page: str, language: str) -> tuple[str, ...]:
+def detail_articles(identifier: str, page: str, language: str, *, historical=False) -> tuple[str, ...]:
     """Read article headings from a consolidated page that confirms the publication number."""
     number, text, consolidated = {
         "fr": ("Numéro", "Texte", "Consolidé,"),
@@ -157,7 +157,8 @@ def detail_articles(identifier: str, page: str, language: str) -> tuple[str, ...
         return ()
     labels = []
     for label, following in ARTICLE.findall(page):
-        if re.match(r"\s*\(?(?:abrogé|opgeheven)\b", plain(following), re.I):
+        repealed = bool(re.match(r"\s*\(?(?:abrogé|opgeheven)\b", plain(following), re.I))
+        if repealed != historical:
             continue
         label = norm_label(re.sub(r"^1ste\b", "1", plain(label), flags=re.I))
         if label:
@@ -241,19 +242,45 @@ def read_corrections(path: Path) -> tuple[dict[tuple[int, str], int], tuple[Entr
     return corrections, tuple(notices.values())
 
 
-def read_article_evidence(path: Path) -> dict[str, tuple[str, ...]]:
-    evidence = defaultdict(dict)
+@dataclass(frozen=True)
+class ArticleEvidence:
+    articles: tuple[str, ...] = ()
+    historical_articles: tuple[str, ...] = ()
+    dispositions: tuple[str, ...] = ()
+    aliases: tuple[tuple[str, str], ...] = ()
+
+
+def read_article_evidence(path: Path) -> dict[str, ArticleEvidence]:
+    evidence = {}
     sources = set()
+
+    def valid_label(label):
+        return isinstance(label, str) and bool(label) and label == norm_label(label)
+
     for row in json.loads(path.read_text(encoding="utf-8")):
-        identifier, url, labels = row["identifier"], row["url"], row["articles"]
+        identifier, url = row["identifier"], row["url"]
+        groups = [row.get(key, []) for key in ("articles", "historical_articles", "dispositions")]
+        aliases = row.get("aliases", {})
         if (not re.fullmatch(IDENTIFIER, identifier) or (identifier, url) in sources
                 or not re.fullmatch(r"https://[^\s]+", url) or not re.fullmatch(r"[a-f0-9]{64}", row["sha256"])
-                or not isinstance(labels, list) or not labels
-                or any(not isinstance(label, str) or not label or label != norm_label(label) for label in labels)):
+                or not any(groups) or any(not isinstance(g, list) or not all(map(valid_label, g)) for g in groups)
+                or not isinstance(aliases, dict)
+                or any(not valid_label(label) or not valid_label(target)
+                       or any(label in g for g in groups) or not any(target in g for g in groups)
+                       for label, target in aliases.items())):
             raise ValueError(f"{path}: invalid article evidence for {identifier}")
         sources.add((identifier, url))
-        evidence[identifier].update(dict.fromkeys(labels))
-    return {identifier: tuple(labels) for identifier, labels in evidence.items()}
+        previous = evidence.get(identifier, ArticleEvidence())
+        mappings = dict(previous.aliases)
+        if any(label in mappings and mappings[label] != target for label, target in aliases.items()):
+            raise ValueError(f"{path}: conflicting article aliases for {identifier}")
+        mappings.update(aliases)
+        article, history, decision = (tuple(dict.fromkeys(old + tuple(new))) for old, new in
+                                     zip((previous.articles, previous.historical_articles, previous.dispositions), groups))
+        if set(decision).intersection(article + history):
+            raise ValueError(f"{path}: conflicting provision kinds for {identifier}")
+        evidence[identifier] = ArticleEvidence(article, history, decision, tuple(mappings.items()))
+    return evidence
 
 
 def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=None, *, article_evidence=None) -> Snapshot:
@@ -276,7 +303,7 @@ def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=
     if correction_targets - supplemental.keys():
         raise ValueError("reviewed dossier correction names a publication outside both sources")
 
-    documents, labels, relations = {}, {}, []
+    documents, labels, aliases, relations = {}, {}, {}, []
     for relation in snapshot.art_rels:
         matches = evidence.get(relation.target)
         entry = choose_evidence(matches, relation.rtype_name) if matches else None
@@ -287,14 +314,28 @@ def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=
                 doc = primary.get(sid)
                 if doc is None:
                     publication = entry or supplemental[sid]
-                    articles = publication.articles + article_evidence.get(publication.identifier, ())
-                    doc = replace(publication, articles=tuple(dict.fromkeys(articles))).document()
+                    reviewed = article_evidence.get(publication.identifier, ArticleEvidence())
+                    articles = tuple(dict.fromkeys(publication.articles + reviewed.articles))
+                    historical = tuple(label for label in reviewed.historical_articles if label not in articles)
+                    if set(reviewed.dispositions).intersection(articles + historical):
+                        raise ValueError(f"{publication.identifier}: conflicting provision kinds")
+                    doc = replace(publication, articles=articles).document()
+                    kinds = tuple(("article", label) for label in historical) + tuple(
+                        ("disposition", label) for label in reviewed.dispositions)
+                    nodes = doc.nodes + tuple(Node(i, kind, label, 0, False, (), 0) for i, (kind, label) in
+                                              enumerate(kinds, len(doc.nodes) + 1))
+                    doc = replace(doc, nodes=nodes, has_content=bool(nodes))
                     documents[sid] = doc
+                    aliases[sid] = dict(reviewed.aliases)
                 by_label = {}
                 for node in doc.nodes:
                     by_label.setdefault(node.label, node.sid)
                 labels[sid] = by_label
-            relation = replace(relation, target=sid, art=labels[sid].get(relation.nr, 0))
+            canonical = relation.nr
+            if canonical not in labels[sid]:
+                canonical = aliases.get(sid, {}).get(canonical, canonical)
+            art = labels[sid].get(canonical, 0)
+            relation = replace(relation, target=sid, art=art, nr=canonical if art else relation.nr)
         relations.append(relation)
     all_docs = primary.keys() | documents.keys()
     replaced = {before.target for before, after in zip(snapshot.art_rels, relations)

@@ -183,8 +183,8 @@ def artRels : List ArtRel := [
   ⟨38102, 21, 0, 1963080914, 7520, D.d1963080914, 7, 0, "122", 224⟩,
   ⟨38103, 21, 0, 1963080914, 7520, D.d1963080914, 33, 0, "151", 196⟩,
   ⟨38104, 21, 0, 1963080914, 7520, D.d1963080914, 174, 0, "34septies", 157⟩,
-  ⟨38105, 154286938, 0, 1967102410, 10208, D.d1967102410, 0, 0, "5bis", 0⟩,
-  ⟨38106, 154286938, 0, 1967102410, 10208, D.d1967102410, 0, 0, "22ter", 0⟩,
+  ⟨38105, 154286938, 0, 1967102410, 10208, D.d1967102410, 91, 0, "5bis", 23⟩,
+  ⟨38106, 154286938, 0, 1967102410, 10208, D.d1967102410, 98, 0, "22ter", 95⟩,
   ⟨38107, 154287191, 0, 1982001478, 17072, D.d1982001478, 0, 0, "6", 0⟩,
   ⟨38108, 21, 0, 1985021271, 1776, D.d1985021271, 10, 0, "10", 80⟩,
   ⟨38109, 21, 0, 1971041001, 4752, D.d1971041001, 21, 0, "15", 120⟩,
@@ -486,13 +486,13 @@ theorem C00095_art_doc_faults_95 : artDocFaults index artRels = [] := by
 theorem C00095_art_no_content_95 : artNoContent index artRels = [38034, 38070, 38071, 38072, 38107, 38142, 38143, 38210, 38211, 38212, 38213, 38214, 38215, 38216, 38217, 38218, 38219, 38224, 38377, 38378, 38379, 38386, 38396, 38398] := by
   decide +kernel
 
-theorem C00095_art_faults_95 : artFaults index artRels = [38002, 38008, 38105, 38106, 38255, 38273, 38277] := by
+theorem C00095_art_faults_95 : artFaults index artRels = [38002, 38008, 38255, 38273, 38277] := by
   decide +kernel
 
 theorem C00095_art_nr_faults_95 : artNrFaults index artRels = [] := by
   decide +kernel
 
-theorem C00095_art_not_live_95 : artNotLive index artRels = [] := by
+theorem C00095_art_not_live_95 : artNotLive index artRels = [38105, 38106] := by
   decide +kernel
 
 theorem C00095_art_old_ver_95 : artOldVer index artRels = [] := by

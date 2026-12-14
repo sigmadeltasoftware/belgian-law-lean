@@ -114,6 +114,9 @@ headings when supplied. Archive records must agree with their official ELI or Ga
 link. Reviewed dossier corrections are in `data/justel-dossier-corrections.json`.
 This file also holds identifiers and article headings verified in individual Justel browser lookups
 for publications outside the archive.
+The article evidence manifest records source URLs and checksums for reviewed
+headings, repealed articles, and judgment dispositions. Its aliases preserve
+the connection between the original Justel label and the verified heading.
 The Justel generator writes a report of unresolved dossier-and-kind pairs.
 
 To regenerate the two affected Lean namespaces using the committed primary copy and supplement:

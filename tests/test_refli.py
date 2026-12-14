@@ -5,6 +5,53 @@ from tools.sources import legalize, refli
 
 
 class Coverage(unittest.TestCase):
+    def test_verified_locators_preserve_the_label_and_kind_of_their_publication(self):
+        import json
+        from pathlib import Path
+        import tempfile
+        from tools.generate import classify, write_lean
+
+        entries = (
+            refli.Entry("2024000042", "2024-01-05", "Law", "", "2024-01-05/03", ("2",)),
+            refli.Entry("2024000043", "2024-01-05", "Law", "", "2024-01-05/04", ("unique",)),
+            refli.Entry("2024000044", "2024-01-05", "Gazette publication", "", "2024-01-05/05"),
+        )
+        rows = [
+            {"identifier": "2024000042", "articles": ["unique"], "aliases": {"1": "unique"},
+             "historical_articles": ["2", "3"]},
+            {"identifier": "2024000044", "dispositions": ["dispositif"], "aliases": {"M": "dispositif"}},
+        ]
+        for row in rows:
+            row.update(url="https://example.test/verified", sha256="a" * 64)
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "evidence.json"
+            path.write_text(json.dumps(rows))
+            evidence = refli.read_article_evidence(path)
+            rows[1]["aliases"]["M"] = "absent"
+            path.write_text(json.dumps(rows))
+            with self.assertRaisesRegex(ValueError, "invalid article evidence"):
+                refli.read_article_evidence(path)
+
+        docket, other, decision = (legalize.dossier_code(e.dossier) for e in entries)
+        relations = tuple(ArtRelation(i, 1, 0, 1, kind, target, 0, 0, label)
+                          for i, (kind, target, label) in enumerate(
+                              (("L", docket, "1"), ("L", docket, "2"), ("L", docket, "3"),
+                               ("L", other, "1"), ("ACC", decision, "M")), 1))
+        base = Snapshot("justel", "2026-12-14", (docket, other, decision), (), (), relations, 5)
+        result = refli.attach_evidence(base, entries, article_evidence=evidence)
+        self.assertEqual([(r.nr, bool(r.art)) for r in result.art_rels],
+                         [("unique", True), ("2", True), ("3", True), ("1", False), ("dispositif", True)])
+        kinds = {doc.sid: [n.kind for n in doc.nodes] for doc in result.documents}
+        self.assertEqual(kinds[2024000044], ["disposition"])
+        faults = classify(result)
+        self.assertEqual([r.rid for r in faults["art_faults"]], [4])
+        self.assertEqual([r.rid for r in faults["art_not_live"]], [3])
+        with tempfile.TemporaryDirectory() as work:
+            root = Path(work)
+            write_lean(result, root)
+            generated = (root / "BeLaw/Justel/C/C00000.lean").read_text()
+            self.assertIn('D.d2024000044, 1, 0, "dispositif", 1⟩', generated)
+
     def test_official_supplement_requires_the_same_numac_in_both_sources(self):
         import json
         from pathlib import Path
@@ -37,7 +84,8 @@ class Coverage(unittest.TestCase):
                               ((cited, "1"), (cited, "2"), (cited, "3"), (primary.sid, "4")), 1))
         base = Snapshot("justel", "2024-01-06", (primary.sid, cited), (primary,), (), relations, 3)
         result = refli.attach_evidence(base, entries, article_evidence={
-            "2024000002": ("2", "1"), "2024000003": ("3",), "2024000005": ("4",),
+            "2024000002": refli.ArticleEvidence(("2", "1")), "2024000003": refli.ArticleEvidence(("3",)),
+            "2024000005": refli.ArticleEvidence(("4",)),
         })
         self.assertEqual(result.documents[0], primary)
         self.assertEqual([node.label for node in result.documents[1].nodes], ["1", "2"])
@@ -50,6 +98,7 @@ class Coverage(unittest.TestCase):
 <p id="art-1"><span class="article">Artikel 1.</span>Tekst</p>
 <p id="art-2"><span class="article">Art. 2.</span>(Opgeheven)</p>"""
         self.assertEqual(refli.detail_articles("2024000042", detail, "nl"), ("1",))
+        self.assertEqual(refli.detail_articles("2024000042", detail, "nl", historical=True), ("2",))
         self.assertEqual(refli.detail_articles("2024000042", detail.replace("Geconsolideerd,", "Origineel,"), "nl"), ())
         with self.assertRaisesRegex(ValueError, "does not confirm"):
             refli.detail_articles("2024000043", detail, "nl")

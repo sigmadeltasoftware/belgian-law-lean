@@ -31,7 +31,7 @@ def T.at {α : Type} : T α → Nat → Option α
     else if c % 2 == 0 then T.at l (c / 2) else T.at r (c / 2)
 
 /-- One structural element of a document.
-    - `kind`: `"heading"` or `"article"`.
+    - `kind`: `"heading"`, `"article"` or `"disposition"`.
     - `label`: the label as printed (`"TITEL I. ALGEMENE BEPALINGEN"`, `"1.1.1."`).
     - `sid`: the id of the element in the source.
     - `parent`: heap code of the heading that contains it, `0` = the document.
@@ -70,7 +70,7 @@ structure DocRel where
   tgt : Nat
   ipos : Nat
 
-/-- A relation to one version of one article. `hostVer` is the article version that is the
+/-- A relation to an article version or a judgment disposition. `hostVer` is the article version that is the
     host, `0` if the host is a document. `doc` is the data of the target document, `art` and
     `ver` the source ids of the target article and version, `nr` the article number that the
     relation states, `pos` the claimed heap code of the article in `doc.nodes`. -/
@@ -102,12 +102,12 @@ def docFaults (index : T Nat) : List DocRel → List Nat
 def ArtRel.docOk (index : T Nat) (q : ArtRel) : Bool :=
   BeLaw.docOk index q.tgt q.ipos && q.doc.sid == q.tgt
 
-/-- The article node that `q` claims: an article at `q.pos` with source id `q.art`.
+/-- The provision that `q` claims: an article or disposition at `q.pos` with source id `q.art`.
     The version `q.ver` is not compared with `versions`: the source lists only the versions in
     force, so an older version is not in the data. `artOldVer` reports that case. -/
 def ArtRel.hit (q : ArtRel) : Option Node :=
   match q.doc.nodes.at q.pos with
-  | some x => if x.kind == "article" && x.sid == q.art then some x else none
+  | some x => if (x.kind == "article" || x.kind == "disposition") && x.sid == q.art then some x else none
   | none => none
 
 /-- The ids of the relations for which `p` is true, in order. -/
@@ -123,7 +123,7 @@ def artDocFaults (index : T Nat) : List ArtRel → List Nat :=
 def artNoContent (index : T Nat) : List ArtRel → List Nat :=
   pick fun q => q.docOk index && !q.doc.hasContent
 
-/-- Article relations into a document with content that has no such article. -/
+/-- Provision relations into a document with content that has no such provision. -/
 def artFaults (index : T Nat) : List ArtRel → List Nat :=
   pick fun q => q.docOk index && q.doc.hasContent && q.hit.isNone
 
@@ -139,7 +139,7 @@ def artNrFaults (index : T Nat) : List ArtRel → List Nat :=
 def artNotLive (index : T Nat) : List ArtRel → List Nat :=
   pick fun q => q.docOk index && q.doc.hasContent &&
     match q.hit with
-    | some x => !x.live
+    | some x => x.kind == "article" && !x.live
     | none => false
 
 /-- Article relations that resolve to a live article, but name a version that is not the
@@ -147,7 +147,7 @@ def artNotLive (index : T Nat) : List ArtRel → List Nat :=
 def artOldVer (index : T Nat) : List ArtRel → List Nat :=
   pick fun q => q.docOk index && q.doc.hasContent &&
     match q.hit with
-    | some x => x.live && x.cur != q.ver
+    | some x => x.kind == "article" && x.live && x.cur != q.ver
     | none => false
 
 end BeLaw

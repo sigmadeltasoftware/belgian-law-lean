@@ -75,14 +75,14 @@ def d2021204263 : Doc := ⟨2021204263, 2021204263, "Royal decree", "2021-08-29"
 def d2021205647 : Doc := ⟨2021205647, 2021205647, "Royal decree", "2021-11-26", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2021205921 : Doc := ⟨2021205921, 2021205921, "Gazette publication", "", false, false, false,
-  .leaf⟩
+def d2021205921 : Doc := ⟨2021205921, 2021205921, "Gazette publication", "", false, true, false,
+  .node .leaf ⟨"disposition", "dispositif", 1, 0, false, [], 0⟩ .leaf⟩
 
 def d2021205997 : Doc := ⟨2021205997, 2021205997, "German-speaking Community ministerial order", "2021-11-23", false, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))⟩
 
 def d2021206151 : Doc := ⟨2021206151, 2021206151, "Gazette publication", "", false, true, false,
-  .node .leaf ⟨"article", "21", 1, 0, true, [], 0⟩ .leaf⟩
+  .node (.node .leaf ⟨"article", "21", 1, 0, true, [], 0⟩ .leaf) ⟨"disposition", "dispositif", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2022015068 : Doc := ⟨2022015068, 2022015068, "Brussels government order", "2022-06-23", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩

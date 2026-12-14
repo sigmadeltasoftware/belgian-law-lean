@@ -15,6 +15,40 @@ WALLEX = {
     "1992025226": "https://wallex.wallonie.be/contents/acts/8/8317/1.html?doc=428",
     "2009203647": "https://wallex.wallonie.be/eli/arrete/2009/05/27/2009203647/2009/07/01",
 }
+
+# The decree has one operative article. Articles 32.2–32.19 are quoted
+# insertions into the 1978 law. The Justel notes cite the sole article as 1.
+REVIEWED_LOCATORS = [
+    {"identifier": "1992027347", "url": "https://www.ejustice.just.fgov.be/mopdf/1992/08/28_1.pdf#page=30",
+     "sha256": "9db62e3d6f99f23abc1f795b3fb09ebbc5e3f299fac66754c4eac9caa7106fb8",
+     "articles": ["unique"], "aliases": {"1": "unique"}},
+    # Each NUMAC is the Gazette excerpt of the matching judgment. The heading
+    # "Par ces motifs" identifies the disposition when Justel uses its M placeholder.
+    {"identifier": "2021205921", "url": "https://fr.const-court.be/public/f/2021/2021-177f.pdf#page=116",
+     "sha256": "870016076d08773f4269792fa262a70ac065d802b73373bece86ba980fb6e638",
+     "dispositions": ["dispositif"], "aliases": {"M": "dispositif"}},
+    {"identifier": "2021206151", "url": "https://fr.const-court.be/public/f/2021/2021-187f.pdf#page=28",
+     "sha256": "5cc9c45e630b56c33ad6c7568b42f5d8f7dff5830f382034b6e1e5833196abcd",
+     "dispositions": ["dispositif"], "aliases": {"M": "dispositif"}},
+    {"identifier": "2023201155", "url": "https://fr.const-court.be/public/f/2023/2023-026f.pdf#page=143",
+     "sha256": "42aea930fd4cfcc6aecd39b9d19e09a98288c717ebb352a788395dc68e393a5b",
+     "dispositions": ["dispositif", "1.a"], "aliases": {"M": "dispositif"}},
+    # Every cited change is in the annulled Brussels ordinance. The first
+    # unnumbered operative clause starts with "annule".
+    {"identifier": "2025001125", "url": "https://fr.const-court.be/public/f/2025/2025-003f.pdf#page=36",
+     "sha256": "c76692be7d0b079b87b64dd2be62416789675b05cbd5ab6ba577383501ea7d28",
+     "dispositions": ["annule"], "aliases": {"1": "annule"}},
+    {"identifier": "2025001607", "url": "https://fr.const-court.be/public/f/2025/2025-008f.pdf#page=27",
+     "sha256": "9e2209e3e2d63d6f95aa49026766b82e224a1469baf669244873a51daf748bfc",
+     "dispositions": ["dispositif"], "aliases": {"M": "dispositif"}},
+    {"identifier": "2025002691", "url": "https://fr.const-court.be/public/f/2025/2025-045f.pdf#page=17",
+     "sha256": "4269974ed6db37703da5aec8f64b8bfc7682f9b620bf77e4b712f8b225551ea0",
+     "dispositions": ["dispositif"], "aliases": {"M": "dispositif"}},
+    {"identifier": "2025003604", "url": "https://fr.const-court.be/public/f/2025/2025-066f.pdf#page=13",
+     "sha256": "5ddc0defa617cad9828d6f4e76da839f2ed692780e89a4bcc5435df7c1ceb18c",
+     "dispositions": ["dispositif"], "aliases": {"M": "dispositif"}},
+]
+
 REVIEWED_PUBLICATIONS = {
     # Original VAT Code, printed page 7069, under the repeal provisions.
     "1969070305": ("https://www.ejustice.just.fgov.be/mopdf/1969/07/17_1.pdf#page=25",
@@ -222,11 +256,16 @@ def collect(source, catalog, corrections, refli_pages, codex_cache, wallex_pages
         if before.target != after.target and not after.art and after.target in by_id:
             pending[by_id[after.target].identifier].add(after.nr)
 
-    def evidence(identifier, url, raw, headings):
+    def evidence(identifier, url, raw, headings, *, historical=()):
         articles = [label for label in dict.fromkeys(headings) if label in pending[identifier]]
-        if articles:
-            return {"identifier": identifier, "url": url, "sha256": sha256(raw).hexdigest(),
-                    "articles": articles}
+        repealed = [label for label in historical if label in pending[identifier]]
+        if articles or repealed:
+            row = {"identifier": identifier, "url": url, "sha256": sha256(raw).hexdigest()}
+            if articles:
+                row["articles"] = articles
+            if repealed:
+                row["historical_articles"] = repealed
+            return row
 
     for identifier in pending:
         for language in ("fr", "nl"):
@@ -234,8 +273,11 @@ def collect(source, catalog, corrections, refli_pages, codex_cache, wallex_pages
             if not path.is_file():
                 continue
             raw = path.read_bytes()
-            headings = refli.detail_articles(identifier, raw.decode("utf-8"), language)
-            if row := evidence(identifier, f"https://refli.be/{language}/lex/{identifier}", raw, headings):
+            page = raw.decode("utf-8")
+            headings = refli.detail_articles(identifier, page, language)
+            historical = refli.detail_articles(identifier, page, language, historical=True)
+            if row := evidence(identifier, f"https://refli.be/{language}/lex/{identifier}", raw, headings,
+                               historical=historical):
                 yield row
 
     for identifier, url in WALLEX.items():
@@ -253,6 +295,11 @@ def collect(source, catalog, corrections, refli_pages, codex_cache, wallex_pages
         articles = [label for label in headings if label in pending.get(identifier, ())]
         if articles:
             yield {"identifier": identifier, "url": url, "sha256": digest, "articles": articles}
+
+    for row in REVIEWED_LOCATORS:
+        labels = set(row.get("articles", ())) | set(row.get("dispositions", ())) | row.get("aliases", {}).keys()
+        if labels.intersection(pending.get(row["identifier"], ())):
+            yield row
 
     fetcher = Fetcher(codex_cache, min_interval=0, opener=gallilex._offline)
     for entry in codex.list_ids(fetcher):

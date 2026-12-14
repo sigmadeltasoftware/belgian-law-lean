@@ -5,23 +5,20 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations resolve to a publication. Of those,
-13,680 now resolve to an article, up from 13,526. The latest review restored
-154 article links using original Gazette issues. The verified headings include
-federal public-welfare decrees, apprenticeship laws and municipal-law amendments,
-as well as the Walloon decree on local-government oversight. The evidence manifest
-records the source URL and checksum.
-The remaining 1,304 relations retain their publication target and original
-article label. Their cited dossiers, publication IDs and relation IDs are in
-the unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
+13,735 resolve to an article and 59 resolve to a Constitutional Court disposition.
+The article total includes 28 links to provisions explicitly marked as repealed.
+The remaining 1,190 relations retain their publication target and original
+cited label. Their dossiers, publication IDs and relation IDs are in the
+unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
 [Justel counts](../results/justel/counts.json)
 
-Two verified publications account for 69 of these unresolved labels. The
-Gazette excerpt of Constitutional Court judgment 3/2025 has 42 citations to
-`1`, while the judgment uses paragraph numbers. The Walloon economic
-reorientation decree of 25 June 1992 has 27 citations to `1`, while its published
-heading is `Article unique`. Both sets retain their publication links.
-[Constitutional Court judgment](https://fr.const-court.be/ARR/3/2025) ·
+The Gazette excerpt of Constitutional Court judgment 3/2025 has 42 citations
+to `1`, which resolve to the operative clause annulling the Brussels ordinance.
+The Walloon economic reorientation decree of 25 June 1992 has 27 citations to
+`1`, which resolve to its published heading `Article unique`. The evidence
+manifest preserves the original citation labels, source links and checksums.
+[Constitutional Court judgment](https://fr.const-court.be/public/f/2025/2025-003f.pdf#page=36) ·
 [Walloon decree in the Gazette](https://www.ejustice.just.fgov.be/mopdf/1992/08/28_1.pdf#page=30)
 
 ## Official catalog comparison

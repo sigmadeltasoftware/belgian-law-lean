@@ -383,8 +383,8 @@ def artRels : List ArtRel := [
   ⟨49898, 21, 0, 1978080501, 8240, D.d1978080501, 1, 0, "40bis", 64⟩,
   ⟨49899, 21, 0, 1978080501, 8240, D.d1978080501, 1, 0, "40bis", 64⟩,
   ⟨49900, 154205969, 0, 1983021152, 15792, D.d1983021152, 6, 0, "6", 10⟩,
-  ⟨49901, 40119, 0, 1978102310, 17456, D.d1978102310, 0, 0, "15bis", 0⟩,
-  ⟨49902, 40119, 0, 1978102310, 17456, D.d1978102310, 0, 0, "15ter", 0⟩,
+  ⟨49901, 40119, 0, 1978102310, 17456, D.d1978102310, 37, 0, "15bis", 15⟩,
+  ⟨49902, 40119, 0, 1978102310, 17456, D.d1978102310, 38, 0, "15ter", 31⟩,
   ⟨49903, 21, 0, 1971063001, 6800, D.d1971063001, 1, 0, "1", 32⟩,
   ⟨49904, 21, 0, 1971063001, 6800, D.d1971063001, 2, 0, "1bis", 16⟩,
   ⟨49905, 21, 0, 1971063001, 6800, D.d1971063001, 3, 0, "11", 8⟩,
@@ -490,13 +490,13 @@ theorem C00124_art_doc_faults_124 : artDocFaults index artRels = [] := by
 theorem C00124_art_no_content_124 : artNoContent index artRels = [49796, 49877, 49912, 49913, 49914, 49939, 49940, 49941, 49942, 49943, 49944, 49958] := by
   decide +kernel
 
-theorem C00124_art_faults_124 : artFaults index artRels = [49880, 49901, 49902, 49955] := by
+theorem C00124_art_faults_124 : artFaults index artRels = [49880, 49955] := by
   decide +kernel
 
 theorem C00124_art_nr_faults_124 : artNrFaults index artRels = [] := by
   decide +kernel
 
-theorem C00124_art_not_live_124 : artNotLive index artRels = [] := by
+theorem C00124_art_not_live_124 : artNotLive index artRels = [49901, 49902] := by
   decide +kernel
 
 theorem C00124_art_old_ver_124 : artOldVer index artRels = [] := by

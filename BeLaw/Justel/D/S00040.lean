@@ -52,8 +52,8 @@ def d2023048235 : Doc := ⟨2023048235, 2023048235, "Wallonia government order",
 def d2023048336 : Doc := ⟨2023048336, 2023048336, "Royal decree", "2023-12-17", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2023201155 : Doc := ⟨2023201155, 2023201155, "Gazette publication", "", false, false, false,
-  .leaf⟩
+def d2023201155 : Doc := ⟨2023201155, 2023201155, "Gazette publication", "", false, true, false,
+  .node (.node .leaf ⟨"disposition", "dispositif", 1, 0, false, [], 0⟩ .leaf) ⟨"disposition", "1.a", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2023201274 : Doc := ⟨2023201274, 2023201274, "Royal decree", "2023-01-29", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
@@ -157,8 +157,8 @@ def d2024203558 : Doc := ⟨2024203558, 2024203558, "Royal decree", "2024-06-26"
 def d2024203709 : Doc := ⟨2024203709, 2024203709, "Wallonia government order", "2024-04-04", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2025001125 : Doc := ⟨2025001125, 2025001125, "Gazette publication", "", false, false, false,
-  .leaf⟩
+def d2025001125 : Doc := ⟨2025001125, 2025001125, "Gazette publication", "", false, true, false,
+  .node .leaf ⟨"disposition", "annule", 1, 0, false, [], 0⟩ .leaf⟩
 
 def d2025001129 : Doc := ⟨2025001129, 2025001129, "Federal ministerial decree", "2025-01-28", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
@@ -166,7 +166,7 @@ def d2025001129 : Doc := ⟨2025001129, 2025001129, "Federal ministerial decree"
 def d2025001508 : Doc := ⟨2025001508, 2025001508, "Wallonia government order", "2025-01-30", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2025001607 : Doc := ⟨2025001607, 2025001607, "Gazette publication", "", false, false, false,
-  .leaf⟩
+def d2025001607 : Doc := ⟨2025001607, 2025001607, "Gazette publication", "", false, true, false,
+  .node .leaf ⟨"disposition", "dispositif", 1, 0, false, [], 0⟩ .leaf⟩
 
 end BeLaw.Justel.D

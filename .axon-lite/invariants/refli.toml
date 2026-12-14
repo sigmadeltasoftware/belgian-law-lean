@@ -133,7 +133,35 @@ runner = "command"
 command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Ignore the publication number when attaching proof."
-patch = { file = "tools/sources/refli.py", symbol = "attach_evidence", find = "article_evidence.get(publication.identifier, ())", replace = "tuple(label for labels in article_evidence.values() for label in labels)" }
+patch = { file = "tools/sources/refli.py", symbol = "attach_evidence", find = "publication.articles + reviewed.articles", replace = "publication.articles + tuple(label for item in article_evidence.values() for label in item.articles)" }
+
+[[declarations.proofs]]
+id = "proof:refli:verified-locator"
+test = "tests.test_refli.Coverage.test_verified_locators_preserve_the_label_and_kind_of_their_publication"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Read the same alias table for every target publication."
+patch = { file = "tools/sources/refli.py", symbol = "attach_evidence", find = "aliases.get(sid, {}).get(canonical, canonical)", replace = "next((table[canonical] for table in aliases.values() if canonical in table), canonical)" }
+
+[[declarations]]
+id = "inv:refli:locator-position"
+rule = "A linked disposition has its actual node position in the generated Lean relation."
+why = "Lean must resolve the same verified node as the citation report."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/generate.py"
+symbol = "write_lean"
+
+[[declarations.proofs]]
+id = "proof:refli:locator-position"
+test = "tests.test_refli.Coverage.test_verified_locators_preserve_the_label_and_kind_of_their_publication"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Exclude disposition nodes when generating relation positions."
+patch = { file = "tools/generate.py", symbol = "write_lean", find = "if x.kind in PROVISION_KINDS", replace = "if x.kind == \"article\"" }
 
 [[declarations]]
 id = "inv:refli:dutch-article-identity"
@@ -153,6 +181,15 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Trust the requested page number without confirming its contents."
 patch = { file = "tools/sources/refli.py", symbol = "detail_articles", find = "fields.get(number) != identifier", replace = "False" }
+
+[[declarations.proofs]]
+id = "proof:refli:historical-headings"
+test = "tests.test_refli.Coverage.test_dutch_article_page_requires_confirmed_identity"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Drop the verified heading of a repealed article even when historical evidence was requested."
+patch = { file = "tools/sources/refli.py", symbol = "detail_articles", find = "if repealed != historical:", replace = "if repealed:" }
 
 [[declarations]]
 id = "inv:refli:wallex-identity"
