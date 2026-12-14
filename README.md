@@ -183,7 +183,7 @@ of the regional governments are not in it.
 |---|---:|
 | Target act is not in the index | **0** |
 | Target act has no article in the copy | 661 |
-| No such article in the target act | **1,556** |
+| No such article in the target act | **1,538** |
 
 **Most entries of "no such article" are not errors in the law.** Justel shows an amending act
 without its amending articles: those articles are in the text of the act that they changed. A
@@ -290,7 +290,7 @@ and with the number that the source states.
 
 `tools/run-all.sh` runs the full pipeline. The Codex cache holds 121,616 replies. Each one
 is one request, at one request for each second. `lake build` from a clean state took
-332 seconds.
+363 seconds.
 Details: [REPRODUCE.md](REPRODUCE.md).
 
 ## Related work

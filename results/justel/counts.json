@@ -19,643 +19,643 @@
  "doc_faults": 0,
  "art_doc_faults": 0,
  "art_no_content": 661,
- "art_faults": 1556,
+ "art_faults": 1538,
  "art_nr_faults": 0,
  "art_not_live": 0,
  "art_old_ver": 0,
  "relation_types": {
   "doc_art": {
-   "1": {
-    "name": "ACC",
-    "count": 59
-   },
-   "2": {
-    "name": "ACF",
-    "count": 239
-   },
-   "3": {
-    "name": "ACG",
-    "count": 84
-   },
-   "4": {
-    "name": "ADR",
-    "count": 13
-   },
-   "5": {
-    "name": "AEF",
-    "count": 9
-   },
-   "6": {
-    "name": "AGF",
-    "count": 1185
-   },
-   "7": {
-    "name": "AL",
-    "count": 17
-   },
-   "8": {
-    "name": "AM",
-    "count": 712
-   },
-   "9": {
-    "name": "AR",
-    "count": 6927
-   },
-   "10": {
-    "name": "AR114",
-    "count": 7
-   },
-   "11": {
-    "name": "AR127",
-    "count": 3
-   },
-   "12": {
-    "name": "AR140",
-    "count": 1
-   },
-   "13": {
-    "name": "AR143",
-    "count": 2
-   },
-   "14": {
-    "name": "AR150",
-    "count": 1
-   },
-   "15": {
-    "name": "AR185",
-    "count": 1
-   },
-   "16": {
-    "name": "AR20",
-    "count": 2
-   },
-   "17": {
-    "name": "AR213",
-    "count": 4
-   },
-   "18": {
-    "name": "AR224",
-    "count": 1
-   },
-   "19": {
-    "name": "AR225",
-    "count": 1
-   },
-   "20": {
-    "name": "AR227",
-    "count": 1
-   },
    "21": {
-    "name": "AR23",
-    "count": 6
-   },
-   "22": {
-    "name": "AR230",
-    "count": 7
-   },
-   "23": {
-    "name": "AR245",
-    "count": 1
-   },
-   "24": {
-    "name": "AR249",
-    "count": 1
-   },
-   "25": {
-    "name": "AR25",
-    "count": 1
-   },
-   "26": {
-    "name": "AR252",
-    "count": 1
-   },
-   "27": {
-    "name": "AR254",
-    "count": 2
-   },
-   "28": {
-    "name": "AR263",
-    "count": 1
-   },
-   "29": {
-    "name": "AR264",
-    "count": 3
-   },
-   "30": {
-    "name": "AR283",
-    "count": 4
-   },
-   "31": {
-    "name": "AR30",
-    "count": 1
-   },
-   "32": {
-    "name": "AR34",
-    "count": 7
-   },
-   "33": {
-    "name": "AR38",
-    "count": 11
-   },
-   "34": {
-    "name": "AR4",
-    "count": 1
-   },
-   "35": {
-    "name": "AR408",
-    "count": 6
-   },
-   "36": {
-    "name": "AR409",
-    "count": 1
-   },
-   "37": {
-    "name": "AR41",
-    "count": 1
-   },
-   "38": {
-    "name": "AR422",
-    "count": 5
-   },
-   "39": {
-    "name": "AR429",
-    "count": 6
-   },
-   "40": {
-    "name": "AR430",
-    "count": 2
-   },
-   "41": {
-    "name": "AR431",
-    "count": 15
-   },
-   "42": {
-    "name": "AR456",
-    "count": 1
-   },
-   "43": {
-    "name": "AR465",
-    "count": 6
-   },
-   "44": {
-    "name": "AR472",
-    "count": 13
-   },
-   "45": {
-    "name": "AR474",
-    "count": 2
-   },
-   "46": {
-    "name": "AR478",
-    "count": 5
-   },
-   "47": {
-    "name": "AR481",
-    "count": 3
-   },
-   "48": {
-    "name": "AR489",
-    "count": 1
-   },
-   "49": {
-    "name": "AR5",
-    "count": 12
-   },
-   "50": {
-    "name": "AR50",
-    "count": 27
-   },
-   "51": {
-    "name": "AR500",
-    "count": 1
-   },
-   "52": {
-    "name": "AR506",
-    "count": 3
-   },
-   "53": {
-    "name": "AR533",
-    "count": 13
-   },
-   "54": {
-    "name": "AR59",
-    "count": 3
-   },
-   "55": {
-    "name": "AR63",
-    "count": 11
-   },
-   "56": {
-    "name": "AR72",
-    "count": 10
-   },
-   "57": {
-    "name": "AR78",
-    "count": 6
-   },
-   "58": {
-    "name": "AR81",
-    "count": 2
-   },
-   "59": {
-    "name": "ARN",
-    "count": 4
-   },
-   "60": {
-    "name": "ARN128",
-    "count": 4
-   },
-   "61": {
-    "name": "ARN133",
-    "count": 3
-   },
-   "62": {
-    "name": "ARN178",
-    "count": 2
-   },
-   "63": {
-    "name": "ARN208",
-    "count": 1
-   },
-   "64": {
-    "name": "ARN212",
-    "count": 1
-   },
-   "65": {
-    "name": "ARN225",
-    "count": 1
-   },
-   "66": {
-    "name": "ARN230",
-    "count": 1
-   },
-   "67": {
-    "name": "ARN24",
-    "count": 1
-   },
-   "68": {
-    "name": "ARN242",
-    "count": 6
-   },
-   "69": {
-    "name": "ARN244",
-    "count": 19
-   },
-   "70": {
-    "name": "ARN25",
-    "count": 1
-   },
-   "71": {
-    "name": "ARN278",
-    "count": 1
-   },
-   "72": {
-    "name": "ARN280",
-    "count": 1
-   },
-   "73": {
-    "name": "ARN282",
-    "count": 2
-   },
-   "74": {
-    "name": "ARN285",
-    "count": 4
-   },
-   "75": {
-    "name": "ARN287",
-    "count": 4
-   },
-   "76": {
-    "name": "ARN39",
-    "count": 6
-   },
-   "77": {
-    "name": "ARN401",
-    "count": 1
-   },
-   "78": {
-    "name": "ARN404",
-    "count": 2
-   },
-   "79": {
-    "name": "ARN406",
-    "count": 1
-   },
-   "80": {
-    "name": "ARN415",
-    "count": 5
-   },
-   "81": {
-    "name": "ARN418",
-    "count": 1
-   },
-   "82": {
-    "name": "ARN422",
-    "count": 1
-   },
-   "83": {
-    "name": "ARN424",
-    "count": 8
-   },
-   "84": {
-    "name": "ARN430",
-    "count": 18
-   },
-   "85": {
-    "name": "ARN431",
-    "count": 1
-   },
-   "86": {
-    "name": "ARN433",
-    "count": 1
-   },
-   "87": {
-    "name": "ARN442",
-    "count": 1
-   },
-   "88": {
-    "name": "ARN443",
-    "count": 4
-   },
-   "89": {
-    "name": "ARN464",
-    "count": 2
-   },
-   "90": {
-    "name": "ARN465",
-    "count": 5
-   },
-   "91": {
-    "name": "ARN475",
-    "count": 1
-   },
-   "92": {
-    "name": "ARN476",
-    "count": 1
-   },
-   "93": {
-    "name": "ARN48",
-    "count": 2
-   },
-   "94": {
-    "name": "ARN484",
-    "count": 2
-   },
-   "95": {
-    "name": "ARN486",
-    "count": 6
-   },
-   "96": {
-    "name": "ARN487",
-    "count": 2
-   },
-   "97": {
-    "name": "ARN49",
-    "count": 1
-   },
-   "98": {
-    "name": "ARN493",
-    "count": 2
-   },
-   "99": {
-    "name": "ARN50",
-    "count": 3
-   },
-   "100": {
-    "name": "ARN506",
-    "count": 2
-   },
-   "101": {
-    "name": "ARN516",
-    "count": 1
-   },
-   "102": {
-    "name": "ARN524",
-    "count": 16
-   },
-   "103": {
-    "name": "ARN525",
-    "count": 16
-   },
-   "104": {
-    "name": "ARN528",
-    "count": 1
-   },
-   "105": {
-    "name": "ARN529",
-    "count": 2
-   },
-   "106": {
-    "name": "ARN530",
-    "count": 30
-   },
-   "107": {
-    "name": "ARN534",
-    "count": 14
-   },
-   "108": {
-    "name": "ARN64",
-    "count": 1
-   },
-   "109": {
-    "name": "ARN72",
-    "count": 4
-   },
-   "110": {
-    "name": "ARN95",
-    "count": 1
-   },
-   "111": {
-    "name": "ARR",
-    "count": 240
-   },
-   "112": {
-    "name": "ARW",
-    "count": 1496
-   },
-   "113": {
-    "name": "BESL",
-    "count": 5
-   },
-   "114": {
-    "name": "BVR",
-    "count": 3
-   },
-   "115": {
-    "name": "CBPF",
-    "count": 5
-   },
-   "116": {
-    "name": "CCOM",
-    "count": 14
-   },
-   "117": {
-    "name": "CCom",
-    "count": 3
-   },
-   "118": {
-    "name": "CDIP",
-    "count": 2
-   },
-   "119": {
-    "name": "CFF",
-    "count": 61
-   },
-   "120": {
-    "name": "CIC",
-    "count": 11
-   },
-   "121": {
-    "name": "CJUD",
-    "count": 15
-   },
-   "122": {
-    "name": "CN",
-    "count": 51
-   },
-   "123": {
-    "name": "CNB",
-    "count": 9
-   },
-   "124": {
-    "name": "CP",
-    "count": 3
-   },
-   "125": {
-    "name": "CPM",
-    "count": 1
-   },
-   "126": {
-    "name": "CREG",
-    "count": 1
-   },
-   "127": {
-    "name": "CRVR",
-    "count": 1
-   },
-   "128": {
-    "name": "CWA",
-    "count": 42
-   },
-   "129": {
-    "name": "CWATU",
-    "count": 1
-   },
-   "130": {
-    "name": "Cjud",
-    "count": 2
-   },
-   "131": {
-    "name": "DCCF",
-    "count": 10
-   },
-   "132": {
-    "name": "DCCN",
-    "count": 3
-   },
-   "133": {
-    "name": "DCCW",
-    "count": 18
-   },
-   "134": {
-    "name": "DCF",
-    "count": 29
-   },
-   "135": {
-    "name": "DCFL",
-    "count": 32347
-   },
-   "136": {
-    "name": "DCFR",
-    "count": 12790
-   },
-   "137": {
-    "name": "DCFl",
-    "count": 1
-   },
-   "138": {
-    "name": "DCG",
-    "count": 6301
-   },
-   "139": {
-    "name": "DCHL",
-    "count": 1
-   },
-   "140": {
-    "name": "DDCW",
-    "count": 1
-   },
-   "141": {
-    "name": "DDG",
-    "count": 12
-   },
-   "142": {
-    "name": "DEC",
-    "count": 474
-   },
-   "143": {
-    "name": "DFG",
-    "count": 16
-   },
-   "144": {
-    "name": "DGW",
-    "count": 1
-   },
-   "145": {
-    "name": "DIVERS",
-    "count": 176
-   },
-   "146": {
-    "name": "DRW",
-    "count": 9650
-   },
-   "147": {
-    "name": "DVR",
-    "count": 40
-   },
-   "148": {
-    "name": "DWG",
-    "count": 24
-   },
-   "149": {
-    "name": "KB",
-    "count": 9
-   },
-   "150": {
     "name": "L",
     "count": 69733
    },
-   "151": {
-    "name": "LC",
-    "count": 114
-   },
-   "152": {
-    "name": "LDP",
-    "count": 31
-   },
-   "153": {
-    "name": "LL",
-    "count": 2
-   },
-   "154": {
-    "name": "LW",
-    "count": 2
-   },
-   "155": {
+   "22": {
     "name": "M",
     "count": 1
    },
-   "156": {
+   "32": {
+    "name": "W",
+    "count": 42
+   },
+   "641": {
+    "name": "AL",
+    "count": 17
+   },
+   "642": {
+    "name": "AM",
+    "count": 712
+   },
+   "647": {
+    "name": "AR",
+    "count": 6927
+   },
+   "767": {
+    "name": "CN",
+    "count": 51
+   },
+   "769": {
+    "name": "CP",
+    "count": 3
+   },
+   "1251": {
+    "name": "KB",
+    "count": 9
+   },
+   "1314": {
+    "name": "LC",
+    "count": 114
+   },
+   "1323": {
+    "name": "LL",
+    "count": 2
+   },
+   "1334": {
+    "name": "LW",
+    "count": 2
+   },
+   "1375": {
     "name": "MB",
     "count": 3
    },
-   "157": {
+   "39196": {
+    "name": "ACC",
+    "count": 59
+   },
+   "39199": {
+    "name": "ACF",
+    "count": 239
+   },
+   "39200": {
+    "name": "ACG",
+    "count": 84
+   },
+   "39273": {
+    "name": "ADR",
+    "count": 13
+   },
+   "39323": {
+    "name": "AEF",
+    "count": 9
+   },
+   "39447": {
+    "name": "AGF",
+    "count": 1185
+   },
+   "40118": {
+    "name": "AR4",
+    "count": 1
+   },
+   "40119": {
+    "name": "AR5",
+    "count": 12
+   },
+   "40137": {
+    "name": "ARN",
+    "count": 4
+   },
+   "40141": {
+    "name": "ARR",
+    "count": 240
+   },
+   "40146": {
+    "name": "ARW",
+    "count": 1496
+   },
+   "44233": {
+    "name": "BVR",
+    "count": 3
+   },
+   "47073": {
+    "name": "CFF",
+    "count": 61
+   },
+   "47256": {
+    "name": "CIC",
+    "count": 11
+   },
+   "47565": {
+    "name": "CNB",
+    "count": 9
+   },
+   "47700": {
+    "name": "CPM",
+    "count": 1
+   },
+   "48122": {
+    "name": "CWA",
+    "count": 42
+   },
+   "50731": {
+    "name": "DCF",
+    "count": 29
+   },
+   "50732": {
+    "name": "DCG",
+    "count": 6301
+   },
+   "50794": {
+    "name": "DDG",
+    "count": 12
+   },
+   "50852": {
+    "name": "DEC",
+    "count": 474
+   },
+   "50918": {
+    "name": "DFG",
+    "count": 16
+   },
+   "50996": {
+    "name": "DGW",
+    "count": 1
+   },
+   "51678": {
+    "name": "DRW",
+    "count": 9650
+   },
+   "51921": {
+    "name": "DVR",
+    "count": 40
+   },
+   "51972": {
+    "name": "DWG",
+    "count": 24
+   },
+   "81555": {
+    "name": "LDP",
+    "count": 31
+   },
+   "93943": {
     "name": "ORD",
     "count": 6338
    },
-   "158": {
-    "name": "W",
-    "count": 42
+   "2487192": {
+    "name": "AR20",
+    "count": 2
+   },
+   "2487195": {
+    "name": "AR23",
+    "count": 6
+   },
+   "2487197": {
+    "name": "AR25",
+    "count": 1
+   },
+   "2487254": {
+    "name": "AR30",
+    "count": 1
+   },
+   "2487258": {
+    "name": "AR34",
+    "count": 7
+   },
+   "2487262": {
+    "name": "AR38",
+    "count": 11
+   },
+   "2487317": {
+    "name": "AR41",
+    "count": 1
+   },
+   "2487378": {
+    "name": "AR50",
+    "count": 27
+   },
+   "2487387": {
+    "name": "AR59",
+    "count": 3
+   },
+   "2487443": {
+    "name": "AR63",
+    "count": 11
+   },
+   "2487504": {
+    "name": "AR72",
+    "count": 10
+   },
+   "2487510": {
+    "name": "AR78",
+    "count": 6
+   },
+   "2487565": {
+    "name": "AR81",
+    "count": 2
+   },
+   "2677181": {
+    "name": "BESL",
+    "count": 5
+   },
+   "2903785": {
+    "name": "CBPF",
+    "count": 5
+   },
+   "2907574": {
+    "name": "CCOM",
+    "count": 14
+   },
+   "2909212": {
+    "name": "CCom",
+    "count": 3
+   },
+   "2911049": {
+    "name": "CDIP",
+    "count": 2
+   },
+   "2934845": {
+    "name": "CJUD",
+    "count": 15
+   },
+   "2964608": {
+    "name": "CREG",
+    "count": 1
+   },
+   "2965673": {
+    "name": "CRVR",
+    "count": 1
+   },
+   "3036427": {
+    "name": "Cjud",
+    "count": 2
+   },
+   "3145151": {
+    "name": "DCCF",
+    "count": 10
+   },
+   "3145159": {
+    "name": "DCCN",
+    "count": 3
+   },
+   "3145168": {
+    "name": "DCCW",
+    "count": 18
+   },
+   "3145343": {
+    "name": "DCFL",
+    "count": 32347
+   },
+   "3145349": {
+    "name": "DCFR",
+    "count": 12790
+   },
+   "3145369": {
+    "name": "DCFl",
+    "count": 1
+   },
+   "3145467": {
+    "name": "DCHL",
+    "count": 1
+   },
+   "3149012": {
+    "name": "DDCW",
+    "count": 1
+   },
+   "154202126": {
+    "name": "AR114",
+    "count": 7
+   },
+   "154202191": {
+    "name": "AR127",
+    "count": 3
+   },
+   "154202308": {
+    "name": "AR140",
+    "count": 1
+   },
+   "154202311": {
+    "name": "AR143",
+    "count": 2
+   },
+   "154202370": {
+    "name": "AR150",
+    "count": 1
+   },
+   "154202561": {
+    "name": "AR185",
+    "count": 1
+   },
+   "154205969": {
+    "name": "AR213",
+    "count": 4
+   },
+   "154206032": {
+    "name": "AR224",
+    "count": 1
+   },
+   "154206033": {
+    "name": "AR225",
+    "count": 1
+   },
+   "154206035": {
+    "name": "AR227",
+    "count": 1
+   },
+   "154206090": {
+    "name": "AR230",
+    "count": 7
+   },
+   "154206157": {
+    "name": "AR245",
+    "count": 1
+   },
+   "154206161": {
+    "name": "AR249",
+    "count": 1
+   },
+   "154206216": {
+    "name": "AR252",
+    "count": 1
+   },
+   "154206218": {
+    "name": "AR254",
+    "count": 2
+   },
+   "154206279": {
+    "name": "AR263",
+    "count": 1
+   },
+   "154206280": {
+    "name": "AR264",
+    "count": 3
+   },
+   "154206403": {
+    "name": "AR283",
+    "count": 4
+   },
+   "154213600": {
+    "name": "AR408",
+    "count": 6
+   },
+   "154213601": {
+    "name": "AR409",
+    "count": 1
+   },
+   "154213718": {
+    "name": "AR422",
+    "count": 5
+   },
+   "154213725": {
+    "name": "AR429",
+    "count": 6
+   },
+   "154213778": {
+    "name": "AR430",
+    "count": 2
+   },
+   "154213779": {
+    "name": "AR431",
+    "count": 15
+   },
+   "154213908": {
+    "name": "AR456",
+    "count": 1
+   },
+   "154213969": {
+    "name": "AR465",
+    "count": 6
+   },
+   "154214028": {
+    "name": "AR472",
+    "count": 13
+   },
+   "154214030": {
+    "name": "AR474",
+    "count": 2
+   },
+   "154214034": {
+    "name": "AR478",
+    "count": 5
+   },
+   "154214089": {
+    "name": "AR481",
+    "count": 3
+   },
+   "154214097": {
+    "name": "AR489",
+    "count": 1
+   },
+   "154217436": {
+    "name": "AR500",
+    "count": 1
+   },
+   "154217442": {
+    "name": "AR506",
+    "count": 3
+   },
+   "154217625": {
+    "name": "AR533",
+    "count": 13
+   },
+   "154286756": {
+    "name": "ARN24",
+    "count": 1
+   },
+   "154286757": {
+    "name": "ARN25",
+    "count": 1
+   },
+   "154286823": {
+    "name": "ARN39",
+    "count": 6
+   },
+   "154286884": {
+    "name": "ARN48",
+    "count": 2
+   },
+   "154286885": {
+    "name": "ARN49",
+    "count": 1
+   },
+   "154286938": {
+    "name": "ARN50",
+    "count": 3
+   },
+   "154287004": {
+    "name": "ARN64",
+    "count": 1
+   },
+   "154287064": {
+    "name": "ARN72",
+    "count": 4
+   },
+   "154287191": {
+    "name": "ARN95",
+    "count": 1
+   },
+   "184982796": {
+    "name": "CWATU",
+    "count": 1
+   },
+   "9565774912": {
+    "name": "ARN128",
+    "count": 4
+   },
+   "9565774969": {
+    "name": "ARN133",
+    "count": 3
+   },
+   "9565775222": {
+    "name": "ARN178",
+    "count": 2
+   },
+   "9565778632": {
+    "name": "ARN208",
+    "count": 1
+   },
+   "9565778688": {
+    "name": "ARN212",
+    "count": 1
+   },
+   "9565778753": {
+    "name": "ARN225",
+    "count": 1
+   },
+   "9565778810": {
+    "name": "ARN230",
+    "count": 1
+   },
+   "9565778874": {
+    "name": "ARN242",
+    "count": 6
+   },
+   "9565778876": {
+    "name": "ARN244",
+    "count": 19
+   },
+   "9565779066": {
+    "name": "ARN278",
+    "count": 1
+   },
+   "9565779120": {
+    "name": "ARN280",
+    "count": 1
+   },
+   "9565779122": {
+    "name": "ARN282",
+    "count": 2
+   },
+   "9565779125": {
+    "name": "ARN285",
+    "count": 4
+   },
+   "9565779127": {
+    "name": "ARN287",
+    "count": 4
+   },
+   "9565786313": {
+    "name": "ARN401",
+    "count": 1
+   },
+   "9565786316": {
+    "name": "ARN404",
+    "count": 2
+   },
+   "9565786318": {
+    "name": "ARN406",
+    "count": 1
+   },
+   "9565786379": {
+    "name": "ARN415",
+    "count": 5
+   },
+   "9565786382": {
+    "name": "ARN418",
+    "count": 1
+   },
+   "9565786438": {
+    "name": "ARN422",
+    "count": 1
+   },
+   "9565786440": {
+    "name": "ARN424",
+    "count": 8
+   },
+   "9565786498": {
+    "name": "ARN430",
+    "count": 18
+   },
+   "9565786499": {
+    "name": "ARN431",
+    "count": 1
+   },
+   "9565786501": {
+    "name": "ARN433",
+    "count": 1
+   },
+   "9565786562": {
+    "name": "ARN442",
+    "count": 1
+   },
+   "9565786563": {
+    "name": "ARN443",
+    "count": 4
+   },
+   "9565786688": {
+    "name": "ARN464",
+    "count": 2
+   },
+   "9565786689": {
+    "name": "ARN465",
+    "count": 5
+   },
+   "9565786751": {
+    "name": "ARN475",
+    "count": 1
+   },
+   "9565786752": {
+    "name": "ARN476",
+    "count": 1
+   },
+   "9565786812": {
+    "name": "ARN484",
+    "count": 2
+   },
+   "9565786814": {
+    "name": "ARN486",
+    "count": 6
+   },
+   "9565786815": {
+    "name": "ARN487",
+    "count": 2
+   },
+   "9565786873": {
+    "name": "ARN493",
+    "count": 2
+   },
+   "9565790162": {
+    "name": "ARN506",
+    "count": 2
+   },
+   "9565790224": {
+    "name": "ARN516",
+    "count": 1
+   },
+   "9565790284": {
+    "name": "ARN524",
+    "count": 16
+   },
+   "9565790285": {
+    "name": "ARN525",
+    "count": 16
+   },
+   "9565790288": {
+    "name": "ARN528",
+    "count": 1
+   },
+   "9565790289": {
+    "name": "ARN529",
+    "count": 2
+   },
+   "9565790342": {
+    "name": "ARN530",
+    "count": 30
+   },
+   "9565790346": {
+    "name": "ARN534",
+    "count": 14
+   },
+   "12183144550": {
+    "name": "DIVERS",
+    "count": 176
    }
   }
  },
