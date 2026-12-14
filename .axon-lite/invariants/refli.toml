@@ -677,7 +677,7 @@ patch = { file = "tools/search_sources.py", symbol = "archive_documents", find =
 
 [[declarations]]
 id = "inv:refli:pdg-gazette-identity"
-rule = "German Gazette entries bind the same publication number in search and Lean. Only verified original numbers supply new Lean acts."
+rule = "German Gazette entries bind the same publication number in search and Lean. Only verified original numbers supply new Lean acts. A direct Gazette page must belong to the recorded publication date."
 why = "German originals and French translations can start on different printed pages or appear in different tables of contents."
 category = "behavioral"
 
@@ -719,3 +719,12 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Label German titles as French in search."
 patch = { file = "tools/search_sources.py", symbol = "pdg_gazette_documents", find = '"Legislation", "de"', replace = '"Legislation", "fr"' }
+
+[[declarations.proofs]]
+id = "proof:refli:pdg-gazette-original-edition"
+test = "tests.test_pdg.Gazette.test_german_publication_number_binds_the_search_and_lean_record"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept a direct Gazette page from a different publication date."
+patch = { file = "tools/sources/refli.py", symbol = "read_pdg_gazette", find = '"-".join(scan.groups()) != published', replace = "False" }

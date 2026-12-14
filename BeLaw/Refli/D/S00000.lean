@@ -30,6 +30,12 @@ def d1996015061 : Doc := ⟨1996015061, 1996015061, "Royal decree", "1996-04-22"
 def d1996027314 : Doc := ⟨1996027314, 1996027314, "Gazette notice", "1996-04-25", false, false, false,
   .leaf⟩
 
+def d2026003987 : Doc := ⟨2026003987, 2026003987, "German-speaking Community government order", "2026-05-21", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
+
+def d2026004006 : Doc := ⟨2026004006, 2026004006, "German-speaking Community government order", "2025-05-22", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
+
 def d2026004923 : Doc := ⟨2026004923, 2026004923, "German-speaking Community government order", "2026-05-28", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
@@ -50,6 +56,9 @@ def d2026005663 : Doc := ⟨2026005663, 2026005663, "German-speaking Community g
 
 def d2026005669 : Doc := ⟨2026005669, 2026005669, "German-speaking Community government order", "2026-07-16", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
+
+def d2026006374 : Doc := ⟨2026006374, 2026006374, "German-speaking Community government order", "2026-07-16", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d2026006957 : Doc := ⟨2026006957, 2026006957, "German-speaking Community government order", "2026-09-10", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩

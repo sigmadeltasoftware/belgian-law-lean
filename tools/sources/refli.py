@@ -134,6 +134,8 @@ def read_pdg_gazette(path: Path):
         signed = date.fromisoformat(row["date"]).isoformat()
         published = date.fromisoformat(row["published"]).isoformat()
         printed = row.get("printed_number", "")
+        original = row.get("gazette_source", "")
+        scan = re.fullmatch(GAZETTE_SCAN, original)
         mirror = urlsplit(row.get("mirror_url", ""))
         query = parse_qs(mirror.query)
         verified_mirror = (mirror.scheme == "https" and mirror.netloc == "www.ejustice.just.fgov.be"
@@ -147,12 +149,13 @@ def read_pdg_gazette(path: Path):
                 or not row["title"].strip() or signed > published
                 or type(row["gazette_page"]) is not int or row["gazette_page"] < 1
                 or (printed != f"{identifier[:4]}/{identifier[4:]}" if printed else not verified_mirror)
+                or (original and (not printed or not scan or "-".join(scan.groups()) != published))
                 or type(supplement) is not bool or supplement and not printed
                 or (articles and (not printed or articles != tuple(map(str, range(1, len(articles) + 1)))))):
             raise ValueError(f"{path}: inconsistent German publication identity for {identifier}")
         seen.add(identifier)
         entry = Entry(identifier, signed, kind, "Deutschsprachige Gemeinschaft", articles=articles)
-        yield OfficialPublication(entry, row["title"], source), supplement
+        yield OfficialPublication(entry, row["title"], original or source), supplement
 
 
 def pdg_supplements(path: Path, known: set[int]):
@@ -625,8 +628,9 @@ def main(argv=None):
         official = {row.entry.sid: row for row in read_official_publications(args.official_publications)
                     if row.entry.sid not in archived}
     pdg = args.pdg_gazette or (args.out / PDG_GAZETTE)
-    if pdg.is_file():
-        official.update((row.entry.sid, row) for row in pdg_supplements(pdg, archived | official.keys()))
+    pdg_publications = ({row.entry.sid: row for row in pdg_supplements(pdg, archived | official.keys())}
+                        if pdg.is_file() else {})
+    official.update(pdg_publications)
     entries = catalog.entries + tuple(row.entry for row in official.values())
     primary_ids = numac_ids(args.out / "BeLaw/Justel/D")
     additional = tuple(entry for entry in entries if entry.sid not in primary_ids)
@@ -639,7 +643,7 @@ def main(argv=None):
             document = replace(document, title=publication.title)
             if entry.identifier.isdigit() and re.fullmatch(CHRONO_SCAN, publication.url):
                 document = replace(document, source="reflex-chrono")
-            elif publication.url.startswith("https://pdg.be/"):
+            elif entry.sid in pdg_publications:
                 document = replace(document, source="pdg-gazette")
         documents.append(document)
     snapshot = Snapshot("refli", catalog.date, tuple(sorted(doc.sid for doc in documents)),

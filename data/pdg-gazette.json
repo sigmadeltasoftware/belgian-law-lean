@@ -44,6 +44,42 @@
     "supplement": false
   },
   {
+    "date": "2026-05-21",
+    "published": "2026-06-04",
+    "title": "Erlass der Regierung zur Bestellung der Mitglieder des Rates für Studienbeihilfen",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI24-26.pdf#page=26",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 30432,
+    "identifier": "2026003987",
+    "printed_number": "2026/003987",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "supplement": true
+  },
+  {
+    "date": "2025-05-22",
+    "published": "2026-06-03",
+    "title": "Erlass der Regierung zur Abänderung des Erlasses der Regierung vom 5. Juli 2018 zur Bestellung der Mitglieder des Aufnahmeausschusses für die Anlehre",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI24-26.pdf#page=25",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 30229,
+    "identifier": "2026004006",
+    "printed_number": "2026/004006",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "supplement": true
+  },
+  {
     "date": "2026-04-30",
     "published": "2026-06-18",
     "title": "Erlasses der Regierung zur Abänderung verschiedener Bestimmungen im Bereich Beschäftigung",
@@ -238,6 +274,24 @@
       "3"
     ],
     "supplement": true
+  },
+  {
+    "date": "2026-07-16",
+    "published": "2026-09-10",
+    "title": "Erlass der Regierung zur Abänderung des Erlasses der Regierung vom 19. Juni 2025 zur Bestellung der Mitglieder der Einspruchskammer für Schüler beziehungsweise ihre Erziehungsberechtigten im Falle einer eingeschränkten Versetzung oder Nichtversetzung im Sekundarschulwesen, einer Nichtvergabe eines Studiennachweises oder eines Schulverweises",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI38-26.pdf#page=11",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 49567,
+    "identifier": "2026006374",
+    "printed_number": "2026/006374",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "supplement": true,
+    "gazette_source": "https://www.ejustice.just.fgov.be/mopdf/2026/09/10_1.pdf#page=147"
   },
   {
     "date": "2026-07-16",

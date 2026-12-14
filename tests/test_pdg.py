@@ -32,6 +32,15 @@ class Gazette(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "publication identity"):
                     list(search_sources.pdg_gazette_documents(manifest))
 
+            original_url = "https://www.ejustice.just.fgov.be/mopdf/2026/10/09_2.pdf#page=17"
+            manifest.write_text(json.dumps([dict(data, gazette_source=original_url)]), encoding="utf-8")
+            signed, = search_sources.pdg_gazette_documents(manifest)
+            self.assertEqual((signed.numac, signed.url), (data["identifier"], original_url))
+            wrong_day = original_url.replace("/10/09_", "/10/12_")
+            manifest.write_text(json.dumps([dict(data, gazette_source=wrong_day)]), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "publication identity"):
+                list(search_sources.pdg_gazette_documents(manifest))
+
             translated = dict(data, supplement=False, articles=[])
             translated.pop("printed_number")
             translated["mirror_url"] = ("https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr"
