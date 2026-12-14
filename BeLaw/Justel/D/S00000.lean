@@ -75,9 +75,6 @@ def d1935061350 : Doc := ⟨1935061350, 1935061350, "Order", "1935-06-13", false
 def d1935070950 : Doc := ⟨1935070950, 1935070950, "Order", "1935-07-09", false, true, false,
   .node (.node (.node (.node (.node .leaf ⟨"article", "35", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "36", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "37", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "38", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "38bis", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "39", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "39BIS", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "40", 8, 0, true, [], 0⟩ .leaf))) ⟨"article", "40bis", 9, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "41", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "42", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "62", 12, 0, true, [], 0⟩ (.node .leaf ⟨"article", "63", 13, 0, true, [], 0⟩ .leaf)) ⟨"article", "66", 14, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "14", 15, 0, false, [], 0⟩ .leaf) ⟨"article", "26", 16, 0, false, [], 0⟩ (.node .leaf ⟨"article", "34", 17, 0, false, [], 0⟩ .leaf)))⟩
 
-def d1935113050 : Doc := ⟨1935113050, 1935113050, "Order", "1935-11-30", false, false, false,
-  .leaf⟩
-
 def d1936032701 : Doc := ⟨1936032701, 1936032701, "Order", "1936-03-27", false, false, false,
   .leaf⟩
 
@@ -207,6 +204,9 @@ def d1971102528 : Doc := ⟨1971102528, 1971102528, "Order", "1971-10-25", false
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "4", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "5", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "11", 9, 0, true, [], 0⟩ .leaf))⟩
 
 def d1973040301 : Doc := ⟨1973040301, 1973040301, "Law", "1973-04-03", false, false, false,
+  .leaf⟩
+
+def d1973041032 : Doc := ⟨1973041032, 1973041032, "Law", "1973-04-10", false, false, false,
   .leaf⟩
 
 end BeLaw.Justel.D

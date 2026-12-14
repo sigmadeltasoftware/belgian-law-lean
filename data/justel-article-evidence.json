@@ -338,6 +338,14 @@
     ]
   },
   {
+    "identifier": "1986029699",
+    "url": "https://docs.vlaamsparlement.be/files/pfile?id=1030598#page=3",
+    "sha256": "9fb8f25f7406bcfc0f2bc3d14d9d0da4640337fb7d7377eb307102884e67eadb",
+    "articles": [
+      "3"
+    ]
+  },
+  {
     "identifier": "1987009838",
     "url": "https://bib.kuleuven.be/rbib/collectie/archieven/rgen/1987-10.pdf#page=8",
     "sha256": "18f417c22032a834e19b4e83452683932fe6f91371f1b73020fbe24fc9e6ffa9",
@@ -1497,22 +1505,6 @@
     "sha256": "2a9fdf917132d088b0439d4a49527779ead0bb486637d79494a6536b8f347b31",
     "articles": [
       "47"
-    ]
-  },
-  {
-    "identifier": "1999035663",
-    "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1006671/VolledigDocument",
-    "sha256": "00afb8eb357c6aae862dd9e92ad55e40962b63aa6efa37663c6e4253b9b703d4",
-    "articles": [
-      "2"
-    ]
-  },
-  {
-    "identifier": "1999035663",
-    "url": "https://refli.be/fr/lex/1999035663",
-    "sha256": "d409ba945a35db2748d64e1863da18beae89cf3eb8e92bd8996aaede65400525",
-    "historical_articles": [
-      "2"
     ]
   },
   {

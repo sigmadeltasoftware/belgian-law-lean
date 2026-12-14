@@ -10,6 +10,16 @@
     "reason": "The pensions chapter of the 1991 law amends article 15 of the general civil and ecclesiastical pensions law. The publication number of the 1844 law ends in 01 and its dossier ends in 30."
   },
   {
+    "dossier": "1935-11-30/30",
+    "kind": "L",
+    "identifier": "1935113052",
+    "evidence": [
+      "https://refli.be/fr/lex/1935113052",
+      "https://refli.be/fr/lex/1991021203"
+    ],
+    "reason": "Articles 170 to 175 of the 20 July 1991 law amend articles 166, 167, 168, 170, 171 and 173 in the second part of the coordinated company laws, filed under dossier 1935-11-30/32."
+  },
+  {
     "dossier": "1939-07-19/30",
     "kind": "L",
     "identifier": "1930071950",
@@ -153,6 +163,16 @@
     "reason": "The Federal Pension Service and Senate proceedings give the same amendment to article 49 of the 1844 pensions law. It was made by article 29 of the 21 May 1991 law. The cited article 21 in the mirror is retained as a source discrepancy."
   },
   {
+    "dossier": "1991-07-30/31",
+    "kind": "L",
+    "identifier": "1991021203",
+    "evidence": [
+      "https://refli.be/fr/lex/1991021203",
+      "https://refli.be/fr/lex/1935113051"
+    ],
+    "reason": "Article 161 of the law of 20 July 1991, dossier 1991-07-20/31, amends article 4 of the coordinated company laws."
+  },
+  {
     "dossier": "1994-11-23/31",
     "kind": "DCFL",
     "identifier": "1995036624",
@@ -171,6 +191,28 @@
       "https://refli.be/fr/lex/1836043001"
     ],
     "reason": "Article 71 of the 25 June law inserts Article 140-6, matching the quoted article and its commencement date."
+  },
+  {
+    "dossier": "1997-07-07/36",
+    "kind": "L",
+    "identifier": "1997009638",
+    "evidence": [
+      "https://refli.be/fr/lex/1997009638",
+      "https://refli.be/fr/lex/1967101053",
+      "https://etaamb.openjustice.be/fr/loi-du-09-juillet-1997_n1997009638.html"
+    ],
+    "reason": "Article 20 of the 9 July 1997 law inserts article 321bis of the Judicial Code with the wording attributed to the 7 July dossier."
+  },
+  {
+    "dossier": "1997-07-09/39",
+    "kind": "L",
+    "identifier": "1997009638",
+    "evidence": [
+      "https://refli.be/fr/lex/1997009638",
+      "https://refli.be/fr/lex/1967101053",
+      "https://etaamb.openjustice.be/fr/loi-du-09-juillet-1997_n1997009638.html"
+    ],
+    "reason": "Article 18 of the 9 July 1997 law, dossier 1997-07-09/36, amends article 311 of the Judicial Code with the cited wording on alternate judges."
   },
   {
     "dossier": "1997-07-25/42",
@@ -198,6 +240,28 @@
       "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=1997072542"
     ],
     "reason": "The official Justel dossier shows this publication number and lists these articles for the cooperation agreement."
+  },
+  {
+    "dossier": "1997-08-08/50",
+    "kind": "L",
+    "identifier": "1997009766",
+    "evidence": [
+      "https://refli.be/fr/lex/1997009766",
+      "https://refli.be/fr/lex/1867060850",
+      "https://www.lachambre.be/FLWB/pdf/49/1073/49K1073011.pdf#page=34"
+    ],
+    "reason": "Article 141 of the 8 August 1997 bankruptcy law, dossier 1997-08-08/80, replaces article 490bis of the Penal Code."
+  },
+  {
+    "dossier": "1998-05-26/33",
+    "kind": "DCFL",
+    "identifier": "1998035804",
+    "evidence": [
+      "https://refli.be/fr/lex/1998035804",
+      "https://refli.be/fr/lex/1995035527",
+      "https://etaamb.openjustice.be/fr/decret-du-26-mai-1998_n1998035804"
+    ],
+    "reason": "Articles 2, 3, 4 and 13 of the 26 May 1998 Flemish decree, dossier 1998-05-26/53, make the cited changes to definitions and exemptions in the soil remediation decree."
   },
   {
     "dossier": "1998-12-22/28",
@@ -231,6 +295,16 @@
     "reason": "Article 17 of the 19 April law changes the opening words of provincial-law Article 135 to the precise words in the cited provision."
   },
   {
+    "dossier": "1999-05-04/48",
+    "kind": "L",
+    "identifier": "1999000421",
+    "evidence": [
+      "https://refli.be/fr/lex/1999000421",
+      "https://refli.be/fr/lex/1931080650"
+    ],
+    "reason": "Article 2 of the 4 May 1999 law, dossier 1999-05-04/88, inserts the incompatibility concerning membership on the board of an autonomous public enterprise."
+  },
+  {
     "dossier": "1999-05-15/43",
     "kind": "DCFL",
     "identifier": "1999035817",
@@ -239,6 +313,17 @@
       "https://refli.be/fr/lex/1976070810"
     ],
     "reason": "Article 3 of the 18 May decree adds the same words on associations to article 79 of the cited law. Adjacent notes give the May 18 dossier and the same commencement."
+  },
+  {
+    "dossier": "1999-10-25/32",
+    "kind": "L",
+    "identifier": "1999021025",
+    "evidence": [
+      "https://refli.be/fr/lex/1999021025",
+      "https://refli.be/fr/lex/1969070907",
+      "https://www.lachambre.be/FLWB/pdf/51/2877/51K2877001.pdf#page=8"
+    ],
+    "reason": "Article 244 of the 25 January 1999 social provisions law, dossier 1999-01-25/32, adds the cited pension qualification for the holder of a long-distance maritime lieutenant certificate."
   },
   {
     "dossier": "2001-02-14/08",
@@ -280,6 +365,27 @@
       "https://refli.be/fr/lex/1978070303"
     ],
     "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €25,277 on 1 January 2002, matching the cited note."
+  },
+  {
+    "dossier": "2001-11-19/32",
+    "kind": "L",
+    "identifier": "2001009985",
+    "evidence": [
+      "https://refli.be/fr/lex/2001009985",
+      "https://refli.be/fr/lex/1953040302"
+    ],
+    "reason": "Article 3 of the 29 November 2001 law, dossier 2001-11-29/32, replaces the staffing values in the court of appeal table under article 1 of the 3 April 1953 law."
+  },
+  {
+    "dossier": "2002-02-26/55",
+    "kind": "L",
+    "identifier": "2002012847",
+    "evidence": [
+      "https://refli.be/fr/lex/2002012847",
+      "https://refli.be/fr/lex/1851121650",
+      "https://etaamb.openjustice.be/fr/loi-du-26-juin-2002_n2002012847.html"
+    ],
+    "reason": "Article 83 of the 26 June 2002 social provisions law, dossier 2002-06-26/55, amends article 19 of the Mortgage Act."
   },
   {
     "dossier": "2002-10-15/34",
@@ -463,6 +569,16 @@
       "https://refli.be/fr/lex/2005027002"
     ],
     "reason": "The Walloon budget note names the Gazette issue of 30 January 2006 and pages 5007 to 5009. The publication on page 5007 is the ministerial order of 22 August that transfers credits in the cited 2005 budget."
+  },
+  {
+    "dossier": "2005-12-23/36",
+    "kind": "L",
+    "identifier": "2005009982",
+    "evidence": [
+      "https://refli.be/fr/lex/2005009982",
+      "https://refli.be/fr/lex/1967101056"
+    ],
+    "reason": "Article 9 of the 13 December 2005 law, dossier 2005-12-13/36, removes the collective-debt-settlement wording from article 1395 of the Judicial Code."
   },
   {
     "dossier": "2006-02-02/67",

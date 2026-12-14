@@ -10,8 +10,8 @@ import BeLaw.Justel.D.D00351
 import BeLaw.Justel.D.D00352
 import BeLaw.Justel.D.D00353
 import BeLaw.Justel.D.D00354
+import BeLaw.Justel.D.S00040
 import BeLaw.Justel.D.S00041
-import BeLaw.Justel.D.S00042
 import BeLaw.Justel.Index
 namespace BeLaw.Justel.C.C00374
 open BeLaw BeLaw.Justel

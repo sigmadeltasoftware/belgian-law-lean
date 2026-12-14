@@ -3,9 +3,6 @@ import BeLaw.Basic
 namespace BeLaw.Justel.D
 open BeLaw
 
-def d1987027694 : Doc := ⟨1987027694, 1987027694, "Wallonia decree", "1987-07-02", false, false, false,
-  .leaf⟩
-
 def d1987029402 : Doc := ⟨1987029402, 1987029402, "Flanders decree", "1987-04-08", false, false, false,
   .leaf⟩
 
@@ -151,6 +148,9 @@ def d1990000395 : Doc := ⟨1990000395, 1990000395, "Order", "1990-08-02", false
   .leaf⟩
 
 def d1990000503 : Doc := ⟨1990000503, 1990000503, "Law", "1990-10-29", false, false, false,
+  .leaf⟩
+
+def d1990003168 : Doc := ⟨1990003168, 1990003168, "Law", "1990-02-22", false, false, false,
   .leaf⟩
 
 end BeLaw.Justel.D

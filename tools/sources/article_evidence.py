@@ -147,6 +147,10 @@ REVIEWED_PUBLICATIONS = {
     "1986021188": ("https://fr.const-court.be/public/f/1988/1988-071f.pdf#page=7",
                    "d0c2e175f252f9e95b02433ab669b1b0a3d986da90de0837386d5e7467fda0ab",
                    tuple(map(str, range(1, 10)))),
+    # The Flemish Parliament's adopted text inserts Articles 47bis–47sexies
+    # of the waste decree in its own Article 3.
+    "1986029699": ("https://docs.vlaamsparlement.be/files/pfile?id=1030598#page=3",
+                   "9fb8f25f7406bcfc0f2bc3d14d9d0da4640337fb7d7377eb307102884e67eadb", ("3",)),
     # Reprint of the one-person company law, printed pages 334–338.
     "1987009838": ("https://bib.kuleuven.be/rbib/collectie/archieven/rgen/1987-10.pdf#page=8",
                    "18f417c22032a834e19b4e83452683932fe6f91371f1b73020fbe24fc9e6ffa9",

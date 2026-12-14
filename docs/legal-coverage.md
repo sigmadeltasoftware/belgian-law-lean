@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,093 resolve to an article, 59 to a Constitutional Court disposition, and
+14,111 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 34 links to provisions explicitly marked as repealed.
-The remaining 778 relations across 323 publications retain their publication target and original
+The remaining 760 relations across 314 publications retain their publication target and original
 cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -45,10 +45,17 @@ verifying 13 further links. [Judgment 71/1988](https://fr.const-court.be/public/
 The Gazette mirror, official translations, regional archives and parliamentary
 records verified 145 more article links. A separate dossier correction moved
 three education references to Articles 17 and 35 of the 8 February 1999
-French Community decree. The same-day royal decree has a different subject.
-Other cases where the cited category differs from the publication record still
-need review. [Consumer-credit amendment in its official German translation](https://etaamb.openjustice.be/fr/arrete-royal-du-21-janvier-2000_n2000000033.html#document_text) ·
+French Community decree. [Consumer-credit amendment in its official German translation](https://etaamb.openjustice.be/fr/arrete-royal-du-21-janvier-2000_n2000000033.html#document_text) ·
 [French Community decree](https://gallilex.cfwb.be/document/pdf/22992_000.pdf#page=7)
+
+A dossier review corrected 32 publication links across 11 cited dossiers. Thirteen
+of those links previously lacked a provision and now resolve to the cited article.
+The remaining 19 now point to the article in the correct act. This removed ten
+publications that had been added to the Lean supplement solely through the
+incorrect matches. The Flemish Parliament’s adopted text verified five
+more links to Article 3 of the 22 October 1986 waste decree.
+[Dossier corrections](../data/justel-dossier-corrections.json) ·
+[Flemish Parliament adopted text](https://docs.vlaamsparlement.be/files/pfile?id=1030598#page=3)
 
 ## Official catalog comparison
 
