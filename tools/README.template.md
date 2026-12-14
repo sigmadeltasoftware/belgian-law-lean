@@ -267,7 +267,8 @@ and excerpts. It accepts French, Dutch and English topic queries in hybrid mode.
 NUMAC, dossier, court judgment numbers and ECLI queries use the indexed
 identifiers. The index searches legislation, Constitutional Court judgment descriptions,
 bilingual Court of Cassation abstracts, Brussels competition-appeal listings, Council of
-State decisions from CURIA and Belgian court case summaries from Unia.
+State decisions from CURIA, Belgian case summaries from Unia and labour-court summaries
+from Terra Laboris.
 Court hits include a link to the source record or the relevant page in the court's publication.
 
 ```sh

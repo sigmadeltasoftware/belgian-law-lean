@@ -8,7 +8,7 @@ from urllib.parse import unquote
 import zipfile
 
 from tools.fetch import FetchError, Fetcher
-from tools.search import SearchDocument
+from tools.search import LABOUR_DOCKET, SearchDocument, canonical_labour_docket
 from tools.sources import codex, gallilex, iterata, legalize, refli
 
 RULING = re.compile(r"^(?:arrêt(?!é)|jugement|vonnis|arrest|urteil)(?:\b|\s)", re.I)
@@ -47,6 +47,8 @@ def ruling_documents(args):
         yield from council_documents(args.council_dir)
     if args.unia_dir:
         yield from unia_documents(args.unia_dir)
+    if args.labour_dir:
+        yield from labour_documents(args.labour_dir)
 
 
 def official_documents(path):
@@ -75,6 +77,52 @@ UNIA_COURT = re.compile(
     r"cour (?:d['’]appel|d['’]assises|du travail|de cassation|constitutionnelle|militaire)\b|"
     r"conseil d['’]etat\b)", re.I)
 UNIA_DATE = re.compile(r"\b(\d{1,2})(?:er)? ([a-z]+) (\d{4})\.?$")
+LABOUR_BASE = "https://terralaboris.be/"
+LABOUR_PDF = re.compile(r'<a\s+href="(IMG/pdf/[^"/#?]+\.pdf)"[^>]*>(.*?)</a>', re.I | re.S)
+LABOUR_COURT = re.compile(r"^(?:pres\.\s+)?(?:c\.?\s+trav\.?|trib\.?\s+trav\.?|"
+                          r"cour du travail|tribunal du travail)\b", re.I)
+LABOUR_DATE = re.compile(r"\b(\d{1,2})(?:er)? ([a-z]+) (\d{4})\b")
+
+
+def labour_documents(directory):
+    """Index dated Belgian labour cases listed with a decision PDF and summary."""
+    pages = sorted(directory.glob("topic-*.html"))
+    if not pages:
+        raise ValueError(f"{directory}: no cached Terra Laboris topic pages")
+    seen = set()
+    for page in pages:
+        _, marker, content = page.read_text(encoding="utf-8").partition('<div id="documents_joints">')
+        if not marker:
+            raise ValueError(f"{page}: no Terra Laboris decision list")
+        for card in content.split('<div class="spip_doc_titre">')[1:]:
+            link = LABOUR_PDF.match(card.lstrip())
+            summary = re.search(r'<div class="spip_doc_descriptif">(.*?)</div>', card, re.S)
+            if not link or not summary:
+                continue
+            citation = refli.plain(link[2])
+            body = refli.plain(summary[1])
+            folded = refli.folded(citation)
+            listed_date = LABOUR_DATE.search(folded)
+            if not LABOUR_COURT.match(folded) or not listed_date or not body:
+                continue
+            day, month, year = listed_date.groups()
+            try:
+                decided = date(int(year), FRENCH_MONTHS.index(month) + 1, int(day)).isoformat()
+            except ValueError:
+                continue
+            docket = LABOUR_DOCKET.search(folded, listed_date.end())
+            number = canonical_labour_docket(docket) if docket else ""
+            court = re.sub(r"[^a-z0-9]+", " ", folded[:listed_date.start()]).strip()
+            identifier = f"{court}/{decided}/{number}" if number else link[1]
+            if identifier in seen:
+                continue
+            seen.add(identifier)
+            hierarchy = re.search(r'<div class="hierarchie decisions">(.*?)</div>', card, re.S)
+            terms = [refli.plain(term) for term in re.findall(r'<a\b[^>]*>(.*?)</a>', hierarchy[1], re.S)] if hierarchy else []
+            topic = " · ".join(terms[-2:]) or body[:145].rsplit(" ", 1)[0]
+            yield SearchDocument("terra-laboris", identifier, "", number, decided, "Ruling", "fr",
+                                 f"{citation} · {topic}", LABOUR_BASE + link[1], body,
+                                 "Terra Laboris case summary")
 
 
 def unia_documents(directory):

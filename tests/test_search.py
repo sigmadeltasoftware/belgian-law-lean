@@ -1,6 +1,7 @@
 import sqlite3
 import tempfile
 import unittest
+from contextlib import closing
 from dataclasses import replace
 from pathlib import Path
 
@@ -8,6 +9,39 @@ from tools.search import SearchDocument, build_index, search
 
 
 class LegalSearch(unittest.TestCase):
+    def test_labour_catalog_keeps_dated_citations_and_deduplicates_dockets(self):
+        from tools.search_sources import labour_documents
+
+        card = '''<div class="spip_doc_titre"><a href="IMG/pdf/{file}.pdf">{citation}</a></div>
+        <div class="spip_doc_descriptif"><p>Le licenciement a suivi un signalement.</p></div>
+        <div class="hierarchie decisions"><a href="spip.php?rubrique1693">Licenciement</a></div>'''
+        ruling = "C. trav. Mons, 27 juin 2025, R.G. 2024/AM/337"
+        grouped = "C. trav. Bruxelles, 7 mars 2018, R.G. 2015/AB/1.021"
+        page = '<div id="documents_joints">' + ''.join([
+            card.format(file="ruling", citation=ruling),
+            card.format(file="duplicate", citation=ruling),
+            card.format(file="regulator", citation="Autorité administrative, 27 juin 2025, R.G. 2024/AM/337"),
+            card.format(file="other-day", citation=ruling.replace("27 juin", "22 mai")),
+            card.format(file="grouped", citation=grouped),
+        ])
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work)
+            (path / "topic-1693.html").write_text(page)
+            cases = list(labour_documents(path))
+            self.assertEqual(len(cases), 3)
+            self.assertEqual({doc.date for doc in cases}, {"2025-06-27", "2025-05-22", "2018-03-07"})
+            self.assertEqual(cases[0].url, "https://terralaboris.be/IMG/pdf/ruling.pdf")
+            self.assertIn("Licenciement", cases[0].title)
+            index = path / "labour.sqlite"
+            build_index(index, cases)
+            with closing(sqlite3.connect(index)) as db:
+                hits = search(db, "2024/am/337", source="terra-laboris")
+                self.assertEqual([hit["match"] for hit in hits], ["exact", "exact"])
+                for query in ("2015/AB/1021", "2015/AB/1.021"):
+                    hits = search(db, query, source="terra-laboris")
+                    self.assertEqual([(hit["dossier"], hit["match"]) for hit in hits], [("2015/AB/1021", "exact")])
+                self.assertEqual(search(db, "2015/AB/1", source="terra-laboris"), [])
+
     def test_unia_catalog_preserves_links_and_excludes_nonjudicial_listings(self):
         from tools.search_sources import unia_documents
 

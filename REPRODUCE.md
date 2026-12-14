@@ -199,6 +199,12 @@ in `cache/evidence/unia/`, following its pagination links. Use the filenames
 [search input checksums](results/coverage/search-inputs.sha256) identify the cached
 PDFs and listing pages used for that snapshot.
 
+Save the [Terra Laboris site plan](https://terralaboris.be/spip.php?page=plan) as
+`cache/evidence/terra-laboris/plan.html`. Save its « Décisions publiées » topic
+pages as `topic-ID.html` in the same directory, using the `id_rubrique` value as
+the ID. The input checksums list all 21 topics used in the snapshot. The importer
+keeps dated Belgian labour-court citations with a summary and a decision PDF link.
+
 ```bash
 court_args=()
 for catalog_file in cache/search-court-??-????.json; do
@@ -209,6 +215,7 @@ python3 -m tools.search build \
   --justel-dir cache/legalize-be/be --codex-cache cache --gallilex-cache cache/gallilex \
   --cassation-dir cache/evidence/courts --competition-catalog cache/evidence/courts/competition.zip \
   --council-dir cache/evidence/curia --unia-dir cache/evidence/unia \
+  --labour-dir cache/evidence/terra-laboris \
   "${court_args[@]}"
 ```
 
@@ -234,6 +241,8 @@ catalog can carry the regulator's underlying decision as their text, so the sear
 index uses the court listing metadata for those entries.
 The Council of State input contributes the text of the verified judgments. The
 Unia input contributes short French case summaries and links to the source records.
+Terra Laboris contributes French summaries and links to the judgment PDFs. Its
+structured dockets can be looked up directly, for example `2024/AM/337`.
 
 Keyword search covers the indexed text. Embedding search ranks titles and court keywords
 across languages. Use

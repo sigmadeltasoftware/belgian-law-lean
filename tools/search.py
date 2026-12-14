@@ -15,9 +15,11 @@ DEFAULT_INDEX = Path("cache/search.sqlite")
 DEFAULT_MODEL = Path("cache/search-model")
 DEFAULT_PUBLICATIONS = Path("data/official-publications.json")
 KINDS = ("Legislation", "Ruling", "Gazette notice", "Other")
-EXACT = re.compile(r"(?:[0-9]{4}[0-9A-Z]{6}|[0-9]{4}-[0-9]{2}-[0-9]{2}/[0-9A-Z]+|"
+EXACT = re.compile(r"(?:[0-9]{4}[0-9A-Z]{6}|[0-9]{4}-[0-9]{2}-[0-9]{2}/[0-9A-Z]+|[0-9]{4}/[A-Z]{1,4}/[0-9]+|"
                    r"[0-9]+(?:/[0-9]{4})?|ECLI:[A-Z0-9:.]+|"
                    r"[A-Z]\.[0-9]{2}\.[0-9]{4}\.[A-Z]@[0-9]{4}-[0-9]{2}-[0-9]{2})")
+LABOUR_DOCKET = re.compile(r"\b([0-9]{4})\s*/\s*([A-Z]{1,4})\s*/\s*"
+                           r"([0-9]{1,3}(?:[. ][0-9]{3})+|[0-9]+)\b(?![./]\s*[0-9])", re.I)
 STOP_WORDS = set("""a an and are as at by for from in is of on or the to with
                        au aux dans de des du en et la le les ou par pour sur un une
                        aan de den een en het in met naar of op te tot uit van voor""".split())
@@ -51,6 +53,11 @@ class SearchDocument:
     body: str
     document_type: str = ""
     ecli: str = ""
+
+
+def canonical_labour_docket(match):
+    serial = re.sub(r"[. ]", "", match[3])
+    return f"{match[1]}/{match[2].upper()}/{serial}"
 
 
 def build_index(path, documents):
@@ -117,6 +124,8 @@ def search(connection, query, *, limit=10, kind=None, source=None, language=None
             filters.append(value)
     where = (" AND " + " AND ".join(condition)) if condition else ""
     lookup = query.strip().upper()
+    if docket := LABOUR_DOCKET.fullmatch(lookup):
+        lookup = canonical_labour_docket(docket)
     if EXACT.fullmatch(lookup):
         exact = connection.execute(
             "SELECT d.*, substr(t.body, 1, 420) AS excerpt "
@@ -195,6 +204,7 @@ def main():
         command.add_argument("--competition-catalog", type=Path, help="competition authority's public ZIP catalog")
         command.add_argument("--council-dir", type=Path, help="Curia case-law page and cached Council of State text")
         command.add_argument("--unia-dir", type=Path, help="cached Unia case-law catalog pages")
+        command.add_argument("--labour-dir", type=Path, help="cached Terra Laboris decision topic pages")
     for name in ("model", "embed"):
         command = commands.add_parser(name, help="download the pinned encoder" if name == "model" else
                                       "embed the indexed titles")
@@ -207,7 +217,7 @@ def main():
     query.add_argument("--kind", choices=KINDS)
     query.add_argument("--source", choices=("refli", "justel", "codex", "gallilex",
                                            "constitutional-court", "court-of-cassation", "brussels-court-of-appeal",
-                                           "council-of-state", "unia"))
+                                           "council-of-state", "unia", "terra-laboris"))
     query.add_argument("--language", choices=("fr", "nl"))
     query.add_argument("--mode", choices=("auto", "hybrid", "semantic", "keyword"), default="auto")
     query.add_argument("--model-dir", type=Path, default=DEFAULT_MODEL)
@@ -220,7 +230,7 @@ def main():
         elif args.command == "append-rulings":
             from tools.search_sources import ruling_documents
             if not (args.court_catalog or args.cassation_dir or args.competition_catalog
-                    or args.council_dir or args.unia_dir):
+                    or args.council_dir or args.unia_dir or args.labour_dir):
                 raise ValueError("specify at least one source of rulings")
             result = append_index(args.db, ruling_documents(args))
         elif args.command == "append-publications":

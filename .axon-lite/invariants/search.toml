@@ -164,6 +164,47 @@ mutation = "Accept a historical serial with a year suffix that contradicts the d
 patch = { file = "tools/search_sources.py", symbol = "court_documents", find = 'match[2] not in {None, year, year[-2:]}', replace = "False" }
 
 [[declarations]]
+id = "inv:search:labour-decisions"
+rule = "A Terra Laboris result preserves the dated labour court citation and full docket, and repeated listings share one record."
+why = "A commentary entry or duplicate listing must not masquerade as an independent decision."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "labour_documents"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "canonical_labour_docket"
+
+[[declarations.proofs]]
+id = "proof:search:labour-decision-court"
+test = "tests.test_search.LegalSearch.test_labour_catalog_keeps_dated_citations_and_deduplicates_dockets"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept a dated entry regardless of the cited court."
+patch = { file = "tools/search_sources.py", symbol = "labour_documents", find = 'not LABOUR_COURT.match(folded) or not listed_date', replace = 'not listed_date' }
+
+[[declarations.proofs]]
+id = "proof:search:labour-duplicate-citations"
+test = "tests.test_search.LegalSearch.test_labour_catalog_keeps_dated_citations_and_deduplicates_dockets"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Yield separate records for repeated court, date and docket citations."
+patch = { file = "tools/search_sources.py", symbol = "labour_documents", find = 'if identifier in seen:', replace = 'if False:' }
+
+[[declarations.proofs]]
+id = "proof:search:labour-full-docket"
+test = "tests.test_search.LegalSearch.test_labour_catalog_keeps_dated_citations_and_deduplicates_dockets"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Truncate a grouped serial at the first separator."
+patch = { file = "tools/search.py", symbol = "canonical_labour_docket", find = 're.sub(r"[. ]", "", match[3])', replace = 'match[3].split(".")[0]' }
+
+[[declarations]]
 id = "inv:search:council-judgment-identity"
 rule = "A Curia record enters Belgian Council of State search only when its judgment header confirms the published number and date."
 why = "A Curia record may repeat or link to a different ruling, so search must preserve the identity printed by the court."
