@@ -19,6 +19,15 @@ WALLEX = {
 # The decree has one operative article. Articles 32.2–32.19 are quoted
 # insertions into the 1978 law. The Justel notes cite the sole article as 1.
 REVIEWED_LOCATORS = [
+    # These pension article headings differ from the notes only in the case
+    # of their suffixes. The consolidated text marks six of them as repealed.
+    {"identifier": "1967102410", "url": "https://refli.be/fr/lex/1967102410#art-4bis",
+     "sha256": "fc7f84b71e8d37c24ad7eb4d9071674961fb0fcec46e6d05a43084141d63afac",
+     "articles": ["29bis"], "historical_articles": ["4bis", "5bis", "7ter", "11bis", "11ter", "18bis"],
+     "aliases": {label.upper(): label for label in ("29bis", "4bis", "5bis", "7ter", "11bis", "11ter", "18bis")}},
+    {"identifier": "1984021233", "url": "https://refli.be/fr/lex/1984021233#art-10bis",
+     "sha256": "f2b866008931e96c3b26d133cb13d644ac4a3359b8874a129670c528fcbe482b",
+     "articles": ["10BIS"], "aliases": {"10bis": "10BIS"}},
     {"identifier": "1992027347", "url": "https://www.ejustice.just.fgov.be/mopdf/1992/08/28_1.pdf#page=30",
      "sha256": "9db62e3d6f99f23abc1f795b3fb09ebbc5e3f299fac66754c4eac9caa7106fb8",
      "articles": ["unique"], "aliases": {"1": "unique"}},
@@ -245,6 +254,9 @@ REVIEWED_PUBLICATIONS = {
     "1994027092": ("https://www.ejustice.just.fgov.be/mopdf/1994/02/23_1.pdf#page=30",
                    "313157bec086cd6d6abcfa920cf9672ec8a9c65c066e581cf8d45357127feebb",
                    tuple("1 2 3 4 5 6 7 8 10".split())),
+    # Article 31 of the insurance decree is printed in an untagged paragraph.
+    "1994011255": ("https://refli.be/fr/lex/1994011255",
+                   "52d6b189ed28192282f6c120b8fce4f5707eb91f80c335fc04e745ebdc6ecc70", ("31",)),
     # Etaamb's transcription prints the publication identifier and the Article 69 heading.
     "2006202955": ("https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-francaise-du-2_n2006202955.html",
                    "c2f0b3007f82cc032425fafe05aceb6d43c4db40b53c22836934602c8547cf8f", ("69",)),

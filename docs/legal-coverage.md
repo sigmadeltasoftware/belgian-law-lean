@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations resolve to a publication. Of those,
-13,735 resolve to an article, 59 to a Constitutional Court disposition, and
+13,754 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
-The article total includes 28 links to provisions explicitly marked as repealed.
-The remaining 1,136 relations across 372 publications retain their publication target and original
+The article total includes 34 links to provisions explicitly marked as repealed.
+The remaining 1,117 relations across 369 publications retain their publication target and original
 cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·

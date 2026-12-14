@@ -44,6 +44,31 @@
     ]
   },
   {
+    "identifier": "1967102410",
+    "url": "https://refli.be/fr/lex/1967102410#art-4bis",
+    "sha256": "fc7f84b71e8d37c24ad7eb4d9071674961fb0fcec46e6d05a43084141d63afac",
+    "articles": [
+      "29bis"
+    ],
+    "historical_articles": [
+      "4bis",
+      "5bis",
+      "7ter",
+      "11bis",
+      "11ter",
+      "18bis"
+    ],
+    "aliases": {
+      "29BIS": "29bis",
+      "4BIS": "4bis",
+      "5BIS": "5bis",
+      "7TER": "7ter",
+      "11BIS": "11bis",
+      "11TER": "11ter",
+      "18BIS": "18bis"
+    }
+  },
+  {
     "identifier": "1967111030",
     "url": "https://refli.be/fr/lex/1967111030",
     "sha256": "db8a0e5f0e7450cce71a75680b82d22a7835afd9e1cb2736608fbec8baa1f7fd",
@@ -125,6 +150,17 @@
     "articles": [
       "7"
     ]
+  },
+  {
+    "identifier": "1984021233",
+    "url": "https://refli.be/fr/lex/1984021233#art-10bis",
+    "sha256": "f2b866008931e96c3b26d133cb13d644ac4a3359b8874a129670c528fcbe482b",
+    "articles": [
+      "10BIS"
+    ],
+    "aliases": {
+      "10bis": "10BIS"
+    }
   },
   {
     "identifier": "1985010577",
@@ -1093,6 +1129,14 @@
       "95",
       "96",
       "97"
+    ]
+  },
+  {
+    "identifier": "1994011255",
+    "url": "https://refli.be/fr/lex/1994011255",
+    "sha256": "52d6b189ed28192282f6c120b8fce4f5707eb91f80c335fc04e745ebdc6ecc70",
+    "articles": [
+      "31"
     ]
   },
   {
