@@ -1083,6 +1083,23 @@
     ]
   },
   {
+    "identifier": "1992014242",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1992/10/01_2.pdf#page=11",
+    "sha256": "c9c5e8bd2275cf046e99f480f7be5b7b086ad880c7d50d3296591c74ea227c2b",
+    "articles": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "11",
+      "13",
+      "24"
+    ]
+  },
+  {
     "identifier": "1992025226",
     "url": "https://wallex.wallonie.be/contents/acts/8/8317/1.html?doc=428",
     "sha256": "12f3656a13d2b83222b43a77ba9459d16823155e49d9be0c7068909a402c9de8",
@@ -1234,6 +1251,16 @@
       "37",
       "38",
       "39"
+    ]
+  },
+  {
+    "identifier": "1992933102",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1992/09/24_1.pdf#page=31",
+    "sha256": "a20710b63673e2cf485905fa28d8f15c90afaf3e853f2ee9958c8018fc7d2dda",
+    "articles": [
+      "1",
+      "2",
+      "3"
     ]
   },
   {

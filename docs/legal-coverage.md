@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,111 resolve to an article, 59 to a Constitutional Court disposition, and
+14,130 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 34 links to provisions explicitly marked as repealed.
-The remaining 760 relations across 314 publications retain their publication target and original
+The remaining 741 relations across 312 publications retain their publication target and original
 cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -56,6 +56,13 @@ incorrect matches. The Flemish Parliament’s adopted text verified five
 more links to Article 3 of the 22 October 1986 waste decree.
 [Dossier corrections](../data/justel-dossier-corrections.json) ·
 [Flemish Parliament adopted text](https://docs.vlaamsparlement.be/files/pfile?id=1030598#page=3)
+
+Two 1992 Gazette editions verified 19 more links. The original German text
+and the French translation of the vocational-training decree confirm six
+links to Articles 1–3. The signed postal decree confirms 13 links to the
+provisions that modified postal laws and repealed a minimum-income provision.
+[German-speaking Community decree](https://www.ejustice.just.fgov.be/mopdf/1992/09/24_1.pdf#page=31) ·
+[Postal decree](https://www.ejustice.just.fgov.be/mopdf/1992/10/01_2.pdf#page=11)
 
 ## Official catalog comparison
 

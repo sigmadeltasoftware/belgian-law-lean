@@ -311,6 +311,15 @@ REVIEWED_PUBLICATIONS = {
     "1992031284": ("https://www.ejustice.just.fgov.be/mopdf/1992/08/19_1.pdf#page=26",
                    "a43659852c54c54351c18ee26c85e3d07e69861114b052183ffcfb00fd9fe5b9",
                    tuple("2 5 15 18 20 22 24 25 27 29 32 33 34 35 36 37 38 39".split())),
+    # The signed postal decree follows the report and opinion. Its cited
+    # headings appear on printed pages 21123, 21124 and 21126.
+    "1992014242": ("https://www.ejustice.just.fgov.be/mopdf/1992/10/01_2.pdf#page=11",
+                   "c9c5e8bd2275cf046e99f480f7be5b7b086ad880c7d50d3296591c74ea227c2b",
+                   tuple("2 4 5 6 7 8 9 11 13 24".split())),
+    # The German original and French translation of the training decree
+    # show Articles 1–3 on printed pages 20487–20488.
+    "1992933102": ("https://www.ejustice.just.fgov.be/mopdf/1992/09/24_1.pdf#page=31",
+                   "a20710b63673e2cf485905fa28d8f15c90afaf3e853f2ee9958c8018fc7d2dda", ("1", "2", "3")),
     # The notarial journal reprints the Judicial Code amendment in full
     # and identifies its Gazette publication as 20 February 1993, page 3894.
     "1993009107": ("https://bib.kuleuven.be/rbib/collectie/archieven/rnb/1993-2842.pdf#page=41",

@@ -3,8 +3,8 @@ import BeLaw.Basic
 namespace BeLaw.Justel.D
 open BeLaw
 
-def d1992014242 : Doc := ⟨1992014242, 1992014242, "Order", "1992-09-14", false, false, false,
-  .leaf⟩
+def d1992014242 : Doc := ⟨1992014242, 1992014242, "Order", "1992-09-14", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "2", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "4", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "8", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "9", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "24", 10, 0, true, [], 0⟩ .leaf))⟩
 
 def d1992014245 : Doc := ⟨1992014245, 1992014245, "Law", "1991-05-21", false, false, false,
   .leaf⟩
@@ -79,8 +79,8 @@ def d1992035779 : Doc := ⟨1992035779, 1992035779, "Flanders decree", "1992-07-
 def d1992036002 : Doc := ⟨1992036002, 1992036002, "Flanders order", "1992-07-31", false, false, false,
   .leaf⟩
 
-def d1992933102 : Doc := ⟨1992933102, 1992933102, "German-speaking Community decree", "1992-06-29", false, false, false,
-  .leaf⟩
+def d1992933102 : Doc := ⟨1992933102, 1992933102, "German-speaking Community decree", "1992-06-29", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d1993000355 : Doc := ⟨1993000355, 1993000355, "Law", "1993-06-10", false, false, false,
   .leaf⟩
