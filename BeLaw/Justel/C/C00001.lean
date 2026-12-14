@@ -197,7 +197,7 @@ def artRels : List ArtRel := [
   ⟨509, 21, 0, 2016022135, 8397, D.d2016022135, 80, 0, "80", 198⟩,
   ⟨510, 21, 0, 2005022405, 1926, D.d2005022405, 2, 0, "2", 1⟩,
   ⟨511, 21, 0, 2005022405, 1926, D.d2005022405, 2, 0, "2", 1⟩,
-  ⟨512, 21, 0, 1991022310, 9640, D.d1991022310, 0, 0, "21", 0⟩,
+  ⟨512, 21, 0, 1991022310, 9640, D.d1991022310, 8, 0, "29", 7⟩,
   ⟨513, 21, 0, 1991022310, 9640, D.d1991022310, 0, 0, "30", 0⟩,
   ⟨514, 21, 0, 2005022405, 1926, D.d2005022405, 2, 0, "2", 1⟩,
   ⟨515, 21, 0, 2005022405, 1926, D.d2005022405, 2, 0, "2", 1⟩,
@@ -493,7 +493,7 @@ theorem C00001_art_doc_faults_1 : artDocFaults index artRels = [] := by
 theorem C00001_art_no_content_1 : artNoContent index artRels = [425, 495] := by
   decide +kernel
 
-theorem C00001_art_faults_1 : artFaults index artRels = [420, 432, 500, 501, 502, 512, 513, 560] := by
+theorem C00001_art_faults_1 : artFaults index artRels = [420, 432, 500, 501, 502, 513, 560] := by
   decide +kernel
 
 theorem C00001_art_nr_faults_1 : artNrFaults index artRels = [] := by

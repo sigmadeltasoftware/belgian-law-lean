@@ -2402,6 +2402,31 @@
     ]
   },
   {
+    "identifier": "1991022310",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/06/20/10650.pdf#page=14",
+    "sha256": "0672bdb435f12ca9e9e90ce8907ba7e3f9f540ad2b1d071499e6896b2085405f",
+    "articles": [
+      "29"
+    ],
+    "citation_aliases": [
+      {
+        "host": "1844072101",
+        "dossier": "1991-05-26/42",
+        "kind": "L",
+        "cited": "21",
+        "article": "29"
+      }
+    ]
+  },
+  {
+    "identifier": "1991022310",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/06/20/10650.pdf#page=9",
+    "sha256": "0672bdb435f12ca9e9e90ce8907ba7e3f9f540ad2b1d071499e6896b2085405f",
+    "articles": [
+      "21"
+    ]
+  },
+  {
     "identifier": "1991022456",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/09/26/10679.pdf#page=1",
     "sha256": "c9b2a026ef0d21a47fdebab5c3fdaa8fc2d70822cb06674012d798bd25c52b8a",

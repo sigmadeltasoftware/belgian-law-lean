@@ -1,6 +1,6 @@
 import unittest
 
-from tools.records import ArtRelation, Document, Snapshot
+from tools.records import ArtRelation, Document, Node, Snapshot
 from tools.sources import legalize, refli
 
 
@@ -142,6 +142,38 @@ class Coverage(unittest.TestCase):
             write_lean(result, root)
             generated = (root / "BeLaw/Justel/C/C00000.lean").read_text()
             self.assertIn('D.d2024000044, 1, 0, "dispositif", 1⟩', generated)
+
+    def test_reviewed_article_label_applies_only_to_the_cited_host(self):
+        import json
+        from pathlib import Path
+        import tempfile
+
+        entry = refli.Entry("2024000042", "2024-01-05", "Law", "", "2024-01-05/03", ("21",))
+        target = legalize.dossier_code(entry.dossier)
+        other = legalize.dossier_code("2024-01-05/04")
+        correction = {"host": "2000000001", "dossier": entry.dossier, "kind": "L", "cited": "21", "article": "29"}
+        record = {"identifier": entry.identifier, "articles": ["21", "29"],
+                  "url": "https://example.test/verified", "sha256": "a" * 64, "citation_aliases": [correction]}
+        relations = tuple(ArtRelation(i, host, 0, 1, kind, dossier, 0, 0, "21") for i, (host, kind, dossier) in
+                          enumerate(((2000000001, "L", target), (2000000002, "L", target),
+                                     (2000000001, "ORD", target), (2000000001, "L", other)), 1))
+        base = Snapshot("justel", "2026-12-14", (target, other), (), (), relations, 4)
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "evidence.json"
+            path.write_text(json.dumps([record]), encoding="utf-8")
+            evidence = refli.read_article_evidence(path)
+            result = refli.attach_evidence(base, (entry,), {(other, "L"): entry.sid}, article_evidence=evidence)
+            self.assertEqual([(r.nr, r.art) for r in result.art_rels], [("29", 2), ("21", 1), ("21", 1), ("21", 1)])
+            original = Node(7, "article", "21", 0, True, (), 0)
+            primary = Document("justel", entry.sid, entry.sid, "L", "Law", entry.date, True, True, True, (original,))
+            primary_base = Snapshot("justel", base.date, base.index, (primary,), (), relations[:2], 2)
+            result = refli.attach_evidence(primary_base, (entry,), {(target, "L"): entry.sid}, article_evidence=evidence)
+            self.assertEqual([(r.nr, r.art) for r in result.art_rels], [("29", 8), ("21", 7)])
+            self.assertEqual(result.documents[0].nodes, (original, Node(8, "article", "29", 0, True, (), 0)))
+            correction["article"] = "30"
+            path.write_text(json.dumps([record]), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "invalid citation alias"):
+                refli.read_article_evidence(path)
 
     def test_official_supplement_requires_the_same_numac_in_both_sources(self):
         import json

@@ -12,11 +12,11 @@ the year as 2108. [Archive revision](https://github.com/hypered/iterata-md/tree/
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,740 resolve to an article, nine to complete article ranges, 59 to a
+14,741 resolve to an article, nine to complete article ranges, 59 to a
 Constitutional Court disposition, and 54 to the passage announcing adjusted
 amounts in one of ten Gazette notices.
 The article total includes 50 links to provisions marked as historical because they were repealed or annulled.
-The remaining 122 relations across 102 publications retain their publication
+The remaining 121 relations across 101 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -34,10 +34,15 @@ royal decree were verified against the adopted text and the official German
 translation, respectively. [Adopted Flemish decree](https://docs.vlaamsparlement.be/files/pfile?id=1035985#page=1) ·
 [Architects decree translation](https://etaamb.openjustice.be/fr/arrete-royal-du-03-juin-1998_n1998000329.html#document_text)
 
-Original Gazette scans verified another 18 citations from 1989–1992. The
+Original Gazette scans and legislative texts verified another 19 citations from 1989–1992. The
 1995 Flemish budget decree independently confirms that Article 105 of the
 25 June 1992 decree amended the real-estate fund provisions in the 1990
 budget decree. [1995 Flemish budget decree](https://refli.be/fr/lex/1996035111)
+
+The Gazette text of the 21 May 1991 pensions law places the amendment quoted
+in the Justel note under Article 29. The note cites Article 21. The correction
+is scoped to the note in Article 49 of the 1844 pensions law.
+[Gazette text of Article 29](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/06/20/10650.pdf#page=14)
 
 A contemporary legal reprint identifies Articles 1, 3 and 7 of the
 14 December 1984 royal decree on employment-contract remuneration. The

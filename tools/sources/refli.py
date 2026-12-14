@@ -308,6 +308,7 @@ class ArticleEvidence:
     dispositions: tuple[str, ...] = ()
     notices: tuple[str, ...] = ()
     aliases: tuple[tuple[str, str], ...] = ()
+    citation_aliases: tuple[tuple[tuple[int, int, str, str], str], ...] = ()
 
 
 def read_article_evidence(path: Path) -> dict[str, ArticleEvidence]:
@@ -336,11 +337,27 @@ def read_article_evidence(path: Path) -> dict[str, ArticleEvidence]:
         if any(label in mappings and mappings[label] != target for label, target in aliases.items()):
             raise ValueError(f"{path}: conflicting article aliases for {identifier}")
         mappings.update(aliases)
+        scoped = dict(previous.citation_aliases)
+        citation_aliases = row.get("citation_aliases", [])
+        if not isinstance(citation_aliases, list):
+            raise ValueError(f"{path}: invalid citation alias for {identifier}")
+        for alias in citation_aliases:
+            if not isinstance(alias, dict) or set(alias) != {"host", "dossier", "kind", "cited", "article"}:
+                raise ValueError(f"{path}: invalid citation alias for {identifier}")
+            host, dossier, kind, cited, target = (alias[k] for k in ("host", "dossier", "kind", "cited", "article"))
+            if (not all(isinstance(value, str) for value in alias.values()) or not re.fullmatch(r"\d{10}", host)
+                    or not DOSSIER.fullmatch(dossier) or not re.fullmatch(r"[A-Z][A-Za-z0-9]{0,8}", kind)
+                    or not valid_label(cited) or cited == target or target not in groups[0] + groups[1]):
+                raise ValueError(f"{path}: invalid citation alias for {identifier}")
+            key = int(host), dossier_code(dossier), kind, cited
+            if key in scoped and scoped[key] != target:
+                raise ValueError(f"{path}: conflicting citation aliases for {identifier}")
+            scoped[key] = target
         article, history, decision, notice = (tuple(dict.fromkeys(old + tuple(new))) for old, new in
             zip((previous.articles, previous.historical_articles, previous.dispositions, previous.notices), groups))
         if set(decision).intersection(article + history + notice) or set(notice).intersection(article + history):
             raise ValueError(f"{path}: conflicting provision kinds for {identifier}")
-        evidence[identifier] = ArticleEvidence(article, history, decision, notice, tuple(mappings.items()))
+        evidence[identifier] = ArticleEvidence(article, history, decision, notice, tuple(mappings.items()), tuple(scoped.items()))
     return evidence
 
 
@@ -351,12 +368,18 @@ def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=
     primary = {doc.sid: doc for doc in snapshot.documents}
     for doc in snapshot.documents:
         reviewed = article_evidence.get(str(doc.numac))
-        if reviewed and reviewed.historical_articles:
+        if reviewed and (reviewed.historical_articles or reviewed.citation_aliases):
             historical = set(reviewed.historical_articles)
-            primary[doc.sid] = replace(doc, nodes=tuple(
+            nodes = tuple(
                 replace(node, live=False) if node.kind == "article" and node.label in historical else node
                 for node in doc.nodes
-            ))
+            )
+            labels_present = {node.label for node in nodes}
+            restored = tuple(dict.fromkeys(target for _, target in reviewed.citation_aliases if target not in labels_present))
+            first_sid = max((node.sid for node in nodes), default=0) + 1
+            nodes += tuple(Node(sid, "article", label, 0, label not in historical, (), 0)
+                           for sid, label in enumerate(restored, first_sid))
+            primary[doc.sid] = replace(doc, nodes=nodes, has_content=doc.has_content or bool(restored))
     missing = {relation.target for relation in snapshot.art_rels if relation.target not in primary}
     evidence, supplemental = {}, {}
     correction_targets = set(corrections.values()) - primary.keys()
@@ -372,7 +395,7 @@ def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=
     if correction_targets - supplemental.keys():
         raise ValueError("reviewed dossier correction names a publication outside both sources")
 
-    documents, labels, aliases, relations = {}, {}, {}, []
+    documents, labels, aliases, citation_aliases, relations = {}, {}, {}, {}, []
     for relation in snapshot.art_rels:
         corrected = corrections.get((relation.target, relation.rtype_name))
         if corrected is not None:
@@ -385,8 +408,10 @@ def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=
         if sid is not None:
             if sid not in labels:
                 doc = primary.get(sid)
+                identifier = publication.identifier if publication else str(sid)
+                reviewed = article_evidence.get(identifier, ArticleEvidence())
+                citation_aliases[sid] = dict(reviewed.citation_aliases)
                 if doc is None:
-                    reviewed = article_evidence.get(publication.identifier, ArticleEvidence())
                     articles = tuple(dict.fromkeys(publication.articles + reviewed.articles))
                     historical = tuple(label for label in reviewed.historical_articles if label not in articles)
                     if set(reviewed.dispositions + reviewed.notices).intersection(articles + historical):
@@ -403,7 +428,8 @@ def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=
                 for node in doc.nodes:
                     by_label.setdefault(node.label, node.sid)
                 labels[sid] = by_label
-            canonical = relation.nr
+            key = (relation.host, relation.target, relation.rtype_name, relation.nr)
+            canonical = citation_aliases[sid].get(key, relation.nr)
             if canonical not in labels[sid]:
                 canonical = aliases.get(sid, {}).get(canonical, canonical)
             art = labels[sid].get(canonical, 0)
