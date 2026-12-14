@@ -1102,7 +1102,7 @@ def d2022015358 : Doc := ⟨2022015358, 2022015358, "Federal ministerial decree"
 def d2022015359 : Doc := ⟨2022015359, 2022015359, "Brussels government order", "2022-07-07", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2022015360 : Doc := ⟨2022015360, 2022015360, "Brussels gazette publication", "2022-07-07", false, true, false,
+def d2022015360 : Doc := ⟨2022015360, 2022015360, "Brussels government order", "2022-07-07", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2022015361 : Doc := ⟨2022015361, 2022015361, "Federal ministerial decree", "2022-07-05", true, true, false,

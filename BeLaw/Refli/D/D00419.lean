@@ -289,7 +289,7 @@ def d2023046305 : Doc := ⟨2023046305, 2023046305, "Brussels gazette publicatio
 def d2023046308 : Doc := ⟨2023046308, 2023046308, "Brussels gazette publication", "2008-06-05", false, false, false,
   .leaf⟩
 
-def d2023046309 : Doc := ⟨2023046309, 2023046309, "Brussels gazette publication", "2023-09-28", false, true, false,
+def d2023046309 : Doc := ⟨2023046309, 2023046309, "Brussels government order", "2023-09-28", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d2023046310 : Doc := ⟨2023046310, 2023046310, "Brussels gazette publication", "2008-06-05", false, false, false,

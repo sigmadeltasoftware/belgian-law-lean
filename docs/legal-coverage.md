@@ -392,8 +392,8 @@ publication, since citations to distinct acts may share a publication.
 |---|---|---:|
 | Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 100,496 classified as royal decrees |
 | Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 12,330 federal and 18,381 with issuer unclassified |
-| Walloon orders | Justel displayed 8,026 alongside `Besluit Waalse Gewest` | 8,656 classified as Walloon government orders |
-| Brussels orders | Justel displayed 5,453 alongside `Besluit (Brussel)` | 4,084 classified as Brussels government orders |
+| Walloon orders | Justel displayed 8,026 alongside `Besluit Waalse Gewest` | 8,660 classified as Walloon government orders |
+| Brussels orders | Justel displayed 5,453 alongside `Besluit (Brussel)` | 4,087 classified as Brussels government orders |
 | German-speaking Community | DGLex listed 966 records under `DG - Erlasse` and 626 under `DG - Dekrete`. The corresponding Justel lists ended at pages 59 and 37. | 1,931 classified as government orders and 1,094 as decrees |
 
 Verified headings refined the type of 65,518 existing publications, including
@@ -431,6 +431,29 @@ article headings. Search includes their titles and official Gazette links.
 [Brussels budget and accounting list](https://be.brussels/fr/propos-de-la-region/valeurs-budget-et-strategie/budget-de-la-region-de-bruxelles-capitale/legislation-budgetaire-et-comptable-regionale) ·
 [Brussels government powers list](https://be.brussels/fr/propos-de-la-region/structure-et-organisation/parlement-ministres/le-gouvernement-regional/accords-et-arretes) ·
 [Imported publications](../data/official-publications.json)
+
+All 153 government orders in the Brussels Environment catalog had a matching
+Gazette publication number in search. The catalog gives eight adoption dates
+that differ from the indexed publications and contains a malformed identifier
+for the shared-mobility order of 13 July 2023. The audit keeps the catalog values
+alongside the indexed dates and verified Gazette numbers.
+[Identifier comparison](../results/coverage/brussels-environment-orders.csv) ·
+[Brussels Environment regulatory catalog](https://environnement.brussels/pro/reglementation-et-inspection/obligations-et-autorisations/decouvrez-les-nouvelles-reglementations-en-rapport-avec-lenvironnement-lurbanisme-et-lenergie) ·
+[Shared-mobility order](https://etaamb.openjustice.be/fr/2023043869.html)
+
+The order transferring roads in Jette had a generic Gazette heading. Its opening
+and signatures establish that the Brussels government adopted it. The frozen
+catalog and search now use the verified government order type when the Gazette
+preamble, publisher and numbered provisions support it. This recovered the
+order type for three Brussels orders, four Walloon orders and one French
+Community order. Search preserves verified executive order types from the
+frozen catalog when rebuilt.
+[Jette road-transfer order](https://etaamb.openjustice.be/fr/2022015360.html)
+
+FPS Justice announced online Gazette editions back to 1960 in May 2024. The
+historical editions are a publication source for additional verification. An
+exhaustive comparison with the consolidated Justel inventory remains pending.
+[FPS Justice Gazette announcement](https://www.justice.belgium.be/fr/nouvelles/communiques_de_presse/le_moniteur_belge_se_dote_dun_tout_nouveau_site_web)
 
 The Council of State's refLex Chrono returned 109 records for November 2026.
 The comparison covered 38 royal decrees, eleven federal ministerial decrees,

@@ -298,6 +298,8 @@ def archive_documents(path, catalog):
         title = refli.plain(fields.get("title-fr", "").strip('"')) or identifier
         publication = entries[identifier]
         document_type = fields.get("type") or publication.kind
+        if publication.kind in {"Royal decree", "Federal ministerial decree"} or iterata.REGIONAL_ORDER.fullmatch(publication.kind):
+            document_type = publication.kind
         if RULING.match(document_type) or RULING.match(title):
             kind = "Ruling"
         elif "gazette publication" not in publication.kind.lower() or fields.get("section", "").startswith("Lois,"):

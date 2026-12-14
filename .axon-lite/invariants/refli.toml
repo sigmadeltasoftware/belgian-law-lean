@@ -629,3 +629,48 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Allow the words article modifié to start a reversed citation."
 patch = { file = "tools/sources/legalize.py", symbol = "parse_file", find = "REVERSED.finditer(note)", replace = '''re.compile(REVERSED.pattern.replace(r"(?!\s*modifiée?s?\b)", "")).finditer(note)''' }
+
+[[declarations]]
+id = "inv:refli:signed-regional-order-type"
+rule = "Search preserves the verified order type when the Gazette publication has numbered provisions and its preamble identifies the same single regional government as the publisher."
+why = "Generic Gazette headings can omit the issuing government even though the same signed text records it."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/iterata.py"
+symbol = "parse_markdown"
+
+[[declarations.targets]]
+file = "tools/sources/iterata.py"
+symbol = "merge_archive"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "archive_documents"
+
+[[declarations.proofs]]
+id = "proof:refli:signed-regional-order-issuer"
+test = "tests.test_iterata.Archive.test_signed_regional_order_keeps_verified_type_in_lean_and_search"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow the opening to override a different regional publisher."
+patch = { file = "tools/sources/iterata.py", symbol = "parse_markdown", find = 'candidate.removesuffix(" government order") + " gazette publication" == kind', replace = "True" }
+
+[[declarations.proofs]]
+id = "proof:refli:signed-regional-order-frozen"
+test = "tests.test_iterata.Archive.test_signed_regional_order_keeps_verified_type_in_lean_and_search"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Leave the verified government order classified as a generic Gazette publication in Lean."
+patch = { file = "tools/sources/iterata.py", symbol = "merge_archive", find = 'refinements += (f"{regional[1]} gazette publication",)', replace = "pass" }
+
+[[declarations.proofs]]
+id = "proof:refli:signed-regional-order-search"
+test = "tests.test_iterata.Archive.test_signed_regional_order_keeps_verified_type_in_lean_and_search"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Overwrite the verified type with the generic archive heading during a search rebuild."
+patch = { file = "tools/search_sources.py", symbol = "archive_documents", find = '            document_type = publication.kind', replace = '            document_type = fields.get("type") or publication.kind' }

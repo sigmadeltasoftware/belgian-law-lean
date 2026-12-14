@@ -6,7 +6,7 @@ import tarfile
 from urllib.parse import parse_qs, urlsplit
 
 from tools.sources.legalize import DOSSIER, LegalizeError, dossier_code, norm_label
-from tools.sources.refli import CATEGORIES, ELI_LINK, IDENTIFIER, Entry, classify_entry
+from tools.sources.refli import CATEGORIES, ELI_LINK, IDENTIFIER, Entry, classify_entry, folded
 
 
 MARKDOWN = re.compile(r"(?:^|/)texts/[0-9]{4}/[0-9A-Z]{2}/(" + IDENTIFIER + r")\.md$")
@@ -19,6 +19,11 @@ ORDER_REFINEMENTS = {
     "Ministerial order, issuer unclassified": ("Order",),
 }
 REGIONAL_ORDER = re.compile(r"(.+) (?:government|ministerial) order")
+GOVERNMENT_PREAMBLE = re.compile(
+    r"le gouvernement (wallon|flamand|de la (?:region de bruxelles-capitale|"
+    r"communaute (?:germanophone|francaise|flamande))),"
+)
+JOINT_ORDER = re.compile(r"arrete (?:d['’]execution )?conjoint\b")
 
 
 def parse_markdown(identifier: str, text: str) -> Entry | None:
@@ -66,7 +71,14 @@ def parse_markdown(identifier: str, text: str) -> Entry | None:
     articles = tuple(dict.fromkeys(label for raw, following in ARTICLE.findall(body)
                                   if (label := norm_label(raw))
                                   and not re.match(r"\s*\(?abrogé\b", following, re.I)))
-    return Entry(identifier, act_date, classify_entry(category, title, authority), authority, dossier, articles)
+    kind = classify_entry(category, title, authority)
+    if kind.endswith(" gazette publication") and fields.get("type") == "Arrêté" and articles:
+        preamble = folded(body.lstrip().partition("\n")[0]).replace("- ", "-")
+        if (government := GOVERNMENT_PREAMBLE.fullmatch(preamble)) and not JOINT_ORDER.match(folded(title)):
+            candidate = classify_entry("order", "Arrêté du Gouvernement", government[1])
+            if candidate.removesuffix(" government order") + " gazette publication" == kind:
+                kind = candidate
+    return Entry(identifier, act_date, kind, authority, dossier, articles)
 
 
 def archive_markdown(path):
@@ -111,6 +123,8 @@ def merge_archive(catalog, path, revision, snapshot_date):
             refinements = ORDER_REFINEMENTS.get(record.kind, ())
             if regional := REGIONAL_ORDER.fullmatch(record.kind):
                 refinements = (f"{regional[1]} order",)
+                if record.kind.endswith(" government order"):
+                    refinements += (f"{regional[1]} gazette publication",)
             record = replace(previous, date=record.date or previous.date, dossier=record.dossier or previous.dossier,
                              articles=record.articles or previous.articles,
                              kind=record.kind if previous.kind in refinements else previous.kind)

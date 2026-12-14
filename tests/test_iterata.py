@@ -3,6 +3,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
+from tools.search_sources import archive_documents
 from tools.sources import iterata
 from tools.sources.refli import Catalog, Entry
 
@@ -69,3 +70,43 @@ title-fr: "Avis"
         self.assertEqual((entry.date, entry.kind, entry.dossier), ("", "Gazette publication", ""))
         self.assertIsNone(iterata.parse_markdown("2024000042", text.replace(
             "numac_search=2024000042", "numac_search=2024000043")))
+
+    def test_signed_regional_order_keeps_verified_type_in_lean_and_search(self):
+        identifier = "2022015360"
+        text = """---
+url: https://www.ejustice.just.fgov.be/cgi/article.pl?numac_search=2022015360
+number: 2022015360
+date: 2022-07-07
+source: Région de Bruxelles-Capitale
+title-fr: "Arrêté portant transfert dans la voirie régionale"
+type: Arrêté
+---
+
+Le Gouvernement de la Région de Bruxelles-Capitale,
+
+**Article 1er.** Texte
+"""
+        record = iterata.parse_markdown(identifier, text)
+        self.assertEqual((record.kind, record.articles), ("Brussels government order", ("1",)))
+        self.assertEqual(iterata.parse_markdown(identifier, text.replace(
+            "source: Région de Bruxelles-Capitale", "source: Région wallonne")).kind,
+            "Wallonia gazette publication")
+        self.assertEqual(iterata.parse_markdown(identifier, text.replace(
+            "Le Gouvernement de", "Le Ministre de")).kind, "Brussels gazette publication")
+        self.assertEqual(iterata.parse_markdown(identifier, text.replace(
+            "Arrêté portant", "Arrêté d’exécution conjoint portant")).kind, "Brussels gazette publication")
+        self.assertEqual(iterata.parse_markdown(identifier, text.replace(
+            "type: Arrêté", "type: Avis")).kind, "Brussels gazette publication")
+        walloon = text.replace("Région de Bruxelles-Capitale", "Région wallonne").replace(
+            "Le Gouvernement de la Région wallonne,", "Le Gouvernement wallon,")
+        self.assertEqual(iterata.parse_markdown(identifier, walloon).kind, "Wallonia government order")
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "archive.tar.gz"
+            path.write_bytes(b"fixture")
+            previous = Catalog("2022-10-07", (), (Entry(identifier, record.date, "Brussels gazette publication",
+                                                       record.authority, articles=record.articles),))
+            with patch.object(iterata, "archive_markdown", return_value=[(identifier, text)]):
+                catalog = iterata.merge_archive(previous, path, "archive", "2022-10-07")
+                self.assertEqual(catalog.entries[0].kind, "Brussels government order")
+                found, = archive_documents(path, catalog)
+                self.assertEqual((found.kind, found.document_type), ("Legislation", "Brussels government order"))
