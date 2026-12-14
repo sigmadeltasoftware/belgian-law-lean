@@ -193,6 +193,8 @@ def main():
                              help="local Constitutional Court judgment metadata (can be repeated)")
         command.add_argument("--cassation-dir", type=Path, help="directory with extracted Court of Cassation abstracts")
         command.add_argument("--competition-catalog", type=Path, help="competition authority's public ZIP catalog")
+        command.add_argument("--council-dir", type=Path, help="Curia case-law page and cached Council of State text")
+        command.add_argument("--unia-dir", type=Path, help="cached Unia case-law catalog pages")
     for name in ("model", "embed"):
         command = commands.add_parser(name, help="download the pinned encoder" if name == "model" else
                                       "embed the indexed titles")
@@ -204,7 +206,8 @@ def main():
     query.add_argument("--limit", type=int, choices=range(1, 101), default=10, metavar="1..100")
     query.add_argument("--kind", choices=KINDS)
     query.add_argument("--source", choices=("refli", "justel", "codex", "gallilex",
-                                           "constitutional-court", "court-of-cassation", "brussels-court-of-appeal"))
+                                           "constitutional-court", "court-of-cassation", "brussels-court-of-appeal",
+                                           "council-of-state", "unia"))
     query.add_argument("--language", choices=("fr", "nl"))
     query.add_argument("--mode", choices=("auto", "hybrid", "semantic", "keyword"), default="auto")
     query.add_argument("--model-dir", type=Path, default=DEFAULT_MODEL)
@@ -216,7 +219,8 @@ def main():
             result = build_index(args.db, local_documents(args))
         elif args.command == "append-rulings":
             from tools.search_sources import ruling_documents
-            if not (args.court_catalog or args.cassation_dir or args.competition_catalog):
+            if not (args.court_catalog or args.cassation_dir or args.competition_catalog
+                    or args.council_dir or args.unia_dir):
                 raise ValueError("specify at least one source of rulings")
             result = append_index(args.db, ruling_documents(args))
         elif args.command == "append-publications":

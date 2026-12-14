@@ -8,6 +8,64 @@ from tools.search import SearchDocument, build_index, search
 
 
 class LegalSearch(unittest.TestCase):
+    def test_unia_catalog_preserves_links_and_excludes_nonjudicial_listings(self):
+        from tools.search_sources import unia_documents
+
+        base = "https://www.unia.be/fr/legislation-et-jurisprudence/jurisprudence/"
+        page = """
+        <div class="relative cursor-pointer border-b-1 border-black/15 card group">
+          <h3 class="mb-1"><a href="{url}tribunal-du-travail-3-fevrier-2024">Tribunal du travail,
+            3 février 2024</a></h3>
+          <div class="text-editor md:w-2/3"><p>Discrimination fondée sur le handicap.</p></div>
+        </div>
+        <div class="relative cursor-pointer border-b-1 border-black/15 card group">
+          <h3 class="mb-1"><a href="{url}mediation-4-fevrier-2024">Médiation, 4 février 2024</a></h3>
+          <div class="text-editor md:w-2/3"><p>Signalement réglé par médiation.</p></div>
+        </div>
+        """.format(url=base)
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work)
+            (path / "fr-001.html").write_text(page)
+            documents = list(unia_documents(path))
+            self.assertEqual(len(documents), 1)
+            self.assertEqual(documents[0].date, "2024-02-03")
+            self.assertEqual(documents[0].url, base + "tribunal-du-travail-3-fevrier-2024")
+            self.assertIn("handicap", documents[0].title)
+
+    def test_curia_catalog_requires_the_belgian_council_judgment_header(self):
+        from tools.search_sources import council_documents
+
+        listing = """
+        <li class="curia-itemlist-item">
+          <div class="curia-itemlist-item-title"><a href="jcms/p1_100001/en/council-case">
+            <h3>Conseil d'Etat de Belgique, n° 243.577 | <time datetime=31/01/2019>31/01/2019</time></h3>
+          </a></div>
+          <div class="curia-itemlist-item-matter"><ul><li>family reunification</li></ul></div>
+          <div class="curia-itemlist-item-doc"><a href="upload/docs/application/pdf/2026-12/243577_anonyme.pdf"
+              title="Document in French">FR</a></div>
+        </li><!--curia-itemlist-item -->
+        """
+        judgment = """CONSEIL D'ÉTAT, SECTION DU CONTENTIEUX ADMINISTRATIF.
+        XIe CHAMBRE
+        ARRÊT
+        no 243.577 du 31 janvier 2019
+
+        Le Conseil statue sur un recours en matière de regroupement familial."""
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work)
+            (path / "national-case-law.html").write_text(listing)
+            text = path / "243577_anonyme.txt"
+            text.write_text(judgment)
+            cases = list(council_documents(path))
+            self.assertEqual(len(cases), 1)
+            case = cases[0]
+            self.assertEqual((case.identifier, case.date, case.language), ("243577", "2019-01-31", "fr"))
+            self.assertIn("family reunification", case.title)
+            self.assertTrue(case.url.endswith("/243577_anonyme.pdf"))
+            self.assertIn("regroupement familial", case.body)
+            text.write_text(judgment.replace("243.577", "243.578"))
+            self.assertEqual(list(council_documents(path)), [])
+
     def test_append_preserves_existing_vector_row_ownership(self):
         from tools.search import append_index
 

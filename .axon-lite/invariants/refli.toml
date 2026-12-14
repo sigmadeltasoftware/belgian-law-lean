@@ -210,3 +210,22 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Report a missing citation when all restored relations match."
 patch = { file = "tools/render_readme.py", symbol = "values", find = 'out["justel_refli_restored_relations"] - out["justel_refli_restored_article_matches"]', replace = 'out["justel_refli_restored_relations"]' }
+
+[[declarations]]
+id = "inv:refli:reversed-citation-prose"
+rule = "A citation note with explanatory prose about an amended article still resolves the explicit article number next to the named dossier."
+why = "The words used to describe the amended article cannot become a citation target."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/legalize.py"
+symbol = "parse_file"
+
+[[declarations.proofs]]
+id = "proof:refli:reversed-citation-prose"
+test = "tests.test_legalize.NoteForms.test_amended_article_phrase_does_not_hide_the_explicit_reference"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow the words article modifié to start a reversed citation."
+patch = { file = "tools/sources/legalize.py", symbol = "parse_file", find = "REVERSED.finditer(note)", replace = '''re.compile(REVERSED.pattern.replace(r"(?!\s*modifiée?s?\b)", "")).finditer(note)''' }

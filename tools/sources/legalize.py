@@ -35,7 +35,9 @@ _CITED = r"(?:\[|%%)?(\d{4}-\d{2}-\d{2}/[0-9A-Z]+)(?:\]|%%)?"
 CITATION = re.compile(r"(?:^<|[\s('])(?:[A-Z][a-zé]+ par )?" + _KIND + r"\s+" + _CITED +
                       r"(?:\([^)]*\))?\s*,\s*art(?:icles?|\s*\.)?\s*([^,;>)]+)")
 # `disposition modificative de l'art. 12 de L 1963-08-09/01` — the article, then the act.
-REVERSED = re.compile(r"art(?:icles?|\s*\.)\s*([^,;>)(]+?)(?:,[^<>;()]*?)?\s+(?:d(?:e|u|es)|dans)\s+(?:la\s+|le\s+|l')?" + _KIND +
+# An "article modifié" in explanatory prose can precede a later numbered reference.
+REVERSED = re.compile(r"art(?:icles?\b|\s*\.)(?!\s*modifiée?s?\b)\s*([^,;>)(]+?)(?:,[^<>;()]*?)?"
+                      r"\s+(?:d(?:e|u|es)|dans)\s+(?:la\s+|le\s+|l')?" + _KIND +
                       r"\.?\s+" + _CITED)
 DATE_ONLY = re.compile(r"(\d{4})-(\d{2})-(\d{2})/")
 FIRST_ER = re.compile(r"^(\d+)er$")

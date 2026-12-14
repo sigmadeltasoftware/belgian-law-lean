@@ -182,11 +182,27 @@ for pdf in cache/evidence/courts/tradcas-*.pdf cache/evidence/courts/lb-*.pdf; d
   pdftotext -layout "$pdf" "${pdf%.pdf}.txt"
 done
 curl -fsSL https://opendata.bma-abc.be/bma_abc_decisions.zip -o cache/evidence/courts/competition.zip
+```
 
+Save the [CURIA national case-law listing](https://curia.europa.eu/site/jcms/d2_5136/en/national-case-law)
+as `cache/evidence/curia/national-case-law.html`. Save the listed French and Dutch
+decision PDFs in the same directory using the filenames in the listing. Convert
+them with `pdftotext -layout`, keeping the original basename and replacing `.pdf`
+with `.txt`. The importer checks the judgment number, language and date against
+the first page of the decision.
+
+Save the French [Unia case-law bibliography](https://www.unia.be/fr/legislation-et-jurisprudence/jurisprudence)
+in `cache/evidence/unia/`, following its pagination links. Use the filenames
+`fr-001.html` through `fr-166.html` for the December 2026 snapshot. The
+[search input checksums](results/coverage/search-inputs.sha256) identify the cached
+PDFs and listing pages used for that snapshot.
+
+```sh
 python3 -m tools.search build \
   --archive cache/iterata.tar.gz \
   --justel-dir cache/legalize-be/be --codex-cache cache --gallilex-cache cache/gallilex \
   --cassation-dir cache/evidence/courts --competition-catalog cache/evidence/courts/competition.zip \
+  --council-dir cache/evidence/curia --unia-dir cache/evidence/unia \
   --court-catalog cache/search-court-fr-1985.json --court-catalog cache/search-court-nl-1985.json \
   --court-catalog cache/search-court-fr-2020.json --court-catalog cache/search-court-nl-2020.json \
   --court-catalog cache/search-court-fr-2025.json --court-catalog cache/search-court-nl-2025.json \
@@ -213,6 +229,8 @@ of Cassation abstracts. The [Belgian Competition Authority catalog](https://www.
 adds Brussels Court of Appeal listings with titles and official links. Entries in that
 catalog can carry the regulator's underlying decision as their text, so the search
 index uses the court listing metadata for those entries.
+The Council of State input contributes the text of the verified judgments. The
+Unia input contributes short French case summaries and links to the source records.
 
 Keyword search covers the indexed text. Embedding search ranks titles and court keywords
 across languages. Use

@@ -37,6 +37,14 @@ def notes_of(*notes):
 
 
 class NoteForms(unittest.TestCase):
+    def test_amended_article_phrase_does_not_hide_the_explicit_reference(self):
+        _, _, notes, tokens = notes_of(
+            "<L [2013-12-21/22](https://x), art. 65, 006; En vigueur : 10-01-2014, "
+            "mais l'entrée en vigueur de l'article modifié est fixée au 01-01-2015 et 01-01-2016 : "
+            "voir art. 11, 1° et 2° de l'AR [2014-08-04/15](https://x)>")
+        self.assertEqual(notes, [("L", "2013-12-21/22", "65"), ("AR", "2014-08-04/15", "11")])
+        self.assertEqual(tokens, 2)
+
     def test_real_forms_of_the_copy(self):
         _, _, notes, tokens = notes_of(
             "<L [2015-12-18/12](https://x), art. 87, 054; En vigueur : 01-11-2016 (AR [2016-09-26/05](https://x), art. 35, 1°)>",

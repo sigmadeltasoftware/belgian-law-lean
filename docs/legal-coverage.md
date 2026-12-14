@@ -5,10 +5,12 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations resolve to a publication. Of those,
-12,395 now resolve to an article, up from 11,286. The additional 1,109 links use
-headings confirmed by the same NUMAC, or by the matching act title and Gazette
-date and page. The source manifest records the evidence URL and checksum.
-The remaining 2,589 relations retain their publication target and original
+13,118 now resolve to an article, up from 12,395. The latest review restored
+723 article links, including citations to the original VAT Code, the 1988
+farm-tenancy law and the 1992 Judicial Code amendment. It also corrected
+amendment notes where `article modifié` preceded the explicit article number.
+The source manifest records the evidence URL and checksum.
+The remaining 1,866 relations retain their publication target and original
 article label. Their cited dossiers, publication IDs and relation IDs are in
 the unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -45,6 +47,21 @@ sources and search pages. [Identifier-level results](../results/coverage/officia
 [Brussels regional list](https://be.brussels/fr/propos-de-la-region/valeurs-budget-et-strategie/budget-de-la-region-de-bruxelles-capitale/legislation-budgetaire-et-comptable-regionale) ·
 [Imported publications](../data/official-publications.json)
 
+The first Gazette edition of 11 December 2026 provided an independent check
+of 72 printed NUMACs. The table counts a publication as present when its exact
+NUMAC occurs in at least one local search source.
+
+| Gazette section | Present | Absent |
+|---|---:|---:|
+| Main legislation section | 17 | 0 |
+| Other orders | 2 | 33 |
+| Official notices and later sections | 0 | 20 |
+
+This edition included orders published by extract. The counts measure one
+edition's publication coverage and cannot establish historical Justel or
+Wallex completeness. [NUMAC-level comparison](../results/coverage/gazette-2026-12-11.csv) ·
+[Official Gazette edition](https://www.ejustice.just.fgov.be/mopdf/2026/12/11_1.pdf)
+
 A complete overlap count needs an official inventory with a publication identifier
 per record and a defined treatment of versions. The Wallex filters returned no
 usable result list during the check. The Justel cap limits inspection of broad
@@ -59,15 +76,26 @@ automated clients. [Justel robots file](https://www.ejustice.just.fgov.be/robots
 | Constitutional Court, selected years 1985, 2020, 2025 and 2026 | 499 | 998 |
 | Brussels Court of Appeal competition listings | 70 | 134 |
 | Gazette ruling records | 19 | 19 |
+| Council of State judgments with downloadable text via CURIA | 44 | 44 |
+| Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 
-The local index has 346,472 rows across legislation and rulings. Cassation
+The local index has 348,031 rows across legislation and rulings. Cassation
 results provide abstracts and link to a page in the Court's publication. Of the
 Cassation records, 6,208 have a printed ECLI. The earlier annual volumes use
-dated case numbers. The search snapshots cover selected official publications,
-and gaps remain across decision years and courts. The Council of State and the
-rest of Juportal still require separate source coverage. [Cassation publications](https://www.cass.be/Jurisprudence-Rechtspraak.html) ·
+dated case numbers. The Council of State entries carry the full searchable
+text of decisions with a verified date and judgment number. The Unia entries
+carry French summaries from all 166 pages of its public bibliography at the
+time of the snapshot. Coverage still varies by decision year and court.
+[Cassation publications](https://www.cass.be/Jurisprudence-Rechtspraak.html) ·
 [Constitutional Court API](https://fr.const-court.be/apis) ·
 [Competition catalog](https://www.belgiancompetition.be/en/decisions) ·
-[Council of State access conditions](https://conseildetat.be/fr/accessibilite-numerique/) ·
+[CURIA national case law](https://curia.europa.eu/site/jcms/d2_5136/en/national-case-law) ·
+[Unia case-law bibliography](https://www.unia.be/fr/legislation-et-jurisprudence/jurisprudence) ·
 [Input checksums](../results/coverage/search-inputs.sha256) ·
 [Reproduce search](../REPRODUCE.md#local-search-index)
+
+The Council of State publishes conditions for incremental automated collection
+from its own site. Juportal's robots file disallows general crawlers. Its
+broader ruling collection remains outside this snapshot.
+[Council of State access conditions](https://conseildetat.be/fr/accessibilite-numerique/) ·
+[Juportal robots file](https://juportal.be/robots.txt)

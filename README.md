@@ -168,16 +168,16 @@ The adapter is `tools/sources/legalize.py`.
 
 The copy contributes **17,744** acts. Verified dossiers from
 Lex Iterata and reviewed official sources add **2,120** citation targets with
-**14,984** relations, including **12,395**
+**14,984** relations, including **13,118**
 for which the imported text supplies the referenced article label. Reviewed corrections account
 for 530 restored relations and preserve the original citation
 kind. Each correction records its source in [the dossier corrections](data/justel-dossier-corrections.json).
 Additional headings are recorded with their source and checksum in the
 [article evidence](data/justel-article-evidence.json).
 The [unmatched citations](results/justel/unmatched_articles.csv.gz) list the
-2,589 restored relations still awaiting article verification.
+1,866 restored relations still awaiting article verification.
 
-- The combined Justel namespace holds 379,004 article nodes.
+- The combined Justel namespace holds 379,264 article nodes.
   3,263 article headings repeat a label of the same act. The first one counts.
 - A Justel act has one machine-readable reference: the amendment note, for example
   `<L 2003-01-23/42, art. 62, …>`. It cites an act by its dossier number and one article of that
@@ -194,8 +194,8 @@ The [unmatched citations](results/justel/unmatched_articles.csv.gz) list the
 | Class | Relations |
 |---|---:|
 | Target act is not in the index | **0** |
-| Target act has no imported article structure | 3,127 |
-| No such article in the target act | **1,661** |
+| Target act has no imported article structure | 2,442 |
+| No such article in the target act | **1,623** |
 
 **Most entries of "no such article" are not errors in the law.** Justel shows an amending act
 without its amending articles: those articles are in the text of the act that they changed. A
@@ -292,9 +292,10 @@ record Brussels orders verified against that sample.
 
 The local search command returns JSON with publication identifiers, dates, source links
 and excerpts. It accepts French, Dutch and English topic queries in hybrid mode. Exact
-NUMAC, dossier, Constitutional Court judgment numbers and ECLI queries use the indexed
+NUMAC, dossier, court judgment numbers and ECLI queries use the indexed
 identifiers. The index searches legislation, Constitutional Court judgment descriptions,
-bilingual Court of Cassation abstracts and Brussels competition-appeal listings.
+bilingual Court of Cassation abstracts, Brussels competition-appeal listings, Council of
+State decisions from CURIA and Belgian court case summaries from Unia.
 Court hits include a link to the source record or the relevant page in the court's publication.
 
 ```sh

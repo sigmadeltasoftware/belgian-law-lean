@@ -153,3 +153,41 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Ignore an inconsistent archive file path."
 patch = { file = "tools/search_sources.py", symbol = "court_documents", find = 'row["filePath"] != f"/public/{lang[0]}/{year}/{filename}{lang[0]}.pdf"', replace = "False" }
+
+[[declarations]]
+id = "inv:search:council-judgment-identity"
+rule = "A Curia record enters Belgian Council of State search only when its judgment header confirms the published number and date."
+why = "A Curia record may repeat or link to a different ruling, so search must preserve the identity printed by the court."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "council_documents"
+
+[[declarations.proofs]]
+id = "proof:search:council-judgment-identity"
+test = "tests.test_search.LegalSearch.test_curia_catalog_requires_the_belgian_council_judgment_header"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore a published judgment number that disagrees with the PDF."
+patch = { file = "tools/search_sources.py", symbol = "council_documents", find = "not name.startswith(printed_number)", replace = "False" }
+
+[[declarations]]
+id = "inv:search:unia-court-listings"
+rule = "Unia summaries enter ruling search only when a dated judicial listing and its own public catalog link identify the case."
+why = "A mediation or administrative resolution can appear alongside judgments in a discrimination bibliography."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "unia_documents"
+
+[[declarations.proofs]]
+id = "proof:search:unia-court-listings"
+test = "tests.test_search.LegalSearch.test_unia_catalog_preserves_links_and_excludes_nonjudicial_listings"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Treat dated nonjudicial listings as rulings."
+patch = { file = "tools/search_sources.py", symbol = "unia_documents", find = "not UNIA_COURT.match(name)", replace = "False" }

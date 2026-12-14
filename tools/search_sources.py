@@ -2,7 +2,9 @@
 import hashlib
 import json
 from datetime import date
+from pathlib import Path
 import re
+from urllib.parse import unquote
 import zipfile
 
 from tools.fetch import FetchError, Fetcher
@@ -41,6 +43,10 @@ def ruling_documents(args):
                 yield doc
     if args.competition_catalog:
         yield from market_court_documents(args.competition_catalog)
+    if args.council_dir:
+        yield from council_documents(args.council_dir)
+    if args.unia_dir:
+        yield from unia_documents(args.unia_dir)
 
 
 def official_documents(path):
@@ -48,6 +54,99 @@ def official_documents(path):
         entry = row.entry
         yield SearchDocument("refli", entry.identifier, entry.identifier, entry.dossier, entry.date,
                              "Legislation", "fr", row.title, row.url, "", entry.kind)
+
+
+CURIA_CARD = re.compile(r'<li class="curia-itemlist-item"\s*>(.*?)</li>\s*<!--curia-itemlist-item -->', re.S)
+CURIA_PDF = re.compile(r'<a href="(upload/docs/application/pdf/[^"\s]+\.pdf)"\s+title="Document in (French|Dutch)"')
+CURIA_DATE = re.compile(r'<time datetime=["\']?(\d{2})/(\d{2})/(\d{4})["\']?\s*>')
+COUNCIL_HEADER = re.compile(r"^\s*(conseil d.etat, section du contentieux administratif|"
+                            r"raad van state, afdeling bestuursrechtspraak)\b")
+COUNCIL_NUMBER = re.compile(r"^\s*n(?:o|°|r)\.?\s+(\d{3})\.(\d{3})\s+(?:du|van)\s+"
+                            r"(\d{1,2})(?:er)?\s+([a-z]+)\s+(\d{4})\b", re.M)
+FRENCH_MONTHS = ("janvier", "fevrier", "mars", "avril", "mai", "juin", "juillet",
+                 "aout", "septembre", "octobre", "novembre", "decembre")
+UNIA_BASE = "https://www.unia.be/fr/legislation-et-jurisprudence/jurisprudence/"
+UNIA_CARD = re.compile(r'<div class="[^"]*\bcard group"')
+UNIA_LINK = re.compile(rf'<h3\b[^>]*>\s*<a\b[^>]*href="({re.escape(UNIA_BASE)}([^"/?#]+))"[^>]*>(.*?)</a>',
+                       re.S)
+UNIA_BODY = re.compile(r'<div class="text-editor[^"]*">(.*?)</div>', re.S)
+UNIA_COURT = re.compile(
+    r"^(?:pres\.\s*|president (?:du |de la ))?(?:tribunal\b|justice de paix\b|juge de paix\b|"
+    r"cour (?:d['’]appel|d['’]assises|du travail|de cassation|constitutionnelle|militaire)\b|"
+    r"conseil d['’]etat\b)", re.I)
+UNIA_DATE = re.compile(r"\b(\d{1,2})(?:er)? ([a-z]+) (\d{4})\.?$")
+
+
+def unia_documents(directory):
+    """Read the public case summaries on the French Unia bibliography pages."""
+    pages = sorted(directory.glob("fr-*.html"))
+    if not pages:
+        raise ValueError(f"{directory}: no cached Unia result pages")
+    months = {month: i for names in (FRENCH_MONTHS, DUTCH_MONTHS) for i, month in enumerate(names, 1)}
+    seen = set()
+    for page in pages:
+        for card in UNIA_CARD.split(page.read_text(encoding="utf-8"))[1:]:
+            link, summary = UNIA_LINK.search(card), UNIA_BODY.search(card)
+            if not link or not summary:
+                continue
+            title = refli.plain(link[3]).replace("\u00ad", "")
+            body = refli.plain(summary[1]).replace("\u00ad", "")
+            name, identifier = refli.folded(title), unquote(link[2])
+            decided = UNIA_DATE.search(name)
+            if not decided or not UNIA_COURT.match(name) or not body or identifier in seen:
+                continue
+            day, month, year = decided.groups()
+            if month not in months:
+                continue
+            decided_on = date(int(year), months[month], int(day)).isoformat()
+            seen.add(identifier)
+            excerpt = body[:145].rsplit(" ", 1)[0] if len(body) > 145 else body
+            yield SearchDocument("unia", identifier, "", "", decided_on, "Ruling", "fr",
+                                 f"{title} · {excerpt}", link[1], body, "Unia case summary")
+
+
+def council_documents(directory):
+    """Index Council of State rulings confirmed by the decision header in the Curia copy."""
+    catalog = directory / "national-case-law.html"
+    cards = CURIA_CARD.findall(catalog.read_text(encoding="utf-8"))
+    if not cards:
+        raise ValueError(f"{catalog}: no public case-law cards")
+    seen = set()
+    for card in cards:
+        listed_date = CURIA_DATE.search(card)
+        if not listed_date:
+            continue
+        day, month, year = map(int, listed_date.groups())
+        decided = date(year, month, day)
+        for pdf in CURIA_PDF.finditer(card):
+            name = Path(pdf[1]).name
+            text = directory / Path(name).with_suffix(".txt")
+            if not text.is_file():
+                continue
+            body = text.read_text(encoding="utf-8").strip()
+            folded = refli.folded(body.split("\f", 1)[0])
+            court, cited = COUNCIL_HEADER.match(folded), COUNCIL_NUMBER.search(folded)
+            if not court or not cited:
+                continue
+            language = "fr" if pdf[2] == "French" else "nl"
+            months = FRENCH_MONTHS if language == "fr" else DUTCH_MONTHS
+            printed_language = "fr" if court[1].startswith("conseil") else "nl"
+            printed_number = cited[1] + cited[2]
+            if (printed_language != language or not name.startswith(printed_number)
+                    or cited[4] != months[decided.month - 1]
+                    or (int(cited[3]), int(cited[5])) != (decided.day, decided.year)):
+                continue
+            key = (printed_number, language)
+            if key in seen:
+                continue
+            seen.add(key)
+            topics = re.search(r'<div class="curia-itemlist-item-matter">(.*?)</div>', card, re.S)
+            terms = [refli.plain(topic) for topic in re.findall(r"<li>(.*?)</li>", topics[1], re.S)] if topics else []
+            label = f"Conseil d'État {printed_number}" if language == "fr" else f"Raad van State {printed_number}"
+            title = " · ".join([label, *terms])
+            yield SearchDocument("council-of-state", printed_number, "", "", decided.isoformat(), "Ruling",
+                                 language, title, "https://curia.europa.eu/site/" + pdf[1], body,
+                                 "Belgian Council of State judgment")
 
 
 def archive_documents(path, catalog):
