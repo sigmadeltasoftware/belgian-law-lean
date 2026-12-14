@@ -1069,5 +1069,950 @@
     "url": "https://wallex.wallonie.be/contents/acts/3/3498/1.html",
     "title": "Arrêté de l'Exécutif rendant obligatoire la détention du Permis de Chasse C en Région Wallonne",
     "sha256": "c4272de6bd13dc6587e7ad2e3284cae747f9ead35c3417320decc614f991162a"
+  },
+  {
+    "numac": "1986027668",
+    "date": "1986-07-17",
+    "url": "https://wallex.wallonie.be/contents/acts/0/240/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon réglant l'approvisionnement des éleveurs d'oiseaux et des pinsonniers pour 1986 dans la Région wallonne",
+    "sha256": "76730647116eeea53bc8a9a955baf5d2368d82d219fcd8864a5a5821a0fb8f2b"
+  },
+  {
+    "numac": "1986027790",
+    "date": "1986-07-17",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1666/2.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant délégation de compétences au Directeur général du Ministère de la Région wallonne en matière de gestion des logements appartenant à la Région",
+    "sha256": "9a2469bb50a6bef924a51a0fe0c8071f1b6861bf74fbcebf621ba59261772cf5"
+  },
+  {
+    "numac": "1986027774",
+    "date": "1986-07-31",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1525/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon autorisant le collège des bourgmestre et échevins à déroger à l'arrêté de l'Exécutif régional wallon du 19 octobre 1984, modifiant l'arrêté royal du 10 juin 1976 réglant l'organisation de courses, d'entraînements et d'essais de véhicules automoteurs",
+    "sha256": "8562d964242880bf895bb48797dc3b47c48104ddab3147ac4642c2c53b351cbb"
+  },
+  {
+    "numac": "1986027807",
+    "date": "1986-09-18",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3446/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté royal du 24 janvier 1980 concernant l'utilisation, pour la Région Wallonne, des capitaux provenant du Fonds B2, par le Fonds du Logement de la Ligue des Familles nombreuses de Belgique",
+    "sha256": "bfd721a71650829ca363a457b0c80a57225926b5820ea152411971060bdeb19c"
+  },
+  {
+    "numac": "1986027868",
+    "date": "1986-09-25",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8417/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon relatif à la composition du jury chargé d'examiner les candidats de langue allemande au certificat de capacité en sylviculture",
+    "sha256": "6e6cfe4b9d480880e2222e395ace9f952599f1dac3015f23b10bcbc9697e872b"
+  },
+  {
+    "numac": "1987027046",
+    "date": "1986-10-02",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1053/1.html",
+    "title": "Arrêté de l'Exécutif modifiant les arrêtés royaux des 16 octobre 1975 et 3 octobre 1978 déterminant pour la Région Wallonne les conditions d'octroi et les taux de subsides pour l'aménagement et l'équipement de terrains et de bâtiments à l'usage de l'industrie, de l'artisanat ou de services ou d'autres infrastructures régionales d'accueil des investisseurs",
+    "sha256": "0e1f5c3c3b803695e1068ce3b62d93496081804027638fba945925971426c23f"
+  },
+  {
+    "numac": "1986027787",
+    "date": "1986-10-02",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1672/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant clôture de la session ordinaire de 1985-1986 du Conseil régional wallon",
+    "sha256": "270045c2dda6ba678f1f490d7ec937f63545c52d355888711f10ab075c8b91a0"
+  },
+  {
+    "numac": "1986028004",
+    "date": "1986-10-10",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3404/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon dérogeant, pour l'année 1986, à l'arrêté de l'Exécutif régional wallon du 30 mars 1983 fixant les règles de répartition de la part du Fonds des communes revenant aux communes de la Région wallonne, pour les années 1983 à 1988",
+    "sha256": "6719a691cea7eea6ec7f556ecf5f66f2e757dba6bba333432e209ef40fd25b84"
+  },
+  {
+    "numac": "1987027124",
+    "date": "1986-10-30",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5326/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant création d'un Conseil supérieur des technologies nouvelles pour la Région wallonne",
+    "sha256": "5250a047f8b915eca7b2adb2f6caf51a8e737df82a69c844692cf605dd718432"
+  },
+  {
+    "numac": "1986027197",
+    "date": "1986-10-30",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9032/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon fixant le traitement du grade particulier d'agent technique en chef des Eaux et Forêts (rang 33)",
+    "sha256": "3b884df83f418393fe1f871b389a914ff40d2fa0126d9a3e09785478b050293c"
+  },
+  {
+    "numac": "1986927198",
+    "date": "1986-10-30",
+    "url": "https://wallex.wallonie.be/contents/acts/0/407/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant création du grade particulier d'agent technique en chef des Eaux et Forêts au sein du Ministère de la Région wallonne",
+    "sha256": "a865558e56a80c2191bc6893b5185d62472af45b8d4dc385fc576e347c26c5eb"
+  },
+  {
+    "numac": "1987027009",
+    "date": "1986-11-13",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4409/1.html",
+    "title": "Arrêté de l'Exécutif portant abrogation des dispositions de l'arrêté royal du 4 avril 1980 relatives aux agences de reconversion créées auprès de la S.R.I.W.",
+    "sha256": "9f450290bcbf5ed8ab5ee4ad77ab607d9c8f257237242a55b7668762f8527218"
+  },
+  {
+    "numac": "1987027008",
+    "date": "1986-11-27",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5024/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté royal du 9 février 1976 portant règlement général sur les déchets toxiques",
+    "sha256": "f291003053b05c15faed8bf8dc8bd94f373bf6b4bbce56a5c0d0d201160ca47b"
+  },
+  {
+    "numac": "1986027143",
+    "date": "1986-12-04",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8286/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant modification de l'arrêté de l'Exécutif du 6 mars 1986 créant une cellule administrative provisoire chargée de préparer la mise en place de la Société Régionale Wallonne du Logement, modifié par l'arrêté de l'Exécutif régional wallon du 29 mai 1986",
+    "sha256": "162fb14d15ab0589066f58d2a3c88a8122a61fd5e481ada4ba01eadf570b7817"
+  },
+  {
+    "numac": "1986027138",
+    "date": "1986-12-04",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5488/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon déterminant les modalités d'octroi d'avances remboursables à la Société régionale wallonne du Logement à charge du budget de la Région wallonne",
+    "sha256": "1aed4a6e1110bce37a65e777a7cd09d2ed58142049d903bb55ae5897f41e767c"
+  },
+  {
+    "numac": "1987027078",
+    "date": "1986-12-05",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4662/1.html",
+    "title": "Arrêté de l'Exécutif modifiant l'arrêté de l'Exécutif du 17 mai 1983 concernant le dépôt de certains déchets en Région wallonne",
+    "sha256": "b24bf503cbbceaf58f6eb6b7d63db6163cb91ff30caba77acd448ae2c59609cb"
+  },
+  {
+    "numac": "1987027268",
+    "date": "1986-12-11",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2011/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon concernant les risques d'accidents majeurs de certaines activités industrielles",
+    "sha256": "23c42f0ef68b6e3c5e4d4c1726bc67ff9055dea303437ec703b2a135c4c67d27"
+  },
+  {
+    "numac": "1987027113",
+    "date": "1986-12-18",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4503/1.html",
+    "title": "Arrêté de l'Exécutif interdisant temporairement la pêche des poissons voraces dans deux biefs de l'ancien canal Charleroi-Bruxelles",
+    "sha256": "0e541de7b949c479a8e1c4746be96253ac28c3da40897112f2246c4d67adad40"
+  },
+  {
+    "numac": "1987027356",
+    "date": "1986-12-22",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1199/4.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant approbation des modifications statutaires de la Société wallonne des Distributions d'Eau",
+    "sha256": "3756160e6280ceb82ded2526b1ae5fdc151657f41ad02934a380a64b0e4add66"
+  },
+  {
+    "numac": "1987027244",
+    "date": "1987-01-09",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9530/3.html",
+    "title": "Arrêté de l'Exécutif régional wallon créant la Commission des stages pour les stagiaires du niveau 1 du Ministère de la Région wallonne",
+    "sha256": "b7e1a7556c95be05edfe3ac939bbacb5d69d85a5dde87221678f62e08bf0d464"
+  },
+  {
+    "numac": "1987027054",
+    "date": "1987-01-15",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11964/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon relatif au sanglier",
+    "sha256": "04de6d981b6f04cb298652d6f72b11cfd267adb690879c749563c516b4b6fbaf"
+  },
+  {
+    "numac": "1987027252",
+    "date": "1987-01-15",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1316/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon relatif à l'octroi par la Région d'aides aux personnes physiques pour l'exécution d'opérations de rénovation urbaine",
+    "sha256": "4039b9a78b42f584379b58bda5ea6ebfd11342565e39114e63563eaf0797f3b0"
+  },
+  {
+    "numac": "1987027141",
+    "date": "1987-01-15",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1976/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon déterminant les modalités d'octroi des subventions à la Société nationale du Logement à charge du budget de la Région wallonne, dans le cadre du programme spécial adapté pour la mise en oeuvre d'une action communautaire spécifique de développement régional contribuant à l'élimination des obstacles au développement des nouvelles activités économiques dans certaines zones affectées par la restructuration de l'industrie sidérurgique",
+    "sha256": "520eed4d2af4892e3fde87214f9d123842785d6420d86ac343aff819b3dec956"
+  },
+  {
+    "numac": "1987027285",
+    "date": "1987-02-05",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1277/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'affectation de la réserve mise à la disposition de l'Exécutif régional wallon en 1983, 1984 et 1985 pour lui permettre d'accorder des aides de première urgence aux communes victimes de calamités",
+    "sha256": "d96e0778b8a32ac82b981ec048ff36924ac89d2fe7efeca375792bb1a03f661b"
+  },
+  {
+    "numac": "1987027184",
+    "date": "1987-02-05",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10926/2.html",
+    "title": "Arrêté de l'Exécutif régional wallon instaurant une prime à la réhabilitation de logements insalubres améliorables situés dans la Région wallonne",
+    "sha256": "db6a1a26e6152e75afd9124548aa96684b155116d4209b2b3bb353f83e96711e"
+  },
+  {
+    "numac": "1987027341",
+    "date": "1987-02-26",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6540/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon insérant dans le Code wallon de l'Aménagement du Territoire et de l'Urbanisme des dispositions relatives à l'aide financière aux personnes physiques rénovant un site d'activité économique désaffecté",
+    "sha256": "05651b27600af5726668c5d699ea6d0bb5d459e9450c6780d81b8231b023eb45"
+  },
+  {
+    "numac": "1987027414",
+    "date": "1987-03-19",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4182/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 10 mars 1983 relatif à l'octroi de subventions aux pouvoirs publics subordonnés pour le traitement des déchets ménagers",
+    "sha256": "08056572d71d6ad2c5b177d0fcb24c70d9e22afdbf0f8493ce291a3d8074122e"
+  },
+  {
+    "numac": "1987027348",
+    "date": "1987-03-25",
+    "url": "https://wallex.wallonie.be/contents/acts/0/195/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 9 janvier 1987 créant la Commission des stages pour les stagiaires du niveau 1 du Ministère de la Région wallonne",
+    "sha256": "38108429848b218bcf5eb49343889da471c859f295c9fc354b614c8cfec32dc1"
+  },
+  {
+    "numac": "1987027369",
+    "date": "1987-03-26",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6844/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon accordant une subvention à la Fondation rurale de Wallonie",
+    "sha256": "8d7a58f87621eb65b12872b30097ebc696c17bc19b26619b50f1e6fd4fa174b3"
+  },
+  {
+    "numac": "1987027368",
+    "date": "1987-04-01",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3588/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant agrément de certaines associations de communes en qualité d'organisme d'épuration",
+    "sha256": "8240588039dcc8bf72c787a26825d1ce86c958bfe7d09e83ba195d61eb6989b5"
+  },
+  {
+    "numac": "1987027396",
+    "date": "1987-04-07",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2108/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif du 6 novembre 1985 portant création du Comité de secteur de la Région wallonne",
+    "sha256": "34f5e514c144e315f381ccd2a9c0ad7770f7f99b1c80f38b3c325c659f876e3d"
+  },
+  {
+    "numac": "1987027463",
+    "date": "1987-04-09",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1421/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 20 novembre 1985 relatif aux subventions octroyées par la Région wallonne à certains investissements d'intérêt public",
+    "sha256": "4e198cc981b99c9e7f698c3f59476c8d22b3c23ca97faf7893df29b4934f9420"
+  },
+  {
+    "numac": "1987027422",
+    "date": "1987-04-09",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8296/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon mettant en concordance les articles 333 à 344 du Code wallon de l'Aménagement du Territoire et de l'Urbanisme, reprenant les prescriptions de l'arrêté royal du 15 décembre 1978 portant exécution de la loi du 27 juin 1978, avec l'arrêté du 18 janvier 1984 de l'Exécutif régional wallon modifiant l'arrêté précité",
+    "sha256": "21ff4065aabe8880ac1358e5f850f041db8d459e4cca34fa9ed3293af68fc904"
+  },
+  {
+    "numac": "1987027676",
+    "date": "1987-04-09",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4168/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon relatif aux subventions octroyées par la Région wallonne à certains investissements d'intérêt public",
+    "sha256": "f8eec472b4b20b15471a1ba2afd291a7efb66215e67227544b763341baef1049"
+  },
+  {
+    "numac": "1987027390",
+    "date": "1987-04-09",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11973/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon arrêtant provisoirement la modification partielle des planches 50/7 et 50/8 du plan de secteur de Malmédy-Saint-Vith",
+    "sha256": "939a4fa171094d512b5a702ab26fa6c1b5a3e4e15fcfbd0b23ef7dd9a7b77227"
+  },
+  {
+    "numac": "1987027423",
+    "date": "1987-04-23",
+    "url": "https://wallex.wallonie.be/contents/acts/0/834/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 12 mars 1987 portant création d'une cellule chargée de seconder l'Administration régionale en matière de déchets",
+    "sha256": "5cf88cf590ccd3510a40734cc07280de0cc1d63e81ec815974bf8919454462ba"
+  },
+  {
+    "numac": "1987027543",
+    "date": "1987-04-29",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9613/1.html",
+    "title": "Arrêté de l'Exécutif autorisant temporairement la capture et la détention de poissons n'ayant pas les dimensions réglementaires, durant le déroulement des concours de pêche publiquement annoncés, en Région wallonne",
+    "sha256": "b9bc2f53a5fd8dfdac3a905545c4ce7e446636b00bf61e83bed4fbdda3e9a1b1"
+  },
+  {
+    "numac": "1987027480",
+    "date": "1987-04-29",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9226/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté royal du 20 décembre 1963 relatif à l'emploi et au chômage",
+    "sha256": "ae2d44addf31f9027e4983142eaa5a97a88f2538e1a81579e347df47e5542cb9"
+  },
+  {
+    "numac": "1987027499",
+    "date": "1987-04-29",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3416/1.html",
+    "title": "Arrêté de l'Exécutif interdisant toute capture d'écrevisse à pieds-rouges dans les cours d'eau et canaux de la Région wallonne",
+    "sha256": "0d4b26a22574ec976220fddd6ba539af63f5ce53abc34dcc1013c82b37d3da6e"
+  },
+  {
+    "numac": "1987027547",
+    "date": "1987-04-29",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2250/1.html",
+    "title": "Arrêté de l'Exécutif autorisant temporairement la capture de sandres de toutes dimensions et interdisant temporairement tous les déversements de ce poisson, en Région wallonne",
+    "sha256": "268be39745d1384c68075d66f76a73b43ffd9e8a76c789fe7a6d0bc9c83cdc2e"
+  },
+  {
+    "numac": "1987027546",
+    "date": "1987-04-29",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8362/1.html",
+    "title": "Arrêté de l'Exécutif autorisant la pêche de tout poisson, sauf la truite, du 1er octobre au 31 décembre et interdisant la pêche au brochet du samedi précédent le quatrième dimanche de mars au samedi précédent le deuxième dimanche de juin, dans le lac de Warfaaz et au cours des années 1986 à 1990",
+    "sha256": "2083826409117d087f476ce7d577dce433fd2b83523b04372eb6a1d46b97d88d"
+  },
+  {
+    "numac": "1987027451",
+    "date": "1987-04-29",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7187/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon autorisant le Fonds du Logement des Familles nombreuses de Wallonie à contracter, sous la garantie de la Région wallonne, un emprunt d'un montant effectif de 1 500 millions de francs",
+    "sha256": "aee24df0da1858ace2ed3dcf31cba9c3a7d2cd49be047eb359521e13ff3aeb71"
+  },
+  {
+    "numac": "1987027381",
+    "date": "1987-05-06",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1128/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon autorisant la destruction du pigeon ramier dans certaines cultures de la Région wallonne",
+    "sha256": "f8d15c2460fb88f003e7513ae8de1526d213122f0f4beef7a6fa56b1bbfad146"
+  },
+  {
+    "numac": "1987027545",
+    "date": "1987-05-21",
+    "url": "https://wallex.wallonie.be/contents/acts/0/598/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 20 novembre 1986 relatif à l'octroi aux agriculteurs et horticulteurs d'une prime complémentaire de première installation",
+    "sha256": "310f5b2a26045d37db6206fe38cb0d4f33a3bbb6d3bff1b1b3fb57a2ee0e16be"
+  },
+  {
+    "numac": "1987027557",
+    "date": "1987-05-21",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3974/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon créant une cellule administrative provisoire chargée de préparer la mise en place de la Société wallonne des Distributions d'Eau",
+    "sha256": "a3c69ffae036896a6284f2f3641854c39b88425843cbfccd215fc9edc6fa42b0"
+  },
+  {
+    "numac": "1987027544",
+    "date": "1987-05-21",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7778/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté du 8 janvier 1987 instituant un Conseil supérieur wallon de l'Agriculture, de l'Agro-alimentaire et de l'Alimentation",
+    "sha256": "cf55bec1ade2ba47ab39124507f94a6955c7b16e558de54bc4724defed4f4e9d"
+  },
+  {
+    "numac": "1987027542",
+    "date": "1987-06-04",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9063/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté royal du 8 octobre 1975 fixant pour la Région wallonne les modalités d'application de l'article 33 du Code du Logement",
+    "sha256": "b2cf973cf95f3d0d64081c738f68538e6931e11a69603cec9851b3935929cf82"
+  },
+  {
+    "numac": "1987027548",
+    "date": "1987-06-04",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7793/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon relatif à l'octroi, par la Région, de subventions pour l'exécution d'opérations de rénovation rurale",
+    "sha256": "1aa05e0428f359c47ce1b26b854c19bf4b1773129f75ba440de1447cfde61bd0"
+  },
+  {
+    "numac": "1987027619",
+    "date": "1987-06-11",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6255/1.html",
+    "title": "Arrêté de l'Exécutif approuvant les modifications apportées par le Conseil économique et social de la Région wallonne au règlement organique fixant le régime du personnel du Conseil",
+    "sha256": "c048fc60d544756300737340f7620c75e3d8e93a8f955021caea175dd46132dc"
+  },
+  {
+    "numac": "1987027510",
+    "date": "1987-06-11",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5950/1.html",
+    "title": "Arrêté de l'Exécutif fixant l'ouverture et la fermeture de la chasse pour la saison 1987-1988 dans la Région wallonne",
+    "sha256": "ebdf4e44ff3fc9963670bb5f9536db997e4e00afd38a49307bec144e1ec8455a"
+  },
+  {
+    "numac": "1987027631",
+    "date": "1987-06-18",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4928/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon fixant, pour les années 1986 et 1987, les règles de répartition de la part du Fonds des provinces revenant aux provinces de Hainaut, Liège, Luxembourg et Namur",
+    "sha256": "70446103dee0402cf1b3631ab5935d5b1538fc91254db54a75d1e92ede68400c"
+  },
+  {
+    "numac": "1987027713",
+    "date": "1987-06-25",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11384/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté du 12 septembre 1984 fixant le cadre du personnel du Ministère de la Région wallonne",
+    "sha256": "0ef5032a12e2c682c3857bee34e0d873701e2216b0177bfb979bb03e7e4afb14"
+  },
+  {
+    "numac": "1987027640",
+    "date": "1987-06-25",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5793/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon fixant le cadre transitoire de la Société wallonne des Distributions d'Eau",
+    "sha256": "006f0e6baa617690f01a11223c10bc684ef75adbb5a44a4fae01baae446b379e"
+  },
+  {
+    "numac": "1987027664",
+    "date": "1987-06-25",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11582/1.html",
+    "title": "Arrêté de l'Exécutif relatif au comité de surveillance de l'entreprise d'Etat « Complexe du Barrage de Nisramont »",
+    "sha256": "98d9e5f899f982186366907ea9c66f29ff731ec23e70fedd163a575436154252"
+  },
+  {
+    "numac": "1987027632",
+    "date": "1987-07-02",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5368/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant exécution de l'article 8, §2, du décret du 25 octobre 1984 instituant la Société régionale du Logement",
+    "sha256": "80a63fa8dc6c8fd78e60496984b56d162caf5ff65bd83d8fede10a23db4fe1b9"
+  },
+  {
+    "numac": "1987027633",
+    "date": "1987-07-02",
+    "url": "https://wallex.wallonie.be/contents/acts/0/175/1.html",
+    "title": "Arrêté de l'Exécutif interdisant toute pêche dans les noues de l'Ourthe entre Maboge et La Roche",
+    "sha256": "26492fd41e2b2ee5ca6af6fcd152e8c2a81be6aed72afd42f7f1763c2edf99ea"
+  },
+  {
+    "numac": "1987027707",
+    "date": "1987-07-02",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6877/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon concernant l'octroi de primes pour la construction et l'octroi de primes pour l'acquisition de logements appartenant à des personnes de droit public dans la Région wallonne",
+    "sha256": "795a479b473b84a5521ed45b8060887104a7ec866f6cec4328ec28d3b1ab73ee"
+  },
+  {
+    "numac": "1987027867",
+    "date": "1987-07-09",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7297/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon accordant des délégations de pouvoir et de signature pour l'exécution du budget de l'entreprise d'Etat « Complexe du Barrage de Nisramont »",
+    "sha256": "b1054136a360f4ba5e6bec4d7738122eddcc6c3d61482d352eeb89acfea79969"
+  },
+  {
+    "numac": "1987027866",
+    "date": "1987-07-09",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7896/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon organique de l'entreprise d'Etat « Complexe du Barrage de Nisramont »",
+    "sha256": "4431f5a12f05819c660e36ef2ec6f64e26a436ca2bede91c020ca663f4b8e25b"
+  },
+  {
+    "numac": "1987027908",
+    "date": "1987-07-09",
+    "url": "https://wallex.wallonie.be/contents/acts/10/10494/1.html",
+    "title": "Arrêté de l'Exécutif modifiant l'arrêté du 23 décembre 1985 fixant la répartition des compétences entre les Ministres, Membres de l'Exécutif",
+    "sha256": "fee9a905d53883045ffa094ca289f6c236aee51a4f7c394aecbee822f3020b81"
+  },
+  {
+    "numac": "1987027759",
+    "date": "1987-07-09",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8999/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'article 309 du Code wallon de l'aménagement du territoire et de l'urbanisme",
+    "sha256": "03f6dce77ba7aa2dc335d346cbd87c55838813db4862a4fe14aa4836f626f582"
+  },
+  {
+    "numac": "1987027852",
+    "date": "1987-07-09",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11774/1.html",
+    "title": "Arrêté de l'Exécutif modifiant l'article 4, §2, de l'arrêté de l'Exécutif du 27 janvier 1982 portant règlement du fonctionnement de l'Exécutif régional wallon",
+    "sha256": "2d2c525de855ef252060cd6e1465d68fc0d4b41a15d05259a4d129d188ac449a"
+  },
+  {
+    "numac": "1987027907",
+    "date": "1987-07-09",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7190/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant interprétation des articles 6 et 7 de l'arrêté de l'Exécutif régional wallon du 23 décembre 1985 fixant la répartition des compétences entre les Ministres, Membres de l'Exécutif régional wallon",
+    "sha256": "7e6e7ca98bf92d32cd65281403c6fae79b53dc35d6b6729ed9590adfd56842d0"
+  },
+  {
+    "numac": "1987027712",
+    "date": "1987-07-09",
+    "url": "https://wallex.wallonie.be/contents/acts/0/349/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'article 194 du Code wallon de l'Aménagement du Territoire et de l'Urbanisme",
+    "sha256": "6e4b222eec64a5d4bd1c510da94b28659fd0b400739b2aae4ed7e656e12bfc68"
+  },
+  {
+    "numac": "1987027746",
+    "date": "1987-07-23",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1399/1.html",
+    "title": "Arrêté de l'Exécutif fixant l'ouverture et la fermeture de la chasse dans les territoires des conseils cynégétiques des Hautes-Fagnes et du Massif forestier de Saint-Hubert, pour la saison 1987-1988",
+    "sha256": "d40fc299b3d910078b1c36b3760a2d4e5a0b381ed1e3bdbe5b58a3c86f250eb7"
+  },
+  {
+    "numac": "1987027745",
+    "date": "1987-07-23",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1878/1.html",
+    "title": "Arrêté de l'Exécutif fixant l'exercice de la chasse au grand gibier, dans une partie du territoire de la Région Wallonne située sur les communes de Vielsalm, Lierneux, Trois-Ponts, Stoumont, Stavelot et Manhay",
+    "sha256": "27f96e89a508e1883f0e640fc9fc7366a48d97c62ecdf2ebcc196bdcfef28fe8"
+  },
+  {
+    "numac": "1987027923",
+    "date": "1987-09-10",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4517/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'article 4, §2, de l'arrêté de l'Exécutif régional wallon du 5 février 1987 instaurant une prime à la réhabilitation de logements insalubres améliorables situés dans la Région wallonne",
+    "sha256": "13e6c0c76d097026e1cf41fb2cd8e1b7f2ea480057c39942e88124e2580e18cc"
+  },
+  {
+    "numac": "1987027899",
+    "date": "1987-09-10",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3156/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon considérant comme une calamité publique les dégâts provoqués par les pluies diluviennes des 24 août et 1er septembre 1987 dans certaines communes de la Région wallonne et délimitant l'étendue géographique de cette calamité en vue de l'application de l'article 5 de la loi du 4 août 1978",
+    "sha256": "ebda9d13b8769ec154d04512170da189a36383ba1f71a0e420ea186491627c8b"
+  },
+  {
+    "numac": "1987027898",
+    "date": "1987-09-10",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5212/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant clôture de la session ordinaire de 1986-1987 du Conseil régional wallon",
+    "sha256": "31f3be6f641ce040165b7d0ed328af9073e3890d54806587db4639c64832ad2a"
+  },
+  {
+    "numac": "1987927891",
+    "date": "1987-09-24",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5107/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon déterminant les modalités d'octroi d'avances remboursables à la Société régionale wallonne du Logement à charge du budget de la Région wallonne",
+    "sha256": "ddfad21bd75000252fe1230afa0665267cd1ef55d1d5d7450da8c047aea78e79"
+  },
+  {
+    "numac": "1987027986",
+    "date": "1987-09-24",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2683/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté royal du 20 décembre 1963 relatif à l'emploi et au chômage",
+    "sha256": "632678544cd2ecbfa7e3d72b24561aa682677b2f393cda63ef1c79d27f729737"
+  },
+  {
+    "numac": "1987927994",
+    "date": "1987-10-01",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3098/1.html",
+    "title": "Arrêté de l'Exécutif autorisant temporairement la pêche dans les parties de l'Almache qui traversent le bois soumis au régime forestier",
+    "sha256": "bf31802db4887ae5bce99f08749b6db09a4b7efbabbfd68196442f9d7b7594f9"
+  },
+  {
+    "numac": "1987028051",
+    "date": "1987-10-01",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8659/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon arrêtant provisoirement la modification partielle des planches du plan de secteur de Philippeville-Couvin",
+    "sha256": "9c72ec7fc2ebcdc0ce3def8e5598f66fe0b5fd42d5ab050ef5ce94acf1975370"
+  },
+  {
+    "numac": "1987027993",
+    "date": "1987-10-01",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5114/1.html",
+    "title": "Arrêté de l'Exécutif interdisant temporairement la pêche dans certains secteurs du canal Nimy-Blaton",
+    "sha256": "a901e40ee7bb9635706a49f2b4c7e6edfe9f5e59d3991c429a3f4af6065d1436"
+  },
+  {
+    "numac": "1987027979",
+    "date": "1987-10-08",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3725/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon établissant le tableau des coefficients d'actualisation intervenant dans la fixation du prix de revient actualisé des logements gérés par la Société nationale du logement ou par les sociétés agréées par celle-ci",
+    "sha256": "5e5c75c819a818af5989a139a67cb1a19abaa7295fcb2c5d00bd874a225c9300"
+  },
+  {
+    "numac": "1987028011",
+    "date": "1987-10-08",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4043/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 19 mai 1983 relatif aux locations des logements gérés par la Société nationale du Logement ou par les sociétés agréées par celle-ci, modifié par les arrêtés de l'Exécutif régional wallon du 19 juillet 1985 et du 11 septembre 1986",
+    "sha256": "2b7d951f2530f10747e25ba41dd49bafb8cb14ba4ee63609d90bda443213eb74"
+  },
+  {
+    "numac": "1987027980",
+    "date": "1987-10-15",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9679/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon dérogeant, pour l'année 1987, à l'arrêté de l'Exécutif régional wallon du 30 mars 1983 fixant les règles de répartition de la part du Fonds des communes revenant aux communes de la Région wallonne, pour les années 1983 à 1988",
+    "sha256": "68fbcfe637b0a4db4fbabd718f1722e9c230694862db798adfe76e72daa80da0"
+  },
+  {
+    "numac": "1987028097",
+    "date": "1987-10-22",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8012/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 5 février 1987 instaurant une prime à la réhabilitation de logements insalubres améliorables situés dans la Région wallonne",
+    "sha256": "8514531c36f0de53536505243e0cc6f07d9bd2b85ff4ed712048d3dde2e605b3"
+  },
+  {
+    "numac": "1987028085",
+    "date": "1987-10-22",
+    "url": "https://wallex.wallonie.be/contents/acts/7/7295/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 6 décembre 1985 relatif à l'octroi par la Région de subventions pour l'exécution d'opérations de rénovation urbaine",
+    "sha256": "eafd2d625b773c35b6b3321cefaba942639186d334aac525d058ad49fed9dd92"
+  },
+  {
+    "numac": "1987028087",
+    "date": "1987-10-23",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1732/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon instituant et fixant la composition de la chambre de recours départementale du Ministère de la Région wallonne",
+    "sha256": "a69ca29aaf613d2f6c9e40572a8d71087d9527ee87199bf3d7ecd22772346081"
+  },
+  {
+    "numac": "1988028089",
+    "date": "1987-10-28",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8767/2.html",
+    "title": "Arrêté de l'Exécutif portant le règlement organique du personnel du Ministère de la Région wallonne",
+    "sha256": "13dddcfe73bfb062b4927345bc81fc21754b8a6cb7ae7e032c71651e1e4fa5c8"
+  },
+  {
+    "numac": "1987028059",
+    "date": "1987-10-28",
+    "url": "https://wallex.wallonie.be/contents/acts/0/558/1.html",
+    "title": "Arrêté de l'Exécutif fixant le règlement des concierges au Ministère de la Région wallonne",
+    "sha256": "85539807d4fb4dc757c33cc8edb8dda7d825696f4f92b5093d5cda27efe9e946"
+  },
+  {
+    "numac": "1988028200",
+    "date": "1987-11-05",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8665/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant agrément d'organismes financiers dans le cadre des lois d'expansion économique de 1959 et 1970",
+    "sha256": "b3d921dda835b55342e83e55cd4feeff473af171e82a49ba1cfcee1c89c9f64c"
+  },
+  {
+    "numac": "1988028174",
+    "date": "1987-11-05",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8919/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon abrogeant l'arrêté de l'Exécutif régional wallon du 6 mars 1986 créant une Cellule administrative provisoire chargée de préparer la mise en place de la Société wallonne des Distributions d'Eau",
+    "sha256": "98f596a86ba31af7d3dc800f07dcc013ba610c01eb18d608452b8ae8c09d6ee8"
+  },
+  {
+    "numac": "1988027076",
+    "date": "1987-11-12",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3354/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon relatif aux modalités d'intervention de la Région wallonne pour venir en aide aux P.M.E. sinistrées lors des pluies diluviennes des 24 août et 1er septembre 1987 par l'application de l'article 5 de la loi du 4 août 1978",
+    "sha256": "f5a617106def186882f22caf1d1035d9b099133ba384fa94d9a4d2c60be575ce"
+  },
+  {
+    "numac": "1988027027",
+    "date": "1987-11-19",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4310/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant approbation des modifications aux statuts de la Société régionale d'Investissement de Wallonie",
+    "sha256": "00401cbc335cd81aeeee49afbd860d79c38809db90965301a02308fe51900531"
+  },
+  {
+    "numac": "1988027129",
+    "date": "1987-11-26",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4811/2.html",
+    "title": "Arrêté de l'Exécutif régional wallon relatif au Comité de surveillance de l'Entreprise régionale de production et d'adduction d'eau",
+    "sha256": "81938790c3ba9bcfd0872fd3c0fe0c40b67537806af1fe0d5f4ed3f8bc4866f0"
+  },
+  {
+    "numac": "1988027205",
+    "date": "1987-11-26",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8748/2.html",
+    "title": "Arrêté de l'Exécutif régional wallon organique de l'Entreprise régionale de production et d'adduction d'eau",
+    "sha256": "5d5cfcb752604b3c4f162046bd6b4e082e01d3e5a28b5078a35a2d15a3d77fbb"
+  },
+  {
+    "numac": "1988027312",
+    "date": "1987-12-03",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8192/2.html",
+    "title": "Arrêté de l'Exécutif régional wallon instaurant, pour le personnel du Ministère de la Région wallonne, l'octroi de chèques-repas",
+    "sha256": "cfd92fff02f692add7d78c4f9e69363135c27679d03e5337f16c2295da800174"
+  },
+  {
+    "numac": "1988027224",
+    "date": "1987-12-03",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11868/5.html",
+    "title": "Arrêté de l'Exécutif régional wallon concernant l'octroi d'allocations de solidarité en faveur de locataires de logements gérés par les sociétés immobilières de service public",
+    "sha256": "1a866d482f6fead7d94a3ab30d618f0e33fd1d162bbf506c0ebd1a394fb5a1c0"
+  },
+  {
+    "numac": "1988027203",
+    "date": "1987-12-10",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4597/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon accordant une bonification dite de restructuration et une prime de productivité à certains membres du personnel de la Société wallonne des Distributions d'Eau",
+    "sha256": "2707fa5b056a0d324f822d31f098f440b30445a142c70dcbeb80c3bfd3ff947e"
+  },
+  {
+    "numac": "1988027225",
+    "date": "1987-12-10",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1691/4.html",
+    "title": "Arrêté de l'Exécutif régional wallon établissant les conditions d'octroi d'une assistance financière de la Région wallonne et d'élaboration et d'exécution des plans d'assainissement des sociétés agréées par la Société régionale wallonne du Logement",
+    "sha256": "0460a2918631cc7e35197d77ef9f53d4260f07c407aba8ddbca26d8013a426bd"
+  },
+  {
+    "numac": "1988027273",
+    "date": "1988-01-12",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5449/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon désignant au sein du Ministère de la Région wallonne les supérieurs hiérarchiques compétents au sens de l'article 78, §§1er et 2, de l'arrêté royal du 2 octobre 1937 portant le statut des agents de l'Etat",
+    "sha256": "95feb821e39ffed5a59d3098e0dad7a963b308556b6a763aa5bef2248e09504f"
+  },
+  {
+    "numac": "1988027237",
+    "date": "1988-01-14",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11490/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon rapportant l'arrêté de l'Exécutif régional wallon du 10 octobre 1986 dérogeant, pour l'année 1986, à l'arrêté de l'Exécutif régional wallon du 30 mars 1983 fixant les règles de répartition de la part du Fonds des communes revenant aux communes de la Région wallonne, pour les années 1983 à 1988",
+    "sha256": "ea0958128afd969ebc285db0ddbff92e5f642210944a36377f0a7048003bfc58"
+  },
+  {
+    "numac": "1988027489",
+    "date": "1988-01-28",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8397/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon fixant la procédure et la forme des documents nécessaires à l'obtention d'autorisation de déversement des poissons dans les eaux soumises à la loi sur la pêche fluviale",
+    "sha256": "a76fa9c82d1070aa72fbd8d3413349c9096e01a3e909248aceb504864f9deadb"
+  },
+  {
+    "numac": "1988027226",
+    "date": "1988-01-28",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6976/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté royal du 20 avril 1959 portant exécution de la loi du 8 mars 1954 tendant à favoriser la construction, l'acquisition et la transformation d'habitations moyennes",
+    "sha256": "d84bd74d54c399715552130bb19459e0e71ff680c9a3284cdd221c8c93557ea2"
+  },
+  {
+    "numac": "1988027234",
+    "date": "1988-01-28",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3198/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté royal du 19 mai 1981 relatif à la garantie de bonne fin de la Région quant au remboursement des prêts hypothécaires consentis pour la construction ou l'achat d'habitations sociales, de petites propriétés terriennes ou d'habitations y assimilées dans la Région wallonne",
+    "sha256": "d43c5965d0226250b86c5fa2769777e398ec8aea2becbb4d15a0f1cd4163b8aa"
+  },
+  {
+    "numac": "1988027261",
+    "date": "1988-01-28",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3508/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant approbation d'une modification statutaire de la Société wallonne des Distributions d'Eau",
+    "sha256": "67b0ece0a979c58479966605c47f3c1cdd78809c9aaaa0184aa8d523a598d65a"
+  },
+  {
+    "numac": "1990027455",
+    "date": "1988-01-29",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5575/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon créant certains grades particuliers au Ministère de la Région wallonne",
+    "sha256": "8659e321cf055fb997bdce472ff2a4ebcac4d419d380bc218cbe0aefd74f9577"
+  },
+  {
+    "numac": "1990027454",
+    "date": "1988-01-29",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9040/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon fixant les échelles de traitement de certains grades particuliers du Ministère de la Région wallonne",
+    "sha256": "4602884043e97f7359f417629b043fcda2152a9fb729877393840d4148c7f8d0"
+  },
+  {
+    "numac": "1988027331",
+    "date": "1988-03-11",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9830/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon fixant la répartition des compétences entre les Ministres, Membres de l'Exécutif, et réglant la signature des actes de l'Exécutif",
+    "sha256": "8f4c46a7ab0aea1c7b4cd568be0f5cd321b5443acbceec8d14f5a3dc35c6da44"
+  },
+  {
+    "numac": "1988027490",
+    "date": "1988-03-16",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11853/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon déterminant la composition, la mission et le fonctionnement du comité consultatif des locataires et des propriétaires institué auprès du Conseil d'administration de chaque société agréée par la Société régionale wallonne du Logement",
+    "sha256": "515cf3ddc4fb09a8beed5f697d5c9e55186ebb12cabe7ddc48762373a695cc2c"
+  },
+  {
+    "numac": "1988027529",
+    "date": "1988-05-06",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4219/2.html",
+    "title": "Arrêté de l'Exécutif portant règlement du fonctionnement de l'Exécutif régional wallon",
+    "sha256": "80c1cb359676103b529c6b72503590178e322f36e16807fb5f9d59ee1ac660e6"
+  },
+  {
+    "numac": "1988027579",
+    "date": "1988-05-11",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2602/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon fixant la répartition des compétences entre les Ministres, Membres de l'Exécutif, et réglant la signature des actes de l'Exécutif",
+    "sha256": "5eb586f027bc5f6a3c63dcfdf20362188cf992fe3b4f2a50f86612b039d28f08"
+  },
+  {
+    "numac": "1988027557",
+    "date": "1988-05-11",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2839/1.html",
+    "title": "Arrêté de l'Exécutif modifiant l'arrêté de l'Exécutif du 30 décembre 1981 concernant les Cabinets des Ministres, Membres de l'Exécutif régional wallon",
+    "sha256": "ae37056992063214f29bf13a132aafcc37001daa3d694127cd636025750a2a38"
+  },
+  {
+    "numac": "1988027620",
+    "date": "1988-06-02",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9298/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 13 juillet 1983 relatif à l'octroi de subventions aux communes pour l'exécution de travaux destinés à réaliser des économies d'énergie",
+    "sha256": "9c45859a866a3daee0e7258acaed7b2f7b7ce52c3e771bc3537094fa139fff79"
+  },
+  {
+    "numac": "1989028128",
+    "date": "1988-06-16",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1912/1.html",
+    "title": "Arrêté de l'Exécutif autorisant, temporairement et sous certaines conditions, la pêche à la mouche en Semois non navigable, en période de fermeture",
+    "sha256": "81d52f5876fb4683940d701ae3d4a48063edd6b931f517adb8e25edb11775fc7"
+  },
+  {
+    "numac": "1988027655",
+    "date": "1988-06-23",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6230/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'article 12 de l'arrêté de l'Exécutif régional wallon du 5 novembre 1987 relatif à l'établissement d'un Rapport sur l'Etat de l'Environnement wallon et les articles 2 et 3 de l'arrêté de l'Exécutif régional wallon du 21 avril 1988 fixant les règles de composition du Conseil wallon de l'Environnement",
+    "sha256": "944869669f902e7646bb81c2f813a7e4fb8ddfb2ed6adccbcdd8ddd8b1989735"
+  },
+  {
+    "numac": "1989028113",
+    "date": "1988-06-30",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9362/2.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant agrément de certaines associations de communes en qualité d'organisme d'épuration",
+    "sha256": "b39cf8c413adb630308b2760dd1497ddcda3986274efa26dde226408104e4cd6"
+  },
+  {
+    "numac": "1988027682",
+    "date": "1988-07-07",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9918/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon relatif aux délégations en matière de personnel",
+    "sha256": "778647bc21c2a6c99c06925ca29d822fa6af3f1095410cba4cf204ed50f6583a"
+  },
+  {
+    "numac": "1988027951",
+    "date": "1988-09-08",
+    "url": "https://wallex.wallonie.be/contents/acts/2/2766/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 3 décembre 1987 concernant l'octroi d'allocations de solidarité en faveur des locataires de logements gérés par les sociétés immobilières de service public",
+    "sha256": "41eb62f0815508a5f653395e6dfc4f5de869044101c2cbafd39ddca954441044"
+  },
+  {
+    "numac": "1988028045",
+    "date": "1988-09-08",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1547/2.html",
+    "title": "Arrêté de l'Exécutif régional wallon relatif aux conditions d'octroi de subventions pour le logement de sans-abri ou de personnes mal logées",
+    "sha256": "2e1c93e03f319cb50ee7957e0b8104b77aabf4df99e206bd87016f6ae9d66600"
+  },
+  {
+    "numac": "1988027848",
+    "date": "1988-09-08",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9060/1.html",
+    "title": "Arrêté de l'Exécutif modifiant l'arrêté de l'Exécutif du 28 juillet 1982 réglant, pour la Région wallonne, la détention et l'échange d'oiseaux et permettant un approvisionnement temporaire d'oiseaux, par application des dispositions de l'arrêté royal du 20 juillet 1972 relatif à la protection des oiseaux",
+    "sha256": "78e8d69ae2193c2354a0f2cefeb09cda52d6b3038461ddb4cbda3afd71bd84b8"
+  },
+  {
+    "numac": "1988027972",
+    "date": "1988-09-08",
+    "url": "https://wallex.wallonie.be/contents/acts/12/12082/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon instaurant une prime à la réhabilitation de logements insalubres améliorables situés dans la Région wallonne",
+    "sha256": "72aa9f0dd3e8ebf5baff1da0ddf216a9bda59986804355af03bff9cae9f8681b"
+  },
+  {
+    "numac": "1988028013",
+    "date": "1988-09-15",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4766/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 10 décembre 1987 établissant les conditions d'octroi d'une assistance financière de la Région wallonne et d'élaboration et d'exécution des plans d'assainissement des sociétés agréées par la Société régionale wallonne du Logement",
+    "sha256": "1338cccff9214328e38f3a77aee8cade9ccd1480f0bd3962295a22f36659d5ae"
+  },
+  {
+    "numac": "1988028048",
+    "date": "1988-09-15",
+    "url": "https://wallex.wallonie.be/contents/acts/0/319/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon déterminant les modalités d'octroi d'une prime en capital accordée à la Société régionale wallonne du Logement à charge du budget de la Région wallonne",
+    "sha256": "6245a926abfddd33f9887eabc1e60134fa32b8f376b1f2567de7e43155337942"
+  },
+  {
+    "numac": "1989027753",
+    "date": "1988-09-15",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4907/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 19 septembre 1984 portant approbation des statuts de la Société régionale d'Investissement de Wallonie, tel que modifié par les arrêtés de l'Exécutif régional wallon des 6 mars 1986, 19 septembre 1987, 19 novembre 1987 et 28 juillet 1988",
+    "sha256": "8dac6b4f7016fd14a8f614c7cb9ad5afe70c550ac0c7977c3f2f40841fc831e5"
+  },
+  {
+    "numac": "1988027931",
+    "date": "1988-09-21",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4620/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon dérogeant pour l'année 1987 à l'arrêté de l'Exécutif régional wallon du 30 mars 1983 fixant les règles de répartition de la part du Fonds des communes revenant aux communes de la Région wallonne pour les années 1983 à 1988",
+    "sha256": "cf44f38edd76f43920915f0b1ac7fa7949533918556b0dabf404f08be1bf22e4"
+  },
+  {
+    "numac": "1988028014",
+    "date": "1988-09-21",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6465/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté du 15 octobre 1987 déterminant pour l'année 1987 les modalités d'application de l'article 12 de l'arrêté de l'Exécutif du 30 mars 1983 fixant les règles de répartition de la part du Fonds des communes revenant aux communes de la Région wallonne pour les années 1983 à 1988",
+    "sha256": "979a956c44f6eeff3c50ae6065d9d608cfa56233b846d44cc485ae1de19e3d5e"
+  },
+  {
+    "numac": "1988027930",
+    "date": "1988-09-21",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8216/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté du 10 octobre 1986 déterminant pour l'année 1986 les modalités d'application de l'article 12 de l'arrêté de l'Exécutif du 30 mars 1983 fixant les règles de répartition de la part du Fonds des communes revenant aux communes de la Région wallonne pour les années 1983 à 1988",
+    "sha256": "af691af701bc82f8ea03cf0fc6cbc487bc8c4665c259200e05687eda87226bcb"
+  },
+  {
+    "numac": "1988028021",
+    "date": "1988-09-22",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5415/1.html",
+    "title": "Arrêté de l'Exécutif modifiant l'arrêté de l'Exécutif du 6 mai 1988 portant règlement du fonctionnement de l'Exécutif régional wallon",
+    "sha256": "1ce22dad04e9267883f9c82cc0db5d607ad922d6458e89f08d7eac06a00928cf"
+  },
+  {
+    "numac": "1989028072",
+    "date": "1988-10-06",
+    "url": "https://wallex.wallonie.be/contents/acts/5/5763/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon portant agrément de la réserve naturelle R. Mayne à Torgny",
+    "sha256": "772b9d66449ab2abae81f43128348ed1f87219ee477f0489d249755d41bedb5a"
+  },
+  {
+    "numac": "1989028159",
+    "date": "1988-10-20",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3844/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon établissant le tableau des coefficients d'actualisation intervenant dans la fixation du prix de revient actualisé des logements gérés par la Société régionale wallonne du Logement ou par les sociétés agréées par celle-ci",
+    "sha256": "d089243bc7a51ca8d54accb54003af46a3bdbdea1290a3020e6d09ef89244aa8"
+  },
+  {
+    "numac": "1989027377",
+    "date": "1988-10-20",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4128/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon relatif à l'exécution d'actions et de programmes de promotion technologique",
+    "sha256": "8e53630dda7eb61193b15f25ee5f3eed5d6ace1be005d2f65fc90675a4b11ec0"
+  },
+  {
+    "numac": "1989028071",
+    "date": "1988-10-24",
+    "url": "https://wallex.wallonie.be/contents/acts/4/4823/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon relatif à l'octroi de subventions à la commune de Florenville pour l'exécution de son opération de rénovation rurale",
+    "sha256": "6a0337ae7254ae9c96ef4c74dbab5193eff581b0fa4c5defa06fa36a9096bebf"
+  },
+  {
+    "numac": "1989027455",
+    "date": "1988-11-10",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3870/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'article 317 du Code wallon de l'aménagement du territoire et de l'urbanisme",
+    "sha256": "7304a5df21770dcdc52126b6c475b8d557e9d2b1a00fa3e1c5f1bcdde45abb81"
+  },
+  {
+    "numac": "1989028160",
+    "date": "1988-11-10",
+    "url": "https://wallex.wallonie.be/contents/acts/9/9968/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 8 septembre 1988 établissant les conditions d'agrément, les règles de gestion et les modalités de contrôle des sociétés immobilières de service public",
+    "sha256": "f553311abf81ae26247f74a905bc6c6dc1af7f2d590797a6efa90dd6fc28ca77"
+  },
+  {
+    "numac": "1989027022",
+    "date": "1988-11-10",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1285/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant le titre premier, chapitre premier, du Règlement général pour la Protection du Travail",
+    "sha256": "9cc942b380c9b43c2cf4f6c713b696704bc00dc97c6dbfbffb88f5a967299f8b"
+  },
+  {
+    "numac": "1989028161",
+    "date": "1988-11-10",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3606/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon autorisant le Fonds du Logement des Familles nombreuses de Wallonie à contracter sous la garantie de la Région wallonne un emprunt d'un montant effectif de 1 050 millions de francs",
+    "sha256": "1a619a392d2a351ead0dd51743d8b1704cbf3f08ccc85c2ae13aa122ac6de2ca"
+  },
+  {
+    "numac": "1989027077",
+    "date": "1988-12-01",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3478/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 3 décembre 1987 instaurant, pour le personnel du Ministère de la Région wallonne, l'octroi de chèques-repas",
+    "sha256": "976a13d63dda0eca56685e99defed115343bd7cc15526a6c7214351fed4885be"
+  },
+  {
+    "numac": "1989027711",
+    "date": "1988-12-01",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1860/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 20 novembre 1986, relatif à l'octroi aux agriculteurs et horticulteurs d'une prime complémentaire de première installation",
+    "sha256": "23e7806318a82a1d9910457ec9ceeaf84ffc171920928b0eb3db31dd63d8f718"
+  },
+  {
+    "numac": "1989027020",
+    "date": "1988-12-08",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6425/1.html",
+    "title": "Arrêté de l'Exécutif wallon modifiant l'arrêté du 15 septembre 1988 déterminant les modalités d'octroi d'une prime en capital accordée à la S.R.W.L. à charge du budget de la Région wallonne",
+    "sha256": "6aca4567e3ae1cc6c18f008efbac9e5c7dad77410fc2aa49344b582bc84e90a1"
+  },
+  {
+    "numac": "1989027021",
+    "date": "1988-12-08",
+    "url": "https://wallex.wallonie.be/contents/acts/8/8637/2.html",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté de l'Exécutif régional wallon du 28 juillet 1988 relatif à l'octroi de subventions aux communes pour l'exécution de travaux d'éclairage public destinés à réaliser des économies d'énergie",
+    "sha256": "a859ae1675257b59c04db04c48480567ae41098adb9f7a846d495cac9aca4276"
+  },
+  {
+    "numac": "1988028149",
+    "date": "1988-12-08",
+    "url": "https://wallex.wallonie.be/contents/acts/12/12045/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon instaurant une prime à la construction de logements, au remplacement de logements reconnus insalubres non améliorables et à l'acquisition de logements appartenant à des personnes de droit public",
+    "sha256": "75854e5f0e4c75925d6eb61cac972ad677d306c56557b1ed41abc53bf7613f86"
+  },
+  {
+    "numac": "1989027112",
+    "date": "1988-12-16",
+    "url": "https://wallex.wallonie.be/contents/acts/6/6336/6.html",
+    "title": "Arrêté de l'Exécutif régional wallon relatif aux subventions octroyées par la Région wallonne à certains investissements d'intérêt public",
+    "sha256": "4fdfb64f672c023c9f8e3e49732feb4954551de7fe00ef41ddace806e75ff929"
   }
 ]
