@@ -182,6 +182,7 @@ cache/search-venv/bin/python -m tools.search model
 cache/search-venv/bin/python -m tools.search embed
 cache/search-venv/bin/python -m tools.search status
 cache/search-venv/bin/python -m tools.search query "energy contract cancellation" --limit 5
+cache/search-venv/bin/python -m tools.search query "ECLI:BE:GHCC:2025:ARR.031" --kind Ruling
 ```
 
 Search uses available Markdown body text from Justel and Lex Iterata, Codex

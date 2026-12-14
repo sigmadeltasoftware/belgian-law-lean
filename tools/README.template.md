@@ -263,7 +263,6 @@ Constitutional Court judgment metadata with the Court's own links.
 
 ```sh
 cache/search-venv/bin/python -m tools.search query "privacy limits on passenger data retention" --kind Ruling
-cache/search-venv/bin/python -m tools.search query "ECLI:BE:GHCC:2025:ARR.031"
 ```
 
 [Build and query the search index](REPRODUCE.md#local-search-index).
