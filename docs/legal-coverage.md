@@ -5,15 +5,20 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,679 resolve to an article, nine to complete article ranges, 59 to a
+14,694 resolve to an article, nine to complete article ranges, 59 to a
 Constitutional Court disposition, and 54 to the passage announcing adjusted
 amounts in one of ten Gazette notices.
 The article total includes 50 links to provisions marked as historical because they were repealed or annulled.
-The remaining 183 relations across 163 publications retain their publication
+The remaining 168 relations across 148 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
 [Justel counts](../results/justel/counts.json)
+
+Original Gazette scans catalogued by the Conseil d'État supplied 15 additional
+article headings for acts signed between 1982 and 1986. These include Article 9
+of Royal Decree No. 140 on public bodies under the Ministry of Communications.
+[Published text of Royal Decree No. 140](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1983/01/20/29599.pdf#page=9)
 
 A contemporary legal reprint identifies Articles 1, 3 and 7 of the
 14 December 1984 royal decree on employment-contract remuneration. The

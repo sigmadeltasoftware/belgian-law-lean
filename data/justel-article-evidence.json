@@ -260,6 +260,14 @@
     ]
   },
   {
+    "identifier": "1982000421",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1982/03/25/29845.pdf#page=2",
+    "sha256": "7792ddeabc6ae4142c88d8403a0c2c20263d74269bb0f1b57a413666e89ce2d0",
+    "articles": [
+      "1"
+    ]
+  },
+  {
     "identifier": "1982000509",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1982/04/03/29890.pdf#page=6",
     "sha256": "c208d3bbc51901553b81cb348346ecbac86d715039c5d103430069c8425f5bd1",
@@ -270,6 +278,14 @@
       "6",
       "10",
       "12"
+    ]
+  },
+  {
+    "identifier": "1982000521",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1982/04/07/28821.pdf#page=3",
+    "sha256": "8a8f4cd560481c80a6bbbc36e1693628a0210e6f1a2ec9e0093cea2957530633",
+    "articles": [
+      "3"
     ]
   },
   {
@@ -314,12 +330,28 @@
     ]
   },
   {
+    "identifier": "1983021203",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1983/12/15/28480.pdf#page=3",
+    "sha256": "b431b68a7a2d5ca801e3c4d3f6e4a83385ab63b2e3724486c8f25c47b89cc55a",
+    "articles": [
+      "1"
+    ]
+  },
+  {
     "identifier": "1983021205",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1983/12/15/28481.pdf#page=13",
     "sha256": "c903901381a2bba2c1fb10d0e5372ff0375212bd7657c7698fb16721e5bf0d16",
     "articles": [
       "15",
       "16"
+    ]
+  },
+  {
+    "identifier": "1983021207",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1983/12/16/65659.pdf#page=2",
+    "sha256": "4e4111de30d46753508b85cf9ab5c0ad114b5581c2a1916e775abdb199efa1be",
+    "articles": [
+      "2"
     ]
   },
   {
@@ -349,6 +381,14 @@
     ]
   },
   {
+    "identifier": "1983021320",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1983/01/20/29599.pdf#page=9",
+    "sha256": "5685c6c58ab0700371a619aee7fdb1904ba331a5f0839f97657ccf692a5c222a",
+    "articles": [
+      "9"
+    ]
+  },
+  {
     "identifier": "1983021328",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1983/01/12/29576.pdf#page=2",
     "sha256": "759f68b29252ce5149f7ff52eec24102d91c95b53bd43a8ab5714517b4fcaaec",
@@ -373,6 +413,14 @@
       "1",
       "3",
       "7"
+    ]
+  },
+  {
+    "identifier": "1984021007",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1984/01/21/28668.pdf#page=4",
+    "sha256": "4b0f74cb55e11d6a90d22c1a7b87cc1c2ec56b2d6884e2f86356d3d17982a662",
+    "articles": [
+      "1"
     ]
   },
   {
@@ -422,6 +470,22 @@
     ]
   },
   {
+    "identifier": "1984021025",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1984/01/21/28683.pdf#page=3",
+    "sha256": "f3773bf85734cf45b1a994904e2168f7d8f54706cc3fc12b7a8780e93b938ceb",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "1984021102",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1984/04/07/26042.pdf#page=7",
+    "sha256": "4e929cf4abe150bcc9d30991b6e6bedbc09057b4f948719cff80cf95ca48435b",
+    "articles": [
+      "4"
+    ]
+  },
+  {
     "identifier": "1984021115",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1984/04/13/26138.pdf#page=6",
     "sha256": "890e76a4b7c9263df27b9ce7c0401420b8c9c1edcce15c1a69667d0a2950f4a8",
@@ -458,6 +522,22 @@
     "sha256": "015b3ad4b71565d23c36c6848889050ff358e5abb969be3945cd94b2d5052bd0",
     "articles": [
       "4"
+    ]
+  },
+  {
+    "identifier": "1984021120",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1984/04/13/26157.pdf#page=3",
+    "sha256": "4987f46de7d5bfb074827fc2b90d20a1fd058833d7f21b194dc9e5778926d256",
+    "articles": [
+      "5"
+    ]
+  },
+  {
+    "identifier": "1984021121",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1984/04/13/26154.pdf#page=3",
+    "sha256": "cfdc2c9785d475f65362a04f571b71560dac4f26dd0c34540d5e3bc0379e754a",
+    "articles": [
+      "3"
     ]
   },
   {
@@ -551,6 +631,14 @@
   },
   {
     "identifier": "1985012689",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1985/08/31/24550.pdf#page=2",
+    "sha256": "9b17506f93a019976e4ae48f8769124908b107d1125e34c55bbf6f502742ccfb",
+    "articles": [
+      "14"
+    ]
+  },
+  {
+    "identifier": "1985012689",
     "url": "https://bib.kuleuven.be/rbib/collectie/archieven/boeken/ucl-contrattravailloi-1989.pdf#page=352",
     "sha256": "85b66aea02810f62b259a2474893f3d245b20bc9d589f0112f4573a104c67ff6",
     "articles": [
@@ -573,6 +661,14 @@
     "articles": [
       "1",
       "4"
+    ]
+  },
+  {
+    "identifier": "1985022118",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1985/04/10/23716.pdf#page=2",
+    "sha256": "4b2166d604d03b8abb80b491d9a5448d0f23fcd237dedeb89539ba59d0775cdc",
+    "articles": [
+      "1"
     ]
   },
   {
@@ -642,12 +738,28 @@
     ]
   },
   {
+    "identifier": "1986018077",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1986/10/03/22960.pdf#page=4",
+    "sha256": "c943d428dcfe91b0c967b5cbe09ad3a4342776731dd08754609f52a479f51315",
+    "articles": [
+      "5"
+    ]
+  },
+  {
     "identifier": "1986021052",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1986/05/06/22637.pdf#page=4",
     "sha256": "2bf74ea8ee5d4f700785ed2d7614ea693ee9bb733023ee6228f0f20be554cb4b",
     "articles": [
       "1",
       "2"
+    ]
+  },
+  {
+    "identifier": "1986021054",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1986/05/06/22644.pdf#page=2",
+    "sha256": "b431cd045d49218d4bc5afdaebaf6b8eae9a063ce2fecdb07b6c672fe0f55bfd",
+    "articles": [
+      "1"
     ]
   },
   {
@@ -660,6 +772,14 @@
       "7",
       "9",
       "12"
+    ]
+  },
+  {
+    "identifier": "1986021057",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1986/05/06/22649.pdf#page=2",
+    "sha256": "b33a1e9f34f77a2525e3ba6f5b0640434cf446c3f62e3955d61b5f307a3c4aee",
+    "articles": [
+      "1"
     ]
   },
   {
