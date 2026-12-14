@@ -39,6 +39,17 @@ REVIEWED_LOCATORS = [
     {"identifier": "1992027347", "url": "https://www.ejustice.just.fgov.be/mopdf/1992/08/28_1.pdf#page=30",
      "sha256": "9db62e3d6f99f23abc1f795b3fb09ebbc5e3f299fac66754c4eac9caa7106fb8",
      "articles": ["unique"], "aliases": {"1": "unique"}},
+    # Later laws inserted these provisions into the 1983 youth-employment decree.
+    {"identifier": "1983021210", "url": "https://www.dekamer.be/digidoc/DPS/K2342/K23420709/K23420709.pdf#page=11",
+     "sha256": "add820072a8653d4a410b0b2629c46a2129eaeea5ff832ada5004f74ce13a79f",
+     "articles": ["10bis"]},
+    {"identifier": "1983021210", "url": "https://www.dekamer.be/FLWB/PDF/digidoc/DPS/K2048/K20482839/K20482839.pdf#page=18",
+     "sha256": "21d2b2d27abb7f85c8214d6f471572b391192c8f78940867a6c4457cf4536625",
+     "articles": ["14bis"]},
+    # Parliamentary text transmitted by the Senate. Both stamp-duty provisions
+    # match the changes attributed to those articles in the consolidated Code.
+    {"identifier": "1988004396", "url": "https://www.dekamer.be/digidoc/DPS/K2046/K20463622/K20463622.pdf#page=22",
+     "sha256": "e5bf4825089727f2694ab610b4fed8c043bcaee4d98b408f1428843b352f984b", "articles": ["42", "43"]},
     # Each NUMAC is the Gazette excerpt of the matching judgment. The heading
     # "Par ces motifs" identifies the disposition when Justel uses its M placeholder.
     {"identifier": "2021205921", "url": "https://fr.const-court.be/public/f/2021/2021-177f.pdf#page=116",
@@ -119,6 +130,9 @@ REVIEWED_PUBLICATIONS = {
                    "autorit%C3%A9s_01-12-1984-01-07-2004.pdf#page=3",
                    "b5e5647567e660626af9497f99f25d18405309f433f4bcceabd6d316f569c711",
                    tuple("1 2 4 6 7 9 10 11 12 13".split())),
+    # The Gallilex consolidation identifies decree no. 230 and its publication date.
+    "1983021210": ("https://gallilex.cfwb.be/document/pdf/10843_000.pdf#page=1",
+                   "1cf11a73f6f6ce117f1e002d5b38e4a93c03e3e071b486cefba577516054c9cb", ("4", "6", "26")),
     # The operative text of public welfare decree no. 244 follows the report and opinion.
     "1984021014": ("https://www.ejustice.just.fgov.be/mopdf/1984/01/25_1.pdf#page=15",
                    "52c13e2b22ee9234cee34b593cb50d75612789f0cdf3e134d2d235686276a5fd",
@@ -262,6 +276,10 @@ REVIEWED_PUBLICATIONS = {
     "1990027467": ("https://gallilex.cfwb.be/sites/default/files/imports/20267_000.pdf#page=1",
                    "c4770209762078c6938126e3b6a8a9913a96b8cd7f59d8db466027cc701fb567",
                    tuple(map(str, range(1, 12)))),
+    # The parliamentary text has the same four article numbers as the
+    # enacted confiscation and receiving amendments in the Criminal Code.
+    "1990009974": ("https://www.dekamer.be/digidoc/DPS/K2049/K20493547/K20493547.pdf#page=10",
+                   "8dd2c2521117d90a18c4857d0ab3ddd35c52824245440b2a176fd680dc004596", ("1", "2", "3", "4")),
     # The road-traffic law runs from printed page 21184 to its signature
     # in the 8 November 1990 issue.
     "1990014221": ("https://www.ejustice.just.fgov.be/mopdf/1990/11/08_1.pdf#page=4",

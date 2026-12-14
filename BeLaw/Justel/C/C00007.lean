@@ -61,7 +61,7 @@ namespace BeLaw.Justel.C.C00007
 open BeLaw BeLaw.Justel
 
 def artRels : List ArtRel := [
-  ⟨2801, 21, 0, 1990009974, 5832, D.d1990009974, 0, 0, "4", 0⟩,
+  ⟨2801, 21, 0, 1990009974, 5832, D.d1990009974, 4, 0, "4", 3⟩,
   ⟨2802, 21, 0, 2001009035, 9468, D.d2001009035, 6, 0, "6", 6⟩,
   ⟨2803, 21, 0, 2004002075, 3178, D.d2004002075, 4, 0, "4", 5⟩,
   ⟨2804, 21, 0, 2004002075, 3178, D.d2004002075, 4, 0, "4", 5⟩,
@@ -465,7 +465,7 @@ def artRels : List ArtRel := [
 theorem C00007_art_doc_faults_7 : artDocFaults index artRels = [] := by
   decide +kernel
 
-theorem C00007_art_no_content_7 : artNoContent index artRels = [2801, 2972] := by
+theorem C00007_art_no_content_7 : artNoContent index artRels = [2972] := by
   decide +kernel
 
 theorem C00007_art_faults_7 : artFaults index artRels = [2931, 3044, 3045] := by

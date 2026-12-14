@@ -7,7 +7,7 @@ def d1987029402 : Doc := ⟨1987029402, 1987029402, "Flanders decree", "1987-04-
   .leaf⟩
 
 def d1988004396 : Doc := ⟨1988004396, 1988004396, "Law", "1988-12-07", false, true, false,
-  .node .leaf ⟨"article", "35", 1, 0, true, [], 0⟩ .leaf⟩
+  .node (.node .leaf ⟨"article", "42", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "43", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "35", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d1988009873 : Doc := ⟨1988009873, 1988009873, "Law", "1988-08-03", false, false, false,
   .leaf⟩

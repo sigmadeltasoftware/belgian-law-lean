@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,221 resolve to an article, 59 to a Constitutional Court disposition, and
+14,247 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 34 links to provisions explicitly marked as repealed.
-The remaining 650 relations across 302 publications retain their publication
+The remaining 624 relations across 299 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -83,6 +83,16 @@ opinion polling and radiocommunications.
 [Flemish Parliament adopted text](https://docs.vlaamsparlement.be/files/pfile?id=1030134#page=1) ·
 [Opinion-polling amendment](https://www.ejustice.just.fgov.be/mopdf/1991/08/01_1.pdf#page=3) ·
 [Radiocommunications decree](https://www.ejustice.just.fgov.be/mopdf/1994/04/15_1.pdf#page=3)
+
+Gallilex and parliamentary records verified another 26 links to the
+youth-employment decree, the 1988 income tax reform and the 1990 confiscation
+law. The parliamentary records show the insertion of Articles 10bis and
+14bis into the youth-employment decree.
+[Youth-employment decree](https://gallilex.cfwb.be/document/pdf/10843_000.pdf#page=1) ·
+[Article 10bis](https://www.dekamer.be/digidoc/DPS/K2342/K23420709/K23420709.pdf#page=11) ·
+[Article 14bis](https://www.dekamer.be/FLWB/PDF/digidoc/DPS/K2048/K20482839/K20482839.pdf#page=18) ·
+[Income tax reform](https://www.dekamer.be/digidoc/DPS/K2046/K20463622/K20463622.pdf#page=22) ·
+[Confiscation law](https://www.dekamer.be/digidoc/DPS/K2049/K20493547/K20493547.pdf#page=10)
 
 ## Official catalog comparison
 
