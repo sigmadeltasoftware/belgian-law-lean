@@ -218,11 +218,13 @@ eight Walloon government orders and two Brussels government orders. Forty-six
 matched indexed publications by NUMAC and date. One additional NUMAC was
 already indexed. Its title gives 18 October, while Chrono's date field gives
 18 November, after its recorded publication on 6 November. The other 12
-publications appeared in the Gazette on 14 December. Ten now have
-searchable titles and Gazette links, and two are recorded in the comparison
-with incomplete titles. These new records have no verified article headings.
+publications appeared in the Gazette on 14 December. Eleven have searchable
+titles and Gazette links. The Dutch Chrono title confirms the subject of
+`2026009065`, whose French card has a damaged character. Both Chrono cards
+for `2026009066` lack a title. These records have no verified article headings.
 Chrono selects acts for their relevance to the Council of State's work.
 [Council of State catalogue](http://reflex.raadvst-consetat.be/reflex/?page=chrono&c=list_get&d=list&year=2026&month=11&lang=fr) ·
+[Dutch card for 2026009065](http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=160349&lang=nl) ·
 [November comparison](../results/coverage/reflex-chrono-2026-11.csv) ·
 [Chrono scope](https://belgiquelex.be/fr/conseil-detat-reflex-partie-chrono/)
 
@@ -343,7 +345,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 368,469 rows, including 41,365 ruling records. The
+The local index has 368,470 rows, including 41,365 ruling records. The
 Gallilex input contributes 27,765 cards, of which 13,691 have searchable
 keywords, expressions or themes. The excerpts for those cards show the
 publisher's topic metadata. The Constitutional Court's annual catalogs match

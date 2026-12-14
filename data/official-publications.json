@@ -92,6 +92,17 @@
     "articles": []
   },
   {
+    "identifier": "2026009065",
+    "date": "2026-11-29",
+    "kind": "Royal decree",
+    "authority": "Autorité fédérale",
+    "title": "Arrêté royal du 29 novembre 2026 portant prolongation des cadres linguistiques du Service public fédéral de Programmation Politique scientifique",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-12-14&numac=2026009065",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=160349&lang=fr",
+    "catalog_sha256": "66d180f49da79ae24d2861b203320f37be02abb2bb984640aa2932b588c88421",
+    "articles": []
+  },
+  {
     "identifier": "2026009067",
     "date": "2026-11-29",
     "kind": "Royal decree",

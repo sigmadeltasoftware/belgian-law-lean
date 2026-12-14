@@ -695,6 +695,9 @@ def d2026009058 : Doc := ⟨2026009058, 2026009058, "Royal decree", "2026-11-30"
 def d2026009061 : Doc := ⟨2026009061, 2026009061, "Royal decree", "2026-11-29", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
+def d2026009065 : Doc := ⟨2026009065, 2026009065, "Royal decree", "2026-11-29", true, false, false,
+  .leaf⟩
+
 def d2026009067 : Doc := ⟨2026009067, 2026009067, "Royal decree", "2026-11-29", true, false, false,
   .leaf⟩
 
@@ -1523,8 +1526,5 @@ def d2026200802 : Doc := ⟨2026200802, 2026200802, "Gazette publication", "2026
 
 def d2026200803 : Doc := ⟨2026200803, 2026200803, "Gazette publication", "2026-05-25", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
-
-def d2026200804 : Doc := ⟨2026200804, 2026200804, "Gazette publication", "2026-05-25", false, true, false,
-  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 end BeLaw.Refli.D
