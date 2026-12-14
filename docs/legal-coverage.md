@@ -358,6 +358,16 @@ issue number, printed page and link to the original publication.
 [Refli edition audit](../results/coverage/refli-journal-days.csv) ·
 [Refli publication comparison](../results/coverage/refli-journal-comparison.csv.gz)
 
+The December 2025 through April 2026 check added another 79 dated Gazette
+tables. Of 1,146 scoped publications, 880 already matched the index and
+266 were added. The additions include 119 Walloon orders, 62 federal
+ministerial decrees, 55 royal decrees, 29 Brussels orders and one
+German-speaking Community order. For `2025203520`, the Gazette heading says
+December 2026. The signature confirms 19 December 2025, the date used in Lean
+and search. [Additional Gazette edition audit](../results/coverage/refli-journal-calendar-gap-days.csv) ·
+[Publication comparison](../results/coverage/refli-journal-calendar-gap-comparison.csv.gz) ·
+[Gazette text and signature](https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&lg_txt=f&sum_date=2026-03-17&numac_search=2025203520)
+
 The citation audit counts 110 distinct Flemish order publication targets
 absent from the original Justel copy. The Vlaamse Codex matches 109 by exact
 Gazette identifier and date after two repairs verified against the Dutch
@@ -512,6 +522,13 @@ without a Gazette number and one malformed listing link.
 [1980–2026 Wallex record inventory](../results/coverage/wallex-order-records-1980-2026.csv.gz) ·
 [1980–2026 Wallex identifier comparison](../results/coverage/wallex-identifiers-1980-2026.csv.gz) ·
 [2026 identifier-level comparison](../results/coverage/wallex-orders-2026.csv)
+
+All 7,714 Wallex listings now have a record in local search. The final crosswalk
+uses the reported Gazette number and adoption date for 5,564 listings, a
+verified printed locator for 1,411, a corrected Gazette number for eight,
+and the Wallex identifier for 731. It records the search source and exact
+lookup key for every listing, including distinct orders published under the
+same Gazette number. [Wallex search crosswalk](../results/coverage/wallex-search-coverage-1980-2026.csv.gz)
 
 A complete Justel overlap count still needs an official inventory with a
 publication identifier per record and a defined treatment of versions. The

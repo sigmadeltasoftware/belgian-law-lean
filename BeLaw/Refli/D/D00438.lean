@@ -450,6 +450,9 @@ def d2025006457 : Doc := ⟨2025006457, 2025006457, "French Community government
 def d2025006459 : Doc := ⟨2025006459, 2025006459, "Royal decree", "2025-09-01", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
+def d2025006460 : Doc := ⟨2025006460, 2025006460, "Royal decree", "2025-08-18", true, false, false,
+  .leaf⟩
+
 def d2025006468 : Doc := ⟨2025006468, 2025006468, "Federal ministerial decree", "2025-02-12", true, false, false,
   .leaf⟩
 
@@ -1502,9 +1505,6 @@ def d2025007523 : Doc := ⟨2025007523, 2025007523, "Royal decree", "2024-03-11"
   .leaf⟩
 
 def d2025007524 : Doc := ⟨2025007524, 2025007524, "Flanders ministerial order", "2025-10-04", false, false, false,
-  .leaf⟩
-
-def d2025007529 : Doc := ⟨2025007529, 2025007529, "Federal ministerial decree", "2025-10-03", true, false, false,
   .leaf⟩
 
 end BeLaw.Refli.D
