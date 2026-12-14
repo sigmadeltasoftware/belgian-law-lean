@@ -23,11 +23,48 @@ REVIEWED_PUBLICATIONS = {
     "1977021802": ("https://www.ejustice.just.fgov.be/mopdf/1977/03/12_1.pdf#page=7",
                    "70db155c9addaebd3cea4342056488bbc38b4cf23623ae02d4dea35aea088540",
                    ("10", "11", "12", "13")),
+    # The 1986 fiscal law starts at printed page 11408 and ends at the Motril signature.
+    "1986003953": ("https://www.ejustice.just.fgov.be/mopdf/1986/08/20_1.pdf#page=2",
+                   "6f2ea9a18041fd2ffd8c093dfeb76183e80b718a2de27a39594f81f7d9254f17",
+                   tuple("75 77 78 79 80 82 98 99 100 101 102 103 104 113 115 117".split())),
+    # Separate economic-organization law at printed page 11427.
+    "1986012512": ("https://www.ejustice.just.fgov.be/mopdf/1986/08/20_1.pdf#page=21",
+                   "6f2ea9a18041fd2ffd8c093dfeb76183e80b718a2de27a39594f81f7d9254f17", ("1",)),
+    # Separate decrees in the 21 August issue. The links go to the operative texts.
+    "1986021108": ("https://www.ejustice.just.fgov.be/mopdf/1986/08/21_1.pdf#page=72",
+                   "eef96ee69c408d63c4a2013b5f1e1e0f0cd7a783236e0e5b11faf59d5f660320", ("1",)),
+    "1986021112": ("https://www.ejustice.just.fgov.be/mopdf/1986/08/21_1.pdf#page=64",
+                   "eef96ee69c408d63c4a2013b5f1e1e0f0cd7a783236e0e5b11faf59d5f660320",
+                   ("1", "2", "3", "4", "5", "7")),
+    "1986021114": ("https://www.ejustice.just.fgov.be/mopdf/1986/08/21_1.pdf#page=80",
+                   "eef96ee69c408d63c4a2013b5f1e1e0f0cd7a783236e0e5b11faf59d5f660320",
+                   ("2", "3", "4", "5", "6", "7")),
+    "1986021121": ("https://www.ejustice.just.fgov.be/mopdf/1986/08/21_1.pdf#page=59",
+                   "eef96ee69c408d63c4a2013b5f1e1e0f0cd7a783236e0e5b11faf59d5f660320", ("2", "3", "4")),
+    "1986021123": ("https://www.ejustice.just.fgov.be/mopdf/1986/08/21_1.pdf#page=32",
+                   "eef96ee69c408d63c4a2013b5f1e1e0f0cd7a783236e0e5b11faf59d5f660320",
+                   ("1", "2", "5", "6", "7", "8", "14")),
+    "1986021126": ("https://www.ejustice.just.fgov.be/mopdf/1986/08/21_1.pdf#page=54",
+                   "eef96ee69c408d63c4a2013b5f1e1e0f0cd7a783236e0e5b11faf59d5f660320", ("4",)),
+    # The operative text of decree no. 516 follows the report and advisory opinion.
+    "1987021057": ("https://www.ejustice.just.fgov.be/mopdf/1987/04/16_1.pdf#page=7",
+                   "e1c108a2dfd5d1a9d43694845a78b48c44f9dcccf90b9eebce253d9899ce8098", ("1",)),
+    # The transport decrees' operative texts follow separate reports to the King.
+    "1987021075": ("https://www.ejustice.just.fgov.be/mopdf/1987/04/16_1.pdf#page=38",
+                   "e1c108a2dfd5d1a9d43694845a78b48c44f9dcccf90b9eebce253d9899ce8098",
+                   tuple(map(str, range(1, 14)))),
+    "1987021076": ("https://www.ejustice.just.fgov.be/mopdf/1987/04/16_1.pdf#page=31",
+                   "e1c108a2dfd5d1a9d43694845a78b48c44f9dcccf90b9eebce253d9899ce8098",
+                   tuple(map(str, range(1, 14)))),
     # The farm-tenancy law starts at printed page 16847. The French and
     # Dutch columns confirm the cited headings through Article 44.
     "1988016201": ("https://www.ejustice.just.fgov.be/mopdf/1988/12/06_1.pdf#page=3",
                    "85718c414e1d8ac0f38b89bcebcf82de76e107533d27f9bc5034186a23a64054",
                    tuple(str(i) for i in range(1, 45))),
+    # The German-speaking Community services decree starts at printed page 7365.
+    "1988029401": ("https://www.ejustice.just.fgov.be/mopdf/1988/05/21_1.pdf#page=9",
+                   "bb2c3c8625e1101f30e1ba14a06bb8e05faf71a208f015b21e57dfb4cdc4dd1e",
+                   (*map(str, range(1, 16)), "19", "22")),
     # The fiscal provisions law starts at printed page 21141. The two
     # columns contain the following cited headings.
     "1989004221": ("https://www.ejustice.just.fgov.be/mopdf/1989/12/29_1.pdf#page=3",
@@ -38,6 +75,10 @@ REVIEWED_PUBLICATIONS = {
     "1989022228": ("https://www.ejustice.just.fgov.be/mopdf/1989/10/26_1.pdf#page=4",
                    "440d39f490c3bb6750dcea91ebf82ad9dff8dd12a17c68083441b147c3c6e46d",
                    tuple("1 2 3 4 5 6 8 9 10 13 14 15 16 17 18".split())),
+    # The public welfare amendment starts at printed page 20 and ends before its implementing order.
+    "1989025373": ("https://www.ejustice.just.fgov.be/mopdf/1989/01/04_1.pdf#page=4",
+                   "9511111b6863ef4032b503fb3dc4ffee05a47bf0309cb70c6d0d765918e48a09",
+                   tuple(map(str, range(1, 10)))),
     # Election of the German-speaking Community Council, printed pages 14328–14355.
     "1990000342": ("https://www.ejustice.just.fgov.be/mopdf/1990/07/20_1.pdf#page=28",
                    "94345ffdb6a821e2fe44a63faa1443ab9a2e9173a6ff09074a63a298be2fd895", ("51", "52")),
@@ -53,6 +94,15 @@ REVIEWED_PUBLICATIONS = {
                    "e3b54b3d1556d9bcf56e0e8a137ea35e47770069bd4a2c30418fb1c955bf11e7",
                    tuple("1 2 3 4 5 6 8 10 11 12 15 16 18 19 20 21 22 24 25 27 28 29 30 31 32 33 "
                          "34 35 36 37 38 39 40 41 42 43 45 46 47 49 51 54".split())),
+    # Separate enactments printed at pages 16564 and 16624 of the same issue.
+    "1991009961": ("https://www.ejustice.just.fgov.be/mopdf/1991/07/26_1.pdf#page=76",
+                   "e3b54b3d1556d9bcf56e0e8a137ea35e47770069bd4a2c30418fb1c955bf11e7", ("1", "2", "3")),
+    "1991009968": ("https://www.ejustice.just.fgov.be/mopdf/1991/07/26_1.pdf#page=136",
+                   "e3b54b3d1556d9bcf56e0e8a137ea35e47770069bd4a2c30418fb1c955bf11e7", ("2", "3", "4")),
+    # The insurance supervision decree starts at printed page 7477.
+    "1991011036": ("https://www.ejustice.just.fgov.be/mopdf/1991/04/11_1.pdf#page=5",
+                   "cd47860d58527621f28b7a2b7a8f25a746d116848fb680f73538f788aafa23b8",
+                   tuple("1 2 3 5 9 14 16 19 20".split())),
     # Two distinct Walloon waste amendments, at printed pages 20408 and 25916.
     "1991027418": ("https://www.ejustice.just.fgov.be/mopdf/1991/09/18_1.pdf#page=52",
                    "9035bb4b529a7379ce5d02d9e1534f14ec6560181227395387825845ef839eaa",
@@ -70,6 +120,14 @@ REVIEWED_PUBLICATIONS = {
     "1992012719": ("https://www.ejustice.just.fgov.be/mopdf/1992/08/28_1.pdf#page=4",
                    "9db62e3d6f99f23abc1f795b3fb09ebbc5e3f299fac66754c4eac9caa7106fb8",
                    ("1", "5", "6", "7", "8")),
+    # The expansion decree starts at printed page 18877 with its own numbered articles.
+    "1992027346": ("https://www.ejustice.just.fgov.be/mopdf/1992/08/28_1.pdf#page=21",
+                   "9db62e3d6f99f23abc1f795b3fb09ebbc5e3f299fac66754c4eac9caa7106fb8",
+                   tuple("1 2bis 3 3bis 4 7 7bis 8 10 12 12bis 13 14 15 16 18 19".split())),
+    # The Brussels planning amendment runs from printed page 18218 to the promulgation.
+    "1992031284": ("https://www.ejustice.just.fgov.be/mopdf/1992/08/19_1.pdf#page=26",
+                   "a43659852c54c54351c18ee26c85e3d07e69861114b052183ffcfb00fd9fe5b9",
+                   tuple("2 5 15 18 20 22 24 25 27 29 32 33 34 35 36 37 38 39".split())),
     # The original issue prints headings 1–18 on PDF pages 4–32. The Refli
     # publication record confirms the same date, title, and printed page 17176.
     "1993009679": ("https://www.ejustice.just.fgov.be/mopdf/1993/07/21_1.pdf#page=4",
@@ -90,7 +148,7 @@ REVIEWED_PUBLICATIONS = {
                    tuple(str(i) for i in range(1, 19))),
     "1994027092": ("https://www.ejustice.just.fgov.be/mopdf/1994/02/23_1.pdf#page=30",
                    "313157bec086cd6d6abcfa920cf9672ec8a9c65c066e581cf8d45357127feebb",
-                   tuple("1 2 3 4 5 6 8 10".split())),
+                   tuple("1 2 3 4 5 6 7 8 10".split())),
     # Etaamb's transcription prints the publication identifier and the Article 69 heading.
     "2006202955": ("https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-francaise-du-2_n2006202955.html",
                    "c2f0b3007f82cc032425fafe05aceb6d43c4db40b53c22836934602c8547cf8f", ("69",)),

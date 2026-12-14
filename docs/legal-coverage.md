@@ -5,13 +5,13 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations resolve to a publication. Of those,
-13,288 now resolve to an article, up from 12,395. The latest review restored
-893 article links, including citations to the original VAT Code, the 1988
-farm-tenancy law, the German-speaking Community election law, two Walloon waste
-decrees and the 1992 Judicial Code amendment. It also corrected
-amendment notes where `article modifié` preceded the explicit article number.
-The source manifest records the evidence URL and checksum.
-The remaining 1,696 relations retain their publication target and original
+13,526 now resolve to an article, up from 13,288. The latest review restored
+238 article links using original Gazette issues. The verified headings include
+federal transport, insurance and public-welfare decrees, a Brussels planning
+ordinance, a Walloon economic-expansion decree, and a German-speaking Community
+decree on home assistance services. The evidence manifest records the source URL
+and checksum.
+The remaining 1,458 relations retain their publication target and original
 article label. Their cited dossiers, publication IDs and relation IDs are in
 the unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -74,13 +74,17 @@ automated clients. [Justel robots file](https://www.ejustice.just.fgov.be/robots
 | Source | Distinct ruling records | Search rows |
 |---|---:|---:|
 | Court of Cassation abstracts from TradCAS and Libercas | 9,675 | 19,109 |
-| Constitutional Court, selected years 1985, 2020, 2025 and 2026 | 499 | 998 |
+| Constitutional Court published annual catalogs, 1985–2026 | 5,803 | 11,606 |
 | Brussels Court of Appeal competition listings | 70 | 134 |
 | Gazette ruling records | 19 | 19 |
 | Council of State judgments with downloadable text via CURIA | 44 | 44 |
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 
-The local index has 348,031 rows across legislation and rulings. Cassation
+The local index has 358,639 rows across legislation and rulings. The
+Constitutional Court's annual catalogs match by judgment number, date and ECLI
+across both languages. The index searches descriptions, keywords and available
+dispositions and links to the official decisions. Of the 11,606 language records,
+10,030 have searchable text beyond their title. Cassation
 results provide abstracts and link to a page in the Court's publication. Of the
 Cassation records, 6,208 have a printed ECLI. The earlier annual volumes use
 dated case numbers. The Council of State entries carry the full searchable
@@ -89,6 +93,7 @@ carry French summaries from all 166 pages of its public bibliography at the
 time of the snapshot. Coverage still varies by decision year and court.
 [Cassation publications](https://www.cass.be/Jurisprudence-Rechtspraak.html) ·
 [Constitutional Court API](https://fr.const-court.be/apis) ·
+[Constitutional Court historical archive](https://en.const-court.be/document-archive) ·
 [Competition catalog](https://www.belgiancompetition.be/en/decisions) ·
 [CURIA national case law](https://curia.europa.eu/site/jcms/d2_5136/en/national-case-law) ·
 [Unia case-law bibliography](https://www.unia.be/fr/legislation-et-jurisprudence/jurisprudence) ·

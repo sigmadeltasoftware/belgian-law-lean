@@ -201,8 +201,8 @@ PDFs and listing pages used for that snapshot.
 
 ```bash
 court_args=()
-for path in cache/search-court-??-????.json; do
-  court_args+=(--court-catalog "$path")
+for catalog_file in cache/search-court-??-????.json; do
+  court_args+=(--court-catalog "$catalog_file")
 done
 python3 -m tools.search build \
   --archive cache/iterata.tar.gz \

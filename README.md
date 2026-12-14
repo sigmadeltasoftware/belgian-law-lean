@@ -168,16 +168,16 @@ The adapter is `tools/sources/legalize.py`.
 
 The copy contributes **17,744** acts. Verified dossiers from
 Lex Iterata and reviewed official sources add **2,120** citation targets with
-**14,984** relations, including **13,288**
+**14,984** relations, including **13,526**
 for which the imported text supplies the referenced article label. Reviewed corrections account
 for 530 restored relations and preserve the original citation
 kind. Each correction records its source in [the dossier corrections](data/justel-dossier-corrections.json).
 Additional headings are recorded with their source and checksum in the
 [article evidence](data/justel-article-evidence.json).
 The [unmatched citations](results/justel/unmatched_articles.csv.gz) list the
-1,696 restored relations still awaiting article verification.
+1,458 restored relations still awaiting article verification.
 
-- The combined Justel namespace holds 379,336 article nodes.
+- The combined Justel namespace holds 379,481 article nodes.
   3,263 article headings repeat a label of the same act. The first one counts.
 - A Justel act has one machine-readable reference: the amendment note, for example
   `<L 2003-01-23/42, art. 62, …>`. It cites an act by its dossier number and one article of that
@@ -194,8 +194,8 @@ The [unmatched citations](results/justel/unmatched_articles.csv.gz) list the
 | Class | Relations |
 |---|---:|
 | Target act is not in the index | **0** |
-| Target act has no imported article structure | 2,272 |
-| No such article in the target act | **1,623** |
+| Target act has no imported article structure | 2,035 |
+| No such article in the target act | **1,622** |
 
 **Most entries of "no such article" are not errors in the law.** Justel shows an amending act
 without its amending articles: those articles are in the text of the act that they changed. A
