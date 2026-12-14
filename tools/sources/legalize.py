@@ -284,7 +284,7 @@ def main(argv=None) -> int:
         coverage.update({
             "refli_snapshot_date": catalog.date,
             "reviewed_correction_relations": sum(
-                corrections.get((before.target, before.rtype_name)) == after.target
+                refli.corrected_citation_target(corrections, before) == after.target
                 for before, after in recovered),
             "refli_restored_article_matches": matches["article"],
             "refli_restored_disposition_matches": matches["disposition"],

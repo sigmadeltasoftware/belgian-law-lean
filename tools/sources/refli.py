@@ -16,7 +16,7 @@ import unicodedata
 from urllib.parse import parse_qs, urlsplit
 
 from tools.generate import DOC_DECLARATION, write_all
-from tools.records import Document, Node, Snapshot
+from tools.records import ArtRelation, Document, Node, Snapshot
 from tools.sources.legalize import DOSSIER, dossier_code, norm_label
 
 BASE = "https://refli.be/fr/lex"
@@ -268,7 +268,10 @@ def choose_evidence(matches: list[Entry], cited_kind: str) -> Entry | None:
     return verified[0] if len(verified) == 1 else None
 
 
-def read_corrections(path: Path) -> tuple[dict[tuple[int, str], int], tuple[Entry, ...]]:
+DossierCorrection = tuple[int, str] | tuple[int, int, str, str]
+
+
+def read_corrections(path: Path) -> tuple[dict[DossierCorrection, int], tuple[Entry, ...]]:
     corrections, notices = {}, {}
     for row in json.loads(path.read_text(encoding="utf-8")):
         dossier, kind, identifier = row["dossier"], row["kind"], row["identifier"]
@@ -276,6 +279,12 @@ def read_corrections(path: Path) -> tuple[dict[tuple[int, str], int], tuple[Entr
                 or not re.fullmatch(IDENTIFIER, identifier) or not row["evidence"] or not row["reason"]):
             raise ValueError(f"{path}: incomplete correction for {dossier}")
         key = (dossier_code(dossier), kind)
+        if "host" in row or "cited" in row:
+            host, cited = row.get("host"), row.get("cited")
+            if (not isinstance(host, str) or not re.fullmatch(r"\d{10}", host)
+                    or not isinstance(cited, str) or not cited or cited != norm_label(cited)):
+                raise ValueError(f"{path}: invalid citation scope for {dossier}")
+            key = (int(host), *key, cited)
         if key in corrections:
             raise ValueError(f"{path}: duplicate correction for {dossier} ({kind})")
         corrections[key] = Entry(identifier, "", "", "").sid
@@ -299,6 +308,11 @@ def read_corrections(path: Path) -> tuple[dict[tuple[int, str], int], tuple[Entr
             notices[identifier] = Entry(identifier, verified_dossier.split("/")[0], official["type"], "",
                                         articles=tuple(dict.fromkeys(articles)))
     return corrections, tuple(notices.values())
+
+
+def corrected_citation_target(corrections: dict[DossierCorrection, int], relation: ArtRelation) -> int | None:
+    scoped = corrections.get((relation.host, relation.target, relation.rtype_name, relation.nr))
+    return scoped if scoped is not None else corrections.get((relation.target, relation.rtype_name))
 
 
 @dataclass(frozen=True)
@@ -397,7 +411,7 @@ def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=
 
     documents, labels, aliases, citation_aliases, relations = {}, {}, {}, {}, []
     for relation in snapshot.art_rels:
-        corrected = corrections.get((relation.target, relation.rtype_name))
+        corrected = corrected_citation_target(corrections, relation)
         if corrected is not None:
             sid = corrected
             publication = supplemental.get(sid)

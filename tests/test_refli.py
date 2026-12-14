@@ -483,6 +483,34 @@ Texte <span class="link"><span class="linktitle">applicable</span><span class="l
         self.assertEqual([(r.target, r.art) for r in checked.art_rels], [(school.sid, 1)])
         self.assertEqual([doc.sid for doc in checked.documents], [school.sid])
 
+    def test_reviewed_publication_correction_uses_exact_host_and_article(self):
+        import json
+        from pathlib import Path
+        import tempfile
+
+        dossier = "1997-03-21/38"
+        cited = legalize.dossier_code(dossier)
+        host = 1989021219
+        original = refli.Entry("1997012149", "1997-03-21", "Royal decree", "", dossier, ("3",))
+        replacement = refli.Entry("1997022611", "1997-08-08", "Royal decree", "", "1997-08-08/42", ("14",))
+        relations = tuple(ArtRelation(i, owner, 0, 1, kind, cited, 0, 0, label)
+                          for i, (owner, kind, label) in enumerate(
+                              ((host, "AR", "14"), (host, "AR", "3"), (host + 1, "AR", "14"), (host, "L", "14")), 1))
+        base = Snapshot("justel", "2026-12-14", (cited,), (), (), relations, 4)
+        row = {"dossier": dossier, "kind": "AR", "host": str(host), "cited": "14", "identifier": replacement.identifier,
+               "evidence": ["https://example.test/gazette"], "reason": "Article 14 names the host act."}
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "corrections.json"
+            path.write_text(json.dumps([row]))
+            corrections, _ = refli.read_corrections(path)
+            corrected = refli.attach_evidence(base, (original, replacement), corrections)
+            self.assertEqual([(r.target, r.art) for r in corrected.art_rels],
+                             [(replacement.sid, 1), (original.sid, 1), (original.sid, 0), (original.sid, 0)])
+            del row["cited"]
+            path.write_text(json.dumps([row]))
+            with self.assertRaisesRegex(ValueError, "invalid citation scope"):
+                refli.read_corrections(path)
+
     def test_browser_verified_record_must_link_the_cited_dossier(self):
         import json
         from pathlib import Path

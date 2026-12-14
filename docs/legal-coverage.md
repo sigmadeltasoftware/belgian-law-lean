@@ -11,16 +11,23 @@ the year as 2108. [Archive revision](https://github.com/hypered/iterata-md/tree/
 
 ## Citation targets
 
-All 14,984 recovered amendment relations have a publication target. Of those,
-14,825 resolve to an article, nine to complete article ranges, 59 to a
+All 14,984 recovered amendment relations have a verified provision target.
+Of those, 14,856 resolve to an article, nine to complete article ranges, 59 to a
 Constitutional Court disposition, and 60 to the passage announcing adjusted
-amounts in one of twelve Gazette notices.
-The article total includes 59 links to provisions marked as historical because they were repealed or annulled.
-The remaining 31 relations across 28 publications retain their publication
-target and original cited label. Their dossiers, publication IDs and relation IDs are in the
-unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
+amounts in one of twelve Gazette notices. The article total includes 61 links
+to provisions marked as historical because they were repealed or annulled.
+[Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
 [Justel counts](../results/justel/counts.json)
+
+The final 31 links were checked against signed Gazette texts. Article 14 of
+the 8 August 1997 royal decree repeals Article 3 of the 30 December 1988
+programme law, with effect from 1 July 1997. The note cites the dossier for
+the 21 March decree. The other reference in the programme law to Article 3
+of the 21 March decree continues to point to that decree.
+[Signed August decree](https://etaamb.openjustice.be/fr/arrete-royal-du-08-aout-1997_n1997022611.html#document_text) ·
+[Signed March decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1997/04/11/29035.pdf#page=10) ·
+[Reviewed citation corrections](../data/justel-dossier-corrections.json)
 
 Eighteen signed Gazette acts from 1982–1988 supplied 22 more article links.
 Article 24 of the 25 October 1985 order repealed Article 81 of the coordinated

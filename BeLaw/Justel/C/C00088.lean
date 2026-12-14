@@ -178,7 +178,7 @@ def artRels : List ArtRel := [
   ⟨35297, 21, 0, 1985023620, 2544, D.d1985023620, 124, 0, "123", 55⟩,
   ⟨35298, 647, 0, 2001022462, 5122, D.d2001022462, 5, 0, "5", 4⟩,
   ⟨35299, 647, 0, 1997022611, 5348, D.d1997022611, 12, 0, "12", 17⟩,
-  ⟨35300, 647, 0, 1989022081, 14664, D.d1989022081, 0, 0, "5", 0⟩,
+  ⟨35300, 647, 0, 1989022081, 14664, D.d1989022081, 1, 0, "5", 1⟩,
   ⟨35301, 21, 0, 2001022388, 1026, D.d2001022388, 10, 0, "10", 1⟩,
   ⟨35302, 647, 0, 1997022611, 5348, D.d1997022611, 11, 0, "11", 1⟩,
   ⟨35303, 9565786499, 0, 1986021112, 520, D.d1986021112, 6, 0, "7", 3⟩,
@@ -483,7 +483,7 @@ def artRels : List ArtRel := [
 theorem C00088_art_doc_faults_88 : artDocFaults index artRels = [] := by
   decide +kernel
 
-theorem C00088_art_no_content_88 : artNoContent index artRels = [35300] := by
+theorem C00088_art_no_content_88 : artNoContent index artRels = [] := by
   decide +kernel
 
 theorem C00088_art_faults_88 : artFaults index artRels = [35208, 35211, 35212] := by

@@ -169,7 +169,7 @@ runner = "command"
 command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Apply a reviewed correction to every citation of its dossier regardless of the cited kind."
-patch = { file = "tools/sources/refli.py", symbol = "attach_evidence", find = "corrections.get((relation.target, relation.rtype_name))", replace = "next((sid for (dossier, _), sid in corrections.items() if dossier == relation.target), None)" }
+patch = { file = "tools/sources/refli.py", symbol = "corrected_citation_target", find = "corrections.get((relation.target, relation.rtype_name))", replace = "next((sid for key, sid in corrections.items() if len(key) == 2 and key[0] == relation.target), None)" }
 
 [[declarations.proofs]]
 id = "proof:refli:reviewed-correction-precedence"
@@ -179,6 +179,29 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Let a nominal dossier match override a reviewed correction."
 patch = { file = "tools/sources/refli.py", symbol = "attach_evidence", find = "if corrected is not None:", replace = "if corrected is not None and relation.target not in evidence:" }
+
+[[declarations]]
+id = "inv:refli:scoped-publication-correction"
+rule = "A scoped publication correction changes the target only for the recorded host, original dossier, citation kind and article label."
+why = "A single source act can cite the same dossier correctly for one provision and incorrectly for another."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "corrected_citation_target"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_corrections"
+
+[[declarations.proofs]]
+id = "proof:refli:scoped-publication-correction"
+test = "tests.test_refli.Coverage.test_reviewed_publication_correction_uses_exact_host_and_article"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Apply a scoped correction to every article label cited by the same host."
+patch = { file = "tools/sources/refli.py", symbol = "corrected_citation_target", find = "scoped = corrections.get((relation.host, relation.target, relation.rtype_name, relation.nr))", replace = "scoped = next((sid for key, sid in corrections.items() if key[:3] == (relation.host, relation.target, relation.rtype_name)), None)" }
 
 [[declarations]]
 id = "inv:refli:official-supplement"
