@@ -3014,6 +3014,17 @@
     ]
   },
   {
+    "identifier": "1993000600",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/01/08/10769.pdf#page=1",
+    "sha256": "1816b6f4f5a987024fa1c1ff9d40f3bf6a4ea00a7319beda8de5017619fc747f",
+    "articles": [
+      "unique"
+    ],
+    "aliases": {
+      "1": "unique"
+    }
+  },
+  {
     "identifier": "1993000601",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/01/08/10770.pdf#page=1",
     "sha256": "0706150eaf073bcd7d7a8af8d3a7d33812fbc1006f91c8fdb2ecd3b8d5e3f0fe",
@@ -3102,6 +3113,14 @@
     ]
   },
   {
+    "identifier": "1993010081",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/11/30/10488.pdf#page=1",
+    "sha256": "bac519d7602a33680cc21e94ba22203a3075570c0ffdabacf8440c905015a8fc",
+    "articles": [
+      "1"
+    ]
+  },
+  {
     "identifier": "1993011003",
     "url": "https://www.nbb.be/doc/cp/fr/vo/wg/pdf/law_09-07-1975_03_2011.pdf#page=15",
     "sha256": "31414ffe69d6dcadf1c43e707422c17fbea980287e8d2606a52e70efaac6a19a",
@@ -3181,6 +3200,14 @@
     "identifier": "1993022238",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/06/09/2945.pdf#page=10",
     "sha256": "62da64bb854b9fa00a6e6560bf2b8c80a485acd01ef59b2505df5ffd164a673e",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "1993022460",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/01/22/6526.pdf#page=1",
+    "sha256": "f54482d3d65504ba0ff7be3f35775aeb1adda91e79967d137aa22c6d95ecbe59",
     "articles": [
       "1"
     ]
@@ -3285,6 +3312,22 @@
     ]
   },
   {
+    "identifier": "1993035904",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/08/14/14896.pdf#page=1",
+    "sha256": "fd2f067d847911023c808c9bd7dab02a8d9c747160fdd339d967771cc50415b6",
+    "articles": [
+      "2"
+    ]
+  },
+  {
+    "identifier": "1993035905",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/08/12/14893.pdf#page=1",
+    "sha256": "61628e0360a23b8eaf7c5f2c96fc9a0f6a27c47ed8c88848fd06551df61f5e5d",
+    "articles": [
+      "2"
+    ]
+  },
+  {
     "identifier": "1993036019",
     "url": "https://www.kustcodex.be/kustcodex-consult/plainWettekstServlet?lang=nl&wettekstId=700",
     "sha256": "72e11f56c95cf6a0d50e18ece105d8dcf2492c1a38412936aaf5f5c75624118e",
@@ -3319,6 +3362,14 @@
       "95",
       "96",
       "97"
+    ]
+  },
+  {
+    "identifier": "1994010183",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/01/01/3669.pdf#page=1",
+    "sha256": "999ed357985a6d6dcaae7079d42723670af0b3a63540498fef5ea499ed26031f",
+    "articles": [
+      "2"
     ]
   },
   {
@@ -3408,6 +3459,25 @@
     ]
   },
   {
+    "identifier": "1994029010",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/02/08/300.pdf#page=1",
+    "sha256": "dbe81423074c33dd5fc804c20911027ab85f764372ddba82fe0921223da0d1a0",
+    "articles": [
+      "unique"
+    ],
+    "aliases": {
+      "1": "unique"
+    }
+  },
+  {
+    "identifier": "1994029052",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/03/11/305.pdf#page=2",
+    "sha256": "53124e23aadb29ef284925d00f6593cea5bcdb63d5712c7193af75216d172532",
+    "articles": [
+      "4"
+    ]
+  },
+  {
     "identifier": "1994035002",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/02/02/14913.pdf#page=1",
     "sha256": "94b9e07b8eda91562a2a06d5ae59129c41a5164ae758d9382c837d7f6bc4a168",
@@ -3426,6 +3496,14 @@
       "2",
       "3",
       "4"
+    ]
+  },
+  {
+    "identifier": "1994035410",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/04/14/14922.pdf#page=1",
+    "sha256": "2a447abe2e77d7a6adcd5746df476beb5290eb20417d386e51a3449e4d455c69",
+    "articles": [
+      "2"
     ]
   },
   {
@@ -3450,6 +3528,14 @@
     "sha256": "3af2607b0268f27d97673b1c38d2f2974f74087d1078a88a6d6f9d19996ce868",
     "articles": [
       "1"
+    ]
+  },
+  {
+    "identifier": "1998014183",
+    "url": "https://etaamb.openjustice.be/fr/1998014183.html#document_text",
+    "sha256": "40a3f5218573fe881c941880012d16c335b78a4cb7aba8f5c9f90c438b13245a",
+    "articles": [
+      "7"
     ]
   },
   {
@@ -3503,6 +3589,23 @@
     "sha256": "749a9bd229bcc1335cd88d6c6b72941f80aace92980bb229e6c674c382991cf9",
     "articles": [
       "1"
+    ]
+  },
+  {
+    "identifier": "2001022462",
+    "url": "https://etaamb.openjustice.be/fr/2001022462.html#document_text",
+    "sha256": "641b4f3276b1843977d4dd31551f593881ca258f02ecb9dcb370ba37d200c5a2",
+    "articles": [
+      "24"
+    ],
+    "citation_aliases": [
+      {
+        "host": "1971041001",
+        "dossier": "2001-06-10/58",
+        "kind": "AR",
+        "cited": "36",
+        "article": "24"
+      }
     ]
   },
   {
@@ -3614,6 +3717,23 @@
     "aliases": {
       "M": "adaptation"
     }
+  },
+  {
+    "identifier": "2007027041",
+    "url": "https://etaamb.openjustice.be/fr/2007027041.html#document_text",
+    "sha256": "2ef870c2f9fb51970a94b50856f0a70be206b7d63c71d433619208e9d74d5801",
+    "articles": [
+      "86"
+    ],
+    "citation_aliases": [
+      {
+        "host": "2003027783",
+        "dossier": "2007-02-15/58",
+        "kind": "ARW",
+        "cited": "427",
+        "article": "86"
+      }
+    ]
   },
   {
     "identifier": "2008013532",
@@ -3802,6 +3922,23 @@
     ]
   },
   {
+    "identifier": "2014200680",
+    "url": "https://etaamb.openjustice.be/fr/2014200680.html#document_text",
+    "sha256": "9c1082b2cd33c6c13ee85bb14a880a3084ddc1566d0fa5acbdc9b6ecbecd4a77",
+    "articles": [
+      "1"
+    ],
+    "citation_aliases": [
+      {
+        "host": "2003027783",
+        "dossier": "2014-01-23/06",
+        "kind": "ARW",
+        "cited": "3",
+        "article": "1"
+      }
+    ]
+  },
+  {
     "identifier": "2015003358",
     "url": "https://etaamb.openjustice.be/fr/2015003358.html#document_text",
     "sha256": "0c465719a73f9f1dfac0e3d00c15937abf92b53e4e8c6e7baf0120f7f95ff6fa",
@@ -3855,6 +3992,17 @@
     "articles": [
       "217"
     ]
+  },
+  {
+    "identifier": "2018200010",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal_n2018200010.html#document_text",
+    "sha256": "ef8681e63e12c0918a810ca77fa2b731e560670706106a8ac21a8edb3c005c6d",
+    "notices": [
+      "indexation"
+    ],
+    "aliases": {
+      "1": "indexation"
+    }
   },
   {
     "identifier": "2019011582",

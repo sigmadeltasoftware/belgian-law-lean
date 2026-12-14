@@ -12,11 +12,11 @@ the year as 2108. [Archive revision](https://github.com/hypered/iterata-md/tree/
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,741 resolve to an article, nine to complete article ranges, 59 to a
+14,757 resolve to an article, nine to complete article ranges, 59 to a
 Constitutional Court disposition, and 54 to the passage announcing adjusted
-amounts in one of ten Gazette notices.
+amounts in one of eleven Gazette notices.
 The article total includes 50 links to provisions marked as historical because they were repealed or annulled.
-The remaining 121 relations across 101 publications retain their publication
+The remaining 103 relations across 86 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -43,6 +43,13 @@ The Gazette text of the 21 May 1991 pensions law places the amendment quoted
 in the Justel note under Article 29. The note cites Article 21. The correction
 is scoped to the note in Article 49 of the 1844 pensions law.
 [Gazette text of Article 29](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/06/20/10650.pdf#page=14)
+
+Nine Gazette scans and five later publications resolved 18 further citations,
+including two to the 2018 workers' compensation indexation notice. Article 33
+of the 20 April 2001 tertiary education decree supplies the maritime academy
+funding amendment. The April 30 date in the note pointed to a separate royal
+decree. [Signed tertiary education decree](https://etaamb.openjustice.be/nl/decreet-van-20-april-2001_n2001035753.html#document_text) ·
+[Workers' compensation indexation notice](https://etaamb.openjustice.be/fr/arrete-royal_n2018200010.html#document_text)
 
 A contemporary legal reprint identifies Articles 1, 3 and 7 of the
 14 December 1984 royal decree on employment-contract remuneration. The
