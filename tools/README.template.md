@@ -111,10 +111,7 @@ In the first slice, the one relation in the class "no version in force" was corr
 the target article is in the contents table of its document, and that article has no version on
 the snapshot date.
 
-The full run reported {{doc_faults|,}} document fault(s). The fault of the run of 2026-12-12 was read
-against the source: its target is a ministerial decree of 2026-12-09 that has no date in the
-Belgisch Staatsblad yet. That decree is not in the document list of the API. The fault is thus
-in the source data, not in the reader.
+Document faults of the full run: {{codex_hand_check}}
 
 ## Kept apart, never added to the fault count
 
@@ -178,7 +175,7 @@ each act, without the heading tree.
 (Fédération Wallonie-Bruxelles). Most of its normative texts are decrees and orders of the
 French Community. The set also holds federal texts, court decisions and texts of other levels. Its
 sitemap lists {{gallilex_documents_indexed|,}} documents: normative texts, circulars and acts of
-delegation. This project downloads each normative text at one request for each 10 seconds, as
+delegation. This project downloads each normative text at one request for each {{gallilex_interval}}, as
 the `robots.txt` of the site asks. The download started on {{gallilex_snapshot_date}}. The
 adapter is `tools/sources/gallilex.py`.
 
@@ -194,8 +191,7 @@ not in Lean.** The data holds the acts and their relations.
   {{gallilex_theorems|,}} theorems.
 - **{{gallilex_doc_faults|,}}** relations point at a document that is not in the sitemap.
 
-The faults were read by hand: each target is a recent text whose id the sitemap of the
-download date does not list. The page of the host text names it, with a date in the four weeks before the download.
+{{gallilex_hand_check}}
 
 {{gallilex_empty_rows|,}} relation rows on the pages are empty: they show no link, and no text
 other than an empty label.
@@ -209,7 +205,7 @@ project does not link the two.
 
 ## How it works
 
-1. **Download.** `tools/fetch.py` requests the Codex API at one request for each second. Each
+1. **Download.** `tools/fetch.py` requests the Codex API at one request for each {{codex_interval}}. Each
    reply goes to a cache. A cached URL is never requested again.
 2. **Records.** `tools/sources/codex.py` converts the source JSON to neutral records
    (`tools/records.py`). A second source needs only a second adapter.
@@ -255,13 +251,13 @@ and with the number that the source states.
   licence of this API is not verified. Do not publish the generated data before that is clear.
 - **Justel:** the `legalize-be` copy, https://github.com/legalize-dev/legalize-be. A third
   party made the copy from Justel. Justel is not an official version of the law.
-- **Gallilex:** https://gallilex.cfwb.be, downloaded at one request for each 10 seconds.
+- **Gallilex:** https://gallilex.cfwb.be, downloaded at one request for each {{gallilex_interval}}.
 - **Code:** MIT, see [LICENSE](LICENSE). The licence covers the code, not the law.
 
 ## Reproduce
 
 `tools/run-all.sh` runs the full pipeline. The Codex cache holds {{cached_replies|,}} replies. Each one
-is one request, at one request for each second. `lake build` from a clean state took
+is one request, at one request for each {{codex_interval}}. `lake build` from a clean state took
 {{build_seconds|,}} seconds.
 Details: [REPRODUCE.md](REPRODUCE.md).
 

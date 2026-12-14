@@ -6,6 +6,7 @@ and the inverse type name. This adapter stores each view: one for each (relation
 from tools.records import ArtRelation, DocRelation, Document, Node, Snapshot
 
 BASE = "https://codex.opendata.api.vlaanderen.be/api"
+INTERVAL = 1.0   # seconds between two requests
 SOURCE = "codex"
 PAGE = 500
 

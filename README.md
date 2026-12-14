@@ -139,10 +139,7 @@ In the first slice, the one relation in the class "no version in force" was corr
 the target article is in the contents table of its document, and that article has no version on
 the snapshot date.
 
-The full run reported 1 document fault(s). The fault of the run of 2026-12-12 was read
-against the source: its target is a ministerial decree of 2026-12-09 that has no date in the
-Belgisch Staatsblad yet. That decree is not in the document list of the API. The fault is thus
-in the source data, not in the reader.
+Document faults of the full run: The fault was read against the source: its target is a ministerial decree of 2026-12-09 that has no date in the Belgisch Staatsblad yet. That decree is not in the document list of the API. The fault is thus in the source data, not in the reader.
 
 ## Kept apart, never added to the fault count
 
@@ -222,8 +219,7 @@ not in Lean.** The data holds the acts and their relations.
   218 theorems.
 - **40** relations point at a document that is not in the sitemap.
 
-The faults were read by hand: each target is a recent text whose id the sitemap of the
-download date does not list. The page of the host text names it, with a date in the four weeks before the download.
+The faults were read by hand: each target is a recent text whose id the sitemap of the download date does not list. The page of the host text names it, with a date from 2026-11-13 to 2026-12-01.
 
 80 relation rows on the pages are empty: they show no link, and no text
 other than an empty label.

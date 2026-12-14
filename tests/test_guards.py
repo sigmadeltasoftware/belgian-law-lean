@@ -1,6 +1,7 @@
 """The guards: forbidden Lean constructs, count agreement, and the README numbers."""
 import re
 import tempfile
+import json
 import unittest
 from pathlib import Path
 
@@ -172,6 +173,33 @@ class Readme(unittest.TestCase):
         self.assertNotIn("is thus not in the data", full)
         self.assertIn("only for the documents of\n  the `deep` list", full)
 
+    def test_hand_check_text_shows_only_for_the_faults_it_checked(self):
+        record = {"faults": [[1, 2], [3, 4]], "text": "Checked: both targets are new."}
+        self.assertEqual(render_readme.hand_check({(3, 4), (1, 2)}, record), "Checked: both targets are new.")
+        other = render_readme.hand_check({(1, 2), (5, 6)}, record)
+        self.assertNotIn("Checked", other)
+        self.assertIn("2 document faults of this run are not checked by hand", other)
+        self.assertIn("not checked by hand", render_readme.hand_check({(1, 2)}, None))
+        self.assertEqual(render_readme.hand_check(set(), None), "This run reported no document fault.")
+
+    def test_fault_pairs_read_the_document_faults(self):
+        import gzip, tempfile
+        with tempfile.TemporaryDirectory() as d:
+            with gzip.open(Path(d) / "faults.csv.gz", "wt") as z:
+                z.write("class,rid,host,host_ver,rtype,target,art,ver,nr\n"
+                        "doc_faults,9,1,0,6,2,,,\nart_faults,8,3,0,5,4,7,7,1\n")
+            self.assertEqual(render_readme.fault_pairs(Path(d)), {(1, 2)})
+
+    def test_rates_and_hand_checks_are_not_template_text(self):
+        text = " ".join((ROOT / "tools" / "README.template.md").read_text().split())
+        for fixed in ("10 seconds", "one request for each second", "four weeks", "The full run reported",
+                      "The faults were read by hand"):
+            self.assertNotIn(fixed, text)
+        for key in ("{{codex_hand_check}}", "{{gallilex_hand_check}}", "{{codex_interval}}", "{{gallilex_interval}}"):
+            self.assertIn(key, text)
+        checks = json.loads((ROOT / "docs" / "hand-checks.json").read_text())
+        self.assertEqual(set(checks), {"codex", "gallilex"})
+
     def test_justel_keys_have_prefix(self):
         values = render_readme.values({"n": 1}, {}, {"justel": {"art_rels": 7, "relation_types": {}}})
         self.assertEqual(values["justel_art_rels"], 7)
@@ -255,7 +283,8 @@ class Readme(unittest.TestCase):
                                  repeated_labels=3, cited_plain_lines=2)
             out = render_readme.render((ROOT / "tools" / "README.template.md").read_text(),
                                        render_readme.values(counts, build, {"justel": justel_counts,
-                                                                            "gallilex": dict(counts, texts_not_downloaded=0)}))
+                                                                            "gallilex": dict(counts, texts_not_downloaded=0)},
+                                                    {"codex": "checked", "gallilex": "checked"}))
             justel = out.split("## Justel")[1].split("\n## ")[0]
             self.assertIn("legalize-be", justel)
             self.assertIn("8092d7344a39", justel, "the commit of the copy")

@@ -312,7 +312,7 @@ def main(argv=None) -> int:
     ap.add_argument("--cache", default="cache")
     ap.add_argument("--out", default=".")
     ap.add_argument("--results", default="results/codex")
-    ap.add_argument("--interval", type=float, default=1.0)
+    ap.add_argument("--interval", type=float, default=codex.INTERVAL)
     a = ap.parse_args(argv)
     s = json.loads(Path(a.slice).read_text())
     f = Fetcher(Path(a.cache), min_interval=a.interval)
