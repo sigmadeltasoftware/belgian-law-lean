@@ -81,8 +81,8 @@ def d1991022456 : Doc := ⟨1991022456, 1991022456, "Law", "1991-07-12", false, 
 def d1991022580 : Doc := ⟨1991022580, 1991022580, "Law", "1991-10-18", false, false, false,
   .leaf⟩
 
-def d1991027063 : Doc := ⟨1991027063, 1991027063, "Wallonia decree", "1990-12-20", false, false, false,
-  .leaf⟩
+def d1991027063 : Doc := ⟨1991027063, 1991027063, "Wallonia decree", "1990-12-20", false, true, false,
+  .node .leaf ⟨"article", "unique", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1991027064 : Doc := ⟨1991027064, 1991027064, "Wallonia decree", "1990-12-20", false, false, false,
   .leaf⟩

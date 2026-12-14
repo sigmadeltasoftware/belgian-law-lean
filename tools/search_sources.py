@@ -9,7 +9,7 @@ import zipfile
 
 from tools.fetch import FetchError, Fetcher
 from tools.search import LABOUR_DOCKET, SearchDocument, canonical_labour_docket
-from tools.sources import codex, gallilex, iterata, legalize, refli, wallex
+from tools.sources import codex, gallilex, iterata, legalize, refli, wallex, wallex_legacy
 
 RULING = re.compile(r"^(?:arrêt(?!é)|jugement|vonnis|arrest|urteil)(?:\b|\s)", re.I)
 ECLI = re.compile(r"\bECLI:[A-Z]{2}:[A-Z0-9.]+:[0-9]{4}:[A-Z0-9.]+\b", re.I)
@@ -29,7 +29,7 @@ def local_documents(args):
     if args.gallilex_cache:
         yield from gallilex_documents(args.gallilex_cache)
     if args.wallex_dir:
-        yield from wallex_documents(args.wallex_orders, args.wallex_dir)
+        yield from wallex_documents(args.wallex_orders, args.wallex_dir, args.archive)
     yield from ruling_documents(args)
 
 
@@ -66,12 +66,23 @@ WALLEX_CANONICAL = re.compile(r'<meta property="og:url" content="([^"]+)"')
 WALLEX_PARAGRAPH = re.compile(r'<p\b[^>]*class="article-(?:title|paragraph)"[^>]*>(.*?)</p>', re.S)
 
 
-def wallex_documents(manifest, directory):
-    for row in json.loads(manifest.read_text(encoding="utf-8")):
+def wallex_documents(manifest, directory, archive=None):
+    rows = json.loads(manifest.read_text(encoding="utf-8"))
+    archive_orders = None
+    for row in rows:
         url, numac, day = row["url"], row["numac"], row["date"]
-        eli = wallex.ELI.fullmatch(url.removeprefix(wallex.BASE)) if url.startswith(wallex.BASE) else None
-        if not eli or (eli[4], "-".join(eli.groups()[:3])) != (numac, day):
-            raise ValueError(f"{manifest}: inconsistent Wallex ELI for {numac}")
+        path = url.removeprefix(wallex.BASE)
+        eli = wallex.ELI.fullmatch(path)
+        legacy = wallex.LEGACY.fullmatch(path) or wallex.LOCAL_ELI.fullmatch(path)
+        if (not url.startswith(wallex.BASE) or not re.fullmatch(refli.IDENTIFIER, numac)
+                or (eli and (eli[4], "-".join(eli.groups()[:3])) != (numac, day))
+                or not (eli or legacy)):
+            raise ValueError(f"{manifest}: inconsistent Wallex order link for {numac}")
+        if legacy and archive_orders is None:
+            if archive is None:
+                raise ValueError(f"{manifest}: legacy Wallex orders require the Lex Iterata archive")
+            wanted = {(item["date"], wallex_legacy.order_title(item["title"])) for item in rows}
+            archive_orders = wallex_legacy.archive_orders(archive, wanted)
         path = directory / f"{numac}.html"
         raw = path.read_bytes()
         if hashlib.sha256(raw).hexdigest() != row["sha256"]:
@@ -79,6 +90,10 @@ def wallex_documents(manifest, directory):
         html = raw.decode("utf-8")
         if WALLEX_CANONICAL.findall(html) != [url]:
             raise ValueError(f"{path}: Wallex canonical URL differs from the manifest")
+        if legacy:
+            identified, _, _, _ = wallex_legacy.resolve_legacy(day, row["title"], url, html, archive_orders)
+            if identified != numac:
+                raise ValueError(f"{path}: Wallex page does not confirm the Gazette identity")
         paragraphs = [text for value in WALLEX_PARAGRAPH.findall(html) if (text := refli.plain(value))]
         if not paragraphs:
             raise ValueError(f"{path}: Wallex order has no searchable provisions")

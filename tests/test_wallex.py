@@ -109,3 +109,12 @@ class Catalog(unittest.TestCase):
         with redirect_stderr(log):
             self.assertEqual(wallex.compare_order(act, url, missing, {}), ("", "", "", "listing-error"))
         self.assertIn("listing returned 404", log.getvalue())
+
+    def test_short_wallex_eli_is_a_locator_without_a_gazette_number(self):
+        day = date(1984, 9, 19)
+        act = wallex.Act(str(UUID(int=1)), day, "/sites/wallex/contents/acts/3/3450/11")
+        path = "/eli/arrete/1984/09/19/19840246/2021/03/11"
+        card = f'<div class="legal-text-status"><a href="{path}">Arrêté</a></div>'
+        self.assertEqual(wallex.listing_identity(act, card), ("", "Arrêté", wallex.BASE + path))
+        with self.assertRaisesRegex(ValueError, "inconsistent"):
+            wallex.listing_identity(act, card.replace("/09/19/", "/09/20/"))

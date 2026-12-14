@@ -96,3 +96,79 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Report a missing publication when its Wallex card could not be verified."
 patch = { file = "tools/sources/wallex.py", symbol = "compare_order", find = '"listing-error"', replace = '"absent"' }
+
+[[declarations]]
+id = "inv:wallex:legacy-gazette-identity"
+rule = "Legacy Wallex links require one archive entry with matching promulgation date, normalized title, and printed Gazette date and page."
+why = "Older Wallex URLs use internal document numbers, and multiple orders can share a title, promulgation date, or Gazette edition."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/wallex_legacy.py"
+symbol = "resolve_legacy"
+
+[[declarations.proofs]]
+id = "proof:wallex:legacy-gazette-identity"
+test = "tests.test_wallex_legacy.LegacyWallex.test_requires_a_unique_same_title_and_gazette_locator"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore the Gazette page when accepting an archive entry."
+patch = { file = "tools/sources/wallex_legacy.py", symbol = "resolve_legacy", find = "(order.publication, order.page) == (publication, page)", replace = "order.publication == publication" }
+
+[[declarations]]
+id = "inv:wallex:local-eli"
+rule = "A short internal identifier in a Wallex ELI is retained as a locator without assigning it as a Gazette number."
+why = "The public catalog uses the same URL structure for some pre-NUMAC orders as it uses for Gazette identifiers."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/wallex.py"
+symbol = "listing_identity"
+
+[[declarations.proofs]]
+id = "proof:wallex:local-eli"
+test = "tests.test_wallex.Catalog.test_short_wallex_eli_is_a_locator_without_a_gazette_number"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Report a short local ELI identifier as a Gazette NUMAC."
+patch = { file = "tools/sources/wallex.py", symbol = "listing_identity", find = 'eli[4] if ELI.fullmatch(href) else ""', replace = "eli[4]" }
+
+[[declarations]]
+id = "inv:wallex:legacy-search-identity"
+rule = "The search index attaches legacy Wallex provisions only to the NUMAC independently confirmed by the page and the archive."
+why = "A manifest identifier alone cannot identify a Wallex page whose URL uses a local record number."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "wallex_documents"
+
+[[declarations.proofs]]
+id = "proof:wallex:legacy-search-identity"
+test = "tests.test_wallex_legacy.LegacyWallex.test_search_rechecks_the_archive_identity_of_a_legacy_page"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore the conflict between the manifest NUMAC and the archive match."
+patch = { file = "tools/search_sources.py", symbol = "wallex_documents", find = "identified != numac", replace = "False" }
+
+[[declarations]]
+id = "inv:wallex:legacy-title"
+rule = "Legacy Wallex title comparisons disregard the Walloon executive abbreviation and archive version notes while retaining the legal subject and distinct issuing authorities."
+why = "The source catalogs vary in issuer wording, while a changed legal subject can identify another order."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/wallex_legacy.py"
+symbol = "order_title"
+
+[[declarations.proofs]]
+id = "proof:wallex:legacy-title"
+test = "tests.test_wallex_legacy.LegacyWallex.test_title_matching_ignores_only_archive_notes_and_walloon_executive_wording"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Treat the short and long forms of the Walloon Executive's title as different legal subjects."
+patch = { file = "tools/sources/wallex_legacy.py", symbol = "order_title", find = 'EXECUTIVE_NAME.sub("arrete", normalized, count=1)', replace = "normalized" }

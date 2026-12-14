@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,268 resolve to an article, 59 to a Constitutional Court disposition, and
+14,286 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 34 links to provisions explicitly marked as repealed.
-The remaining 603 relations across 296 publications retain their publication
+The remaining 585 relations across 293 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -103,6 +103,14 @@ the numbered changes in the 1992 income tax code. These sources verified
 [Judicial Code coordination](https://etaamb.openjustice.be/fr/code-judiciaire-du-10-octobre-1967_n1998000388.html#document_text) ·
 [Company mergers and divisions bill](https://www.dekamer.be/digidoc/DPS/K2344/K23441986/K23441986.pdf#page=1)
 
+Wallex identifies the sole article of the urban-revitalisation decree. The
+parliamentary records identify the sole article of the 1993 animal-welfare
+amendment and Article 1 of the 1993 amendment to the earlier budget law.
+These sources verified 18 further links.
+[Urban revitalisation decree](https://wallex.wallonie.be/contents/acts/11/11032/1.html?doc=1543) ·
+[Animal-welfare amendment](https://www.dekamer.be/FLWB/PDF/48/0879/48K0879001.pdf#page=1) ·
+[Budget-law amendment](https://www.dekamer.be/FLWB/PDF/48/0457/48K0457004.pdf#page=1)
+
 ## Official catalog comparison
 
 | Scope | Public observation | Frozen Lex Iterata catalog |
@@ -168,9 +176,14 @@ Justel cap limits inspection of broad categories, and its robots file disallows
 the search and Gazette PDF paths for automated clients.
 [Justel robots file](https://www.ejustice.just.fgov.be/robots.txt)
 
-Seven of the 84 Wallex orders had title records with no searchable provisions.
-The local index now searches the provisions of their consolidated Wallex
-versions and links to the corresponding order by Gazette number.
+The first 60 historical cards with local Wallex identifiers yielded 58
+verified Gazette matches. Of those, eight already had searchable text,
+48 gained searchable provisions from Wallex, and two Wallex pages had no
+provisions to index. Two cards remain unconfirmed. One has no archive entry
+at the corresponding Gazette locator. The other has a title with a
+different meaning. The 48 historical orders join the seven 2026 orders
+whose searchable provisions also came from Wallex.
+[Historical comparison](../results/coverage/wallex-legacy-first-60.csv) ·
 [Wallex search manifest](../data/wallex-search-orders.json)
 
 ## Local ruling search
@@ -185,7 +198,7 @@ versions and links to the corresponding order by Gazette number.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 367,584 rows, including 41,365 ruling records. The
+The local index has 367,632 rows, including 41,365 ruling records. The
 Constitutional Court's annual catalogs match by judgment number, date and ECLI
 across both languages. The index searches descriptions, keywords and available
 dispositions and links to the official decisions. Of the 11,606 language records,

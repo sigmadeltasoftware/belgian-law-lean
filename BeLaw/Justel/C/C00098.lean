@@ -53,7 +53,7 @@ namespace BeLaw.Justel.C.C00098
 open BeLaw BeLaw.Justel
 
 def artRels : List ArtRel := [
-  ⟨39201, 21, 0, 1993016108, 1560, D.d1993016108, 0, 0, "1", 0⟩,
+  ⟨39201, 21, 0, 1993016108, 1560, D.d1993016108, 1, 0, "unique", 1⟩,
   ⟨39202, 21, 0, 1995016154, 9848, D.d1995016154, 24, 0, "24", 3⟩,
   ⟨39203, 21, 0, 2004022662, 3610, D.d2004022662, 3, 0, "3", 3⟩,
   ⟨39204, 21, 0, 2007022978, 12750, D.d2007022978, 3, 0, "3", 1⟩,
@@ -457,7 +457,7 @@ def artRels : List ArtRel := [
 theorem C00098_art_doc_faults_98 : artDocFaults index artRels = [] := by
   decide +kernel
 
-theorem C00098_art_no_content_98 : artNoContent index artRels = [39201, 39240, 39309, 39310, 39311, 39312, 39313, 39314, 39398] := by
+theorem C00098_art_no_content_98 : artNoContent index artRels = [39240, 39309, 39310, 39311, 39312, 39313, 39314, 39398] := by
   decide +kernel
 
 theorem C00098_art_faults_98 : artFaults index artRels = [] := by

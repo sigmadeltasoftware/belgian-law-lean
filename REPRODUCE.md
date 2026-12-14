@@ -181,6 +181,16 @@ gzip -n -c cache/wallex-order-records-1980-2026.csv \
   > results/coverage/wallex-order-records-1980-2026.csv.gz
 ```
 
+The legacy comparison starts from cached listings, opens their Wallex pages
+and matches the normalized title, promulgation date and printed Gazette
+locator against the pinned archive. It records unresolved matches and the
+checksum of each retrieved page.
+
+```sh
+python3 -m tools.sources.wallex_legacy --archive cache/iterata.tar.gz --limit 60 \
+  --out results/coverage/wallex-legacy-first-60.csv
+```
+
 ## Local search index
 
 The search index uses the pinned Iterata archive, the Justel Markdown clone and the
@@ -252,7 +262,8 @@ curl -fsS 'https://de.const-court.be/api/v2/media/press-releases-concerning-judg
 The Wallex search manifest records consolidated order pages for publications
 whose Lex Iterata entries have only metadata. Save those source pages with
 their Gazette identifier as the filename. The index checks their checksums
-and canonical links when reading the provisions.
+and canonical links. For legacy Wallex URLs it also verifies the Gazette
+identifier against the pinned archive.
 
 ```sh
 mkdir -p cache/evidence/wallex-search
@@ -315,6 +326,7 @@ or `--kind Ruling` to narrow results.
 
 Use `append-rulings` with the same court input flags to add decisions to an existing index,
 or `append-publications` to add new verified records. Pass `--wallex-dir`
-to append the Wallex orders from the search manifest. Run `embed` afterward. The encoder reuses vectors from an append-only generation
+and `--wallex-archive cache/iterata.tar.gz` to append the Wallex orders from
+the search manifest. Run `embed` afterward. The encoder reuses vectors from an append-only generation
 when the previous row IDs and encoder revision agree. A complete SQLite rebuild
 starts a new generation and requires a fresh vector build.

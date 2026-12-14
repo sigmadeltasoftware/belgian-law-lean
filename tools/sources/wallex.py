@@ -29,7 +29,10 @@ SCOPE = {
 RESULT_CAP = 100
 BRUSSELS = ZoneInfo("Europe/Brussels")
 ACT_PATH = re.compile(r"/sites/wallex/contents/acts/(\d+/\d+)(?:/\d+)?")
-ELI = re.compile(r"/eli/arrete/(\d{4})/(\d{2})/(\d{2})/(" + refli.IDENTIFIER + r")(?:/\d{4}/\d{2}/\d{2})?")
+ELI_PREFIX = r"/eli/arrete/(\d{4})/(\d{2})/(\d{2})/"
+ELI_VERSION = r"(?:/\d{4}/\d{2}/\d{2})?"
+ELI = re.compile(ELI_PREFIX + f"({refli.IDENTIFIER})" + ELI_VERSION)
+LOCAL_ELI = re.compile(ELI_PREFIX + r"(\d{1,9})" + ELI_VERSION)
 LEGACY = re.compile(r"/(?:sites/wallex/)?contents/acts/(\d+/\d+)(?:/\d+)?\.html")
 TITLE_LINK = re.compile(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>(.*?)</a>', re.S)
 
@@ -75,9 +78,10 @@ def listing_identity(act, html):
     if 'class="legal-text-status"' not in html or not link or not refli.plain(link[2]):
         raise ValueError(f"{act.uid}: incomplete Wallex listing card")
     href, title = link[1], refli.plain(link[2])
-    if eli := ELI.fullmatch(href):
+    if eli := ELI.fullmatch(href) or LOCAL_ELI.fullmatch(href):
         if date.fromisoformat("-".join(eli.groups()[:3])) == act.day:
-            return eli[4], title, BASE + href
+            numac = eli[4] if ELI.fullmatch(href) else ""
+            return numac, title, BASE + href
     elif (legacy := LEGACY.fullmatch(href)) and legacy[1] == ACT_PATH.fullmatch(act.path)[1]:
         return "", title, BASE + href
     raise ValueError(f"{act.uid}: inconsistent Wallex listing link {href}")

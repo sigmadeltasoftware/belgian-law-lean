@@ -203,6 +203,7 @@ def main():
     build.add_argument("--official-publications", type=Path, default=DEFAULT_PUBLICATIONS)
     notices = commands.add_parser("append-publications", help="add verified publications to the existing index")
     notices.add_argument("--official-publications", type=Path, default=DEFAULT_PUBLICATIONS)
+    notices.add_argument("--wallex-archive", type=Path, help="Lex Iterata archive for verifying legacy Wallex pages")
     append = commands.add_parser("append-rulings", help="add new rulings to the existing index")
     for command in (build, notices):
         command.add_argument("--wallex-orders", type=Path, default=Path("data/wallex-search-orders.json"))
@@ -247,7 +248,7 @@ def main():
             result = append_index(args.db, ruling_documents(args))
         elif args.command == "append-publications":
             from tools.search_sources import official_documents, wallex_documents
-            regional = wallex_documents(args.wallex_orders, args.wallex_dir) if args.wallex_dir else ()
+            regional = wallex_documents(args.wallex_orders, args.wallex_dir, args.wallex_archive) if args.wallex_dir else ()
             result = append_index(args.db, chain(official_documents(args.official_publications), regional))
         elif args.command == "model":
             from tools.search_vectors import download_model

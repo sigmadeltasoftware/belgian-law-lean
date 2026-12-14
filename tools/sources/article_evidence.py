@@ -50,6 +50,12 @@ REVIEWED_LOCATORS = [
     # match the changes attributed to those articles in the consolidated Code.
     {"identifier": "1988004396", "url": "https://www.dekamer.be/digidoc/DPS/K2046/K20463622/K20463622.pdf#page=22",
      "sha256": "e5bf4825089727f2694ab610b4fed8c043bcaee4d98b408f1428843b352f984b", "articles": ["42", "43"]},
+    # The decree added the entire urban revitalisation title in a sole article.
+    {"identifier": "1991027063", "url": "https://wallex.wallonie.be/contents/acts/11/11032/1.html?doc=1543",
+     "sha256": "be2edbe4b334131cf18bba42a998574a1be1a589709df5cf22982bc4fb0a8ff4", "articles": ["unique"], "aliases": {"1": "unique"}},
+    # The transmitted animal welfare amendment has a sole article.
+    {"identifier": "1993016108", "url": "https://www.dekamer.be/FLWB/PDF/48/0879/48K0879001.pdf#page=1",
+     "sha256": "bf0e7019f215fff577035849054a5b20fd567a5b9ba337c84b0d612ab0fd6257", "articles": ["unique"], "aliases": {"1": "unique"}},
     # Each NUMAC is the Gazette excerpt of the matching judgment. The heading
     # "Par ces motifs" identifies the disposition when Justel uses its M placeholder.
     {"identifier": "2021205921", "url": "https://fr.const-court.be/public/f/2021/2021-177f.pdf#page=116",
@@ -410,6 +416,9 @@ REVIEWED_PUBLICATIONS = {
     "1993031401": ("https://www.ejustice.just.fgov.be/mopdf/1993/11/26_1.pdf#page=9",
                    "d1474de88f9fefe66bd7bd2d936342a16da6421aebeb6e1f29d47465061e13a0",
                    tuple("7 8 9 13 15 16 17 18 21 25 27 28 29 30 31 32 33 34 35 36".split())),
+    # Article 1 makes the numbered changes to the earlier budget law.
+    "1993000355": ("https://www.dekamer.be/FLWB/PDF/48/0457/48K0457004.pdf#page=1",
+                   "b0d53b3edc6ed367c9d69b1e08d5b51603f52187f1c9c9b9732aeeb50406f764", ("1",)),
     # The Senate text matches the enacted Code provisions for company mergers and divisions.
     "1993003563": ("https://www.dekamer.be/digidoc/DPS/K2344/K23441986/K23441986.pdf#page=1",
                    "49424216906ce24c9504c5a3e53ba8d897b10345346f3f130d5392d3b1a07279",

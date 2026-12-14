@@ -1093,6 +1093,17 @@
     ]
   },
   {
+    "identifier": "1991027063",
+    "url": "https://wallex.wallonie.be/contents/acts/11/11032/1.html?doc=1543",
+    "sha256": "be2edbe4b334131cf18bba42a998574a1be1a589709df5cf22982bc4fb0a8ff4",
+    "articles": [
+      "unique"
+    ],
+    "aliases": {
+      "1": "unique"
+    }
+  },
+  {
     "identifier": "1991027374",
     "url": "https://wallex.wallonie.be/contents/acts/10/10668/4.html",
     "sha256": "a26bb41c8781dc15cb088c34192685f067b731566613191277df2147bd9603a8",
@@ -1435,6 +1446,14 @@
     ]
   },
   {
+    "identifier": "1993000355",
+    "url": "https://www.dekamer.be/FLWB/PDF/48/0457/48K0457004.pdf#page=1",
+    "sha256": "b0d53b3edc6ed367c9d69b1e08d5b51603f52187f1c9c9b9732aeeb50406f764",
+    "articles": [
+      "1"
+    ]
+  },
+  {
     "identifier": "1993003563",
     "url": "https://www.dekamer.be/digidoc/DPS/K2344/K23441986/K23441986.pdf#page=1",
     "sha256": "49424216906ce24c9504c5a3e53ba8d897b10345346f3f130d5392d3b1a07279",
@@ -1494,6 +1513,17 @@
       "5",
       "6"
     ]
+  },
+  {
+    "identifier": "1993016108",
+    "url": "https://www.dekamer.be/FLWB/PDF/48/0879/48K0879001.pdf#page=1",
+    "sha256": "bf0e7019f215fff577035849054a5b20fd567a5b9ba337c84b0d612ab0fd6257",
+    "articles": [
+      "unique"
+    ],
+    "aliases": {
+      "1": "unique"
+    }
   },
   {
     "identifier": "1993021147",
