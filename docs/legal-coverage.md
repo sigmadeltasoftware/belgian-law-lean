@@ -348,12 +348,15 @@ The public Wallex search enumerated 7,714 distinct records classified as
 Walloon government orders promulgated between 1 January 1980 and 14 December
 2026. The earliest result is dated 30 December 1981. The inventory records
 Wallex IDs and listing links. It reflects the Wallex editorial scope.
-The separate 2026 check matched all 84 records for that year by Gazette
-identifier and promulgation date in Lex Iterata. The remaining 7,630 historical
-records are undergoing identifier-level comparison. Legacy cards without a
-Gazette identifier remain in the comparison.
+The identifier comparison covers all 7,714 listings. Of these, 5,360
+matched the archive by Gazette number and promulgation date, including all
+84 listings from 2026. Those 5,360 listings represent 5,351 distinct Gazette
+numbers. A further 310 listing numbers were absent from the archive and
+10 had an unverified date. The comparison also found 2,033 legacy listings
+without a Gazette number and one malformed listing link.
 [Wallex search](https://wallex.wallonie.be/home/recherche.html) ·
 [1980–2026 Wallex record inventory](../results/coverage/wallex-order-records-1980-2026.csv.gz) ·
+[1980–2026 Wallex identifier comparison](../results/coverage/wallex-identifiers-1980-2026.csv.gz) ·
 [2026 identifier-level comparison](../results/coverage/wallex-orders-2026.csv)
 
 A complete Justel overlap count still needs an official inventory with a
@@ -372,6 +375,11 @@ matched multiple archive entries. Seven 2026 orders also have searchable
 provisions from Wallex.
 [Historical comparison](../results/coverage/wallex-legacy-first-2000.csv) ·
 [Wallex search manifest](../data/wallex-search-orders.json)
+
+The complete set of 2,033 legacy cards yielded 1,411 exact Gazette matches.
+Searchable provisions were present for 1,398. Of the 622 remaining cards,
+611 had no exact archive match, eight had no unique printed locator and
+three matched multiple archive entries. [Full legacy audit](../results/coverage/wallex-legacy-1980-2026.csv.gz)
 
 Lean now includes 5,864 historical article headings across 653 Walloon orders.
 Each heading comes from a verified Wallex page that explicitly identifies the

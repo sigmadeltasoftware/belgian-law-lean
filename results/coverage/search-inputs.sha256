@@ -1595,3 +1595,5 @@ f56cb588551619474a790fb69d0e2240a37c75ed539114872b43f7b240a19646  data/wallex-se
 d205f531639fb13b66c06156f7222009e0e101a7a7c0b107dce94e878684de3c  results/coverage/etaamb-2025-2026-days.csv
 eb73ec4ff46c98d48bab87849cfdf845072337bb83c10edffc086256fd9a0685  results/coverage/etaamb-wallex-issue-days.csv
 3ff8cb11e5c3879ee9e7496508710f0248040f04849f007a8feac22f98bdb7f8  results/coverage/wallex-etaamb-catalog-comparison.csv
+6c85fd419c4577a8891387a36ccc6089aaebc2f4d50ededa1023b3105992925c  results/coverage/wallex-identifiers-1980-2026.csv.gz
+052cb0657f2c38f0a64252b8aa5c32c7195cc2fb37e71d398a709464dc093ca4  results/coverage/wallex-legacy-1980-2026.csv.gz

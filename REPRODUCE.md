@@ -179,6 +179,10 @@ python3 -m tools.sources.wallex --through 2026-12-14 --list-only \
   --out cache/wallex-order-records-1980-2026.csv
 gzip -n -c cache/wallex-order-records-1980-2026.csv \
   > results/coverage/wallex-order-records-1980-2026.csv.gz
+python3 -m tools.sources.wallex --through 2026-12-14 \
+  --out cache/wallex-identifiers-1980-2026.csv
+gzip -n -c cache/wallex-identifiers-1980-2026.csv \
+  > results/coverage/wallex-identifiers-1980-2026.csv.gz
 ```
 
 The legacy comparison starts from cached listings, opens their Wallex pages
@@ -190,6 +194,10 @@ before running the legacy comparison.
 ```sh
 python3 -m tools.sources.wallex_legacy --archive cache/iterata.tar.gz --limit 2000 \
   --out results/coverage/wallex-legacy-first-2000.csv
+python3 -m tools.sources.wallex_legacy --archive cache/iterata.tar.gz \
+  --out cache/wallex-legacy-1980-2026.csv
+gzip -n -c cache/wallex-legacy-1980-2026.csv \
+  > results/coverage/wallex-legacy-1980-2026.csv.gz
 ```
 
 After caching the search pages below, regenerate the historical Wallex headings
