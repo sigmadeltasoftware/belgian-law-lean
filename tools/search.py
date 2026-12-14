@@ -131,6 +131,26 @@ def refresh_gallilex(path, documents):
     return {"gallilex": updated}
 
 
+def refresh_codex(path, links):
+    """Apply reviewed publication numbers without changing the indexed title or its row ID."""
+    updated = 0
+    with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=rw", uri=True)) as connection, connection:
+        connection.execute("BEGIN IMMEDIATE")
+        for identifier, link in links.items():
+            row = connection.execute(
+                "SELECT rowid, numac, date, title FROM documents WHERE source='codex' AND identifier=? AND language='nl'",
+                (str(identifier),),
+            ).fetchone()
+            if row is None:
+                raise ValueError(f"Vlaamse Codex document {identifier} is missing from the index")
+            rowid, current_numac, day, title = row
+            number = str(link.verified_numac(int(current_numac or 0), day, title))
+            if number != current_numac:
+                connection.execute("UPDATE documents SET numac=? WHERE rowid=?", (number, rowid))
+                updated += 1
+    return {"codex": updated}
+
+
 def tokens(query):
     words = list(dict.fromkeys(re.findall(r"[^\W_]+", query.casefold())))
     return ([word for word in words if word not in STOP_WORDS] or words)[:16]
@@ -229,6 +249,7 @@ def main():
     refresh = commands.add_parser("refresh-gallilex", help="add verified Gazette links and Gallilex topics in place")
     refresh.add_argument("--gallilex-cache", required=True, type=Path)
     refresh.add_argument("--archive", required=True, type=Path)
+    commands.add_parser("refresh-codex", help="apply reviewed Gazette identifiers to the existing index")
     append = commands.add_parser("append-rulings", help="add new rulings to the existing index")
     for command in (build, notices):
         command.add_argument("--wallex-orders", type=Path, default=Path("data/wallex-search-orders.json"))
@@ -269,6 +290,9 @@ def main():
             from tools.search_sources import gallilex_documents
             documents = list(gallilex_documents(args.gallilex_cache, args.archive))
             result = refresh_gallilex(args.db, documents)
+        elif args.command == "refresh-codex":
+            from tools.sources.codex import read_gazette_links
+            result = refresh_codex(args.db, read_gazette_links())
         elif args.command == "append-rulings":
             from tools.search_sources import ruling_documents
             if not (args.court_catalog or args.court_press or args.cassation_dir or args.competition_catalog

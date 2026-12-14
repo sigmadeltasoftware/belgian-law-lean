@@ -55,6 +55,16 @@ class ParseDocument(unittest.TestCase):
         self.assertTrue(d.has_content)
         self.assertTrue(d.in_force)
 
+    def test_reviewed_numac_requires_the_same_codex_document(self):
+        from dataclasses import replace
+
+        full = fx("full_1018092.json")
+        document = full["Document"]
+        row = codex.GazetteLink(1018092, 2009035580, 2009035581, self.doc.date, document["Opschrift"])
+        self.assertEqual(codex.parse_document(full, SNAP, {row.identifier: row}).numac, 2009035581)
+        with self.assertRaisesRegex(ValueError, "identity"):
+            codex.parse_document(full, SNAP, {row.identifier: replace(row, title="Een ander decreet")})
+
     def test_parse_document_tree_parents(self):
         got = [(n.kind, n.sid, n.label, n.parent) for n in self.doc.nodes]
         self.assertEqual(got, [

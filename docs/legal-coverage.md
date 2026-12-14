@@ -177,16 +177,24 @@ federations, hospital services, port employment and Walloon hunting law.
 
 ## Official catalog comparison
 
-The citation audit counts 111 distinct publication targets for Flemish
-government orders absent from the original Justel copy. The Vlaamse Codex
-matches 107 of them by exact Gazette identifier and date. The search index
-links 8,366 Gallilex cards to Gazette numbers using a unique match on title,
+The citation audit counts 110 distinct Flemish order publication targets
+absent from the original Justel copy. The Vlaamse Codex matches 109 by exact
+Gazette identifier and date after two repairs verified against the Dutch
+Gazette text. The 110th is the secondary education codification, cited as
+`2011A35474`. Codex record `1020342` contains that text under the Gazette
+number of its parent order, `2011035474`. One set of 37 notes labels a
+Walloon employment order as `AGF`. Its signed Article 22 confirms the cited
+effective date and the audit classifies it under Wallonia.
+[Citation-level overlap](../results/coverage/cited-executive-overlaps.csv) ·
+[Reviewed Codex Gazette links](../data/codex-gazette-links.json) ·
+[Codex secondary education text](https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1020342) ·
+[Walloon employment order](https://wallex.wallonie.be/eli/arrete/2009/05/27/2009203647/2009/07/01)
+
+The search index links 8,366 Gallilex cards to Gazette numbers using a unique match on title,
 promulgation date, publication date and printed page. These links confirm a
 Gallilex copy for eight cited French Community government orders, 14 cited
 royal decrees and one cited ministerial decree. The comparison groups by
 publication, since citations to distinct acts may share a publication.
-[Citation-level overlap](../results/coverage/cited-executive-overlaps.csv) ·
-[Vlaamse Codex](https://codex.vlaanderen.be/) ·
 [Gallilex](https://gallilex.cfwb.be/)
 
 | Scope | Public observation | Frozen Lex Iterata catalog |

@@ -284,7 +284,7 @@ import establishes publication and article structure. For alphanumeric identifie
 
 The [frozen inputs](data/refli.json.gz) preserve the original publication identifiers and archive
 fingerprint. The [Codex crosswalk](results/refli/codex_links.csv.gz) contains
-25,921 exact NUMAC matches and includes the Justel dossier where verified.
+25,922 exact NUMAC matches and includes the Justel dossier where verified.
 Catalog counts include separately indexed translations or corrections where the sources list them.
 The [official catalog comparison](docs/legal-coverage.md) explains the scope of the catalog
 counts and the exact NUMAC sample. The [official supplements](data/official-publications.json)

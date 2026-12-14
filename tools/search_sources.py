@@ -304,6 +304,7 @@ def justel_documents(directory):
 
 def codex_documents(directory):
     cache = Fetcher(directory, min_interval=0, opener=gallilex._offline)
+    gazette_links = codex.read_gazette_links()
     for entry in codex.list_ids(cache):
         sid = entry["Id"]
         full = cache.get_json(f"{codex.BASE}/WetgevingDocument/{sid}/VolledigDocument")
@@ -317,7 +318,7 @@ def codex_documents(directory):
                 if item.get("ItemType") == "H":
                     body.append(item.get("Titel") or "")
                     headings.append(item.get("Items") or [])
-        yield SearchDocument("codex", str(sid), str(document.get("Numac") or ""), "",
+        yield SearchDocument("codex", str(sid), str(codex.document_numac(document, gazette_links) or ""), "",
                              (document.get("Datum") or "")[:10], "Legislation", "nl",
                              document.get("Opschrift") or str(sid), entry["Link"]["Href"],
                              "\n".join(body), document.get("WetgevingDocumentType") or "")

@@ -330,3 +330,35 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Allow the refresh to attach new information to a changed title or source URL."
 patch = { file = "tools/search.py", symbol = "refresh_gallilex", find = " or row[1:4] != (doc.title, doc.date, doc.url)", replace = "" }
+
+[[declarations]]
+id = "inv:search:codex-gazette-link"
+rule = "A reviewed Gazette number is applied only to the same Codex record with the recorded title, date and source identifier."
+why = "A wrong Gazette number formerly attached a provincial order to an unrelated federal decree."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/codex.py"
+symbol = "GazetteLink.verified_numac"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "refresh_codex"
+
+[[declarations.proofs]]
+id = "proof:search:codex-gazette-identity"
+test = "tests.test_codex.ParseDocument.test_reviewed_numac_requires_the_same_codex_document"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Apply a reviewed Gazette number even when the title has changed."
+patch = { file = "tools/sources/codex.py", symbol = "GazetteLink.verified_numac", find = " or title != self.title", replace = "" }
+
+[[declarations.proofs]]
+id = "proof:search:codex-gazette-refresh"
+test = "tests.test_search.LegalSearch.test_codex_refresh_removes_the_disproved_number_and_keeps_title_vectors"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Leave the former Gazette number in exact search after refreshing the record."
+patch = { file = "tools/search.py", symbol = "refresh_codex", find = "(number, rowid)", replace = "(current_numac, rowid)" }

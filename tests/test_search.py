@@ -10,6 +10,28 @@ from tools.search import SearchDocument, build_index, search
 
 
 class LegalSearch(unittest.TestCase):
+    def test_codex_refresh_removes_the_disproved_number_and_keeps_title_vectors(self):
+        from tools.search import refresh_codex
+        from tools.sources.codex import GazetteLink
+
+        document = SearchDocument("codex", "1030122", "2018010095", "", "2018-11-30", "Legislation",
+                                  "nl", "Houdende het gebruik van open standaarden",
+                                  "https://example.test/1030122", "Provinciebesturen")
+        link = GazetteLink(1030122, 2018010095, 2019010095, document.date, document.title)
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "search.sqlite"
+            build_index(path, [document])
+            with closing(sqlite3.connect(path)) as db:
+                before = db.execute("SELECT title, rowid FROM documents").fetchone()
+                generation = db.execute("SELECT * FROM metadata").fetchall()
+            self.assertEqual(refresh_codex(path, {link.identifier: link}), {"codex": 1})
+            self.assertEqual(refresh_codex(path, {link.identifier: link}), {"codex": 0})
+            with closing(sqlite3.connect(path)) as db:
+                self.assertEqual(db.execute("SELECT title, rowid FROM documents").fetchone(), before)
+                self.assertEqual(db.execute("SELECT * FROM metadata").fetchall(), generation)
+                self.assertEqual(search(db, "2018010095", source="codex"), [])
+                self.assertEqual(search(db, "2019010095", source="codex")[0]["identifier"], "1030122")
+
     def test_gallilex_uses_only_unique_gazette_matches_and_indexes_topics(self):
         from unittest.mock import patch
         from tools.search_sources import gallilex_documents

@@ -355,6 +355,12 @@ cache/search-venv/bin/python -m tools.search refresh-gallilex \
   --gallilex-cache cache/gallilex --archive cache/iterata.tar.gz
 ```
 
+Reviewed Vlaamse Codex Gazette identifiers are stored in
+`data/codex-gazette-links.json`. Both Lean generation and a fresh search build
+use those identifiers. To apply the same corrections to an existing index,
+run `cache/search-venv/bin/python -m tools.search refresh-codex`. Existing
+vectors continue to resolve to the original Codex records.
+
 Use `append-rulings` with the same court input flags to add decisions to an existing index,
 or `append-publications` to add new verified records. Pass `--wallex-dir`
 and `--wallex-archive cache/iterata.tar.gz` to append the Wallex orders from
