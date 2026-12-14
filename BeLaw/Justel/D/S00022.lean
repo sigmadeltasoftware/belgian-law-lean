@@ -3,9 +3,6 @@ import BeLaw.Basic
 namespace BeLaw.Justel.D
 open BeLaw
 
-def d2005202185 : Doc := ⟨2005202185, 2005202185, "Wallonia ministerial order", "2005-06-16", false, true, false,
-  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
-
 def d2005202186 : Doc := ⟨2005202186, 2005202186, "Wallonia ministerial order", "2005-06-20", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
@@ -151,6 +148,9 @@ def d2006200205 : Doc := ⟨2006200205, 2006200205, "Wallonia ministerial order"
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2006200206 : Doc := ⟨2006200206, 2006200206, "Wallonia ministerial order", "2005-08-30", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
+
+def d2006200207 : Doc := ⟨2006200207, 2006200207, "Wallonia ministerial order", "2005-08-30", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 end BeLaw.Justel.D

@@ -3,9 +3,6 @@ import BeLaw.Basic
 namespace BeLaw.Justel.D
 open BeLaw
 
-def d1975123003 : Doc := ⟨1975123003, 1975123003, "Law", "1975-12-30", false, true, false,
-  .node .leaf ⟨"article", "3", 1, 0, true, [], 0⟩ .leaf⟩
-
 def d1977021802 : Doc := ⟨1977021802, 1977021802, "Law", "1977-02-18", false, true, false,
   .node (.node (.node .leaf ⟨"article", "10", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "13", 4, 0, true, [], 0⟩ .leaf)⟩
 
@@ -75,8 +72,8 @@ def d1983012993 : Doc := ⟨1983012993, 1983012993, "Law", "1983-11-29", false, 
 def d1983021112 : Doc := ⟨1983021112, 1983021112, "Law", "1983-07-19", false, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "4", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "9", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "10", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "13", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d1983021149 : Doc := ⟨1983021149, 1983021149, "Order", "1983-09-23", false, false, false,
-  .leaf⟩
+def d1983021149 : Doc := ⟨1983021149, 1983021149, "Order", "1983-09-23", false, true, false,
+  .node .leaf ⟨"article", "12bis", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1983021152 : Doc := ⟨1983021152, 1983021152, "Order", "1983-09-26", false, true, false,
   .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf)) ⟨"article", "13bis", 14, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "14", 15, 0, true, [], 0⟩ .leaf) ⟨"article", "15", 16, 0, true, [], 0⟩ (.node .leaf ⟨"article", "16", 17, 0, true, [], 0⟩ .leaf)))⟩
@@ -152,5 +149,8 @@ def d1984021102 : Doc := ⟨1984021102, 1984021102, "Order", "1984-03-30", false
 
 def d1984021115 : Doc := ⟨1984021115, 1984021115, "Order", "1984-03-31", false, true, false,
   .node (.node .leaf ⟨"article", "2", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 2, 0, true, [], 0⟩ .leaf⟩
+
+def d1984021116 : Doc := ⟨1984021116, 1984021116, "Order", "1984-03-31", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "4", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 4, 0, true, [], 0⟩ .leaf)⟩
 
 end BeLaw.Justel.D

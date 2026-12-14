@@ -31,6 +31,16 @@
     "reason": "The Belgacom chapter amends article 27 of the law creating the telegraph and telephone authority. The July 1989 programme law names the same article with the 1930 dossier."
   },
   {
+    "dossier": "1939-11-30/34",
+    "kind": "ARN64",
+    "identifier": "1939113002",
+    "evidence": [
+      "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1939.pdf#page=709",
+      "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1939.pdf#page=737"
+    ],
+    "reason": "Royal Decree No. 64 contains the Registration, Mortgage and Court Registry Duties Code. The note cites the decree number. The published Article 290 is the repeal clause of the Code, indexed under 1939113002 and independently cited under its Code dossier in the same source act."
+  },
+  {
     "dossier": "1948-08-04/32",
     "kind": "L",
     "identifier": "1948080901",
@@ -1185,14 +1195,13 @@
     "identifier": "2019042902",
     "justel_record": {
       "type": "Gazette notice",
-      "articles": [
-        "M"
-      ]
+      "articles": []
     },
     "evidence": [
-      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2019121805"
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2019121805",
+      "https://etaamb.openjustice.be/fr/avis_n2019042902.html#document_text"
     ],
-    "reason": "The official Justel dossier shows this publication number and lists article M for the notice."
+    "reason": "Justel confirms the publication number and uses M for the notice. The signed Gazette publication contains an unnumbered table for 2020, covering the amounts in the four notes under Articles 78, 80, 82 and 86 of the 2013 programme law."
   },
   {
     "dossier": "2020-12-24/13",

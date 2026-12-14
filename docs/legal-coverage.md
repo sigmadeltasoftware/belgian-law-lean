@@ -12,11 +12,11 @@ the year as 2108. [Archive revision](https://github.com/hypered/iterata-md/tree/
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,757 resolve to an article, nine to complete article ranges, 59 to a
+14,775 resolve to an article, nine to complete article ranges, 59 to a
 Constitutional Court disposition, and 54 to the passage announcing adjusted
-amounts in one of eleven Gazette notices.
-The article total includes 50 links to provisions marked as historical because they were repealed or annulled.
-The remaining 103 relations across 86 publications retain their publication
+amounts in one of twelve Gazette notices.
+The article total includes 51 links to provisions marked as historical because they were repealed or annulled.
+The remaining 81 relations across 67 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -50,6 +50,15 @@ of the 20 April 2001 tertiary education decree supplies the maritime academy
 funding amendment. The April 30 date in the note pointed to a separate royal
 decree. [Signed tertiary education decree](https://etaamb.openjustice.be/nl/decreet-van-20-april-2001_n2001035753.html#document_text) ·
 [Workers' compensation indexation notice](https://etaamb.openjustice.be/fr/arrete-royal_n2018200010.html#document_text)
+
+Pasinomie and legislative records resolved 22 further citations. The two
+references to Article 290 now share the provision in the registration,
+mortgage and court registry duties code. The Constitutional Court confirms
+Article 17quater of the civilian war pensions law. The 2019 public pension
+notice supplies the table cited by four notes in the 2013 programme law.
+[Registration Code](https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1939.pdf#page=737) ·
+[Civilian war pensions judgment](https://fr.const-court.be/public/f/2024/2024-010f.pdf#page=5) ·
+[Public pension indexation notice](https://etaamb.openjustice.be/fr/avis_n2019042902.html#document_text)
 
 A contemporary legal reprint identifies Articles 1, 3 and 7 of the
 14 December 1984 royal decree on employment-contract remuneration. The

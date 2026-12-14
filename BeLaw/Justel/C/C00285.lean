@@ -11,6 +11,7 @@ import BeLaw.Justel.D.D00351
 import BeLaw.Justel.D.S00031
 import BeLaw.Justel.D.S00032
 import BeLaw.Justel.D.S00036
+import BeLaw.Justel.D.S00040
 import BeLaw.Justel.D.S00041
 import BeLaw.Justel.Index
 namespace BeLaw.Justel.C.C00285

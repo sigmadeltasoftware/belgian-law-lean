@@ -1,10 +1,34 @@
 [
   {
+    "identifier": "1836033050",
+    "url": "https://unionisme.be/article/legislation-loi-communale-texte-initial-1836/",
+    "sha256": "afc68174f1942d399d1d2354600c8df8ae60e69b1945be4abe140dfd5994b0cd",
+    "articles": [
+      "76"
+    ]
+  },
+  {
+    "identifier": "1846051550",
+    "url": "https://www.lachambre.be/FLWB/pdf/49/1250/49K1250001.pdf#page=197",
+    "sha256": "dc4ff91ae3280bb5e271998486c2afb4664e2ba3eb24a7f4a2014ae49f62fbc6",
+    "articles": [
+      "15"
+    ]
+  },
+  {
     "identifier": "1921101950",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1014335/VolledigDocument",
     "sha256": "c3bf25c346fda5adaf97019ffc1ffb99a3912b5825feee64defb4e2af4c0ca05",
     "articles": [
       "42"
+    ]
+  },
+  {
+    "identifier": "1925031051",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1925.pdf#page=90",
+    "sha256": "f4fb367dedcdf8ed80cf1d479db0838f05eb19b09f6a4edb85039a017c7b38dc",
+    "articles": [
+      "79"
     ]
   },
   {
@@ -14,6 +38,22 @@
     "articles": [
       "27",
       "28"
+    ]
+  },
+  {
+    "identifier": "1932072350",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1932.pdf#page=429",
+    "sha256": "445410d3e8a728a09d211fd23bfc32d041ceb16c2b5bd8b0733f65589b620727",
+    "articles": [
+      "14"
+    ]
+  },
+  {
+    "identifier": "1934082201",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1934.pdf#page=319",
+    "sha256": "224510260cb780b8036e0977dbb7960cae42503cf2c66e26fc17919541f63b24",
+    "articles": [
+      "37"
     ]
   },
   {
@@ -60,6 +100,30 @@
     ]
   },
   {
+    "identifier": "1936032701",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1936.pdf#page=156",
+    "sha256": "8d3cacd4c67a20723f4870816d65c235030526fee85f57ade4ce9ee78f1ea4fd",
+    "articles": [
+      "8"
+    ]
+  },
+  {
+    "identifier": "1937093050",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1937.pdf#page=302",
+    "sha256": "98b50f1df15e76a2801b78b2723adefaaff5d9d2e11a8c77125f59c439ef0f6f",
+    "articles": [
+      "3"
+    ]
+  },
+  {
+    "identifier": "1938072801",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1938.pdf#page=211",
+    "sha256": "0ba8d432095dc7071a4fd2cb3fab7446c7ce603ed379743c0b6ab34752b84287",
+    "articles": [
+      "2"
+    ]
+  },
+  {
     "identifier": "1939112802",
     "url": "https://www.ejustice.just.fgov.be/mopdf/1939/12/01_1.pdf#page=10",
     "sha256": "a5795e5c891c68b66de29c27a66d4a55338e08003f500f96b15e3f3effeb692a",
@@ -67,6 +131,14 @@
       "9",
       "10",
       "11"
+    ]
+  },
+  {
+    "identifier": "1939113002",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1939.pdf#page=737",
+    "sha256": "a14b6af6b98172134165d983590d59262aecea0e108a1d6f671c25153dc72e31",
+    "articles": [
+      "290"
     ]
   },
   {
@@ -100,6 +172,23 @@
     ]
   },
   {
+    "identifier": "1950022011",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1950.pdf#page=392",
+    "sha256": "24e383612c0bbab855fa7af4f25a2ab358de86ccf38769e14a76c65521050f92",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "1951061303",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1951.pdf#page=508",
+    "sha256": "89ce38608f5783a5a6a44f690d51f62ce0d4ee8ebafe9e0158be074023cac857",
+    "articles": [
+      "9",
+      "10"
+    ]
+  },
+  {
     "identifier": "1953072710",
     "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1953.pdf#page=432",
     "sha256": "399194e9e157f7df5048f9c6f0950345903e741e0f5fe47fc15cdd8b15827a90",
@@ -107,6 +196,22 @@
       "4",
       "16",
       "18"
+    ]
+  },
+  {
+    "identifier": "1954031513",
+    "url": "https://fr.const-court.be/public/f/2024/2024-010f.pdf#page=5",
+    "sha256": "d393984df860c8939e6cae4ddeb96464b9e4d62272e08574a943a3070642e054",
+    "articles": [
+      "17quater"
+    ]
+  },
+  {
+    "identifier": "1957091202",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1957.pdf#page=775",
+    "sha256": "0246d4893b3f0d9a8f88898d75e5db37fee8e1ce0d3c148e4e668f28e743d743",
+    "articles": [
+      "8"
     ]
   },
   {
@@ -131,6 +236,30 @@
     "sha256": "2bc1f40f12412d0af309c9759de87b483d1762cde2dc7bfa6f98bcb49bcb0412",
     "historical_articles": [
       "71"
+    ]
+  },
+  {
+    "identifier": "1963041902",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1963.pdf#page=418",
+    "sha256": "5ee80bde9700dff8369b6432c77f700be85d74d59a16586b57251440fa33c9e5",
+    "articles": [
+      "3"
+    ]
+  },
+  {
+    "identifier": "1963062810",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1963.pdf#page=696",
+    "sha256": "5ee80bde9700dff8369b6432c77f700be85d74d59a16586b57251440fa33c9e5",
+    "articles": [
+      "78"
+    ]
+  },
+  {
+    "identifier": "1963070504",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1963.pdf#page=713",
+    "sha256": "5ee80bde9700dff8369b6432c77f700be85d74d59a16586b57251440fa33c9e5",
+    "historical_articles": [
+      "48"
     ]
   },
   {
@@ -327,6 +456,14 @@
       "11",
       "12",
       "13"
+    ]
+  },
+  {
+    "identifier": "1983021149",
+    "url": "https://www.lachambre.be/digidoc/DPS/K2038/K20381215/K20381215.pdf#page=102",
+    "sha256": "166eb8588b83b6c25bc4cf72258fcec454f3ffb7e9d9d8ec8e4e4c8058dd871e",
+    "articles": [
+      "12bis"
     ]
   },
   {
@@ -4011,6 +4148,18 @@
     "articles": [
       "7"
     ]
+  },
+  {
+    "identifier": "2019042902",
+    "url": "https://etaamb.openjustice.be/fr/avis_n2019042902.html#document_text",
+    "sha256": "e99807faf7eb934cbdd66fe23da1afc6ef45d64830b6cb57cdb178e0400d26c6",
+    "notices": [
+      "adaptation"
+    ],
+    "aliases": {
+      "3": "adaptation",
+      "M": "adaptation"
+    }
   },
   {
     "identifier": "2021020019",
