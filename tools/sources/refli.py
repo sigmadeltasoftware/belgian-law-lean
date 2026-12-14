@@ -247,6 +247,7 @@ class ArticleEvidence:
     articles: tuple[str, ...] = ()
     historical_articles: tuple[str, ...] = ()
     dispositions: tuple[str, ...] = ()
+    notices: tuple[str, ...] = ()
     aliases: tuple[tuple[str, str], ...] = ()
 
 
@@ -259,7 +260,7 @@ def read_article_evidence(path: Path) -> dict[str, ArticleEvidence]:
 
     for row in json.loads(path.read_text(encoding="utf-8")):
         identifier, url = row["identifier"], row["url"]
-        groups = [row.get(key, []) for key in ("articles", "historical_articles", "dispositions")]
+        groups = [row.get(key, []) for key in ("articles", "historical_articles", "dispositions", "notices")]
         aliases = row.get("aliases", {})
         if (not re.fullmatch(IDENTIFIER, identifier) or (identifier, url) in sources
                 or not re.fullmatch(r"https://[^\s]+", url) or not re.fullmatch(r"[a-f0-9]{64}", row["sha256"])
@@ -275,11 +276,11 @@ def read_article_evidence(path: Path) -> dict[str, ArticleEvidence]:
         if any(label in mappings and mappings[label] != target for label, target in aliases.items()):
             raise ValueError(f"{path}: conflicting article aliases for {identifier}")
         mappings.update(aliases)
-        article, history, decision = (tuple(dict.fromkeys(old + tuple(new))) for old, new in
-                                     zip((previous.articles, previous.historical_articles, previous.dispositions), groups))
-        if set(decision).intersection(article + history):
+        article, history, decision, notice = (tuple(dict.fromkeys(old + tuple(new))) for old, new in
+            zip((previous.articles, previous.historical_articles, previous.dispositions, previous.notices), groups))
+        if set(decision).intersection(article + history + notice) or set(notice).intersection(article + history):
             raise ValueError(f"{path}: conflicting provision kinds for {identifier}")
-        evidence[identifier] = ArticleEvidence(article, history, decision, tuple(mappings.items()))
+        evidence[identifier] = ArticleEvidence(article, history, decision, notice, tuple(mappings.items()))
     return evidence
 
 
@@ -317,11 +318,11 @@ def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=
                     reviewed = article_evidence.get(publication.identifier, ArticleEvidence())
                     articles = tuple(dict.fromkeys(publication.articles + reviewed.articles))
                     historical = tuple(label for label in reviewed.historical_articles if label not in articles)
-                    if set(reviewed.dispositions).intersection(articles + historical):
+                    if set(reviewed.dispositions + reviewed.notices).intersection(articles + historical):
                         raise ValueError(f"{publication.identifier}: conflicting provision kinds")
                     doc = replace(publication, articles=articles).document()
-                    kinds = tuple(("article", label) for label in historical) + tuple(
-                        ("disposition", label) for label in reviewed.dispositions)
+                    kinds = [(kind, label) for kind, group in (("article", historical),
+                             ("disposition", reviewed.dispositions), ("notice", reviewed.notices)) for label in group]
                     nodes = doc.nodes + tuple(Node(i, kind, label, 0, False, (), 0) for i, (kind, label) in
                                               enumerate(kinds, len(doc.nodes) + 1))
                     doc = replace(doc, nodes=nodes, has_content=bool(nodes))

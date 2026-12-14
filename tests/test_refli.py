@@ -5,6 +5,31 @@ from tools.sources import legalize, refli
 
 
 class Coverage(unittest.TestCase):
+    def test_notice_locator_resolves_without_an_article_version(self):
+        import json
+        from pathlib import Path
+        import tempfile
+        from tools.generate import classify, write_lean
+
+        entry = refli.Entry("2021020019", "2020-12-24", "Gazette notice", "", "2020-12-24/13")
+        target = legalize.dossier_code(entry.dossier)
+        base = Snapshot("justel", "2026-12-14", (target,), (), (),
+                        (ArtRelation(1, 2000000001, 0, 1, "DIVERS", target, 0, 0, "M"),), 1)
+        with tempfile.TemporaryDirectory() as work:
+            root = Path(work)
+            manifest = root / "evidence.json"
+            manifest.write_text(json.dumps([{"identifier": entry.identifier,
+                "url": "https://example.test/notice", "sha256": "a" * 64,
+                "notices": ["indexation"], "aliases": {"M": "indexation"}}]))
+            snap = refli.attach_evidence(base, (entry,), article_evidence=refli.read_article_evidence(manifest))
+            self.assertEqual([(n.kind, n.label) for n in snap.documents[0].nodes], [("notice", "indexation")])
+            self.assertEqual((snap.art_rels[0].nr, snap.art_rels[0].art), ("indexation", 1))
+            for name in ("art_faults", "art_not_live", "art_old_ver"):
+                self.assertEqual(classify(snap)[name], [])
+            write_lean(snap, root)
+            generated = (root / "BeLaw/Justel/C/C00000.lean").read_text()
+            self.assertIn('D.d2021020019, 1, 0, "indexation", 1⟩', generated)
+
     def test_verified_locators_preserve_the_label_and_kind_of_their_publication(self):
         import json
         from pathlib import Path

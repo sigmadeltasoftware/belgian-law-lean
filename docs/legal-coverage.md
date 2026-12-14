@@ -5,9 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations resolve to a publication. Of those,
-13,735 resolve to an article and 59 resolve to a Constitutional Court disposition.
+13,735 resolve to an article, 59 to a Constitutional Court disposition, and
+54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 28 links to provisions explicitly marked as repealed.
-The remaining 1,190 relations retain their publication target and original
+The remaining 1,136 relations across 372 publications retain their publication target and original
 cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -20,6 +21,11 @@ The Walloon economic reorientation decree of 25 June 1992 has 27 citations to
 manifest preserves the original citation labels, source links and checksums.
 [Constitutional Court judgment](https://fr.const-court.be/public/f/2025/2025-003f.pdf#page=36) ·
 [Walloon decree in the Gazette](https://www.ejustice.just.fgov.be/mopdf/1992/08/28_1.pdf#page=30)
+
+Justel uses `M` for references to some unnumbered notices. In the reviewed
+notices, that label points to the passage publishing the adjusted wage or
+pension amounts. [2010 wage notice in the Gazette mirror](https://etaamb.openjustice.be/fr/loi_n2009204769.html#document_text) ·
+[2021 pension notice in Lex Iterata](https://refli.be/fr/lex/2021020019)
 
 ## Official catalog comparison
 

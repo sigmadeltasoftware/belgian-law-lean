@@ -164,6 +164,25 @@ mutation = "Exclude disposition nodes when generating relation positions."
 patch = { file = "tools/generate.py", symbol = "write_lean", find = "if x.kind in PROVISION_KINDS", replace = "if x.kind == \"article\"" }
 
 [[declarations]]
+id = "inv:refli:notice-locator"
+rule = "A verified Gazette notice locator resolves as a notice without article version checks."
+why = "Notices set operative amounts without assigning an article number or a version."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/generate.py"
+symbol = "classify"
+
+[[declarations.proofs]]
+id = "proof:refli:notice-locator"
+test = "tests.test_refli.Coverage.test_notice_locator_resolves_without_an_article_version"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Apply article version checks to a notice."
+patch = { file = "tools/generate.py", symbol = "classify", find = "if node.kind != \"article\":", replace = "if node.kind == \"disposition\":" }
+
+[[declarations]]
 id = "inv:refli:dutch-article-identity"
 rule = "A Dutch Refli heading is accepted only from a consolidated page confirming the number of the act."
 why = "A translated publication page may contain unrelated references and navigation links."

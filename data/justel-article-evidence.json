@@ -1164,6 +1164,28 @@
     ]
   },
   {
+    "identifier": "2001013006",
+    "url": "https://etaamb.openjustice.be/fr/loi_n2001013006.html#document_text",
+    "sha256": "c5718f11d6697072789bad3f60ca817798569abd7f2ae20d434b69b3e2cffff4",
+    "notices": [
+      "adaptation"
+    ],
+    "aliases": {
+      "M": "adaptation"
+    }
+  },
+  {
+    "identifier": "2004012347",
+    "url": "https://etaamb.openjustice.be/fr/loi_n2004012347.html#document_text",
+    "sha256": "2a125f617bec7600182b55dab9379433f266cea9ae44268c2aa38938a761770f",
+    "notices": [
+      "adaptation"
+    ],
+    "aliases": {
+      "M": "adaptation"
+    }
+  },
+  {
     "identifier": "2004036047",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1013198/VolledigDocument",
     "sha256": "782569b3cb6b821d795fab518bd91429d3784d3e090503df4957bbde52d13ee3",
@@ -1180,12 +1202,45 @@
     ]
   },
   {
+    "identifier": "2005203228",
+    "url": "https://etaamb.openjustice.be/fr/loi_n2005203228.html#document_text",
+    "sha256": "2a934e7d5e9e17dcaf38173f87d82ef93b6af74e22eb574adc1091f38bced639",
+    "notices": [
+      "adaptation"
+    ],
+    "aliases": {
+      "M": "adaptation"
+    }
+  },
+  {
     "identifier": "2006202955",
     "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-communaute-francaise-du-2_n2006202955.html",
     "sha256": "c2f0b3007f82cc032425fafe05aceb6d43c4db40b53c22836934602c8547cf8f",
     "articles": [
       "69"
     ]
+  },
+  {
+    "identifier": "2007012754",
+    "url": "https://etaamb.openjustice.be/fr/loi_n2007012754.html#document_text",
+    "sha256": "b11c93f3817b734ba99f5398d791be7c772b2d992d67c0f60ed6abae18f1a723",
+    "notices": [
+      "adaptation"
+    ],
+    "aliases": {
+      "M": "adaptation"
+    }
+  },
+  {
+    "identifier": "2008013532",
+    "url": "https://etaamb.openjustice.be/fr/loi_n2008013532.html#document_text",
+    "sha256": "531a1e07641c17bc3bd8621b89873b105ae0a31ff0bc5b5337066d7a7f2e8d90",
+    "notices": [
+      "adaptation"
+    ],
+    "aliases": {
+      "M": "adaptation"
+    }
   },
   {
     "identifier": "2009035462",
@@ -1204,6 +1259,28 @@
     ]
   },
   {
+    "identifier": "2009204769",
+    "url": "https://etaamb.openjustice.be/fr/loi_n2009204769.html#document_text",
+    "sha256": "6783782f65866315dbba21358a4fe1dbc543b0017f9bae872a85c9776b7cbe72",
+    "notices": [
+      "adaptation"
+    ],
+    "aliases": {
+      "M": "adaptation"
+    }
+  },
+  {
+    "identifier": "2010205757",
+    "url": "https://etaamb.openjustice.be/fr/loi_n2010205757.html#document_text",
+    "sha256": "53aa044b503dcade42791baea9485b016d721dddfb2d46dc6361b830467b12e5",
+    "notices": [
+      "adaptation"
+    ],
+    "aliases": {
+      "M": "adaptation"
+    }
+  },
+  {
     "identifier": "2011035087",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1019989/VolledigDocument",
     "sha256": "da8b696cb631bd3a1575793ba6128a639fd4e37b685876198a91628582682c7b",
@@ -1220,12 +1297,34 @@
     ]
   },
   {
+    "identifier": "2011205551",
+    "url": "https://etaamb.openjustice.be/fr/loi_n2011205551.html#document_text",
+    "sha256": "4781ec0ba2bbbfb6e7c6636f02038b89d0365cf1cf065acaa49f73abc7597641",
+    "notices": [
+      "adaptation"
+    ],
+    "aliases": {
+      "M": "adaptation"
+    }
+  },
+  {
     "identifier": "2012035247",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1021327/VolledigDocument",
     "sha256": "20876ede4e72cff2ba165556e1caf0bb86498306bbd4c69d07fd53720fb11815",
     "articles": [
       "18"
     ]
+  },
+  {
+    "identifier": "2012205818",
+    "url": "https://etaamb.openjustice.be/fr/loi_n2012205818.html#document_text",
+    "sha256": "f7fbe3662672c1049c02e8c366c51c472b86c05fe079384bd6f02c510e926177",
+    "notices": [
+      "adaptation"
+    ],
+    "aliases": {
+      "M": "adaptation"
+    }
   },
   {
     "identifier": "2013035807",
@@ -1266,6 +1365,17 @@
     "articles": [
       "217"
     ]
+  },
+  {
+    "identifier": "2021020019",
+    "url": "https://refli.be/fr/lex/2021020019",
+    "sha256": "7146affcd53a5f002817d67322f40a7a583ed549e860689275d4e3f3b5d8d456",
+    "notices": [
+      "indexation"
+    ],
+    "aliases": {
+      "M": "indexation"
+    }
   },
   {
     "identifier": "2021205921",

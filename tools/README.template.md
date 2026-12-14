@@ -142,7 +142,8 @@ The copy contributes **{{justel_source_copy_documents|,}}** acts. Verified dossi
 Lex Iterata and reviewed official sources add **{{justel_refli_documents|,}}** citation targets with
 **{{justel_refli_restored_relations|,}}** relations. Verified locators resolve
 **{{justel_refli_restored_article_matches|,}}** to an article and
-**{{justel_refli_restored_disposition_matches|,}}** to a judgment disposition. Reviewed corrections account
+**{{justel_refli_restored_disposition_matches|,}}** to a judgment disposition and
+**{{justel_refli_restored_notice_matches|,}}** to a Gazette notice passage. Reviewed corrections account
 for {{justel_reviewed_correction_relations|,}} restored relations and preserve the original citation
 kind. Each correction records its source in [the dossier corrections](data/justel-dossier-corrections.json).
 Additional headings are recorded with their source and checksum in the

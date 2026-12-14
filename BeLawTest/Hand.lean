@@ -57,4 +57,11 @@ def judgmentRef : ArtRel := ⟨21, 5, 0, 20, 1, judgment, 9, 0, "1.a", 1⟩
 example : artFaults index [judgmentRef] = [] ∧ artNrFaults index [judgmentRef] = [] ∧
     artNotLive index [judgmentRef] = [] := by decide +kernel
 
+def indexationNotice : Doc := ⟨20, 2000000020, "Gazette notice", "2000-01-01", false, true, false,
+  .node .leaf ⟨"notice", "indexation", 9, 0, false, [], 0⟩ .leaf⟩
+def noticeRef : ArtRel := ⟨22, 5, 0, 20, 1, indexationNotice, 9, 0, "indexation", 1⟩
+
+example : artFaults index [noticeRef] = [] ∧ artNrFaults index [noticeRef] = [] ∧
+    artNotLive index [noticeRef] = [] ∧ artOldVer index [noticeRef] = [] := by decide +kernel
+
 end BeLawTest

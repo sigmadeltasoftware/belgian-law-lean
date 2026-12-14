@@ -49,6 +49,30 @@ REVIEWED_LOCATORS = [
      "dispositions": ["dispositif"], "aliases": {"M": "dispositif"}},
 ]
 
+# These notices give adjusted amounts without numbered articles. The original
+# Justel M reference identifies the passage that publishes those amounts.
+LABOUR_INDEXATION_NOTICES = {
+    "2001013006": "c5718f11d6697072789bad3f60ca817798569abd7f2ae20d434b69b3e2cffff4",
+    "2004012347": "2a125f617bec7600182b55dab9379433f266cea9ae44268c2aa38938a761770f",
+    "2005203228": "2a934e7d5e9e17dcaf38173f87d82ef93b6af74e22eb574adc1091f38bced639",
+    "2007012754": "b11c93f3817b734ba99f5398d791be7c772b2d992d67c0f60ed6abae18f1a723",
+    "2008013532": "531a1e07641c17bc3bd8621b89873b105ae0a31ff0bc5b5337066d7a7f2e8d90",
+    "2009204769": "6783782f65866315dbba21358a4fe1dbc543b0017f9bae872a85c9776b7cbe72",
+    "2010205757": "53aa044b503dcade42791baea9485b016d721dddfb2d46dc6361b830467b12e5",
+    "2011205551": "4781ec0ba2bbbfb6e7c6636f02038b89d0365cf1cf065acaa49f73abc7597641",
+    "2012205818": "f7fbe3662672c1049c02e8c366c51c472b86c05fe079384bd6f02c510e926177",
+}
+REVIEWED_LOCATORS.extend(
+    {"identifier": identifier, "url": f"https://etaamb.openjustice.be/fr/loi_n{identifier}.html#document_text",
+     "sha256": digest, "notices": ["adaptation"], "aliases": {"M": "adaptation"}}
+    for identifier, digest in LABOUR_INDEXATION_NOTICES.items()
+)
+REVIEWED_LOCATORS.append({
+    "identifier": "2021020019", "url": "https://refli.be/fr/lex/2021020019",
+    "sha256": "7146affcd53a5f002817d67322f40a7a583ed549e860689275d4e3f3b5d8d456",
+    "notices": ["indexation"], "aliases": {"M": "indexation"},
+})
+
 REVIEWED_PUBLICATIONS = {
     # Original VAT Code, printed page 7069, under the repeal provisions.
     "1969070305": ("https://www.ejustice.just.fgov.be/mopdf/1969/07/17_1.pdf#page=25",
@@ -297,7 +321,8 @@ def collect(source, catalog, corrections, refli_pages, codex_cache, wallex_pages
             yield {"identifier": identifier, "url": url, "sha256": digest, "articles": articles}
 
     for row in REVIEWED_LOCATORS:
-        labels = set(row.get("articles", ())) | set(row.get("dispositions", ())) | row.get("aliases", {}).keys()
+        labels = set(row.get("articles", ())) | set(row.get("dispositions", ())) | set(row.get("notices", ()))
+        labels.update(row.get("aliases", {}))
         if labels.intersection(pending.get(row["identifier"], ())):
             yield row
 

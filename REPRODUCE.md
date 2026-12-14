@@ -115,7 +115,7 @@ link. Reviewed dossier corrections are in `data/justel-dossier-corrections.json`
 This file also holds identifiers and article headings verified in individual Justel browser lookups
 for publications outside the archive.
 The article evidence manifest records source URLs and checksums for reviewed
-headings, repealed articles, and judgment dispositions. Its aliases preserve
+headings, repealed articles, judgment dispositions, and Gazette notices. Its aliases preserve
 the connection between the original Justel label and the verified heading.
 The Justel generator writes a report of unresolved dossier-and-kind pairs.
 

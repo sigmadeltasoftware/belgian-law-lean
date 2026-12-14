@@ -87,8 +87,8 @@ def d2005202194 : Doc := ⟨2005202194, 2005202194, "Wallonia ministerial order"
 def d2005202308 : Doc := ⟨2005202308, 2005202308, "Royal decree", "2005-08-10", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005203228 : Doc := ⟨2005203228, 2005203228, "Gazette notice", "", false, false, false,
-  .leaf⟩
+def d2005203228 : Doc := ⟨2005203228, 2005203228, "Gazette notice", "", false, true, false,
+  .node .leaf ⟨"notice", "adaptation", 1, 0, false, [], 0⟩ .leaf⟩
 
 def d2006003001 : Doc := ⟨2006003001, 2006003001, "Federal ministerial decree", "2005-12-23", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩

@@ -249,16 +249,17 @@ def main(argv=None) -> int:
     if a.refli:
         recovered = [(before, after) for before, after in zip(base.art_rels, snap.art_rels)
                      if before.target != after.target]
-        dispositions = {(doc.sid, node.sid) for doc in snap.documents for node in doc.nodes
-                        if node.kind == "disposition"}
-        disposition_matches = sum((r.target, r.art) in dispositions for _, r in recovered)
+        provision_kinds = {(doc.sid, node.sid): node.kind for doc in snap.documents for node in doc.nodes
+                           if node.kind in ("disposition", "notice")}
+        matches = Counter(provision_kinds.get((r.target, r.art), "article") for _, r in recovered if r.art)
         coverage.update({
             "refli_snapshot_date": catalog.date,
             "reviewed_correction_relations": sum(
                 corrections.get((before.target, before.rtype_name)) == after.target
                 for before, after in recovered),
-            "refli_restored_article_matches": sum(bool(r.art) for _, r in recovered) - disposition_matches,
-            "refli_restored_disposition_matches": disposition_matches,
+            "refli_restored_article_matches": matches["article"],
+            "refli_restored_disposition_matches": matches["disposition"],
+            "refli_restored_notice_matches": matches["notice"],
             "refli_unmatched_article_relations": sum(not r.art for _, r in recovered),
             "refli_restored_relations_by_cited_kind": dict(sorted(Counter(r.rtype_name for _, r in recovered).items())),
         })
