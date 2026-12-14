@@ -5,17 +5,24 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations resolve to a publication. Of those,
-13,526 now resolve to an article, up from 13,288. The latest review restored
-238 article links using original Gazette issues. The verified headings include
-federal transport, insurance and public-welfare decrees, a Brussels planning
-ordinance, a Walloon economic-expansion decree, and a German-speaking Community
-decree on home assistance services. The evidence manifest records the source URL
-and checksum.
-The remaining 1,458 relations retain their publication target and original
+13,680 now resolve to an article, up from 13,526. The latest review restored
+154 article links using original Gazette issues. The verified headings include
+federal public-welfare decrees, apprenticeship laws and municipal-law amendments,
+as well as the Walloon decree on local-government oversight. The evidence manifest
+records the source URL and checksum.
+The remaining 1,304 relations retain their publication target and original
 article label. Their cited dossiers, publication IDs and relation IDs are in
 the unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
 [Justel counts](../results/justel/counts.json)
+
+Two verified publications account for 69 of these unresolved labels. The
+Gazette excerpt of Constitutional Court judgment 3/2025 has 42 citations to
+`1`, while the judgment uses paragraph numbers. The Walloon economic
+reorientation decree of 25 June 1992 has 27 citations to `1`, while its published
+heading is `Article unique`. Both sets retain their publication links.
+[Constitutional Court judgment](https://fr.const-court.be/ARR/3/2025) ·
+[Walloon decree in the Gazette](https://www.ejustice.just.fgov.be/mopdf/1992/08/28_1.pdf#page=30)
 
 ## Official catalog comparison
 
@@ -79,8 +86,9 @@ automated clients. [Justel robots file](https://www.ejustice.just.fgov.be/robots
 | Gazette ruling records | 19 | 19 |
 | Council of State judgments with downloadable text via CURIA | 44 | 44 |
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
+| Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 358,639 rows across legislation and rulings. The
+The local index has 367,566 rows across legislation and rulings. The
 Constitutional Court's annual catalogs match by judgment number, date and ECLI
 across both languages. The index searches descriptions, keywords and available
 dispositions and links to the official decisions. Of the 11,606 language records,
@@ -90,13 +98,16 @@ Cassation records, 6,208 have a printed ECLI. The earlier annual volumes use
 dated case numbers. The Council of State entries carry the full searchable
 text of decisions with a verified date and judgment number. The Unia entries
 carry French summaries from all 166 pages of its public bibliography at the
-time of the snapshot. Coverage still varies by decision year and court.
+time of the snapshot. Terra Laboris contributes French summaries and PDF links
+from all 21 published topic listings, with exact docket lookup for 6,529 records.
+Coverage still varies by decision year and court.
 [Cassation publications](https://www.cass.be/Jurisprudence-Rechtspraak.html) ·
 [Constitutional Court API](https://fr.const-court.be/apis) ·
 [Constitutional Court historical archive](https://en.const-court.be/document-archive) ·
 [Competition catalog](https://www.belgiancompetition.be/en/decisions) ·
 [CURIA national case law](https://curia.europa.eu/site/jcms/d2_5136/en/national-case-law) ·
 [Unia case-law bibliography](https://www.unia.be/fr/legislation-et-jurisprudence/jurisprudence) ·
+[Terra Laboris decision listings](https://terralaboris.be/spip.php?page=plan) ·
 [Input checksums](../results/coverage/search-inputs.sha256) ·
 [Reproduce search](../REPRODUCE.md#local-search-index)
 

@@ -243,6 +243,7 @@ The Council of State input contributes the text of the verified judgments. The
 Unia input contributes short French case summaries and links to the source records.
 Terra Laboris contributes French summaries and links to the judgment PDFs. Its
 structured dockets can be looked up directly, for example `2024/AM/337`.
+`2015/AB/1.021` and `2015/AB/1021` resolve to the same docket.
 
 Keyword search covers the indexed text. Embedding search ranks titles and court keywords
 across languages. Use

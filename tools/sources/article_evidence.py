@@ -23,6 +23,15 @@ REVIEWED_PUBLICATIONS = {
     "1977021802": ("https://www.ejustice.just.fgov.be/mopdf/1977/03/12_1.pdf#page=7",
                    "70db155c9addaebd3cea4342056488bbc38b4cf23623ae02d4dea35aea088540",
                    ("10", "11", "12", "13")),
+    # The operative text of public welfare decree no. 244 follows the report and opinion.
+    "1984021014": ("https://www.ejustice.just.fgov.be/mopdf/1984/01/25_1.pdf#page=15",
+                   "52c13e2b22ee9234cee34b593cb50d75612789f0cdf3e134d2d235686276a5fd",
+                   tuple("3 6 7 8 9 10 11 12 13 14 15 16 17 19".split())),
+    # Operative provisions of decrees nos. 264 and 252 in the same issue.
+    "1984021016": ("https://www.ejustice.just.fgov.be/mopdf/1984/01/25_1.pdf#page=52",
+                   "52c13e2b22ee9234cee34b593cb50d75612789f0cdf3e134d2d235686276a5fd", ("1",)),
+    "1984021017": ("https://www.ejustice.just.fgov.be/mopdf/1984/01/25_1.pdf#page=40",
+                   "52c13e2b22ee9234cee34b593cb50d75612789f0cdf3e134d2d235686276a5fd", ("7",)),
     # The 1986 fiscal law starts at printed page 11408 and ends at the Motril signature.
     "1986003953": ("https://www.ejustice.just.fgov.be/mopdf/1986/08/20_1.pdf#page=2",
                    "6f2ea9a18041fd2ffd8c093dfeb76183e80b718a2de27a39594f81f7d9254f17",
@@ -56,15 +65,30 @@ REVIEWED_PUBLICATIONS = {
     "1987021076": ("https://www.ejustice.just.fgov.be/mopdf/1987/04/16_1.pdf#page=31",
                    "e1c108a2dfd5d1a9d43694845a78b48c44f9dcccf90b9eebce253d9899ce8098",
                    tuple(map(str, range(1, 14)))),
+    # The apprenticeship amendment starts at printed page 12701.
+    "1987012577": ("https://www.ejustice.just.fgov.be/mopdf/1987/08/28_1.pdf#page=3",
+                   "ced6572c03c5caa42b7bf4a9f5c4d696036d43600881f73bd9652dd75e8358e7",
+                   tuple("2 4 5 6 8 11 16 17 18 19 20".split())),
     # The farm-tenancy law starts at printed page 16847. The French and
     # Dutch columns confirm the cited headings through Article 44.
     "1988016201": ("https://www.ejustice.just.fgov.be/mopdf/1988/12/06_1.pdf#page=3",
                    "85718c414e1d8ac0f38b89bcebcf82de76e107533d27f9bc5034186a23a64054",
                    tuple(str(i) for i in range(1, 45))),
+    # The minimum-income decree at printed page 17146 ends with Article 14.
+    "1988025339": ("https://www.ejustice.just.fgov.be/mopdf/1988/12/13_1.pdf#page=6",
+                   "889ce522a97f80be035f6d2c3def00839f2a727280ee618c3d4a0757aff37d8b",
+                   tuple("1 2 3 4 6 7 8 9 11 13".split())),
     # The German-speaking Community services decree starts at printed page 7365.
     "1988029401": ("https://www.ejustice.just.fgov.be/mopdf/1988/05/21_1.pdf#page=9",
                    "bb2c3c8625e1101f30e1ba14a06bb8e05faf71a208f015b21e57dfb4cdc4dd1e",
                    (*map(str, range(1, 16)), "19", "22")),
+    # The municipal-law ratification starts at printed page 9305.
+    "1989000310": ("https://www.ejustice.just.fgov.be/mopdf/1989/05/30_1.pdf#page=3",
+                   "97a4bc71af5723ac9932a7d59431f0a86120635d84faa9ac3201ae33508ff9dd", ("1", "2", "4")),
+    # The company and securities law starts at printed page 10401.
+    "1989003566": ("https://www.ejustice.just.fgov.be/mopdf/1989/06/09_1.pdf#page=3",
+                   "f1826d9f0c62276177acd3aa8430bb13e0d15fbbc48995f2f36ca2d986f4df7f",
+                   tuple(map(str, range(19, 26)))),
     # The fiscal provisions law starts at printed page 21141. The two
     # columns contain the following cited headings.
     "1989004221": ("https://www.ejustice.just.fgov.be/mopdf/1989/12/29_1.pdf#page=3",
@@ -79,6 +103,9 @@ REVIEWED_PUBLICATIONS = {
     "1989025373": ("https://www.ejustice.just.fgov.be/mopdf/1989/01/04_1.pdf#page=4",
                    "9511111b6863ef4032b503fb3dc4ffee05a47bf0309cb70c6d0d765918e48a09",
                    tuple(map(str, range(1, 10)))),
+    # Article 40 of the Walloon local-government oversight decree, printed page 15490.
+    "1989027942": ("https://www.ejustice.just.fgov.be/mopdf/1989/09/08_1.pdf#page=40",
+                   "462eade62931ee8b66751e425d77d247434ba05cd551c453750053a299149444", ("40",)),
     # Election of the German-speaking Community Council, printed pages 14328–14355.
     "1990000342": ("https://www.ejustice.just.fgov.be/mopdf/1990/07/20_1.pdf#page=28",
                    "94345ffdb6a821e2fe44a63faa1443ab9a2e9173a6ff09074a63a298be2fd895", ("51", "52")),
@@ -88,6 +115,10 @@ REVIEWED_PUBLICATIONS = {
                    "3b19ddc9ba5a138eafee3c8dacce61db8f6024bd99e635be1bf58e562c1062c9",
                    tuple("1 2 3 4 5 6 7 8 9 10 11 12 13 14 16 17 18 22 23 24 25 26 27 28 29 30 31 32 "
                          "34 35 36 37 38".split())),
+    # The law on municipal discipline starts at printed page 12541. Its own
+    # Articles 2 and 3 follow the provisions inserted into the municipal law.
+    "1991000237": ("https://www.ejustice.just.fgov.be/mopdf/1991/06/06_1.pdf#page=5",
+                   "1419613c67bd7b3d397ccf43356fc17f38d6a5171daf1103b38e05579da41ae5", ("2", "3")),
     # The company-law act starts at printed page 16516 and ends after
     # Article 56. Both columns were checked against the cited headings.
     "1991009960": ("https://www.ejustice.just.fgov.be/mopdf/1991/07/26_1.pdf#page=28",
@@ -103,6 +134,9 @@ REVIEWED_PUBLICATIONS = {
     "1991011036": ("https://www.ejustice.just.fgov.be/mopdf/1991/04/11_1.pdf#page=5",
                    "cd47860d58527621f28b7a2b7a8f25a746d116848fb680f73538f788aafa23b8",
                    tuple("1 2 3 5 9 14 16 19 20".split())),
+    # The mine-damage guarantee fund law starts at printed page 12540.
+    "1991011134": ("https://www.ejustice.just.fgov.be/mopdf/1991/06/06_1.pdf#page=4",
+                   "1419613c67bd7b3d397ccf43356fc17f38d6a5171daf1103b38e05579da41ae5", ("1",)),
     # Two distinct Walloon waste amendments, at printed pages 20408 and 25916.
     "1991027418": ("https://www.ejustice.just.fgov.be/mopdf/1991/09/18_1.pdf#page=52",
                    "9035bb4b529a7379ce5d02d9e1534f14ec6560181227395387825845ef839eaa",
@@ -115,6 +149,10 @@ REVIEWED_PUBLICATIONS = {
     "1992009825": ("https://www.ejustice.just.fgov.be/mopdf/1992/08/31_1.pdf#page=2",
                    "c014fb658de98d458129fb740cddace9bf3641c5e4f4c26d04a7f6b7c3167b66",
                    tuple("1 7 9 10 13 15 16 17 21 25 27 29 31 33 40 41 43 44 46 47 48 50 51 54 58".split())),
+    # The apprenticeship amendment starts at printed page 17635.
+    "1992012717": ("https://www.ejustice.just.fgov.be/mopdf/1992/08/07_1.pdf#page=3",
+                   "e3d8c8d026a62e608626ea004853a239ad562da376a1cae7bf8c30ec87247dfa",
+                   tuple("4 5 6 7 8 9 10 13 15 16 21".split())),
     # The child-labour law starts at printed page 18860. Its own headings
     # are distinct from the replacement provisions quoted under Article 1.
     "1992012719": ("https://www.ejustice.just.fgov.be/mopdf/1992/08/28_1.pdf#page=4",
