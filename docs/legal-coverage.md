@@ -121,18 +121,22 @@ automated clients. [Justel robots file](https://www.ejustice.just.fgov.be/robots
 | Source | Distinct ruling records | Search rows |
 |---|---:|---:|
 | Court of Cassation abstracts from TradCAS and Libercas | 9,675 | 19,109 |
-| Constitutional Court published annual catalogs, 1985–2026 | 5,803 | 11,606 |
+| Constitutional Court annual catalogs and press releases, 1985–2026 | 5,803 | 11,617 |
 | Brussels Court of Appeal competition listings | 70 | 134 |
 | Gazette ruling records | 19 | 19 |
 | Council of State judgments with downloadable text via CURIA | 44 | 44 |
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 367,566 rows across legislation and rulings. The
+The local index has 367,577 rows, including 41,365 ruling records. The
 Constitutional Court's annual catalogs match by judgment number, date and ECLI
 across both languages. The index searches descriptions, keywords and available
 dispositions and links to the official decisions. Of the 11,606 language records,
-10,030 have searchable text beyond their title. Cassation
+10,030 have searchable text beyond their title. Eight English and three German
+press summaries add language records for existing judgments. Each release
+was matched to the ruling date and ECLI. The passenger-data rulings 131/2023
+and 135/2019 rank first and second in hybrid searches on that topic in English,
+French and Dutch. Cassation
 results provide abstracts and link to a page in the Court's publication. Of the
 Cassation records, 6,208 have a printed ECLI. The earlier annual volumes use
 dated case numbers. The Council of State entries carry the full searchable

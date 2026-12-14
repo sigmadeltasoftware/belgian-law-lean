@@ -212,6 +212,17 @@ pages as `topic-ID.html` in the same directory, using the `id_rubrique` value as
 the ID. The input checksums list all 21 topics used in the snapshot. The importer
 keeps dated Belgian labour-court citations with a summary and a decision PDF link.
 
+Save the archived English and German summaries using the Court's public
+[press release API](https://en.const-court.be/apis).
+
+```sh
+mkdir -p cache/evidence/court-press
+curl -fsS 'https://en.const-court.be/api/v2/media/press-releases-concerning-judgments?lang=en&withArchive=true' \
+  -o cache/evidence/court-press/press-en.json
+curl -fsS 'https://de.const-court.be/api/v2/media/press-releases-concerning-judgments?lang=de&withArchive=true' \
+  -o cache/evidence/court-press/press-de.json
+```
+
 ```bash
 court_args=()
 for catalog_file in cache/search-court-??-????.json; do
@@ -223,6 +234,8 @@ python3 -m tools.search build \
   --cassation-dir cache/evidence/courts --competition-catalog cache/evidence/courts/competition.zip \
   --council-dir cache/evidence/curia --unia-dir cache/evidence/unia \
   --labour-dir cache/evidence/terra-laboris \
+  --court-press cache/evidence/court-press/press-en.json \
+  --court-press cache/evidence/court-press/press-de.json \
   "${court_args[@]}"
 ```
 
@@ -246,15 +259,17 @@ of Cassation abstracts. The [Belgian Competition Authority catalog](https://www.
 adds Brussels Court of Appeal listings with titles and official links. Entries in that
 catalog can carry the regulator's underlying decision as their text, so the search
 index uses the court listing metadata for those entries.
-The Council of State input contributes the text of the verified judgments. The
+English and German press summaries link to the Court’s press release and share
+the judgment’s ECLI. The Council of State input contributes the text of the verified judgments. The
 Unia input contributes short French case summaries and links to the source records.
 Terra Laboris contributes French summaries and links to the judgment PDFs. Its
 structured dockets can be looked up directly, for example `2024/AM/337`.
 `2015/AB/1.021` and `2015/AB/1021` resolve to the same docket.
 
 Keyword search covers the indexed text. Embedding search ranks titles and court keywords
-across languages. Use
-`--source`, `--language` or `--kind Ruling` to narrow results.
+across languages. In hybrid mode, matches to only some query terms receive
+less weight than complete keyword matches. Use `--source`, `--language`
+or `--kind Ruling` to narrow results.
 `--mode keyword` and `--mode semantic` select one ranking method.
 
 Use `append-rulings` with the same court input flags to add decisions to an existing index,

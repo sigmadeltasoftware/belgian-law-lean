@@ -241,3 +241,41 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Treat dated nonjudicial listings as rulings."
 patch = { file = "tools/search_sources.py", symbol = "unia_documents", find = "not UNIA_COURT.match(name)", replace = "False" }
+
+[[declarations]]
+id = "inv:search:constitutional-press-summary"
+rule = "A Constitutional Court press summary resolves to its exact judgment identity with a release link in the recorded language."
+why = "A translated summary is citable evidence only when the PDF path agrees with the dated judgment number."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "court_press_documents"
+
+[[declarations.proofs]]
+id = "proof:search:constitutional-press-summary"
+test = "tests.test_search.LegalSearch.test_court_press_summary_keeps_its_verified_ruling_and_language"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore an inconsistent long-form release link."
+patch = { file = "tools/search_sources.py", symbol = "court_press_documents", find = 'row["filePath"] != expected_path', replace = "False" }
+
+[[declarations]]
+id = "inv:search:partial-keyword-weight"
+rule = "Partial keyword matches contribute less to hybrid ranking than complete keyword matches, and remain discoverable in keyword mode."
+why = "A weak literal overlap must not drown out strong translated results."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "search"
+
+[[declarations.proofs]]
+id = "proof:search:partial-keyword-weight"
+test = "tests.test_search.LegalSearch.test_partial_keywords_cannot_outweigh_a_strong_translated_match"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Give partial keyword matches the same weight as complete matches."
+patch = { file = "tools/search.py", symbol = "search", find = "else 0.2", replace = "else 1.0" }

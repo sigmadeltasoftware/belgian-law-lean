@@ -1,7 +1,7 @@
 """Read source metadata and cached text for the legal search index."""
 import hashlib
 import json
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 import re
 from urllib.parse import unquote
@@ -34,6 +34,8 @@ def local_documents(args):
 def ruling_documents(args):
     for path in args.court_catalog:
         yield from court_documents(path)
+    for path in args.court_press:
+        yield from court_press_documents(path)
     if args.cassation_dir:
         seen = set()
         for doc in cassation_documents(args.cassation_dir):
@@ -305,6 +307,34 @@ def court_documents(path):
         yield SearchDocument("constitutional-court", number, "", "", row["judgmentDateISO"],
                              "Ruling", lang, f"{number} · {topic}" if topic else number, url, body,
                              row.get("courtVerdict") or "", ecli)
+
+
+def court_press_documents(path):
+    """Keep English and German court summaries tied to a verified press-release path."""
+    rows = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(rows, list) or not rows:
+        raise ValueError(f"{path}: no judgments in the court press catalog")
+    for row in rows:
+        number = re.fullmatch(r"([1-9][0-9]{0,2})/([0-9]{4})", row["nr"])
+        language = re.match(r"/public/([ed])/", row["filePath"])
+        decided = datetime.strptime(row["formatedJudmentDate"], "%d/%m/%Y").date()
+        if not number or not language or decided.year != int(number[2]):
+            raise ValueError(f"{path}: unsupported press release identity {row['nr']}")
+        serial, year = int(number[1]), number[2]
+        filename = f"{year}-{serial:03}"
+        code = language[1]
+        lang = {"e": "en", "d": "de"}[code]
+        expected_path = f"/public/{code}/{year}/{filename}{code}-info.pdf"
+        short_path = f"/press/{serial}/{year}.pdf"
+        if row["filePath"] != expected_path or row["shortPath"] != short_path or row["fileName"] != filename:
+            raise ValueError(f"{path}: inconsistent press release link for {row['nr']}")
+        description = row.get("description") or ""
+        topic = refli.plain(row.get("title") or "".join(description.splitlines()[:1]))
+        title = f"{row['nr']} · {topic}" if topic else row["nr"]
+        yield SearchDocument("constitutional-court", row["nr"], "", "", decided.isoformat(),
+                             "Ruling", lang, title, f"https://{lang}.const-court.be{short_path}",
+                             refli.plain(description), "Constitutional Court press summary",
+                             f"ECLI:BE:GHCC:{year}:ARR.{serial:03}")
 
 
 DUTCH_MONTHS = ("januari", "februari", "maart", "april", "mei", "juni",

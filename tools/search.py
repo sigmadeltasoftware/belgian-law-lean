@@ -139,8 +139,9 @@ def search(connection, query, *, limit=10, kind=None, source=None, language=None
     candidates = max(limit * 5, 40)
     words = tokens(query)
     by_id, keyword_rank = {}, []
+    complete_keyword_count = 0
     if keyword and words:
-        for operator in (" AND ", " OR ") if len(words) > 1 else (" OR ",):
+        for operator in (" AND ", " OR ") if len(words) > 1 else (" AND ",):
             phrase = operator.join(f'"{word}"' for word in words)
             rows = connection.execute(
                 "SELECT d.rowid, d.*, snippet(document_text, 1, '', '', ' … ', 32) AS excerpt "
@@ -153,6 +154,8 @@ def search(connection, query, *, limit=10, kind=None, source=None, language=None
                 if row["rowid"] not in by_id:
                     by_id[row["rowid"]] = dict(row)
                     keyword_rank.append(row["rowid"])
+            if operator == " AND ":
+                complete_keyword_count = len(keyword_rank)
             if len(keyword_rank) >= candidates:
                 break
 
@@ -165,9 +168,12 @@ def search(connection, query, *, limit=10, kind=None, source=None, language=None
         semantic_rank = semantic(query, candidates, allowed)
 
     scores = Counter()
-    for ranking in (keyword_rank, semantic_rank):
-        for rank, rowid in enumerate(ranking, 1):
-            scores[rowid] += 1 / (60 + rank)
+    for rank, rowid in enumerate(keyword_rank, 1):
+        # Partial matches may reflect only a common word or a cross-language homograph.
+        weight = 1.0 if rank <= complete_keyword_count else 0.2
+        scores[rowid] += weight / (60 + rank)
+    for rank, rowid in enumerate(semantic_rank, 1):
+        scores[rowid] += 1 / (60 + rank)
     result = []
     for rowid, _ in scores.most_common(limit):
         hit = by_id.get(rowid)
@@ -200,6 +206,8 @@ def main():
     for command in (build, append):
         command.add_argument("--court-catalog", type=Path, action="append", default=[],
                              help="local Constitutional Court judgment metadata (can be repeated)")
+        command.add_argument("--court-press", type=Path, action="append", default=[],
+                             help="local English or German Constitutional Court press catalog (can be repeated)")
         command.add_argument("--cassation-dir", type=Path, help="directory with extracted Court of Cassation abstracts")
         command.add_argument("--competition-catalog", type=Path, help="competition authority's public ZIP catalog")
         command.add_argument("--council-dir", type=Path, help="Curia case-law page and cached Council of State text")
@@ -218,7 +226,7 @@ def main():
     query.add_argument("--source", choices=("refli", "justel", "codex", "gallilex",
                                            "constitutional-court", "court-of-cassation", "brussels-court-of-appeal",
                                            "council-of-state", "unia", "terra-laboris"))
-    query.add_argument("--language", choices=("fr", "nl"))
+    query.add_argument("--language", choices=("fr", "nl", "en", "de"))
     query.add_argument("--mode", choices=("auto", "hybrid", "semantic", "keyword"), default="auto")
     query.add_argument("--model-dir", type=Path, default=DEFAULT_MODEL)
     commands.add_parser("status", help="show indexed sources and vector availability")
@@ -229,7 +237,7 @@ def main():
             result = build_index(args.db, local_documents(args))
         elif args.command == "append-rulings":
             from tools.search_sources import ruling_documents
-            if not (args.court_catalog or args.cassation_dir or args.competition_catalog
+            if not (args.court_catalog or args.court_press or args.cassation_dir or args.competition_catalog
                     or args.council_dir or args.unia_dir or args.labour_dir):
                 raise ValueError("specify at least one source of rulings")
             result = append_index(args.db, ruling_documents(args))

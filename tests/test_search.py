@@ -1,3 +1,4 @@
+import json
 import sqlite3
 import tempfile
 import unittest
@@ -237,6 +238,57 @@ BAIL
             path.write_text(json.dumps([row]))
             with self.assertRaisesRegex(ValueError, "unsupported judgment identity"):
                 list(court_documents(path))
+
+    def test_court_press_summary_keeps_its_verified_ruling_and_language(self):
+        from tools.search_sources import court_press_documents
+
+        release = {
+            "nr": "131/2023", "formatedJudmentDate": "12/10/2023", "fileName": "2023-131",
+            "filePath": "/public/e/2023/2023-131e-info.pdf", "shortPath": "/press/131/2023.pdf",
+            "title": "The Court rules on the use of passenger data",
+            "description": "Limits on passenger data retention.",
+        }
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "press.json"
+            path.write_text(json.dumps([release]))
+            document, = court_press_documents(path)
+            index = Path(work) / "index.sqlite"
+            build_index(index, [document])
+            with closing(sqlite3.connect(index)) as connection:
+                hit, = search(connection, "ECLI:BE:GHCC:2023:ARR.131", language="en")
+                self.assertEqual(hit["url"], "https://en.const-court.be/press/131/2023.pdf")
+                self.assertEqual(hit["document_type"], "Constitutional Court press summary")
+                self.assertEqual(hit["excerpt"], release["description"])
+                self.assertEqual(search(connection, "passenger retention", language="nl"), [])
+            path.write_text(json.dumps([dict(release, title=None)]))
+            older_release, = court_press_documents(path)
+            self.assertIn(release["description"], older_release.title)
+            path.write_text(json.dumps([dict(release, filePath="/public/e/2023/2023-132e-info.pdf")]))
+            with self.assertRaisesRegex(ValueError, "inconsistent press release link"):
+                list(court_press_documents(path))
+
+    def test_partial_keywords_cannot_outweigh_a_strong_translated_match(self):
+        translated = SearchDocument("constitutional-court", "1/2025", "", "", "2025-01-15", "Ruling",
+                                    "nl", "Verwerking van passagiersgegevens", "https://example.test/a", "")
+        distractor = replace(translated, identifier="2/2025", language="fr", title="Mesure de rétention",
+                             body="Retention", url="https://example.test/b")
+        filler = [replace(translated, identifier=f"{i}/2025", title="Autre décision")
+                  for i in range(3, 25)]
+
+        def semantic(query, limit, allowed):
+            return [rowid for rowid in (1, *range(3, 25), 2) if rowid in allowed][:limit]
+
+        with tempfile.TemporaryDirectory() as work:
+            index = Path(work) / "index.sqlite"
+            build_index(index, [translated, distractor, *filler])
+            with closing(sqlite3.connect(index)) as connection:
+                query = "privacy limits on passenger data retention"
+                hybrid = search(connection, query, kind="Ruling", limit=2, semantic=semantic)
+                self.assertEqual(hybrid[0]["identifier"], translated.identifier)
+                lexical = search(connection, query, kind="Ruling")
+                self.assertEqual(lexical[0]["identifier"], distractor.identifier)
+                combined = search(connection, "retention", kind="Ruling", limit=2, semantic=semantic)
+                self.assertEqual(combined[0]["identifier"], distractor.identifier)
 
     def test_exact_identity_and_ruling_evidence(self):
         law = SearchDocument(
