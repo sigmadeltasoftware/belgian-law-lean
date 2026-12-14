@@ -211,20 +211,21 @@ German-speaking Community records in the March comparison lack an adoption date.
 [Etaamb calendar for March 2024](https://etaamb.openjustice.be/fr/pub/2024/03.html) ·
 [March day audit](../results/coverage/etaamb-2024-03-days.csv)
 
-The wider comparison covers 249 publication dates from June 1997 through
-May 1998 and 143 verified dates across 2025 and 2026. A further 253 dates in
-the recent calendar have unverified listings. A separate set of 144 editions
+The wider comparison covers 843 publication dates from June 1997 through
+September 2000 and 143 verified dates across 2025 and 2026. A further 253 dates
+in the recent calendar have unverified listings. A separate set of 144 editions
 comes from the original publication dates printed on Wallex cards. Across
-these comparisons, Lean adds 1,824 dated acts and 2,053 records with no
-confirmed adoption date. The dated acts include 804 royal decrees, 462 federal
-ministerial decrees, 425 Walloon government orders, 104 Brussels government
-orders, 21 German-speaking Community government orders and eight
-German-speaking Community decrees. The comparison retains 63 records with
-conflicting dates. Search has 4,121 source titles, including the
+these comparisons, Lean adds 3,006 dated acts and 4,526 records with no
+confirmed adoption date. The dated acts include 1,377 royal decrees, 887 federal
+ministerial decrees, 541 Walloon government orders, 156 Brussels government
+orders, 37 German-speaking Community government orders and eight
+German-speaking Community decrees. The comparison retains 119 records with
+conflicting dates. Search has 7,776 source titles, including the
 available Dutch titles in the March 2024 input. For 52 publications, search
 also holds the signed operative text and Lean holds 189 headings from the
 original Gazette editions.
 [1997–98 day audit](../results/coverage/etaamb-1997-06_1998-05-days.csv) ·
+[1998–2000 day audit](../results/coverage/etaamb-1998-06_2000-09-days.csv) ·
 [2025–26 day audit](../results/coverage/etaamb-2025-2026-days.csv) ·
 [Wallex edition audit](../results/coverage/etaamb-wallex-issue-days.csv) ·
 [Identifier comparison](../data/etaamb-orders.csv.gz) ·

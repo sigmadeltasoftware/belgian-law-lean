@@ -3,6 +3,9 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d1997011328 : Doc := ⟨1997011328, 1997011328, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d1997011329 : Doc := ⟨1997011329, 1997011329, "Royal decree", "1997-08-08", true, false, false,
   .leaf⟩
 
@@ -358,6 +361,9 @@ def d1997012770 : Doc := ⟨1997012770, 1997012770, "Royal decree", "1997-11-25"
   .leaf⟩
 
 def d1997012779 : Doc := ⟨1997012779, 1997012779, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d1997012787 : Doc := ⟨1997012787, 1997012787, "Gazette publication", "", false, false, false,
   .leaf⟩
 
 def d1997012788 : Doc := ⟨1997012788, 1997012788, "Gazette publication", "", false, false, false,
@@ -1098,6 +1104,9 @@ def d1997022490 : Doc := ⟨1997022490, 1997022490, "Federal ministerial decree"
 def d1997022492 : Doc := ⟨1997022492, 1997022492, "Gazette publication", "", false, false, false,
   .leaf⟩
 
+def d1997022497 : Doc := ⟨1997022497, 1997022497, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d1997022498 : Doc := ⟨1997022498, 1997022498, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -1492,15 +1501,6 @@ def d1997027712 : Doc := ⟨1997027712, 1997027712, "Wallonia government order",
   .leaf⟩
 
 def d1997027713 : Doc := ⟨1997027713, 1997027713, "Wallonia government order", "1997-12-18", false, false, false,
-  .leaf⟩
-
-def d1997027714 : Doc := ⟨1997027714, 1997027714, "Wallonia government order", "1997-12-18", false, false, false,
-  .leaf⟩
-
-def d1997027715 : Doc := ⟨1997027715, 1997027715, "Wallonia government order", "1997-12-18", false, false, false,
-  .leaf⟩
-
-def d1997027716 : Doc := ⟨1997027716, 1997027716, "Wallonia government order", "1997-12-18", false, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D
