@@ -5,11 +5,11 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,605 resolve to an article, nine to complete article ranges, 59 to a
+14,636 resolve to an article, nine to complete article ranges, 59 to a
 Constitutional Court disposition, and 54 to the passage announcing adjusted
 amounts in one of ten Gazette notices.
 The article total includes 48 links to provisions marked as historical because they were repealed or annulled.
-The remaining 257 relations across 192 publications retain their publication
+The remaining 226 relations across 180 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -189,6 +189,14 @@ and the Brussels institutional reforms.
 [Organ transplantation](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/04/14/21005.pdf#page=1) ·
 [Judicial Code amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/12/31/22113.pdf#page=1) ·
 [Brussels institutional reform](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/05/12/17124.pdf#page=2)
+
+Twelve further Gazette scans verified 31 citations. These include German-speaking
+Community decrees on tertiary education, school financing and budget funds, as
+well as federal and regional amendments on health insurance, social assistance,
+consumer protection and broadcasting.
+[Tertiary education](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/07/18/10094.pdf#page=2) ·
+[School financing](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/12/06/10099.pdf#page=3) ·
+[Budget funds](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/03/19/10019.pdf#page=5)
 
 ## Official catalog comparison
 
