@@ -185,6 +185,29 @@ mutation = "Identify historical ministries by name regardless of the period in w
 patch = { file = "tools/sources/iterata.py", symbol = "historical_ministerial_order", find = 'period[0] <= act_date <= period[1]', replace = "True" }
 
 [[declarations]]
+id = "inv:refli:pre-reform-ministerial-order"
+rule = "A ministerial order with an empty issuer is national when its verified ELI and Gazette dates place the original order before Belgium's first state reform."
+why = "A date and publication identity can establish national jurisdiction for a historic order even when the archive omits its ministry."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/iterata.py"
+symbol = "pre_reform_ministerial_order"
+
+[[declarations.targets]]
+file = "tools/sources/iterata.py"
+symbol = "parse_markdown"
+
+[[declarations.proofs]]
+id = "proof:refli:pre-reform-ministerial-order"
+test = "tests.test_iterata.Archive.test_pre_reform_ministerial_order_requires_original_dated_eli"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow the rule to infer an issuer for an order published after the pre-reform period."
+patch = { file = "tools/sources/iterata.py", symbol = "pre_reform_ministerial_order", find = 'act_date <= published < "1970-01-01"', replace = 'act_date <= published' }
+
+[[declarations]]
 id = "inv:refli:archive-identity"
 rule = "A Markdown record supplies evidence only when its archive filename, declared number and federal source link identify the same publication."
 why = "A false identifier would assign another act's dossier and article labels to a citation."

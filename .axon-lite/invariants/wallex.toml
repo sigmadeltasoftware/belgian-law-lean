@@ -105,7 +105,7 @@ runner = "command"
 command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Reject a public version with a numbered suffix after its effective date."
-patch = { file = "tools/sources/wallex.py", find = '(?:-(?P<part>[1-9]\d*))?', replace = "" }
+patch = { file = "tools/sources/wallex.py", find = '(?:-(?P<part>[1-9]\d*))?', replace = "", symbol = 'ELI_VERSION = r"(?:/\d{4}/\d{2}/\d{2}(?:-(?P<part>[1-9]\d*))?)?"' }
 
 [[declarations]]
 id = "inv:wallex:search-identity"

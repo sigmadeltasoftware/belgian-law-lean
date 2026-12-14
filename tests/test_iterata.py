@@ -95,6 +95,31 @@ title-fr: "Arrêté ministériel fixant les critères (1)"
         self.assertEqual(iterata.parse_markdown(identifier, archive_record.replace(
             "Santé Publique et Famille", "Région wallonne")).kind, "Wallonia ministerial order")
 
+    def test_pre_reform_ministerial_order_requires_original_dated_eli(self):
+        identifier = "1969122001"
+        original = """---
+url: https://www.ejustice.just.fgov.be/eli/arrete/1969/12/20/1969122001/justel
+number: 1969122001
+date: 1969-12-20
+publication: 1969-12-29
+source:
+title-fr: "Arrêté ministériel fixant les tarifs"
+---
+"""
+        unclassified = "Ministerial order, issuer unclassified"
+        self.assertEqual(iterata.parse_markdown(identifier, original).kind, "Federal ministerial decree")
+        for changed in (
+                original.replace("1969-12-29", "1970-01-01"),
+                original.replace("1969-12-29", "1969-12-19"),
+                original.replace("date: 1969-12-20", "date: 1969-12-19"),
+                original.replace("1969-12-29", "1969-02-31"),
+                original.replace("1969-12-29", ""),
+                original.replace("source:", "source: Commission des tarifs"),
+                original.replace("les tarifs", "les tarifs. - Erratum")):
+            self.assertEqual(iterata.parse_markdown(identifier, changed).kind, unclassified, changed)
+        mismatched = original.replace("/1969122001/justel", "/1969122002/justel")
+        self.assertIsNone(iterata.parse_markdown(identifier, mismatched))
+
     def test_gazette_federal_order_requires_its_own_publication_evidence(self):
         identifier = "2024000042"
         royal = """---
