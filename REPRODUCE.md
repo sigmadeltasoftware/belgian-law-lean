@@ -155,11 +155,13 @@ Codex and Gallilex caches. It also reads the verified official publications in
 `data/official-publications.json`.
 
 The [Constitutional Court metadata API](https://fr.const-court.be/apis) supplies
-selected annual judgment lists. Cache each request and space requests out.
+annual judgment lists in French and Dutch. The indexed snapshot covers the
+published catalog from 1985 through 14 December 2026. Cache each request and
+space requests out.
 
 ```sh
 for lang in fr nl; do
-  for year in 1985 2020 2025 2026; do
+  for year in $(seq 1985 2026); do
     target="cache/search-court-$lang-$year.json"
     if [ ! -s "$target" ]; then
       curl -fsSL "https://${lang}.const-court.be/api/v2/juris/judgments?lang=$lang&flat=1&year=$year" \
@@ -197,16 +199,17 @@ in `cache/evidence/unia/`, following its pagination links. Use the filenames
 [search input checksums](results/coverage/search-inputs.sha256) identify the cached
 PDFs and listing pages used for that snapshot.
 
-```sh
+```bash
+court_args=()
+for path in cache/search-court-??-????.json; do
+  court_args+=(--court-catalog "$path")
+done
 python3 -m tools.search build \
   --archive cache/iterata.tar.gz \
   --justel-dir cache/legalize-be/be --codex-cache cache --gallilex-cache cache/gallilex \
   --cassation-dir cache/evidence/courts --competition-catalog cache/evidence/courts/competition.zip \
   --council-dir cache/evidence/curia --unia-dir cache/evidence/unia \
-  --court-catalog cache/search-court-fr-1985.json --court-catalog cache/search-court-nl-1985.json \
-  --court-catalog cache/search-court-fr-2020.json --court-catalog cache/search-court-nl-2020.json \
-  --court-catalog cache/search-court-fr-2025.json --court-catalog cache/search-court-nl-2025.json \
-  --court-catalog cache/search-court-fr-2026.json --court-catalog cache/search-court-nl-2026.json
+  "${court_args[@]}"
 ```
 
 The SQLite index supports exact identifiers and BM25 keyword search immediately.

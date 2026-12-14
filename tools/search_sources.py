@@ -239,10 +239,10 @@ def court_documents(path):
         raise ValueError(f"{path}: no judgments in the court catalog")
     for row in rows:
         number = row["nr"]
-        match = re.fullmatch(r"([0-9]{1,3})(?:/([0-9]{4}))?", number)
+        match = re.fullmatch(r"([0-9]{1,3})(?:/([0-9]{2}|[0-9]{4}))?", number)
         lang = row["pdfLang"]
         year = str(date.fromisoformat(row["judgmentDateISO"]).year)
-        if not match or lang not in {"fr", "nl"} or (match[2] is not None and year != match[2]):
+        if not match or lang not in {"fr", "nl"} or match[2] not in {None, year, year[-2:]}:
             raise ValueError(f"{path}: unsupported judgment identity {number} ({lang})")
         serial = int(match[1])
         filename = f"{year}-{serial:03}"

@@ -154,6 +154,15 @@ timeout_secs = 30
 mutation = "Ignore an inconsistent archive file path."
 patch = { file = "tools/search_sources.py", symbol = "court_documents", find = 'row["filePath"] != f"/public/{lang[0]}/{year}/{filename}{lang[0]}.pdf"', replace = "False" }
 
+[[declarations.proofs]]
+id = "proof:search:constitutional-short-year"
+test = "tests.test_search.LegalSearch.test_constitutional_archive_confirms_two_digit_years"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept a historical serial with a year suffix that contradicts the decision date."
+patch = { file = "tools/search_sources.py", symbol = "court_documents", find = 'match[2] not in {None, year, year[-2:]}', replace = "False" }
+
 [[declarations]]
 id = "inv:search:council-judgment-identity"
 rule = "A Curia record enters Belgian Council of State search only when its judgment header confirms the published number and date."

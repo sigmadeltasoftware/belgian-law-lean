@@ -187,6 +187,23 @@ BAIL
             with self.assertRaisesRegex(ValueError, "inconsistent court link"):
                 list(court_documents(path))
 
+    def test_constitutional_archive_confirms_two_digit_years(self):
+        import json
+        from tools.search_sources import court_documents
+
+        row = {"nr": "25/89", "judgmentDateISO": "1989-12-19", "pdfLang": "fr", "fileName": "1989-025",
+               "filePath": "/public/f/1989/1989-025f.pdf"}
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "court.json"
+            path.write_text(json.dumps([row]))
+            ruling, = court_documents(path)
+            self.assertEqual(ruling.identifier, "25/1989")
+            self.assertEqual(ruling.ecli, "ECLI:BE:GHCC:1989:ARR.025")
+            row["nr"] = "25/90"
+            path.write_text(json.dumps([row]))
+            with self.assertRaisesRegex(ValueError, "unsupported judgment identity"):
+                list(court_documents(path))
+
     def test_exact_identity_and_ruling_evidence(self):
         law = SearchDocument(
             "justel", "2022012345", "2022012345", "2022-03-24/23", "2022-03-24",
