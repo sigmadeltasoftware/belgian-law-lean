@@ -558,17 +558,24 @@ for all five orders.
 [Brussels consultation commissions](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/08/05/113030.pdf#page=1) ·
 [German-speaking Community disability office](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/08/23/10219.pdf#page=1)
 
-The review of older Chrono records recovered 28 numbered Walloon notices
-published from 1990 to 1994. The notices cover 51 catalogue entries because a
+The review of older Chrono records recovered 31 numbered Walloon notices
+published from 1990 to 1994. The notices cover 61 catalogue entries because a
 single Gazette publication can announce several orders. Search includes summaries
 of the planning decisions and the notice establishing the Vallée de la Schwalm
-nature reserve in Bütgenbach.
+nature reserve in Bütgenbach. The printed number `1993027079` identifies the
+grouped notice covering the Ateliers Germain redevelopment, Étalle, Ghislenghien,
+Erquelinnes and Bütgenbach. The catalogue links some of those decisions to
+`1993027061`, the separate Bierset freight notice. The notice `1992027366` also
+includes the 150 kV line between Vieux-Genappe and Braine-l’Alleud and planning
+decisions for Somme-Leuze, Seraing and Villeroux.
 Another six original German-speaking Community scans from 1987 to 1989
 supplied five government orders, one budget decree and 32 verified article
 headings. These six records use the Council of State identifiers until their
 NUMACs can be verified. Search links to the original scans and indexes French
 summaries of their signed provisions.
 [Regional publication audit](../results/coverage/reflex-chrono-1987-1994-regional-additions.csv) ·
+[Grouped notice of 3 March 1993](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/03/03/107179.pdf#page=1) ·
+[Grouped notice of 9 September 1992](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/09/09/2183.pdf#page=1) ·
 [Walloon plans published on 18 October 1991](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/10/18/2094.pdf#page=1) ·
 [German-speaking Community study grants](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/08/20/129360.pdf#page=1) ·
 [German-speaking Community budget decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/04/26/18952.pdf#page=1)
@@ -577,9 +584,17 @@ The historical inventory compares 12,142 entries from 106 available Chrono
 adoption months before 1994. The archive matches 8,622 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 2,705 entries with an archive locator
-and no confirmed title match. Another 433 have no archive locator match and
+and no confirmed title match. Another 429 have no archive locator match and
 190 lack an adoption date, published edition or printed page in the catalogue.
+Original scans identify three additional records already in the archive,
+including the royal decree of 29 July 1988 on collective agreement 19bis.
+The original bovine tuberculosis decree and its erratum also verify the
+publication identity of `1989016107`. The archive records 17 July 1989 as its
+date, while the signature and the erratum give 12 July 1989.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz)
+[Collective agreement decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/09/08/19833.pdf#page=1) ·
+[Bovine tuberculosis decree and signature](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/08/08/17571.pdf#page=1) ·
+[Published erratum](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/09/19/17571e.pdf#page=1)
 
 Five historical federal publications absent from the archive match the Gazette
 numbers and editions identified by Chrono. They include the two Council of
@@ -737,9 +752,16 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 433,998 rows, including 41,365 ruling records. Its semantic
-index uses overlapping passages from 39,655 rulings with searchable body text.
+The local index has 434,001 rows, including 41,365 ruling records. Its semantic
+index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
+An English semantic query about when waste-transport obligations begin returned
+Council of State judgment 241274 first and showed the French passage discussing
+when the waste was loaded. An English query about wind turbine noise returned
+judgment 241141 second with a passage on acoustic power and wind speed.
+[Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
+[Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
+
 The Gallilex input contributes 27,765 cards, of which 13,691 have searchable
 keywords, expressions or themes. The excerpts for those cards show the
 publisher's topic metadata. The Constitutional Court's annual catalogs match
@@ -748,9 +770,9 @@ across both languages. The index searches descriptions, keywords and available
 dispositions and links to the official decisions. Of the 11,606 language records,
 10,030 have searchable text beyond their title. Eight English and three German
 press summaries add language records for existing judgments. Each release
-was matched to the ruling date and ECLI. The passenger-data rulings 131/2023
-and 135/2019 rank first and second in hybrid searches on that topic in English,
-French and Dutch. Cassation
+was matched to the ruling date and ECLI. Test queries about passenger data
+retention in English, French and Dutch returned rulings 131/2023 and 135/2019
+in the top two results. Cassation
 results provide abstracts and link to a page in the Court's publication. Of the
 Cassation records, 6,208 have a printed ECLI. The earlier annual volumes use
 dated case numbers. The Council of State entries carry the full searchable
