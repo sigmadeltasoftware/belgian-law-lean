@@ -558,8 +558,8 @@ for all five orders.
 [Brussels consultation commissions](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/08/05/113030.pdf#page=1) ·
 [German-speaking Community disability office](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/08/23/10219.pdf#page=1)
 
-The review of older Chrono records recovered 24 numbered Walloon notices
-published from 1990 to 1994. The notices cover 46 catalogue entries because a
+The review of older Chrono records recovered 28 numbered Walloon notices
+published from 1990 to 1994. The notices cover 51 catalogue entries because a
 single Gazette publication can announce several orders. Search includes summaries
 of the planning decisions and the notice establishing the Vallée de la Schwalm
 nature reserve in Bütgenbach.
@@ -576,8 +576,8 @@ summaries of their signed provisions.
 The historical inventory compares 12,142 entries from 106 available Chrono
 adoption months before 1994. The archive matches 8,622 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
-NUMAC and date for another 70. There are 2,705 entries with an archive locator
-and no confirmed title match. Another 451 have no archive locator match and
+NUMAC and date for another 85. There are 2,705 entries with an archive locator
+and no confirmed title match. Another 433 have no archive locator match and
 190 lack an adoption date, published edition or printed page in the catalogue.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz)
 
@@ -737,7 +737,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 433,994 rows, including 41,365 ruling records. Its semantic
+The local index has 433,998 rows, including 41,365 ruling records. Its semantic
 index uses overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 The Gallilex input contributes 27,765 cards, of which 13,691 have searchable

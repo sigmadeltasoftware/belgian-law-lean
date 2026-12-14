@@ -81,7 +81,19 @@ def d1993027357 : Doc := ⟨1993027357, 1993027357, "Gazette notice", "1993-07-0
 def d1993027442 : Doc := ⟨1993027442, 1993027442, "Gazette notice", "1993-07-15", false, false, false,
   .leaf⟩
 
+def d1993027444 : Doc := ⟨1993027444, 1993027444, "Gazette notice", "1993-07-29", false, false, false,
+  .leaf⟩
+
+def d1993027446 : Doc := ⟨1993027446, 1993027446, "Gazette notice", "1993-07-29", false, false, false,
+  .leaf⟩
+
 def d1993027447 : Doc := ⟨1993027447, 1993027447, "Gazette notice", "1993-07-29", false, false, false,
+  .leaf⟩
+
+def d1993027449 : Doc := ⟨1993027449, 1993027449, "Gazette notice", "1993-07-29", false, false, false,
+  .leaf⟩
+
+def d1993027500 : Doc := ⟨1993027500, 1993027500, "Gazette notice", "1993-09-09", false, false, false,
   .leaf⟩
 
 def d1994027055 : Doc := ⟨1994027055, 1994027055, "Gazette notice", "1993-12-09", false, false, false,
