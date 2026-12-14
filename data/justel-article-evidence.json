@@ -389,6 +389,31 @@
     ]
   },
   {
+    "identifier": "1981000637",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1981/04/28_1.pdf#page=18",
+    "sha256": "610d2275aceaf65520dddec24fc617f895a3b5d2b30a7c7a4c218f94613c9c50",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "1981000637",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1981/04/28_1.pdf#page=19",
+    "sha256": "610d2275aceaf65520dddec24fc617f895a3b5d2b30a7c7a4c218f94613c9c50",
+    "articles": [
+      "2"
+    ]
+  },
+  {
+    "identifier": "1981001652",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1981/09/15_1.pdf#page=15",
+    "sha256": "fe035c1c7b94430edb1bd2997c9d23ddc4dc813510c76b0ee473e6186d96b2c4",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "1982000421",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1982/03/25/29845.pdf#page=2",
     "sha256": "7792ddeabc6ae4142c88d8403a0c2c20263d74269bb0f1b57a413666e89ce2d0",
@@ -1933,6 +1958,18 @@
     }
   },
   {
+    "identifier": "1990014162",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/28/10916.pdf#page=1",
+    "sha256": "ff00a92c8db4ad2a7c27201b8318b62a744bf73353af42017c8ac4c0bc9d6e4d",
+    "articles": [
+      "unique"
+    ],
+    "aliases": {
+      "1": "unique",
+      "2": "unique"
+    }
+  },
+  {
     "identifier": "1990014221",
     "url": "https://www.ejustice.just.fgov.be/mopdf/1990/11/08_1.pdf#page=4",
     "sha256": "3b19ddc9ba5a138eafee3c8dacce61db8f6024bd99e635be1bf58e562c1062c9",
@@ -2041,11 +2078,38 @@
     ]
   },
   {
+    "identifier": "1990021171",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/08/01/24057.pdf#page=6",
+    "sha256": "500c94c7a865722603557621af9bd43f3224dcf246d58cc899da2b03866d925b",
+    "articles": [
+      "12"
+    ]
+  },
+  {
     "identifier": "1990022102",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/03/09/7649.pdf#page=1",
     "sha256": "872eddfdbae8a4f329d8b8c0d42dc9906d9397feb8797df6cf087adc30516888",
     "articles": [
       "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1990022355",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/10/03/17092.pdf#page=1",
+    "sha256": "fe3ea3b5da2c01ee727e661d7a0ff745ac9820df8bb3e309d2a894e42bfe7ed5",
+    "articles": [
+      "unique"
+    ],
+    "aliases": {
+      "1": "unique"
+    }
+  },
+  {
+    "identifier": "1990025162",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/08/8025.pdf#page=1",
+    "sha256": "efae003518b462f8ff69346144439ccc9d0d90b73242354829c709651aeadcb6",
+    "articles": [
       "2"
     ]
   },
@@ -3502,6 +3566,14 @@
     ]
   },
   {
+    "identifier": "1994009415",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/05/14/10541.pdf#page=2",
+    "sha256": "03284a483d2c61d65d7f825797db26af7ddda159a3151f22d9096fc25454eeb1",
+    "articles": [
+      "3"
+    ]
+  },
+  {
     "identifier": "1994010183",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/01/01/3669.pdf#page=1",
     "sha256": "999ed357985a6d6dcaae7079d42723670af0b3a63540498fef5ea499ed26031f",
@@ -3524,6 +3596,23 @@
     "articles": [
       "1",
       "3"
+    ]
+  },
+  {
+    "identifier": "1994014262",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/11/29/4434.pdf#page=2",
+    "sha256": "d3ff9a0d3775a2d542dabc6676c12430743b84fbef682b1c649afbd2ecba163e",
+    "articles": [
+      "3"
+    ],
+    "citation_aliases": [
+      {
+        "host": "1968031601",
+        "dossier": "1994-11-21/33",
+        "kind": "AR",
+        "cited": "32",
+        "article": "3"
+      }
     ]
   },
   {
@@ -3582,6 +3671,14 @@
       "7",
       "8",
       "10"
+    ]
+  },
+  {
+    "identifier": "1994027282",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/05/25/483.pdf#page=1",
+    "sha256": "cdd92ecbbacd32fb7743e0e48575234b276ac749c542541afefe3c3f49c21182",
+    "articles": [
+      "1"
     ]
   },
   {
@@ -3649,6 +3746,14 @@
     "sha256": "152b32b09807853c40d14e093b5800d5fd9380148f319f74c37e8711a1dc63ac",
     "articles": [
       "6"
+    ]
+  },
+  {
+    "identifier": "1997012015",
+    "url": "https://www.dekamer.be/FLWB/PDF/49/1722/49K1722001.pdf#page=56",
+    "sha256": "16b847759e34234a3c82b946db6348ab72d42f4613aa36f4d919bf55adbb78c7",
+    "historical_articles": [
+      "15"
     ]
   },
   {

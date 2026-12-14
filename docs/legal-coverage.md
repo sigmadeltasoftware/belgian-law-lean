@@ -12,11 +12,11 @@ the year as 2108. [Archive revision](https://github.com/hypered/iterata-md/tree/
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,775 resolve to an article, nine to complete article ranges, 59 to a
+14,788 resolve to an article, nine to complete article ranges, 59 to a
 Constitutional Court disposition, and 54 to the passage announcing adjusted
 amounts in one of twelve Gazette notices.
-The article total includes 51 links to provisions marked as historical because they were repealed or annulled.
-The remaining 81 relations across 67 publications retain their publication
+The article total includes 52 links to provisions marked as historical because they were repealed or annulled.
+The remaining 68 relations across 57 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -59,6 +59,16 @@ notice supplies the table cited by four notes in the 2013 programme law.
 [Registration Code](https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1939.pdf#page=737) ·
 [Civilian war pensions judgment](https://fr.const-court.be/public/f/2024/2024-010f.pdf#page=5) ·
 [Public pension indexation notice](https://etaamb.openjustice.be/fr/avis_n2019042902.html#document_text)
+
+The original April and September 1981 Gazette issues verified four links
+to employment contract and customs amendments. Seven later Gazette acts and
+a parliamentary record verified nine more. The 1990 maritime transport law
+contains a single article with two paragraphs. Article 3 of the 1994 breath
+testing order supplies the effective date for the amendments listed in that
+article, including the cited Article 32 of the underlying amending law.
+[Employment contracts amendment](https://www.ejustice.just.fgov.be/mopdf/1981/04/28_1.pdf#page=18) ·
+[Customs amendment](https://www.ejustice.just.fgov.be/mopdf/1981/09/15_1.pdf#page=15) ·
+[Breath testing order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/11/29/4434.pdf#page=2)
 
 A contemporary legal reprint identifies Articles 1, 3 and 7 of the
 14 December 1984 royal decree on employment-contract remuneration. The
