@@ -124,10 +124,11 @@ of missing acts. [Justel search](https://www.ejustice.just.fgov.be/cgi_wet/rech.
 [DGLex](https://ostbelgienlive.be/desktopdefault.aspx/tabid-6055/) ·
 [Wallex scope](https://wallex.wallonie.be/home/que-contient-wallex.html)
 
-The exact-identifier sample covered 79 records. The frozen mirror already
+The exact-identifier sample covered 80 records. The frozen mirror already
 contained all 13 sampled Wallex orders, all 40 sampled German-speaking Community
-orders and decrees, one royal decree from the Gazette, and 22 of 25 records
-from the Brussels regional budget and accounting list. The remaining three
+orders and decrees from Justel, one DGLex ministerial order, one royal decree
+from the Gazette, and 22 of 25 records from the Brussels regional budget and
+accounting list. The remaining three
 Brussels orders are included in Lean and the local search index with Gazette
 links and independently verified headings. The sample is scoped to the listed
 sources and search pages. [Identifier-level results](../results/coverage/official-identifier-sample.csv) ·
@@ -149,12 +150,16 @@ edition's publication coverage and cannot establish historical Justel or
 Wallex completeness. [NUMAC-level comparison](../results/coverage/gazette-2026-12-11.csv) ·
 [Official Gazette edition](https://www.ejustice.just.fgov.be/mopdf/2026/12/11_1.pdf)
 
-The public Wallex search returned 84 publications classified by Wallex as
-Walloon government orders promulgated between 1 January and 14 December 2026.
-Each card supplied a distinct Gazette identifier, and Lex Iterata contained
-all 84. The collector splits capped date ranges and keeps legacy records
-whose cards lack a Gazette identifier. The wider historical comparison
-remains open. [Wallex search](https://wallex.wallonie.be/home/recherche.html) ·
+The public Wallex search enumerated 7,714 distinct records classified as
+Walloon government orders promulgated between 1 January 1980 and 14 December
+2026. The earliest result is dated 30 December 1981. The inventory records
+Wallex IDs and listing links. It reflects the Wallex editorial scope.
+The separate 2026 check matched all 84 records for that year by Gazette
+identifier and promulgation date in Lex Iterata. The remaining 7,630 historical
+records are undergoing identifier-level comparison. Legacy cards without a
+Gazette identifier remain in the comparison.
+[Wallex search](https://wallex.wallonie.be/home/recherche.html) ·
+[1980–2026 Wallex record inventory](../results/coverage/wallex-order-records-1980-2026.csv.gz) ·
 [2026 identifier-level comparison](../results/coverage/wallex-orders-2026.csv)
 
 A complete Justel overlap count still needs an official inventory with a

@@ -92,3 +92,20 @@ class Catalog(unittest.TestCase):
         self.assertEqual(wallex.catalog_status(act, "2026009166", {"2026009166": "2026-12-04"}), "unverified-date")
         self.assertEqual(wallex.catalog_status(act, "2026009166", {}), "absent")
         self.assertEqual(wallex.catalog_status(act, "", {}), "without-numac")
+
+    def test_unavailable_listing_has_its_own_status(self):
+        from contextlib import redirect_stderr
+        from io import StringIO
+
+        from tools.fetch import FetchError
+
+        act = wallex.Act(str(UUID(int=1)), date(2026, 12, 3), "/sites/wallex/contents/acts/143/143610/1")
+        url = wallex.BASE + "/fr" + act.path + ".listing.html.ajax"
+
+        def missing(url):
+            raise FetchError("listing returned 404")
+
+        log = StringIO()
+        with redirect_stderr(log):
+            self.assertEqual(wallex.compare_order(act, url, missing, {}), ("", "", "", "listing-error"))
+        self.assertIn("listing returned 404", log.getvalue())

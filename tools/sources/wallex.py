@@ -7,12 +7,13 @@ from datetime import date, datetime, timedelta
 from http.cookiejar import CookieJar
 from pathlib import Path
 import re
+import sys
 from urllib.parse import urlsplit, urlencode
 from urllib.request import HTTPCookieProcessor, Request, build_opener
 from uuid import UUID
 from zoneinfo import ZoneInfo
 
-from tools.fetch import Fetcher
+from tools.fetch import FetchError, Fetcher
 from tools.sources import refli
 
 
@@ -90,6 +91,15 @@ def catalog_status(act, numac, local_dates):
     return "present" if local_dates[numac] == act.day.isoformat() else "unverified-date"
 
 
+def compare_order(act, listing, get_text, local_dates):
+    try:
+        numac, title, source = listing_identity(act, get_text(listing))
+    except (FetchError, ValueError) as error:
+        print(f"{act.uid}: {error}", file=sys.stderr, flush=True)
+        return "", "", "", "listing-error"
+    return numac, title, source, catalog_status(act, numac, local_dates)
+
+
 def open_session():
     opener = build_opener(HTTPCookieProcessor(CookieJar()))
     primed = False
@@ -130,14 +140,15 @@ def main():
     records = enumerate_orders(search, args.first, args.through)
     print(f"{len(records)} Wallex order records, {args.first} through {args.through}", flush=True)
     rows = []
-    for act in records:
+    for number, act in enumerate(records, 1):
         listing = f"{BASE}/fr{act.path}.listing.html.ajax"
         if args.list_only:
-            rows.append((act.uid, act.day, listing, "", "", "", "unresolved"))
-            continue
-        numac, title, source = listing_identity(act, client.get_text(listing))
-        status = catalog_status(act, numac, local_dates)
-        rows.append((act.uid, act.day, listing, numac, title, source, status))
+            details = ("", "", "", "unresolved")
+        else:
+            details = compare_order(act, listing, client.get_text, local_dates)
+            if number % 100 == 0:
+                print(f"{number}/{len(records)} Wallex listings checked", flush=True)
+        rows.append((act.uid, act.day, listing, *details))
     args.out.parent.mkdir(parents=True, exist_ok=True)
     temporary = args.out.with_suffix(args.out.suffix + ".tmp")
     with temporary.open("w", encoding="utf-8", newline="") as stream:

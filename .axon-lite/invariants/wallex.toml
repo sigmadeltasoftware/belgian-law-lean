@@ -77,3 +77,22 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Count identifier matches even when the promulgation date is unknown or different."
 patch = { file = "tools/sources/wallex.py", symbol = "catalog_status", find = "local_dates[numac] == act.day.isoformat()", replace = "True" }
+
+[[declarations]]
+id = "inv:wallex:listing-errors"
+rule = "A failed Wallex listing is recorded as a retrieval error and cannot count as a missing publication."
+why = "A record can remain in the official index when its current listing is unavailable."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/wallex.py"
+symbol = "compare_order"
+
+[[declarations.proofs]]
+id = "proof:wallex:listing-errors"
+test = "tests.test_wallex.Catalog.test_unavailable_listing_has_its_own_status"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Report a missing publication when its Wallex card could not be verified."
+patch = { file = "tools/sources/wallex.py", symbol = "compare_order", find = '"listing-error"', replace = '"absent"' }

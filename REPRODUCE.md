@@ -170,8 +170,16 @@ python3 -m tools.sources.wallex --from 2026-01-01 --through 2026-12-14 \
 The report matches each Wallex ELI identifier and promulgation date against
 the frozen Lex Iterata catalog. Legacy cards and unverified dates remain
 in the report for review. Supply `--list-only` for record counts across a wider date range.
-The collector caches requests so an interrupted run can be resumed with the
-same arguments. [Wallex search](https://wallex.wallonie.be/home/recherche.html)
+The collector caches successful requests so an interrupted run can resume
+with the same arguments. Failed downloads are retried on rerun. Unexpected
+listing markup stays in the comparison for review. [Wallex search](https://wallex.wallonie.be/home/recherche.html)
+
+```sh
+python3 -m tools.sources.wallex --through 2026-12-14 --list-only \
+  --out cache/wallex-order-records-1980-2026.csv
+gzip -n -c cache/wallex-order-records-1980-2026.csv \
+  > results/coverage/wallex-order-records-1980-2026.csv.gz
+```
 
 ## Local search index
 
