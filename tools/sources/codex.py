@@ -105,7 +105,7 @@ def load(f, doc_ids: list, deep_ids: list, progress=None) -> Snapshot:
         stated[id(store)] += len(rels)
         for r in rels:
             first = store.setdefault((r.rid, r.host, r.host_ver), r)
-            if first is not r and r.target == r.host == first.target and r.rtype != first.rtype:
+            if store is doc_rels and first is not r and r.target == r.host == first.target and r.rtype != first.rtype:
                 mirrors += 1
 
     for n, sid in enumerate(doc_ids):

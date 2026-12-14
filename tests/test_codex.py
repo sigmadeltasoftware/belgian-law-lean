@@ -217,6 +217,17 @@ class Load(unittest.TestCase):
         s = codex.load(FakeFetcher(replies), [1018092], [])
         self.assertEqual((s.source_doc_rels, s.self_mirrors), (5, 0), "a page overlap must still fail the guard")
 
+    def test_article_relation_mirror_is_not_a_document_mirror(self):
+        """self_mirrors is added to the document count only; an article view must not enter it."""
+        replies = replies_for_load()
+        rels = fx("artrels_1018092.json")
+        own = dict(rels["ResultatenLijst"][0], WetgevingDocumentId=1018092, Id=1099998)
+        rels["ResultatenLijst"] = rels["ResultatenLijst"] + [own, dict(own, RelatieType="Gewijzigd bij", RelatieTypeId=6)]
+        rels["TotaalAantal"] = len(rels["ResultatenLijst"])
+        replies[f"{B}/WetgevingDocument/1018092/ArtikelversieRelaties?take=500&skip=0"] = rels
+        s = codex.load(FakeFetcher(replies), [1018092], [])
+        self.assertEqual(s.self_mirrors, 0)
+
     def test_other_repeat_is_not_a_mirror(self):
         replies = replies_for_load()
         doubled = fx("docrels_1018092.json")
