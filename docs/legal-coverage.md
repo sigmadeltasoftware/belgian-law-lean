@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,324 resolve to an article, 59 to a Constitutional Court disposition, and
+14,343 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 41 links to provisions marked as historical because they were repealed or annulled.
-The remaining 547 relations across 287 publications retain their publication
+The remaining 528 relations across 280 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -126,6 +126,14 @@ decree, which the Council of State annulled in 1994.
 [1990 maritime employment amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/10/10/10952.pdf#page=1) ·
 [1991 decree and annulment note](https://refli.be/fr/lex/1991022306) ·
 [1992 immigration amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/07/15/6155.pdf#page=2)
+
+Seven more Gazette scans verified 19 citations in the economic-expansion,
+public-sector contributions, social security, Antarctic protection, urgent
+leave, worker representation and Flemish water protection amendments.
+[Economic-expansion law](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1985/09/12/24845.pdf#page=1) ·
+[Urgent-leave law](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/07/10/10654.pdf#page=1) ·
+[Flemish water protection decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/07/04/16258.pdf#page=1) ·
+[All article evidence](../data/justel-article-evidence.json)
 
 ## Official catalog comparison
 

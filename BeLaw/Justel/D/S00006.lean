@@ -54,11 +54,11 @@ def d1991011134 : Doc := ⟨1991011134, 1991011134, "Law", "1991-04-25", false, 
 def d1991011416 : Doc := ⟨1991011416, 1991011416, "Law", "1991-01-11", false, false, false,
   .leaf⟩
 
-def d1991012322 : Doc := ⟨1991012322, 1991012322, "Order", "1991-05-21", false, false, false,
-  .leaf⟩
+def d1991012322 : Doc := ⟨1991012322, 1991012322, "Order", "1991-05-21", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d1991012429 : Doc := ⟨1991012429, 1991012429, "Law", "1991-05-29", false, false, false,
-  .leaf⟩
+def d1991012429 : Doc := ⟨1991012429, 1991012429, "Law", "1991-05-29", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d1991013081 : Doc := ⟨1991013081, 1991013081, "Law", "1991-01-02", false, false, false,
   .leaf⟩

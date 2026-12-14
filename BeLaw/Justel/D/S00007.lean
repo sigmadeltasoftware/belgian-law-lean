@@ -67,8 +67,8 @@ def d1992031284 : Doc := ⟨1992031284, 1992031284, "Brussels ordinance", "1992-
 def d1992033077 : Doc := ⟨1992033077, 1992033077, "German-speaking Community decree", "1992-03-23", false, false, false,
   .leaf⟩
 
-def d1992035609 : Doc := ⟨1992035609, 1992035609, "Flanders decree", "1992-07-01", false, false, false,
-  .leaf⟩
+def d1992035609 : Doc := ⟨1992035609, 1992035609, "Flanders decree", "1992-07-01", false, true, false,
+  .node (.node .leaf ⟨"article", "2", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d1992035725 : Doc := ⟨1992035725, 1992035725, "Flanders decree", "1992-05-20", false, false, false,
   .leaf⟩
