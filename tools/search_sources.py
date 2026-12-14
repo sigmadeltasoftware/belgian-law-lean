@@ -109,17 +109,19 @@ def wallex_documents(manifest, directory, archive=None):
     for row in rows:
         url, numac, day = row["url"], row["numac"], row["date"]
         path = url.removeprefix(wallex.BASE)
-        eli = wallex.ELI.fullmatch(path)
+        archive_match = row.get("archive_match") is True
+        eli = wallex.ELI.fullmatch(path) or (wallex.SPLIT_ELI.fullmatch(path) if archive_match else None)
         legacy = wallex.LEGACY.fullmatch(path) or wallex.LOCAL_ELI.fullmatch(path)
         part = row.get("part")
         if (not url.startswith(wallex.BASE) or not re.fullmatch(refli.IDENTIFIER, numac)
-                or (eli and (eli[4], "-".join(eli.groups()[:3])) != (numac, day))
+                or (eli and ("-".join(eli.groups()[:3]) != day or (eli[4] != numac and not archive_match)))
                 or part != (eli["part"] if eli else None)
                 or not (eli or legacy)):
             raise ValueError(f"{manifest}: inconsistent Wallex order link for {numac}")
-        if legacy and archive_orders is None:
+        requires_archive = bool(legacy) or archive_match
+        if requires_archive and archive_orders is None:
             if archive is None:
-                raise ValueError(f"{manifest}: legacy Wallex orders require the Lex Iterata archive")
+                raise ValueError(f"{manifest}: Wallex orders with alternate locators require the Lex Iterata archive")
             wanted = {(item["date"], wallex_legacy.order_title(item["title"])) for item in rows}
             archive_orders = wallex_legacy.archive_orders(archive, wanted)
         identifier = f"{numac}-{part}" if part else numac
@@ -130,7 +132,7 @@ def wallex_documents(manifest, directory, archive=None):
         html = raw.decode("utf-8")
         if WALLEX_CANONICAL.findall(html) != [url]:
             raise ValueError(f"{path}: Wallex canonical URL differs from the manifest")
-        if legacy:
+        if requires_archive:
             identified, _, _, _ = wallex_legacy.resolve_legacy(day, row["title"], url, html, archive_orders)
             if identified != numac:
                 raise ValueError(f"{path}: Wallex page does not confirm the Gazette identity")

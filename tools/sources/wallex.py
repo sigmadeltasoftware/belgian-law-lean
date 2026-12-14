@@ -34,6 +34,7 @@ ELI_VERSION = r"(?:/\d{4}/\d{2}/\d{2}(?:-(?P<part>[1-9]\d*))?)?"
 LOCAL_NUMBER = r"(?:1111111111|0000\d{6})"
 ELI = re.compile(ELI_PREFIX + f"(?!{LOCAL_NUMBER}(?:/|$))({refli.IDENTIFIER})" + ELI_VERSION)
 LOCAL_ELI = re.compile(ELI_PREFIX + rf"(\d{{1,9}}|{LOCAL_NUMBER})" + ELI_VERSION)
+SPLIT_ELI = re.compile(ELI_PREFIX + r"(\d{4}/\d{6})" + ELI_VERSION)
 LEGACY = re.compile(r"/(?:sites/wallex/)?contents/acts/(\d+/\d+)(?:/\d+)?\.html")
 TITLE_LINK = re.compile(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>(.*?)</a>', re.S)
 

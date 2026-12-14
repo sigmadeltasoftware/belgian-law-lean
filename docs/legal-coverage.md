@@ -424,6 +424,11 @@ confirms one. [Local Wallex records](../data/wallex-local-orders.json) ·
 [Disputed-number audit](../results/coverage/wallex-disputed-numbers.csv.gz) ·
 [Lean Wallex counts](../results/wallex/counts.json)
 
+Eight other Wallex orders have searchable provisions under a corrected
+Gazette number. The archive confirms each title, adoption date, Gazette
+edition and printed page. The search result preserves the original Wallex
+version link. [Corrected Gazette numbers](../results/coverage/wallex-corrected-numbers.csv)
+
 The Refli namespace now includes 16,995 historical article headings across
 1,281 Walloon orders.
 Each heading comes from a verified Wallex page that explicitly identifies the

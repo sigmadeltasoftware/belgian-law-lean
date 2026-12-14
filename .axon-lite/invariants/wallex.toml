@@ -213,7 +213,7 @@ patch = { file = "tools/sources/wallex.py", symbol = "listing_identity", find = 
 
 [[declarations]]
 id = "inv:wallex:legacy-search-identity"
-rule = "The search index attaches legacy Wallex provisions only to the NUMAC independently confirmed by the page and the archive."
+rule = "The search index attaches Wallex provisions from legacy or corrected locators only to the NUMAC independently confirmed by the page and the archive."
 why = "A manifest identifier alone cannot identify a Wallex page whose URL uses a local record number."
 category = "behavioral"
 

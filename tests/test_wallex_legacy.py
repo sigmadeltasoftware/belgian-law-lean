@@ -112,6 +112,21 @@ class LegacyWallex(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Gazette identity"):
                 list(wallex_documents(manifest, root, archive))
 
+            for locator in (wrong, "1982/000149"):
+                version = f"https://wallex.wallonie.be/eli/arrete/1981/12/30/{locator}/1982/01/28"
+                version_html = html.replace(source, version)
+                digest = hashlib.sha256(version_html.encode()).hexdigest()
+                corrected = {**row, "url": version, "sha256": digest, "archive_match": True}
+                manifest.write_text(json.dumps([corrected]), encoding="utf-8")
+                (root / f"{numac}.html").write_text(version_html, encoding="utf-8")
+                document, = wallex_documents(manifest, root, archive)
+                self.assertEqual((document.numac, document.url, document.body),
+                                 (numac, version, "Cellules provisoires."))
+                manifest.write_text(json.dumps([{**corrected, "numac": wrong}]), encoding="utf-8")
+                (root / f"{wrong}.html").write_text(version_html, encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "Gazette identity"):
+                    list(wallex_documents(manifest, root, archive))
+
     def test_title_matching_ignores_only_archive_notes_and_walloon_executive_wording(self):
         title = "Arrêté de l'Exécutif régional wallon portant règlement du fonctionnement"
         short = "Arrêté de l'Exécutif portant règlement du fonctionnement"

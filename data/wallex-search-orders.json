@@ -14680,5 +14680,69 @@
     "url": "https://wallex.wallonie.be/eli/arrete/2025/12/18/2025009904/2026/01/01",
     "title": "Arrêté du Gouvernement wallon portant et modifiant diverses dispositions en matière d'emploi et de formation pour les matières visées à l'article 138 de la Constitution",
     "sha256": "1b6dfa5c41bdffb4507a12a4d6f81c6d97e9f377b8efe551d0c1bee00cc587ed"
+  },
+  {
+    "numac": "1999027401",
+    "date": "1999-03-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/03/17/1999A27401/1999/03/17",
+    "title": "Arrêté du Gouvernement wallon concernant l'Agence pour les investisseurs étrangers en Wallonie - Office for Foreign Investors in Wallonia, en abrégé « OFI » et confiant une mission déléguée à la s.a. SOWAGEP",
+    "sha256": "fdaec6b86c787266954f6545dae21a5421be9c9c62f5bed993fe2aa615a7909b",
+    "archive_match": true
+  },
+  {
+    "numac": "2004201390",
+    "date": "2004-05-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/05/06/2000201390/2004/05/31",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté de l'Exécutif régional wallon du 22 avril 1993 relatif au plan de tir pour la chasse au cerf",
+    "sha256": "d8d98804b2a808049310d1a0f6ef0db31f77501b139d5a11c274dc82090cd55d",
+    "archive_match": true
+  },
+  {
+    "numac": "1984023619",
+    "date": "1984-02-21",
+    "url": "https://wallex.wallonie.be/eli/arrete/1984/02/21/2021031919/2021/09/01",
+    "title": "Arrêté de l'Exécutif régional wallon relatif à la protection des escargots comestibles indigènes",
+    "sha256": "abf6aa350a1499422badf7b8c8d0b54dfe9bd646b2cfdb5459fe679fe5d6a2db",
+    "archive_match": true
+  },
+  {
+    "numac": "2001027001",
+    "date": "2000-12-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/12/07/2000027001/2001/03/01",
+    "title": "Arrêté du Gouvernement wallon fixant l'établissement et les conditions d'octroi d'un titre de transport gratuit pour les personnes de 65 ans et plus sur le réseau des sociétés de transport en commun de la Région wallonne",
+    "sha256": "b543ac04041fdb22c10f5dd51b3cb869c63950304b3adc9f035cee4e8c3f89bd",
+    "archive_match": true
+  },
+  {
+    "numac": "2002027007",
+    "date": "2001-12-13",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/12/13/2001027007/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'introduction de l'euro en ce qui concerne les transports, la mobilité et l'énergie",
+    "sha256": "2e94fd38ca8b0d423e17f40e6e60f81854f84d317b5b38dae23e50c0cb95d0d9",
+    "archive_match": true
+  },
+  {
+    "numac": "2004052750",
+    "date": "2004-05-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/05/27/2004202861/2004/07/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux modalités d'application du régime d'aide dans le secteur des semences",
+    "sha256": "9619df708101e2fb639d3f8b65398b6eefa7eaa3ff3ece3dbe4d509db07faf16",
+    "archive_match": true
+  },
+  {
+    "numac": "2005027001",
+    "date": "2004-12-09",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/12/09/2004027001/2009/10/01",
+    "title": "Arrêté du Gouvernement wallon portant exécution du décret du 18 décembre 2003 relatif aux établissements d'hébergement touristique",
+    "sha256": "6b0bd52cc33a4e2e42429de615660fe7d7d95de0d1e5bdad90858a620460013f",
+    "archive_match": true
+  },
+  {
+    "numac": "2006203070",
+    "date": "2006-09-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/2006/09/07/2006/203070/2006/10/07",
+    "title": "Arrêté du Gouvernement wallon modifiant le décret du 10 avril 2003 relatif aux incitants financiers à la formation des travailleurs occupés par les entreprises ainsi que son arrêté d'exécution du 1er avril 2004",
+    "sha256": "623397501783992efc7fd06feb27529135d960f4a86df0062d56687c9c8cde61",
+    "archive_match": true
   }
 ]
