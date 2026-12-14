@@ -3,6 +3,30 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d1994031131 : Doc := ⟨1994031131, 1994031131, "Order", "1994-03-18", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
+
+def d1994031140 : Doc := ⟨1994031140, 1994031140, "Brussels order", "1994-03-23", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "N1", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "N2", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N3", 8, 0, true, [], 0⟩ .leaf))⟩
+
+def d1994031141 : Doc := ⟨1994031141, 1994031141, "Brussels order", "1993-09-30", false, false, false,
+  .leaf⟩
+
+def d1994031143 : Doc := ⟨1994031143, 1994031143, "Brussels ordinance", "1994-03-17", false, false, false,
+  .leaf⟩
+
+def d1994031147 : Doc := ⟨1994031147, 1994031147, "Brussels order", "1994-03-23", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
+
+def d1994031148 : Doc := ⟨1994031148, 1994031148, "Brussels order", "1994-03-31", false, false, false,
+  .leaf⟩
+
+def d1994031150 : Doc := ⟨1994031150, 1994031150, "Brussels order", "1994-02-10", false, false, false,
+  .leaf⟩
+
+def d1994031151 : Doc := ⟨1994031151, 1994031151, "Brussels order", "1994-02-24", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
+
 def d1994031152 : Doc := ⟨1994031152, 1994031152, "Brussels order", "1994-02-24", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
@@ -1506,29 +1530,5 @@ def d1994036483 : Doc := ⟨1994036483, 1994036483, "Flanders order", "1993-09-0
 
 def d1994036484 : Doc := ⟨1994036484, 1994036484, "Flanders order", "1993-07-07", false, false, false,
   .leaf⟩
-
-def d1994036487 : Doc := ⟨1994036487, 1994036487, "Flanders order", "1993-10-13", false, false, false,
-  .leaf⟩
-
-def d1994036488 : Doc := ⟨1994036488, 1994036488, "Flanders order", "1993-07-29", false, false, false,
-  .leaf⟩
-
-def d1994036489 : Doc := ⟨1994036489, 1994036489, "Flanders order", "1993-09-17", false, false, false,
-  .leaf⟩
-
-def d1994036490 : Doc := ⟨1994036490, 1994036490, "Flanders order", "1993-09-17", false, false, false,
-  .leaf⟩
-
-def d1994036491 : Doc := ⟨1994036491, 1994036491, "Flanders order", "1993-11-10", false, true, false,
-  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
-
-def d1994036492 : Doc := ⟨1994036492, 1994036492, "Flanders order", "1993-09-15", false, true, false,
-  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
-
-def d1994036493 : Doc := ⟨1994036493, 1994036493, "Flanders order", "1993-10-13", false, true, false,
-  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
-
-def d1994036494 : Doc := ⟨1994036494, 1994036494, "Flanders order", "1993-11-24", false, true, false,
-  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 end BeLaw.Refli.D

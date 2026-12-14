@@ -374,6 +374,19 @@ Chrono selects acts for their relevance to the Council of State's work.
 [November comparison](../results/coverage/reflex-chrono-2026-11.csv) ·
 [Chrono scope](https://belgiquelex.be/fr/conseil-detat-reflex-partie-chrono/)
 
+The twelve 1994 Chrono listings include 1,482 records in the executive and
+German-speaking Community categories audited here. A unique local match by
+adoption date, Gazette edition and printed page was found for 1,441 records.
+Reviewing the other 41 yielded ten Walloon orders, one grouped Walloon notice,
+one signed Brussels order and four federal decrees or extracts recovered by
+Chrono identifier. The Walloon notice `1994027614` covers two planning orders.
+The two Wallex records published under `1994027492` keep their separate local
+identifiers. The Brussels and two signed federal orders supply nine article headings.
+[1994 comparison](../results/coverage/reflex-chrono-1994-comparison.csv.gz) ·
+[Reviewed records](../results/coverage/reflex-chrono-1994-reviewed.csv) ·
+[Brussels hospital cooperation order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/05/27/9106.pdf#page=1) ·
+[Grouped planning notice](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/11/26/1909.pdf#page=1)
+
 The original Gazette scans in Chrono also supplied four historical Brussels
 government orders and one German-speaking Community government order absent
 from the frozen archive. Lean includes their 19 signed article headings.

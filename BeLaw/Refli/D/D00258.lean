@@ -3,6 +3,36 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d2004200699 : Doc := ⟨2004200699, 2004200699, "French Community government order", "2004-01-21", false, false, false,
+  .leaf⟩
+
+def d2004200701 : Doc := ⟨2004200701, 2004200701, "Royal decree", "2004-07-15", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
+
+def d2004200706 : Doc := ⟨2004200706, 2004200706, "Federal ministerial decree", "2004-04-05", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
+
+def d2004200707 : Doc := ⟨2004200707, 2004200707, "Federal ministerial decree", "2004-04-05", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
+
+def d2004200708 : Doc := ⟨2004200708, 2004200708, "Federal ministerial decree", "2004-04-05", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
+
+def d2004200709 : Doc := ⟨2004200709, 2004200709, "Federal ministerial decree", "2004-04-05", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
+
+def d2004200710 : Doc := ⟨2004200710, 2004200710, "Federal ministerial decree", "2004-04-05", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
+
+def d2004200711 : Doc := ⟨2004200711, 2004200711, "Federal ministerial decree", "2004-04-05", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
+
+def d2004200716 : Doc := ⟨2004200716, 2004200716, "Royal decree", "2004-04-12", true, false, false,
+  .leaf⟩
+
+def d2004200717 : Doc := ⟨2004200717, 2004200717, "Royal decree", "2004-04-12", true, false, false,
+  .leaf⟩
+
 def d2004200718 : Doc := ⟨2004200718, 2004200718, "Royal decree", "2004-04-12", true, false, false,
   .leaf⟩
 
@@ -1475,36 +1505,6 @@ def d2004201862 : Doc := ⟨2004201862, 2004201862, "Royal decree", "2004-07-04"
   .leaf⟩
 
 def d2004201863 : Doc := ⟨2004201863, 2004201863, "Royal decree", "2004-06-16", true, false, false,
-  .leaf⟩
-
-def d2004201864 : Doc := ⟨2004201864, 2004201864, "Royal decree", "2004-06-23", true, false, false,
-  .leaf⟩
-
-def d2004201865 : Doc := ⟨2004201865, 2004201865, "Royal decree", "2004-07-04", true, false, false,
-  .leaf⟩
-
-def d2004201866 : Doc := ⟨2004201866, 2004201866, "Royal decree", "2004-06-23", true, false, false,
-  .leaf⟩
-
-def d2004201867 : Doc := ⟨2004201867, 2004201867, "Royal decree", "2004-06-16", true, false, false,
-  .leaf⟩
-
-def d2004201868 : Doc := ⟨2004201868, 2004201868, "Royal decree", "2004-06-16", true, false, false,
-  .leaf⟩
-
-def d2004201869 : Doc := ⟨2004201869, 2004201869, "Royal decree", "2004-06-23", true, false, false,
-  .leaf⟩
-
-def d2004201870 : Doc := ⟨2004201870, 2004201870, "Royal decree", "2004-06-16", true, false, false,
-  .leaf⟩
-
-def d2004201871 : Doc := ⟨2004201871, 2004201871, "Royal decree", "2004-06-16", true, false, false,
-  .leaf⟩
-
-def d2004201872 : Doc := ⟨2004201872, 2004201872, "Royal decree", "2004-06-16", true, false, false,
-  .leaf⟩
-
-def d2004201873 : Doc := ⟨2004201873, 2004201873, "Royal decree", "2004-06-23", true, false, false,
   .leaf⟩
 
 end BeLaw.Refli.D

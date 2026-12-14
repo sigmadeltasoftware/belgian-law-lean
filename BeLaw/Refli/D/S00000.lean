@@ -18,4 +18,10 @@ def d1992022500 : Doc := ⟨1992022500, 1992022500, "Federal ministerial decisio
 def d1993015109 : Doc := ⟨1993015109, 1993015109, "Royal decree", "1993-06-14", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
+def d1994027614 : Doc := ⟨1994027614, 1994027614, "Gazette notice", "1994-09-15", false, false, false,
+  .leaf⟩
+
+def d1994031222 : Doc := ⟨1994031222, 1994031222, "Brussels government order", "1994-05-19", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
+
 end BeLaw.Refli.D
