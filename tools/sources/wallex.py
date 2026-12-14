@@ -82,6 +82,14 @@ def listing_identity(act, html):
     raise ValueError(f"{act.uid}: inconsistent Wallex listing link {href}")
 
 
+def catalog_status(act, numac, local_dates):
+    if not numac:
+        return "without-numac"
+    if numac not in local_dates:
+        return "absent"
+    return "present" if local_dates[numac] == act.day.isoformat() else "unverified-date"
+
+
 def open_session():
     opener = build_opener(HTTPCookieProcessor(CookieJar()))
     primed = False
@@ -110,7 +118,9 @@ def main():
     parser.add_argument("--list-only", action="store_true", help="collect Wallex record IDs without fetching cards")
     args = parser.parse_args()
     client = Fetcher(args.cache, min_interval=2, opener=open_session())
-    local_ids = {row.identifier for row in refli.read_catalog(args.catalog).entries} if not args.list_only else set()
+    local_dates = {} if args.list_only else {
+        row.identifier: row.date for row in refli.read_catalog(args.catalog).entries
+    }
 
     def search(first, last):
         fields = {**SCOPE, "searchKeyword": "", "promulgationDate": "range",
@@ -126,7 +136,7 @@ def main():
             rows.append((act.uid, act.day, listing, "", "", "", "unresolved"))
             continue
         numac, title, source = listing_identity(act, client.get_text(listing))
-        status = "present" if numac in local_ids else "absent" if numac else "without-numac"
+        status = catalog_status(act, numac, local_dates)
         rows.append((act.uid, act.day, listing, numac, title, source, status))
     args.out.parent.mkdir(parents=True, exist_ok=True)
     temporary = args.out.with_suffix(args.out.suffix + ".tmp")

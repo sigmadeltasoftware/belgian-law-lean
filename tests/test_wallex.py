@@ -84,3 +84,11 @@ class Catalog(unittest.TestCase):
             save(url.replace(numac, "2026004597"))
             with self.assertRaisesRegex(ValueError, "canonical"):
                 list(wallex_documents(path, root))
+
+    def test_catalog_overlap_requires_the_gazette_number_and_date(self):
+        day = date(2026, 12, 3)
+        act = wallex.Act(str(UUID(int=1)), day, "/sites/wallex/contents/acts/143/143610/1")
+        self.assertEqual(wallex.catalog_status(act, "2026009166", {"2026009166": "2026-12-03"}), "present")
+        self.assertEqual(wallex.catalog_status(act, "2026009166", {"2026009166": "2026-12-04"}), "unverified-date")
+        self.assertEqual(wallex.catalog_status(act, "2026009166", {}), "absent")
+        self.assertEqual(wallex.catalog_status(act, "", {}), "without-numac")

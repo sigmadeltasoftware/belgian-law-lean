@@ -58,3 +58,22 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Ignore the canonical Wallex URL in the cached document."
 patch = { file = "tools/search_sources.py", symbol = "wallex_documents", find = "WALLEX_CANONICAL.findall(html) != [url]", replace = "False" }
+
+[[declarations]]
+id = "inv:wallex:catalog-overlap"
+rule = "A Wallex order counts as present in the frozen catalog only when the Gazette identifier and promulgation date agree."
+why = "A Wallex ELI can contain a local order number, and an unresolved identifier or conflicting date needs review."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/wallex.py"
+symbol = "catalog_status"
+
+[[declarations.proofs]]
+id = "proof:wallex:catalog-overlap"
+test = "tests.test_wallex.Catalog.test_catalog_overlap_requires_the_gazette_number_and_date"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Count identifier matches even when the promulgation date is unknown or different."
+patch = { file = "tools/sources/wallex.py", symbol = "catalog_status", find = "local_dates[numac] == act.day.isoformat()", replace = "True" }

@@ -167,9 +167,9 @@ python3 -m tools.sources.wallex --from 2026-01-01 --through 2026-12-14 \
   --out results/coverage/wallex-orders-2026.csv
 ```
 
-The report matches the Gazette number in each Wallex ELI against the frozen
-Lex Iterata catalog. Legacy cards without a Gazette number remain in the
-report. Supply `--list-only` for record counts across a wider date range.
+The report matches each Wallex ELI identifier and promulgation date against
+the frozen Lex Iterata catalog. Legacy cards and unverified dates remain
+in the report for review. Supply `--list-only` for record counts across a wider date range.
 The collector caches requests so an interrupted run can be resumed with the
 same arguments. [Wallex search](https://wallex.wallonie.be/home/recherche.html)
 
