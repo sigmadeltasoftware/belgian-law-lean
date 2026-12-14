@@ -31,8 +31,9 @@ BRUSSELS = ZoneInfo("Europe/Brussels")
 ACT_PATH = re.compile(r"/sites/wallex/contents/acts/(\d+/\d+)(?:/\d+)?")
 ELI_PREFIX = r"/eli/arrete/(\d{4})/(\d{2})/(\d{2})/"
 ELI_VERSION = r"(?:/\d{4}/\d{2}/\d{2})?"
-ELI = re.compile(ELI_PREFIX + f"({refli.IDENTIFIER})" + ELI_VERSION)
-LOCAL_ELI = re.compile(ELI_PREFIX + r"(\d{1,9})" + ELI_VERSION)
+LOCAL_NUMBER = r"(?:1111111111|0000\d{6})"
+ELI = re.compile(ELI_PREFIX + f"(?!{LOCAL_NUMBER}(?:/|$))({refli.IDENTIFIER})" + ELI_VERSION)
+LOCAL_ELI = re.compile(ELI_PREFIX + rf"(\d{{1,9}}|{LOCAL_NUMBER})" + ELI_VERSION)
 LEGACY = re.compile(r"/(?:sites/wallex/)?contents/acts/(\d+/\d+)(?:/\d+)?\.html")
 TITLE_LINK = re.compile(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>(.*?)</a>', re.S)
 

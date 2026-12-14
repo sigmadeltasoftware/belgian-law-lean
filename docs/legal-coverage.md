@@ -233,6 +233,16 @@ join the seven 2026 orders whose searchable provisions also came from Wallex.
 [Historical comparison](../results/coverage/wallex-legacy-first-450.csv) ·
 [Wallex search manifest](../data/wallex-search-orders.json)
 
+Some Wallex links use `1111111111` or a zero-padded local identifier. The
+comparison keeps these as locators. Wallex gives `1992202272` for the 9 April
+1992 dangerous-waste order, while the Council of State links its original
+Gazette publication, page 14244, to `1992027257`. The PCB and PCT order on the
+same day has a Wallex placeholder and the Gazette identifier `1992027263`.
+Both original publications already have searchable text.
+[Wallex dangerous-waste order](https://wallex.wallonie.be/eli/arrete/1992/04/09/1992202272/1992/06/23) ·
+[Chrono dangerous-waste record](http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=2163&lang=fr) ·
+[Chrono PCB and PCT record](http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=2164&lang=fr)
+
 ## Local ruling search
 
 | Source | Distinct ruling records | Search rows |

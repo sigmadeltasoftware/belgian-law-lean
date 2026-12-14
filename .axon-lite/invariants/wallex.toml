@@ -118,7 +118,7 @@ patch = { file = "tools/sources/wallex_legacy.py", symbol = "resolve_legacy", fi
 
 [[declarations]]
 id = "inv:wallex:local-eli"
-rule = "A short internal identifier in a Wallex ELI is retained as a locator without assigning it as a Gazette number."
+rule = "Short identifiers, zero-padded local identifiers and the shared Wallex placeholder serve only as locators."
 why = "The public catalog uses the same URL structure for some pre-NUMAC orders as it uses for Gazette identifiers."
 category = "behavioral"
 

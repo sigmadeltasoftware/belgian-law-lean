@@ -116,5 +116,10 @@ class Catalog(unittest.TestCase):
         path = "/eli/arrete/1984/09/19/19840246/2021/03/11"
         card = f'<div class="legal-text-status"><a href="{path}">Arrêté</a></div>'
         self.assertEqual(wallex.listing_identity(act, card), ("", "Arrêté", wallex.BASE + path))
+        for local_number in ("1111111111", "0000027127"):
+            local_path = path.replace("19840246", local_number)
+            details = wallex.listing_identity(act, card.replace(path, local_path))
+            self.assertEqual(details, ("", "Arrêté", wallex.BASE + local_path))
+            self.assertEqual(wallex.catalog_status(act, details[0], {}), "without-numac")
         with self.assertRaisesRegex(ValueError, "inconsistent"):
             wallex.listing_identity(act, card.replace("/09/19/", "/09/20/"))
