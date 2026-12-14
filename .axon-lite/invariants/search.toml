@@ -320,7 +320,7 @@ category = "behavioral"
 
 [[declarations.targets]]
 file = "tools/search.py"
-symbol = "refresh_gallilex"
+symbol = "refresh_metadata"
 
 [[declarations.proofs]]
 id = "proof:search:gallilex-refresh-identity"
@@ -329,7 +329,7 @@ runner = "command"
 command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Allow the refresh to attach new information to a changed title or source URL."
-patch = { file = "tools/search.py", symbol = "refresh_gallilex", find = " or row[1:4] != (doc.title, doc.date, doc.url)", replace = "" }
+patch = { file = "tools/search.py", symbol = "refresh_metadata", find = " or row[1:4] != (doc.title, doc.date, doc.url)", replace = "" }
 
 [[declarations]]
 id = "inv:search:codex-gazette-link"

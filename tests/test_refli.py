@@ -293,16 +293,23 @@ class Coverage(unittest.TestCase):
             wallex_headings("1992025226", page.replace("21595", "21596"), metadata)
 
     def test_gazette_mirror_only_accepts_the_signed_numbered_text(self):
-        from tools.sources.article_evidence import etaamb_headings
+        from tools.sources.article_evidence import etaamb_headings, etaamb_signed_act
 
         page = """<meta name="DC.Identifier" content="2007011174">
 <main><div id="document_text" ><div class="document_text">
 <p>Rapport au Roi : <span class="p_article">Art. 7.</span></p>
-<p>Nous avons arrêté et arrêtons : <span class="p_article">Article 1er.</span>Texte.
+<p>Nous avons arrêté et arrêtons : <span class="p_article">Article 1er.</span>
+Texte <span class="link"><span class="linktitle">applicable</span><span class="list">
+<span class="listtitle">Documentation annexe</span><span class="close">fermer</span></span></span>.
 <span class="p_article">Art. 2.</span>Texte.</p>
 <p>Donné à Bruxelles, le 21 avril 2007.</p>
 <p>Annexe : <span class="p_article">Art. 3.</span></p></div></div></main>"""
         self.assertEqual(etaamb_headings("2007011174", page), ("1", "2"))
+        signed = etaamb_signed_act("2007011174", page)
+        self.assertIn("Texte applicable.", signed.body)
+        self.assertNotIn("Documentation annexe", signed.body)
+        self.assertNotIn("Rapport au Roi", signed.body)
+        self.assertNotIn("Donné à Bruxelles", signed.body)
         self.assertEqual(etaamb_headings("2007011174", page.replace("Art. 2.", "Art. 5.")), ())
         with self.assertRaisesRegex(ValueError, "publication identifier"):
             etaamb_headings("2007011175", page)

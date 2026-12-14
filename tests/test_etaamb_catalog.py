@@ -1,7 +1,9 @@
 import unittest
 from dataclasses import replace
 import csv
+from contextlib import closing
 import gzip
+import hashlib
 import json
 import sqlite3
 import tempfile
@@ -78,10 +80,10 @@ class PublicCatalog(unittest.TestCase):
                 writer.writerow(vars(publication))
                 writer.writerow(dict(vars(publication), numac="2024001233", kind="recrutement", title="",
                                      url=publication.url.replace(publication.numac, "2024001233")))
-            with sqlite3.connect(database) as db:
+            with closing(sqlite3.connect(database)) as db, db:
                 db.execute("CREATE TABLE documents (numac TEXT, date TEXT, source TEXT)")
             etaamb_catalog.write_comparison([catalog], database, previous)
-            with sqlite3.connect(database) as db:
+            with closing(sqlite3.connect(database)) as db, db:
                 db.execute("INSERT INTO documents VALUES (?, ?, 'wallex')", (publication.numac, publication.date))
             etaamb_catalog.write_comparison([catalog], database, expanded, previous=previous)
             self.assertEqual(list(etaamb_catalog.compared_publications(expanded)),
@@ -101,6 +103,27 @@ class PublicCatalog(unittest.TestCase):
                 {"identifier": publication.numac, "url": "https://example.test/archived",
                  "sha256": "a" * 64, "historical_articles": ["2"]},
             ]))
-            etaamb_catalog.generate_lean(comparison, root, historical_evidence=evidence)
+            etaamb_catalog.generate_lean(comparison, root, historical_evidence=evidence,
+                                        signed_evidence=root / "signed.json")
             text = (root / "BeLaw/Etaamb/D/D00000.lean").read_text()
             self.assertIn('⟨"article", "2", 1, 0, false, [], 0⟩', text)
+
+    def test_signed_copy_has_the_same_editions_and_checksummed_articles(self):
+        publication, = etaamb_catalog.day_publications(listing(), DAY, "fr")
+        html = f'''<meta name="DC.Identifier" content="{publication.numac}">
+        <meta property="og:url" content="{publication.url}">
+        <script>{{"legislationDate": "{publication.date}", "datePublished": "{publication.published}"}}</script>
+        <h1 class="doc_title">{publication.title}</h1>
+        <main><div id="document_text"><p>Le Roi arrête :
+        <span class="p_article">Article 1er.</span> Le comité est créé.</p>
+        <p>Donné à Bruxelles, le 31 janvier 2024.</p></div></main>'''
+        raw = html.encode("utf-8")
+        evidence = {"identifier": publication.numac, "date": publication.date, "published": publication.published,
+                    "url": publication.url, "sha256": hashlib.sha256(raw).hexdigest(), "articles": ["1"]}
+        result = etaamb_catalog.verified_signed_copy(publication, evidence, raw)
+        self.assertIn("Le comité est créé.", result.body)
+        with self.assertRaisesRegex(ValueError, "checksum"):
+            etaamb_catalog.verified_signed_copy(publication, evidence, raw + b" ")
+        wrong = raw.replace(b"2024-03-01", b"2024-03-05")
+        with self.assertRaisesRegex(ValueError, "identity"):
+            etaamb_catalog.verified_signed_copy(publication, dict(evidence, sha256=hashlib.sha256(wrong).hexdigest()), wrong)

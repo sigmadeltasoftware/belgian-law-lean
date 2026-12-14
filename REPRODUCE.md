@@ -206,7 +206,7 @@ python3 -m tools.sources.refli
 
 The public [Etaamb publication calendar](https://etaamb.openjustice.be/fr/index.html)
 supplies Gazette metadata for dated publication cards. The collector verifies
-the number, publication date and per-type counts against each listing. This
+the number, publication date and per-type counts against each listing. These
 commands reproduce the frozen comparison after the other sources have been
 indexed.
 
@@ -231,8 +231,20 @@ python3 -m tools.sources.etaamb_catalog generate data/etaamb-orders.csv.gz
 The collector also writes a day audit with page checksums. The
 `--allow-incomplete` option preserves verified cards when other calendar
 dates cannot be verified. Search reads the frozen comparison in builds and
-publication appends. The Lean namespace stores the additional publication
-records without article headings.
+publication appends. The Lean namespace stores additional publications and
+their verified headings when available.
+
+For signed Gazette text, save the source URLs from
+`data/etaamb-signed-texts.json` as `cache/evidence/etaamb-orders/<NUMAC>.html`.
+Search checks the checksum, printed dates, title and article headings before
+adding the text between the enacting clause and the signatures. Refresh an
+existing search index with the following command. Pass the same
+`--etaamb-text-dir` option to `build` or `append-publications` when creating
+their rows.
+
+```sh
+python3 -m tools.search refresh-etaamb --etaamb-text-dir cache/evidence/etaamb-orders
+```
 
 The search index uses the pinned Iterata archive, the Justel Markdown clone and the
 Codex and Gallilex caches. It also reads the verified official publications in

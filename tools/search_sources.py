@@ -25,7 +25,7 @@ def local_documents(args):
         yield from (document for document in official_documents(args.official_publications)
                     if document.identifier not in archived)
     if args.etaamb_catalog.is_file():
-        yield from etaamb_documents(args.etaamb_catalog)
+        yield from etaamb_documents(args.etaamb_catalog, args.etaamb_text_dir, args.etaamb_signed_evidence)
     if args.justel_dir:
         yield from justel_documents(args.justel_dir)
     if args.codex_cache:
@@ -74,14 +74,19 @@ def official_documents(path):
                              kind, "fr", row.title, row.url, row.body, document_type)
 
 
-def etaamb_documents(path):
+def etaamb_documents(path, text_directory=None, signed_evidence=etaamb_catalog.SIGNED_EVIDENCE):
+    evidence = etaamb_catalog.read_signed_evidence(signed_evidence) if text_directory else {}
     for row in etaamb_catalog.compared_publications(path):
         publication = row.publication
         if row.status in {"new-order", "new-undated"}:
             dated = row.status == "new-order"
+            body = ""
+            if dated and publication.language == "fr" and (signed := evidence.get(publication.numac)):
+                raw = (text_directory / f"{publication.numac}.html").read_bytes()
+                body = etaamb_catalog.verified_signed_copy(publication, signed, raw).body
             yield SearchDocument("etaamb", publication.numac, publication.numac, "", publication.date,
                                  "Legislation" if dated else "Other", publication.language,
-                                 publication.title, publication.url, "",
+                                 publication.title, publication.url, body,
                                  row.category if dated else "Undated Gazette publication")
 
 

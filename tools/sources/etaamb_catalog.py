@@ -9,6 +9,7 @@ from datetime import date, datetime
 import gzip
 import hashlib
 import io
+import json
 from pathlib import Path
 import re
 import sqlite3
@@ -19,6 +20,7 @@ from tools.sources.refli import Entry, IDENTIFIER, WALLEX_ARTICLE_EVIDENCE, clas
 
 
 HOST = "https://etaamb.openjustice.be"
+SIGNED_EVIDENCE = Path("data/etaamb-signed-texts.json")
 CARD = re.compile(r'<a href="(' + re.escape(HOST) + r'/(fr|nl)/[^"/]+_n(' + IDENTIFIER
                   + r')\.html)" class="doclink day_list">(.*?)</a>', re.S)
 TYPE_COUNT = re.compile(r'<li><a href="#[^"]+">(.*?) \(([1-9][0-9]*)\)</a></li>')
@@ -153,6 +155,47 @@ def compared_publications(path):
             yield Comparison(publication, category, status)
 
 
+def read_signed_evidence(path):
+    evidence = {}
+    if path.is_file():
+        for row in json.loads(path.read_text(encoding="utf-8")):
+            number, articles = row["identifier"], tuple(row["articles"])
+            if (not re.fullmatch(IDENTIFIER, number) or number in evidence
+                    or not re.fullmatch(r"[a-f0-9]{64}", row["sha256"]) or not articles
+                    or (articles != ("unique",) and articles != tuple(map(str, range(1, len(articles) + 1))))):
+                raise ValueError(f"{path}: invalid signed article evidence for {number}")
+            evidence[number] = row
+    return evidence
+
+
+def verify_signed_locator(publication, evidence):
+    if (publication.language != "fr" or
+            (publication.numac, publication.date, publication.published, publication.url) !=
+            (evidence["identifier"], evidence["date"], evidence["published"], evidence["url"])):
+        raise ValueError(f"{publication.url}: inconsistent signed publication locator")
+
+
+def verified_signed_copy(publication, evidence, raw):
+    from tools.sources.article_evidence import etaamb_signed_act
+
+    verify_signed_locator(publication, evidence)
+    if hashlib.sha256(raw).hexdigest() != evidence["sha256"]:
+        raise ValueError(f"{publication.url}: source checksum differs")
+    page = re.sub(r"[\udc80-\udcff]", lambda match: bytes([ord(match[0]) - 0xDC00]).decode("cp1252", "replace"),
+                  raw.decode("utf-8", "surrogateescape"))
+    canonical = re.findall(r'<meta property="og:url" content="([^"]+)"', page)
+    adopted = re.findall(r'"legislationDate"\s*:\s*"([^"]+)"', page)
+    published = re.findall(r'"datePublished"\s*:\s*"([^"]+)"', page)
+    title = re.search(r'<h1 class="doc_title">(.*?)</h1>', page, re.S)
+    if (canonical != [publication.url] or adopted != [publication.date] or published != [publication.published]
+            or not title or folded(plain(title[1])) != folded(publication.title)):
+        raise ValueError(f"{publication.url}: signed publication identity differs")
+    signed = etaamb_signed_act(publication.numac, page)
+    if signed is None or signed.headings != tuple(evidence["articles"]) or not signed.body:
+        raise ValueError(f"{publication.url}: signed text does not confirm the reviewed article headings")
+    return signed
+
+
 def write_comparison(catalogs, database, output, *, previous=None):
     existing = defaultdict(set)
     with closing(sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True)) as connection:
@@ -183,12 +226,14 @@ def write_comparison(catalogs, database, output, *, previous=None):
     print(dict(Counter(row.status for row in comparisons if row.publication.language == "fr")))
 
 
-def generate_lean(comparison, output, *, historical_evidence=WALLEX_ARTICLE_EVIDENCE):
+def generate_lean(comparison, output, *, historical_evidence=WALLEX_ARTICLE_EVIDENCE, signed_evidence=SIGNED_EVIDENCE):
     from tools.generate import write_all
     from tools.records import Snapshot
 
     documents, editions = {}, []
     archived = read_article_evidence(historical_evidence) if historical_evidence.is_file() else {}
+    signed = read_signed_evidence(signed_evidence)
+    wallex_articles = signed_articles = 0
     for row in compared_publications(comparison):
         publication = row.publication
         if row.status not in {"new-order", "new-undated"} or publication.language != "fr":
@@ -196,7 +241,16 @@ def generate_lean(comparison, output, *, historical_evidence=WALLEX_ARTICLE_EVID
         kind = row.category if row.status == "new-order" else "Gazette publication"
         entry = Entry(publication.numac, publication.date, kind, publication.authority)
         reviewed = archived.get(publication.numac) if row.status == "new-order" else None
-        document = entry.document(historical_articles=reviewed.historical_articles if reviewed else ())
+        original = signed.get(publication.numac) if row.status == "new-order" else None
+        historical = reviewed.historical_articles if reviewed else ()
+        if original:
+            verify_signed_locator(publication, original)
+            signed_articles += len(original["articles"])
+            wallex_articles += len(set(historical) - set(original["articles"]))
+            historical = tuple(dict.fromkeys((*original["articles"], *historical)))
+        else:
+            wallex_articles += len(historical)
+        document = entry.document(historical_articles=historical)
         documents[entry.sid] = replace(document, source="etaamb", title=publication.title)
         editions.append(publication.published)
     if not documents:
@@ -205,7 +259,7 @@ def generate_lean(comparison, output, *, historical_evidence=WALLEX_ARTICLE_EVID
     results = output / "results/etaamb"
     results.mkdir(parents=True, exist_ok=True)
     counts = write_all(snapshot, output, results, docs_per_module=500,
-                       extra={"wallex_historical_articles": sum(len(doc.nodes) for doc in documents.values())})
+                       extra={"wallex_historical_articles": wallex_articles, "gazette_signed_articles": signed_articles})
     print(f"Etaamb: {counts['documents_with_data']:,} additional identifiers")
 
 
@@ -274,6 +328,7 @@ def main():
     generate.add_argument("comparison", type=Path)
     generate.add_argument("--out", type=Path, default=Path("."))
     generate.add_argument("--historical-evidence", type=Path, default=WALLEX_ARTICLE_EVIDENCE)
+    generate.add_argument("--signed-evidence", type=Path, default=SIGNED_EVIDENCE)
     args = parser.parse_args()
     if args.action == "collect":
         if (args.dates_file and (args.start or args.through)
@@ -285,7 +340,8 @@ def main():
     elif args.action == "compare":
         write_comparison(args.catalog, args.db, args.out, previous=args.previous)
     else:
-        generate_lean(args.comparison, args.out, historical_evidence=args.historical_evidence)
+        generate_lean(args.comparison, args.out, historical_evidence=args.historical_evidence,
+                      signed_evidence=args.signed_evidence)
 
 
 if __name__ == "__main__":

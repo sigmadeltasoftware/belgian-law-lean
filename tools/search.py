@@ -16,6 +16,7 @@ DEFAULT_INDEX = Path("cache/search.sqlite")
 DEFAULT_MODEL = Path("cache/search-model")
 DEFAULT_PUBLICATIONS = Path("data/official-publications.json")
 DEFAULT_ETAAMB = Path("data/etaamb-orders.csv.gz")
+DEFAULT_ETAAMB_SIGNED = Path("data/etaamb-signed-texts.json")
 KINDS = ("Legislation", "Ruling", "Gazette notice", "Other")
 EXACT = re.compile(r"(?:[0-9]{4}[0-9A-Z]{6}|[0-9]{4}-[0-9]{2}-[0-9]{2}/[0-9A-Z]+|[0-9]{4}/[A-Z]{1,4}/[0-9]+|"
                    r"[0-9]+(?:/[0-9]{4})?|ECLI:[A-Z0-9:.]+|REFLEX[1-9][0-9]*|"
@@ -111,7 +112,12 @@ def append_index(path, documents):
 
 
 def refresh_gallilex(path, documents):
-    """Update Gazette links and topics without changing title embeddings or their row IDs."""
+    """Update Gazette links and topic metadata from the verified Gallilex cards."""
+    return refresh_metadata(path, "gallilex", documents)
+
+
+def refresh_metadata(path, source, documents):
+    """Update text and publication metadata while preserving each row's title vector."""
     updated = 0
     with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=rw", uri=True)) as connection, connection:
         connection.execute("BEGIN IMMEDIATE")
@@ -119,17 +125,17 @@ def refresh_gallilex(path, documents):
             row = connection.execute(
                 "SELECT d.rowid, d.title, d.date, d.url, d.numac, d.document_type, t.body "
                 "FROM documents d JOIN document_text t ON d.rowid=t.rowid "
-                "WHERE source='gallilex' AND identifier=? AND language=?",
-                (doc.identifier, doc.language),
+                "WHERE source=? AND identifier=? AND language=?",
+                (source, doc.identifier, doc.language),
             ).fetchone()
-            if doc.source != "gallilex" or row is None or row[1:4] != (doc.title, doc.date, doc.url):
-                raise ValueError(f"Gallilex document identity changed for {doc.identifier}")
+            if doc.source != source or row is None or row[1:4] != (doc.title, doc.date, doc.url):
+                raise ValueError(f"{source} document identity changed for {doc.identifier}")
             if row[4:] != (doc.numac, doc.document_type, doc.body):
                 connection.execute("UPDATE documents SET numac=?, document_type=? WHERE rowid=?",
                                    (doc.numac, doc.document_type, row[0]))
                 connection.execute("UPDATE document_text SET body=? WHERE rowid=?", (doc.body, row[0]))
                 updated += 1
-    return {"gallilex": updated}
+    return {source: updated}
 
 
 def refresh_codex(path, links):
@@ -251,9 +257,13 @@ def main():
     refresh.add_argument("--gallilex-cache", required=True, type=Path)
     refresh.add_argument("--archive", required=True, type=Path)
     commands.add_parser("refresh-codex", help="apply reviewed Gazette identifiers to the existing index")
+    etaamb_text = commands.add_parser("refresh-etaamb", help="add signed Gazette provisions to existing Etaamb titles")
     append = commands.add_parser("append-rulings", help="add new rulings to the existing index")
-    for command in (build, notices):
+    for command in (build, notices, etaamb_text):
         command.add_argument("--etaamb-catalog", type=Path, default=DEFAULT_ETAAMB)
+        command.add_argument("--etaamb-signed-evidence", type=Path, default=DEFAULT_ETAAMB_SIGNED)
+        command.add_argument("--etaamb-text-dir", type=Path, required=command is etaamb_text)
+    for command in (build, notices):
         command.add_argument("--wallex-orders", type=Path, default=Path("data/wallex-search-orders.json"))
         command.add_argument("--wallex-dir", type=Path, help="directory with the saved Wallex order pages")
     for command in (build, append):
@@ -295,6 +305,10 @@ def main():
         elif args.command == "refresh-codex":
             from tools.sources.codex import read_gazette_links
             result = refresh_codex(args.db, read_gazette_links())
+        elif args.command == "refresh-etaamb":
+            from tools.search_sources import etaamb_documents
+            documents = etaamb_documents(args.etaamb_catalog, args.etaamb_text_dir, args.etaamb_signed_evidence)
+            result = refresh_metadata(args.db, "etaamb", (document for document in documents if document.body))
         elif args.command == "append-rulings":
             from tools.search_sources import ruling_documents
             if not (args.court_catalog or args.court_press or args.cassation_dir or args.competition_catalog
@@ -304,7 +318,8 @@ def main():
         elif args.command == "append-publications":
             from tools.search_sources import etaamb_documents, official_documents, wallex_documents
             regional = wallex_documents(args.wallex_orders, args.wallex_dir, args.wallex_archive) if args.wallex_dir else ()
-            etaamb = etaamb_documents(args.etaamb_catalog) if args.etaamb_catalog.is_file() else ()
+            etaamb = (etaamb_documents(args.etaamb_catalog, args.etaamb_text_dir, args.etaamb_signed_evidence)
+                      if args.etaamb_catalog.is_file() else ())
             result = append_index(args.db, chain(official_documents(args.official_publications), regional, etaamb))
         elif args.command == "model":
             from tools.search_vectors import download_model

@@ -221,7 +221,9 @@ ministerial decrees, 425 Walloon government orders, 104 Brussels government
 orders, 21 German-speaking Community government orders and eight
 German-speaking Community decrees. The comparison retains 63 records with
 conflicting dates. Search has 4,121 source titles, including the
-available Dutch titles in the March 2024 input.
+available Dutch titles in the March 2024 input. For 52 publications, search
+also holds the signed operative text and Lean holds 189 headings from the
+original Gazette editions.
 [1997–98 day audit](../results/coverage/etaamb-1997-06_1998-05-days.csv) ·
 [2025–26 day audit](../results/coverage/etaamb-2025-2026-days.csv) ·
 [Wallex edition audit](../results/coverage/etaamb-wallex-issue-days.csv) ·

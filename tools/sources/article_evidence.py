@@ -2,7 +2,9 @@
 
 import argparse
 from collections import defaultdict
+from dataclasses import dataclass
 from hashlib import sha256
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
@@ -474,26 +476,70 @@ def wallex_headings(identifier, page, reference):
                  if (m := re.fullmatch(r"Art\.\s+([0-9][0-9A-Za-z./-]*\.?)", refli.plain(heading))))
 
 
-def etaamb_headings(identifier, page):
-    """Read consecutive article headings inside the signed act in a Gazette transcription."""
+@dataclass(frozen=True)
+class SignedAct:
+    headings: tuple[str, ...]
+    body: str
+
+
+class OperativeText(HTMLParser):
+    """Keep the text of the act and omit the mirror's expanded reference lists."""
+
+    def __init__(self):
+        super().__init__()
+        self.parts = []
+        self.reference_depth = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "span":
+            if self.reference_depth or "list" in (dict(attrs).get("class") or "").split():
+                self.reference_depth += 1
+        elif tag in ("p", "br", "li", "tr") and not self.reference_depth:
+            self.parts.append("\n")
+
+    def handle_endtag(self, tag):
+        if tag == "span" and self.reference_depth:
+            self.reference_depth -= 1
+        elif tag in ("p", "li", "tr") and not self.reference_depth:
+            self.parts.append("\n")
+
+    def handle_data(self, data):
+        if not self.reference_depth:
+            self.parts.append(data)
+
+
+def etaamb_signed_act(identifier, page):
+    """Read article headings and operative text from the same signed Gazette act."""
     identifiers = re.findall(r'<meta name="DC\.Identifier" content="([^"<>]+)"', page)
     if identifiers != [identifier]:
         raise ValueError(f"{identifier}: Gazette mirror does not confirm the publication identifier")
     document = re.search(r'<div id="document_text"[^>]*>(.*?)</main>', page, re.S)
     if not document:
-        return ()
+        return None
     body = document[1]
     signature = re.search(r"\b(?:Donn[ée]|Fait) à [^<,]+,\s+le\s+\d|"
                           r"<p>\s*(?:Promulguons\b|(?:Bruxelles|Namur|Eupen),\s+le\s+\d)", body)
     if not signature:
-        return ()
+        return None
     signed_text = body[:signature.start()]
     preamble = list(re.finditer(r"\b(?:arr[eê]tons|arr[eê]te|sanctionnons ce qui suit)\s*:", signed_text, re.I))
     if not preamble:
-        return ()
-    headings = re.findall(r'<span class="p_article">([^<]+)</span>', signed_text[preamble[-1].end():])
+        return None
+    operative = signed_text[preamble[-1].end():]
+    headings = re.findall(r'<span class="p_article">([^<]+)</span>', operative)
     labels = tuple(legalize.norm_label(refli.plain(heading)) for heading in headings)
-    return labels if labels == tuple(map(str, range(1, len(headings) + 1))) else ()
+    if not labels or (labels != ("unique",) and labels != tuple(map(str, range(1, len(headings) + 1)))):
+        return None
+    parser = OperativeText()
+    parser.feed(operative)
+    parser.close()
+    body = "\n".join(line for text in "".join(parser.parts).splitlines() if (line := " ".join(text.split())))
+    return SignedAct(labels, body)
+
+
+def etaamb_headings(identifier, page):
+    act = etaamb_signed_act(identifier, page)
+    return act.headings if act else ()
 
 
 def collect(source, catalog, corrections, refli_pages, codex_cache, wallex_pages):
