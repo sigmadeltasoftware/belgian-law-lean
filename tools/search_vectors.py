@@ -139,7 +139,7 @@ def merge_semantic_ranks(title_rank, ruling_rank, limit):
     scores = Counter()
     for ranked in (ruling_rank, title_rank):
         for rank, rowid in enumerate(ranked, 1):
-            scores[rowid] += 1 / (60 + rank)
+            scores[rowid] += 1 / (3 + rank)
     return [rowid for rowid, _ in scores.most_common(limit)]
 
 

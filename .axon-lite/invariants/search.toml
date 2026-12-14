@@ -81,6 +81,15 @@ timeout_secs = 30
 mutation = "Rank titles alone even when a ruling summary matches."
 patch = { file = "tools/search_vectors.py", symbol = "merge_semantic_ranks", find = "(ruling_rank, title_rank)", replace = "(title_rank,)" }
 
+[[declarations.proofs]]
+id = "proof:search:leading-summary-ranking"
+test = "tests.test_search.LegalSearch.test_ruling_text_vectors_keep_the_document_identity"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow several weak title and excerpt matches to displace the strongest excerpt match."
+patch = { file = "tools/search_vectors.py", symbol = "merge_semantic_ranks", find = "1 / (3 + rank)", replace = "1 / (60 + rank)" }
+
 [[declarations]]
 id = "inv:search:tradcas-identity"
 rule = "A court abstract is grouped under its dated docket heading and attributed only to an ECLI that confirms the printed date."

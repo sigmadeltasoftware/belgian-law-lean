@@ -26,6 +26,10 @@ class LegalSearch(unittest.TestCase):
                                 semantic=lambda _, limit, allowed: merge_semantic_ranks([3], [2], limit), keyword=False)
                 self.assertEqual([(hit["identifier"], hit["url"], hit["excerpt"]) for hit in chosen],
                                  [(target.identifier, target.url, target.body)])
+        # A leading excerpt match should survive weaker agreement elsewhere in both lists.
+        titles = [10, 11, 12, 13, 14, 15, 30, 31, 32]
+        excerpts = [2, 20, 21, 22, 23, 24, 30, 31, 32]
+        self.assertEqual(merge_semantic_ranks(titles, excerpts, 1), [2])
 
     def test_codex_refresh_removes_the_disproved_number_and_keeps_title_vectors(self):
         from tools.search import refresh_codex
