@@ -71,6 +71,30 @@ title-fr: "Avis"
         self.assertIsNone(iterata.parse_markdown("2024000042", text.replace(
             "numac_search=2024000042", "numac_search=2024000043")))
 
+    def test_historical_ministry_label_requires_verified_period(self):
+        identifier = "1987000042"
+        archive_record = """---
+url: https://www.ejustice.just.fgov.be/eli/arrete/1987/02/04/1987000042/justel
+number: 1987000042
+date: 1987-02-04
+source: Santé Publique et Famille
+title-fr: "Arrêté ministériel fixant les critères (1)"
+---
+
+**Article 1er.** Texte
+"""
+        self.assertEqual(iterata.parse_markdown(identifier, archive_record).kind, "Federal ministerial decree")
+        new_ministry = archive_record.replace("/02/04/", "/02/05/").replace("1987-02-04", "1987-02-05")
+        self.assertEqual(iterata.parse_markdown(identifier, new_ministry).kind, "Ministerial order, issuer unclassified")
+        self.assertEqual(iterata.parse_markdown(identifier, new_ministry.replace(
+            "Santé Publique et Famille", "Santé Publique et Environnement")).kind, "Federal ministerial decree")
+        self.assertEqual(iterata.parse_markdown(identifier, archive_record.replace(
+            "Santé Publique et Famille", "Commission sanitaire")).kind, "Ministerial order, issuer unclassified")
+        self.assertEqual(iterata.parse_markdown(identifier, archive_record.replace(
+            "critères (1)", "critères. - Erratum")).kind, "Ministerial order, issuer unclassified")
+        self.assertEqual(iterata.parse_markdown(identifier, archive_record.replace(
+            "Santé Publique et Famille", "Région wallonne")).kind, "Wallonia ministerial order")
+
     def test_gazette_federal_order_requires_its_own_publication_evidence(self):
         identifier = "2024000042"
         royal = """---

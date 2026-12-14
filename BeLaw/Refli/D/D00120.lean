@@ -477,7 +477,7 @@ def d1980013009 : Doc := ⟨1980013009, 1980013009, "Ministerial order, issuer u
 def d1980013010 : Doc := ⟨1980013010, 1980013010, "Ministerial order, issuer unclassified", "1980-01-30", false, false, false,
   .leaf⟩
 
-def d1980013100 : Doc := ⟨1980013100, 1980013100, "Ministerial order, issuer unclassified", "1980-04-16", false, false, false,
+def d1980013100 : Doc := ⟨1980013100, 1980013100, "Federal ministerial decree", "1980-04-16", true, false, false,
   .leaf⟩
 
 def d1980013102 : Doc := ⟨1980013102, 1980013102, "Royal decree", "1980-01-31", true, false, false,

@@ -19,6 +19,17 @@ ORDER_REFINEMENTS = {
     "Ministerial order, issuer unclassified": ("Order",),
 }
 FEDERAL_GAZETTE_TYPES = {"arrete royal": "Royal decree", "arrete ministeriel": "Federal ministerial decree"}
+HISTORICAL_MINISTRY_PERIODS = {
+    "agriculture": ("1884-06-16", "1994-12-31"),
+    "classes moyennes - agriculture": ("1995-01-01", "2001-12-31"),
+    "communications": ("1939-04-16", "1990-06-30"),
+    "communications - postes, telegraphes et telephones": ("1939-04-16", "1990-06-30"),
+    "travaux publics": ("1884-06-16", "1990-06-30"),
+    "prevoyance sociale": ("1959-01-27", "1995-09-30"),
+    "sante publique et famille": ("1950-06-08", "1987-02-04"),
+    "sante publique et environnement": ("1987-02-05", "1995-09-30"),
+    "affaires sociales - sante publique et environnement": ("1995-10-01", "2002-09-30"),
+}
 GAZETTE_SUPPLEMENT = re.compile(
     r"\b(?:erratum|errata|addendum|rectificatif)\b|[.(–—-]\s*(?:traduction|extrait)\b"
 )
@@ -28,6 +39,11 @@ GOVERNMENT_PREAMBLE = re.compile(
     r"communaute (?:germanophone|francaise|flamande))),"
 )
 JOINT_ORDER = re.compile(r"arrete (?:d['’]execution )?conjoint\b")
+
+
+def historical_ministerial_order(authority, act_date, title):
+    period = HISTORICAL_MINISTRY_PERIODS.get(folded(authority))
+    return bool(period and period[0] <= act_date <= period[1] and not GAZETTE_SUPPLEMENT.search(folded(title)))
 
 
 def federal_gazette_order(fields, query, act_date, title, authority):
@@ -96,6 +112,8 @@ def parse_markdown(identifier: str, text: str) -> Entry | None:
                                   if (label := norm_label(raw))
                                   and not re.match(r"\s*\(?abrogé\b", following, re.I)))
     kind = classify_entry(category, title, authority)
+    if kind == "Ministerial order, issuer unclassified" and historical_ministerial_order(authority, act_date, title):
+        kind = "Federal ministerial decree"
     if not eli and kind == "Gazette publication":
         kind = federal_gazette_order(fields, query, act_date, title, authority) or kind
     if kind.endswith(" gazette publication") and fields.get("type") == "Arrêté" and articles:

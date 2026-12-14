@@ -462,7 +462,7 @@ def d1998012022 : Doc := ⟨1998012022, 1998012022, "Royal decree", "1998-01-28"
 def d1998012026 : Doc := ⟨1998012026, 1998012026, "Royal decree", "1998-01-28", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d1998012027 : Doc := ⟨1998012027, 1998012027, "Ministerial order, issuer unclassified", "1997-12-29", false, true, false,
+def d1998012027 : Doc := ⟨1998012027, 1998012027, "Federal ministerial decree", "1997-12-29", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d1998012028 : Doc := ⟨1998012028, 1998012028, "Federal ministerial decree", "1998-01-27", true, false, false,
@@ -687,10 +687,10 @@ def d1998012178 : Doc := ⟨1998012178, 1998012178, "Royal decree", "1998-03-24"
 def d1998012183 : Doc := ⟨1998012183, 1998012183, "Royal decree", "1998-03-19", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d1998012185 : Doc := ⟨1998012185, 1998012185, "Ministerial order, issuer unclassified", "1998-03-16", false, true, false,
+def d1998012185 : Doc := ⟨1998012185, 1998012185, "Federal ministerial decree", "1998-03-16", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d1998012186 : Doc := ⟨1998012186, 1998012186, "Ministerial order, issuer unclassified", "1998-03-16", false, true, false,
+def d1998012186 : Doc := ⟨1998012186, 1998012186, "Federal ministerial decree", "1998-03-16", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d1998012187 : Doc := ⟨1998012187, 1998012187, "Royal decree", "1998-11-25", true, true, false,

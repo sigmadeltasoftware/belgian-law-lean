@@ -861,7 +861,7 @@ def d1976121307 : Doc := ⟨1976121307, 1976121307, "Royal decree", "1976-12-13"
 def d1976121308 : Doc := ⟨1976121308, 1976121308, "Ministerial order, issuer unclassified", "1976-12-13", false, false, false,
   .leaf⟩
 
-def d1976121309 : Doc := ⟨1976121309, 1976121309, "Ministerial order, issuer unclassified", "1976-12-13", false, false, false,
+def d1976121309 : Doc := ⟨1976121309, 1976121309, "Federal ministerial decree", "1976-12-13", true, false, false,
   .leaf⟩
 
 def d1976121401 : Doc := ⟨1976121401, 1976121401, "Royal decree", "1976-12-14", true, false, false,

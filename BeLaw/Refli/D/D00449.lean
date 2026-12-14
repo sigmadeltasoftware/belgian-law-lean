@@ -1470,7 +1470,7 @@ def d2026201995 : Doc := ⟨2026201995, 2026201995, "Law", "2026-07-20", false, 
 def d2026201998 : Doc := ⟨2026201998, 2026201998, "Royal decree", "2026-09-16", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2026202015 : Doc := ⟨2026202015, 2026202015, "Ministerial order, issuer unclassified", "2026-08-19", false, true, false,
+def d2026202015 : Doc := ⟨2026202015, 2026202015, "Federal ministerial decree", "2026-08-19", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d2026202021 : Doc := ⟨2026202021, 2026202021, "Royal decree", "2026-08-31", true, true, false,

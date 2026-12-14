@@ -1450,7 +1450,7 @@ def d2002022144 : Doc := ⟨2002022144, 2002022144, "Federal ministerial decree"
 def d2002022145 : Doc := ⟨2002022145, 2002022145, "Federal ministerial decree", "2002-02-15", true, false, false,
   .leaf⟩
 
-def d2002022150 : Doc := ⟨2002022150, 2002022150, "Ministerial order, issuer unclassified", "2002-01-17", false, false, false,
+def d2002022150 : Doc := ⟨2002022150, 2002022150, "Federal ministerial decree", "2002-01-17", true, false, false,
   .leaf⟩
 
 def d2002022154 : Doc := ⟨2002022154, 2002022154, "Federal ministerial decree", "2002-02-18", true, true, false,

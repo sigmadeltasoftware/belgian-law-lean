@@ -594,7 +594,7 @@ def d1997011348 : Doc := ⟨1997011348, 1997011348, "Ministerial order, issuer u
 def d1997011350 : Doc := ⟨1997011350, 1997011350, "Federal ministerial decree", "1997-01-13", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d1997011354 : Doc := ⟨1997011354, 1997011354, "Ministerial order, issuer unclassified", "1997-01-13", false, false, false,
+def d1997011354 : Doc := ⟨1997011354, 1997011354, "Federal ministerial decree", "1997-01-13", true, false, false,
   .leaf⟩
 
 def d1997011383 : Doc := ⟨1997011383, 1997011383, "Royal decree", "1997-10-15", true, true, false,
@@ -1437,7 +1437,7 @@ def d1997012446 : Doc := ⟨1997012446, 1997012446, "Federal ministerial decree"
 def d1997012449 : Doc := ⟨1997012449, 1997012449, "Royal decree", "1997-06-09", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d1997012450 : Doc := ⟨1997012450, 1997012450, "Ministerial order, issuer unclassified", "1997-01-24", false, false, false,
+def d1997012450 : Doc := ⟨1997012450, 1997012450, "Federal ministerial decree", "1997-01-24", true, false, false,
   .leaf⟩
 
 def d1997012451 : Doc := ⟨1997012451, 1997012451, "Federal ministerial decree", "1997-06-10", true, true, false,

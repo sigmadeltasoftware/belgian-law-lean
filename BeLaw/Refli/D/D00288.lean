@@ -1402,7 +1402,7 @@ def d2009024084 : Doc := ⟨2009024084, 2009024084, "Royal decree", "2009-03-08"
 def d2009024086 : Doc := ⟨2009024086, 2009024086, "Royal decree", "2009-03-08", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2009024087 : Doc := ⟨2009024087, 2009024087, "Ministerial order, issuer unclassified", "2009-03-09", false, true, false,
+def d2009024087 : Doc := ⟨2009024087, 2009024087, "Federal ministerial decree", "2009-03-09", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d2009024089 : Doc := ⟨2009024089, 2009024089, "Federal ministerial decree", "2009-03-19", true, true, false,

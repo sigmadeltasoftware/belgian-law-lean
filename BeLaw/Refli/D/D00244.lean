@@ -788,7 +788,7 @@ def d2002092750 : Doc := ⟨2002092750, 2002092750, "Flanders government order",
 def d2002121950 : Doc := ⟨2002121950, 2002121950, "Royal decree", "2002-12-19", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "N1", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N2", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2002121951 : Doc := ⟨2002121951, 2002121951, "Ministerial order, issuer unclassified", "2002-12-19", false, false, false,
+def d2002121951 : Doc := ⟨2002121951, 2002121951, "Federal ministerial decree", "2002-12-19", true, false, false,
   .leaf⟩
 
 def d2002121952 : Doc := ⟨2002121952, 2002121952, "French Community government order", "2002-12-19", false, true, false,

@@ -171,7 +171,7 @@ def d2025009326 : Doc := ⟨2025009326, 2025009326, "Royal decree", "2025-11-28"
 def d2025009327 : Doc := ⟨2025009327, 2025009327, "Wallonia government order", "2025-12-04", false, false, false,
   .leaf⟩
 
-def d2025009328 : Doc := ⟨2025009328, 2025009328, "Ministerial order, issuer unclassified", "2025-12-04", false, true, false,
+def d2025009328 : Doc := ⟨2025009328, 2025009328, "Federal ministerial decree", "2025-12-04", true, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d2025009331 : Doc := ⟨2025009331, 2025009331, "Royal decree", "2025-11-28", true, true, false,

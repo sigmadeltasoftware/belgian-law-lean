@@ -411,7 +411,7 @@ def d1994012489 : Doc := ⟨1994012489, 1994012489, "Royal decree", "1994-07-30"
 def d1994012490 : Doc := ⟨1994012490, 1994012490, "Royal decree", "1994-07-30", true, false, false,
   .leaf⟩
 
-def d1994012491 : Doc := ⟨1994012491, 1994012491, "Ministerial order, issuer unclassified", "1994-06-15", false, true, false,
+def d1994012491 : Doc := ⟨1994012491, 1994012491, "Federal ministerial decree", "1994-06-15", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d1994012492 : Doc := ⟨1994012492, 1994012492, "Royal decree", "1993-10-11", true, false, false,
@@ -807,7 +807,7 @@ def d1994012652 : Doc := ⟨1994012652, 1994012652, "Royal decree", "1993-12-03"
 def d1994012653 : Doc := ⟨1994012653, 1994012653, "Royal decree", "1993-12-02", true, false, false,
   .leaf⟩
 
-def d1994012654 : Doc := ⟨1994012654, 1994012654, "Ministerial order, issuer unclassified", "1994-08-04", false, true, false,
+def d1994012654 : Doc := ⟨1994012654, 1994012654, "Federal ministerial decree", "1994-08-04", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d1994012657 : Doc := ⟨1994012657, 1994012657, "Royal decree", "1994-12-21", true, true, false,
@@ -1500,7 +1500,7 @@ def d1994014023 : Doc := ⟨1994014023, 1994014023, "Royal decree", "1994-01-10"
 def d1994014026 : Doc := ⟨1994014026, 1994014026, "Royal decree", "1994-02-11", true, false, false,
   .leaf⟩
 
-def d1994014027 : Doc := ⟨1994014027, 1994014027, "Ministerial order, issuer unclassified", "1994-01-18", false, true, false,
+def d1994014027 : Doc := ⟨1994014027, 1994014027, "Federal ministerial decree", "1994-01-18", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 end BeLaw.Refli.D

@@ -1252,7 +1252,7 @@ def d1950022402 : Doc := ⟨1950022402, 1950022402, "Order", "1950-02-24", false
 def d1950022403 : Doc := ⟨1950022403, 1950022403, "Order", "1950-02-24", false, false, false,
   .leaf⟩
 
-def d1950022404 : Doc := ⟨1950022404, 1950022404, "Ministerial order, issuer unclassified", "1950-02-24", false, false, false,
+def d1950022404 : Doc := ⟨1950022404, 1950022404, "Federal ministerial decree", "1950-02-24", true, false, false,
   .leaf⟩
 
 def d1950022405 : Doc := ⟨1950022405, 1950022405, "Ministerial order, issuer unclassified", "1950-02-24", false, false, false,

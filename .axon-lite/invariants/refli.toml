@@ -162,6 +162,29 @@ mutation = "Treat the federal food safety agency as an unclassified issuer."
 patch = { file = "tools/sources/refli.py", symbol = "classify_entry", find = '"agence federale pour la securite de la chaine alimentaire",', replace = '"unclassified food safety agency",' }
 
 [[declarations]]
+id = "inv:refli:archive-historical-ministry"
+rule = "A historical ministry caption identifies a national ministerial order only during its documented period and with the archive's verified publication identity."
+why = "Short ministry captions can also refer to transferred portfolios or be applied retrospectively in archive metadata."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/iterata.py"
+symbol = "historical_ministerial_order"
+
+[[declarations.targets]]
+file = "tools/sources/iterata.py"
+symbol = "parse_markdown"
+
+[[declarations.proofs]]
+id = "proof:refli:archive-historical-ministry-period"
+test = "tests.test_iterata.Archive.test_historical_ministry_label_requires_verified_period"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Identify historical ministries by name regardless of the period in which the document was adopted."
+patch = { file = "tools/sources/iterata.py", symbol = "historical_ministerial_order", find = 'period[0] <= act_date <= period[1]', replace = "True" }
+
+[[declarations]]
 id = "inv:refli:archive-identity"
 rule = "A Markdown record supplies evidence only when its archive filename, declared number and federal source link identify the same publication."
 why = "A false identifier would assign another act's dossier and article labels to a citation."

@@ -430,7 +430,7 @@ def d2025008021 : Doc := ⟨2025008021, 2025008021, "Royal decree", "2025-10-17"
 def d2025008022 : Doc := ⟨2025008022, 2025008022, "Flanders ministerial order", "2025-10-21", false, true, false,
   .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2025008029 : Doc := ⟨2025008029, 2025008029, "Ministerial order, issuer unclassified", "2025-10-20", false, false, false,
+def d2025008029 : Doc := ⟨2025008029, 2025008029, "Federal ministerial decree", "2025-10-20", true, false, false,
   .leaf⟩
 
 def d2025008030 : Doc := ⟨2025008030, 2025008030, "Federal ministerial decree", "2025-10-17", true, true, false,

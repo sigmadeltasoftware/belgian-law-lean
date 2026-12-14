@@ -1239,7 +1239,7 @@ def d1992031098 : Doc := ⟨1992031098, 1992031098, "Ordinance", "1991-12-20", f
 def d1992031108 : Doc := ⟨1992031108, 1992031108, "Order", "1992-02-06", false, false, false,
   .leaf⟩
 
-def d1992031112 : Doc := ⟨1992031112, 1992031112, "Ministerial order, issuer unclassified", "1992-03-27", false, false, false,
+def d1992031112 : Doc := ⟨1992031112, 1992031112, "Federal ministerial decree", "1992-03-27", true, false, false,
   .leaf⟩
 
 def d1992031113 : Doc := ⟨1992031113, 1992031113, "Brussels government order", "1991-11-11", false, false, false,

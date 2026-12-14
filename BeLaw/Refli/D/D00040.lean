@@ -219,7 +219,7 @@ def d1961032314 : Doc := ⟨1961032314, 1961032314, "Ministerial order, issuer u
 def d1961032315 : Doc := ⟨1961032315, 1961032315, "Ministerial order, issuer unclassified", "1961-03-23", false, false, false,
   .leaf⟩
 
-def d1961032316 : Doc := ⟨1961032316, 1961032316, "Ministerial order, issuer unclassified", "1961-03-23", false, false, false,
+def d1961032316 : Doc := ⟨1961032316, 1961032316, "Federal ministerial decree", "1961-03-23", true, false, false,
   .leaf⟩
 
 def d1961032317 : Doc := ⟨1961032317, 1961032317, "Royal decree", "1961-03-23", true, false, false,

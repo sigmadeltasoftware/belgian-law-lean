@@ -975,7 +975,7 @@ def d1947052004 : Doc := ⟨1947052004, 1947052004, "Order", "1947-05-20", false
 def d1947052005 : Doc := ⟨1947052005, 1947052005, "Order", "1947-05-20", false, false, false,
   .leaf⟩
 
-def d1947052007 : Doc := ⟨1947052007, 1947052007, "Ministerial order, issuer unclassified", "1947-05-20", false, false, false,
+def d1947052007 : Doc := ⟨1947052007, 1947052007, "Federal ministerial decree", "1947-05-20", true, false, false,
   .leaf⟩
 
 def d1947052008 : Doc := ⟨1947052008, 1947052008, "Ministerial order, issuer unclassified", "1947-05-20", false, false, false,

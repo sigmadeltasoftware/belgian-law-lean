@@ -369,7 +369,7 @@ def d1952031803 : Doc := ⟨1952031803, 1952031803, "Royal decree", "1952-03-18"
 def d1952031804 : Doc := ⟨1952031804, 1952031804, "Royal decree", "1952-03-18", true, false, false,
   .leaf⟩
 
-def d1952031805 : Doc := ⟨1952031805, 1952031805, "Ministerial order, issuer unclassified", "1952-03-18", false, false, false,
+def d1952031805 : Doc := ⟨1952031805, 1952031805, "Federal ministerial decree", "1952-03-18", true, false, false,
   .leaf⟩
 
 def d1952031901 : Doc := ⟨1952031901, 1952031901, "Royal decree", "1952-03-19", true, false, false,
@@ -1389,7 +1389,7 @@ def d1952071002 : Doc := ⟨1952071002, 1952071002, "Royal decree", "1952-07-10"
 def d1952071003 : Doc := ⟨1952071003, 1952071003, "Royal decree", "1952-07-10", true, false, false,
   .leaf⟩
 
-def d1952071004 : Doc := ⟨1952071004, 1952071004, "Ministerial order, issuer unclassified", "1952-07-10", false, false, false,
+def d1952071004 : Doc := ⟨1952071004, 1952071004, "Federal ministerial decree", "1952-07-10", true, false, false,
   .leaf⟩
 
 def d1952071005 : Doc := ⟨1952071005, 1952071005, "Ministerial order, issuer unclassified", "1952-07-10", false, false, false,

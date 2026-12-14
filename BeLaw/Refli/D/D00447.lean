@@ -1537,7 +1537,7 @@ def d2026008219 : Doc := ⟨2026008219, 2026008219, "Federal ministerial decree"
 def d2026008220 : Doc := ⟨2026008220, 2026008220, "Federal ministerial decree", "2026-11-03", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2026008227 : Doc := ⟨2026008227, 2026008227, "Ministerial order, issuer unclassified", "2026-11-03", false, true, false,
+def d2026008227 : Doc := ⟨2026008227, 2026008227, "Federal ministerial decree", "2026-11-03", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2026008228 : Doc := ⟨2026008228, 2026008228, "Ministerial order, issuer unclassified", "2026-11-03", false, true, false,

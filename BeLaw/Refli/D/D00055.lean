@@ -639,7 +639,7 @@ def d1965102314 : Doc := ⟨1965102314, 1965102314, "Royal decree", "1965-10-23"
 def d1965102315 : Doc := ⟨1965102315, 1965102315, "Royal decree", "1965-10-23", true, false, false,
   .leaf⟩
 
-def d1965102501 : Doc := ⟨1965102501, 1965102501, "Ministerial order, issuer unclassified", "1965-10-25", false, false, false,
+def d1965102501 : Doc := ⟨1965102501, 1965102501, "Federal ministerial decree", "1965-10-25", true, false, false,
   .leaf⟩
 
 def d1965102502 : Doc := ⟨1965102502, 1965102502, "Royal decree", "1965-10-25", true, false, false,

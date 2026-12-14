@@ -204,7 +204,7 @@ def d1969111203 : Doc := ⟨1969111203, 1969111203, "Law", "1969-11-12", false, 
 def d1969111301 : Doc := ⟨1969111301, 1969111301, "Ministerial order, issuer unclassified", "1969-11-13", false, false, false,
   .leaf⟩
 
-def d1969111302 : Doc := ⟨1969111302, 1969111302, "Ministerial order, issuer unclassified", "1969-11-13", false, false, false,
+def d1969111302 : Doc := ⟨1969111302, 1969111302, "Federal ministerial decree", "1969-11-13", true, false, false,
   .leaf⟩
 
 def d1969111303 : Doc := ⟨1969111303, 1969111303, "Royal decree", "1969-11-13", true, false, false,

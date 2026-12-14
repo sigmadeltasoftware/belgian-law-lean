@@ -12,7 +12,7 @@ def d1970012309 : Doc := ⟨1970012309, 1970012309, "Royal decree", "1970-01-23"
 def d1970012310 : Doc := ⟨1970012310, 1970012310, "Ministerial order, issuer unclassified", "1970-01-23", false, false, false,
   .leaf⟩
 
-def d1970012350 : Doc := ⟨1970012350, 1970012350, "Ministerial order, issuer unclassified", "1970-01-23", false, false, false,
+def d1970012350 : Doc := ⟨1970012350, 1970012350, "Federal ministerial decree", "1970-01-23", true, false, false,
   .leaf⟩
 
 def d1970012501 : Doc := ⟨1970012501, 1970012501, "Ministerial order, issuer unclassified", "1970-01-25", false, false, false,

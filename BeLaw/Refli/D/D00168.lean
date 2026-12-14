@@ -1248,7 +1248,7 @@ def d1990032151 : Doc := ⟨1990032151, 1990032151, "Flanders government order",
 def d1990032152 : Doc := ⟨1990032152, 1990032152, "Flanders government order", "1990-03-21", false, false, false,
   .leaf⟩
 
-def d1990032350 : Doc := ⟨1990032350, 1990032350, "Ministerial order, issuer unclassified", "1990-03-23", false, false, false,
+def d1990032350 : Doc := ⟨1990032350, 1990032350, "Federal ministerial decree", "1990-03-23", true, false, false,
   .leaf⟩
 
 def d1990040650 : Doc := ⟨1990040650, 1990040650, "Flanders ministerial order", "1990-04-06", false, false, false,
@@ -1299,10 +1299,10 @@ def d1990329270 : Doc := ⟨1990329270, 1990329270, "Flanders government order",
 def d1990800803 : Doc := ⟨1990800803, 1990800803, "Order", "1989-12-20", false, false, false,
   .leaf⟩
 
-def d1990800806 : Doc := ⟨1990800806, 1990800806, "Ministerial order, issuer unclassified", "1989-12-13", false, false, false,
+def d1990800806 : Doc := ⟨1990800806, 1990800806, "Federal ministerial decree", "1989-12-13", true, false, false,
   .leaf⟩
 
-def d1990800807 : Doc := ⟨1990800807, 1990800807, "Ministerial order, issuer unclassified", "1990-01-31", false, false, false,
+def d1990800807 : Doc := ⟨1990800807, 1990800807, "Federal ministerial decree", "1990-01-31", true, false, false,
   .leaf⟩
 
 def d1990800820 : Doc := ⟨1990800820, 1990800820, "Flanders government order", "1989-11-08", false, false, false,

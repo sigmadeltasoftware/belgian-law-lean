@@ -63,7 +63,7 @@ def d1992009703 : Doc := ⟨1992009703, 1992009703, "Royal decree", "1992-07-13"
 def d1992009704 : Doc := ⟨1992009704, 1992009704, "Royal decree", "1992-07-13", true, false, false,
   .leaf⟩
 
-def d1992009705 : Doc := ⟨1992009705, 1992009705, "Ministerial order, issuer unclassified", "1992-07-13", false, false, false,
+def d1992009705 : Doc := ⟨1992009705, 1992009705, "Federal ministerial decree", "1992-07-13", true, false, false,
   .leaf⟩
 
 def d1992009722 : Doc := ⟨1992009722, 1992009722, "Federal ministerial decree", "1992-07-13", true, true, false,
@@ -198,7 +198,7 @@ def d1992011047 : Doc := ⟨1992011047, 1992011047, "Royal decree", "1992-02-03"
 def d1992011050 : Doc := ⟨1992011050, 1992011050, "Federal ministerial decree", "1992-03-03", true, false, false,
   .leaf⟩
 
-def d1992011051 : Doc := ⟨1992011051, 1992011051, "Ministerial order, issuer unclassified", "1992-03-03", false, false, false,
+def d1992011051 : Doc := ⟨1992011051, 1992011051, "Federal ministerial decree", "1992-03-03", true, false, false,
   .leaf⟩
 
 def d1992011052 : Doc := ⟨1992011052, 1992011052, "Ministerial order, issuer unclassified", "1992-03-03", false, false, false,
@@ -210,7 +210,7 @@ def d1992011053 : Doc := ⟨1992011053, 1992011053, "Royal decree", "1992-02-05"
 def d1992011057 : Doc := ⟨1992011057, 1992011057, "Royal decree", "1992-02-21", true, false, false,
   .leaf⟩
 
-def d1992011062 : Doc := ⟨1992011062, 1992011062, "Ministerial order, issuer unclassified", "1992-02-19", false, false, false,
+def d1992011062 : Doc := ⟨1992011062, 1992011062, "Federal ministerial decree", "1992-02-19", true, false, false,
   .leaf⟩
 
 def d1992011073 : Doc := ⟨1992011073, 1992011073, "Royal decree", "1992-02-25", true, true, false,
@@ -267,16 +267,16 @@ def d1992011184 : Doc := ⟨1992011184, 1992011184, "Federal ministerial decree"
 def d1992011188 : Doc := ⟨1992011188, 1992011188, "Federal ministerial decree", "1992-05-27", true, false, false,
   .leaf⟩
 
-def d1992011198 : Doc := ⟨1992011198, 1992011198, "Ministerial order, issuer unclassified", "1992-06-15", false, false, false,
+def d1992011198 : Doc := ⟨1992011198, 1992011198, "Federal ministerial decree", "1992-06-15", true, false, false,
   .leaf⟩
 
 def d1992011200 : Doc := ⟨1992011200, 1992011200, "Royal decree", "1992-08-04", true, false, false,
   .leaf⟩
 
-def d1992011201 : Doc := ⟨1992011201, 1992011201, "Ministerial order, issuer unclassified", "1992-06-24", false, false, false,
+def d1992011201 : Doc := ⟨1992011201, 1992011201, "Federal ministerial decree", "1992-06-24", true, false, false,
   .leaf⟩
 
-def d1992011202 : Doc := ⟨1992011202, 1992011202, "Ministerial order, issuer unclassified", "1992-06-24", false, false, false,
+def d1992011202 : Doc := ⟨1992011202, 1992011202, "Federal ministerial decree", "1992-06-24", true, false, false,
   .leaf⟩
 
 def d1992011205 : Doc := ⟨1992011205, 1992011205, "Federal ministerial decree", "1992-06-24", true, false, false,
@@ -342,10 +342,10 @@ def d1992011291 : Doc := ⟨1992011291, 1992011291, "Royal decree", "1992-08-05"
 def d1992011293 : Doc := ⟨1992011293, 1992011293, "Federal ministerial decree", "1992-08-11", true, false, false,
   .leaf⟩
 
-def d1992011296 : Doc := ⟨1992011296, 1992011296, "Ministerial order, issuer unclassified", "1992-08-26", false, false, false,
+def d1992011296 : Doc := ⟨1992011296, 1992011296, "Federal ministerial decree", "1992-08-26", true, false, false,
   .leaf⟩
 
-def d1992011297 : Doc := ⟨1992011297, 1992011297, "Ministerial order, issuer unclassified", "1992-10-12", false, false, false,
+def d1992011297 : Doc := ⟨1992011297, 1992011297, "Federal ministerial decree", "1992-10-12", true, false, false,
   .leaf⟩
 
 def d1992011298 : Doc := ⟨1992011298, 1992011298, "Federal ministerial decree", "1992-10-12", true, false, false,

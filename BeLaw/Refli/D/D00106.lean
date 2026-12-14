@@ -6,7 +6,7 @@ open BeLaw
 def d1977010606 : Doc := ⟨1977010606, 1977010606, "Royal decree", "1977-01-06", true, false, false,
   .leaf⟩
 
-def d1977010607 : Doc := ⟨1977010607, 1977010607, "Ministerial order, issuer unclassified", "1977-01-06", false, false, false,
+def d1977010607 : Doc := ⟨1977010607, 1977010607, "Federal ministerial decree", "1977-01-06", true, false, false,
   .leaf⟩
 
 def d1977010701 : Doc := ⟨1977010701, 1977010701, "Royal decree", "1977-01-07", true, false, false,

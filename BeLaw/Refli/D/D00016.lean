@@ -1314,7 +1314,7 @@ def d1951041601 : Doc := ⟨1951041601, 1951041601, "Royal decree", "1951-04-16"
 def d1951041602 : Doc := ⟨1951041602, 1951041602, "Royal decree", "1951-04-16", true, false, false,
   .leaf⟩
 
-def d1951041603 : Doc := ⟨1951041603, 1951041603, "Ministerial order, issuer unclassified", "1951-04-16", false, false, false,
+def d1951041603 : Doc := ⟨1951041603, 1951041603, "Federal ministerial decree", "1951-04-16", true, false, false,
   .leaf⟩
 
 def d1951041604 : Doc := ⟨1951041604, 1951041604, "Ministerial order, issuer unclassified", "1951-04-16", false, false, false,

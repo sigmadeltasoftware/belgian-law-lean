@@ -649,7 +649,7 @@ def d1944121401 : Doc := ⟨1944121401, 1944121401, "Ministerial order, issuer u
 def d1944121450 : Doc := ⟨1944121450, 1944121450, "Law", "1944-12-14", false, false, false,
   .leaf⟩
 
-def d1944121451 : Doc := ⟨1944121451, 1944121451, "Ministerial order, issuer unclassified", "1944-12-14", false, false, false,
+def d1944121451 : Doc := ⟨1944121451, 1944121451, "Federal ministerial decree", "1944-12-14", true, false, false,
   .leaf⟩
 
 def d1944121501 : Doc := ⟨1944121501, 1944121501, "Order", "1944-12-15", false, false, false,
