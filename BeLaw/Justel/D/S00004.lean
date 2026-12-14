@@ -3,8 +3,8 @@ import BeLaw.Basic
 namespace BeLaw.Justel.D
 open BeLaw
 
-def d1987029402 : Doc := ⟨1987029402, 1987029402, "Flanders decree", "1987-04-08", false, false, false,
-  .leaf⟩
+def d1987029402 : Doc := ⟨1987029402, 1987029402, "Flanders decree", "1987-04-08", false, true, false,
+  .node (.node .leaf ⟨"article", "7", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d1988004396 : Doc := ⟨1988004396, 1988004396, "Law", "1988-12-07", false, true, false,
   .node (.node .leaf ⟨"article", "42", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "43", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "35", 3, 0, true, [], 0⟩ .leaf)⟩
@@ -30,8 +30,8 @@ def d1988021112 : Doc := ⟨1988021112, 1988021112, "Law", "1988-08-09", false, 
 def d1988022052 : Doc := ⟨1988022052, 1988022052, "Order", "1988-01-28", false, false, false,
   .leaf⟩
 
-def d1988023470 : Doc := ⟨1988023470, 1988023470, "Law", "1988-08-01", false, false, false,
-  .leaf⟩
+def d1988023470 : Doc := ⟨1988023470, 1988023470, "Law", "1988-08-01", false, true, false,
+  .node .leaf ⟨"article", "28", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1988025339 : Doc := ⟨1988025339, 1988025339, "Order", "1988-11-09", false, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "13", 10, 0, true, [], 0⟩ .leaf))⟩
@@ -87,8 +87,8 @@ def d1989015193 : Doc := ⟨1989015193, 1989015193, "Law", "1989-04-20", false, 
 def d1989018060 : Doc := ⟨1989018060, 1989018060, "Law", "1989-04-24", false, false, false,
   .leaf⟩
 
-def d1989021074 : Doc := ⟨1989021074, 1989021074, "Law", "1989-05-09", false, false, false,
-  .leaf⟩
+def d1989021074 : Doc := ⟨1989021074, 1989021074, "Law", "1989-05-09", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d1989022070 : Doc := ⟨1989022070, 1989022070, "Law", "1989-03-02", false, false, false,
   .leaf⟩
@@ -105,8 +105,8 @@ def d1989022359 : Doc := ⟨1989022359, 1989022359, "Order", "1989-10-11", false
 def d1989025124 : Doc := ⟨1989025124, 1989025124, "Law", "1989-05-08", false, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d1989025266 : Doc := ⟨1989025266, 1989025266, "Law", "1989-07-14", false, false, false,
-  .leaf⟩
+def d1989025266 : Doc := ⟨1989025266, 1989025266, "Law", "1989-07-14", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d1989025373 : Doc := ⟨1989025373, 1989025373, "Law", "1988-12-29", false, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
@@ -126,8 +126,8 @@ def d1989028181 : Doc := ⟨1989028181, 1989028181, "Wallonia decree", "1988-12-
 def d1989028327 : Doc := ⟨1989028327, 1989028327, "French Community decree", "1989-11-13", false, false, false,
   .leaf⟩
 
-def d1989029072 : Doc := ⟨1989029072, 1989029072, "Flanders decree", "1988-12-21", false, false, false,
-  .leaf⟩
+def d1989029072 : Doc := ⟨1989029072, 1989029072, "Flanders decree", "1988-12-21", false, true, false,
+  .node .leaf ⟨"article", "5", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1989029150 : Doc := ⟨1989029150, 1989029150, "Flanders order", "1988-12-21", false, false, false,
   .leaf⟩

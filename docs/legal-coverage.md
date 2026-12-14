@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,577 resolve to an article, 59 to a Constitutional Court disposition, and
+14,605 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 48 links to provisions marked as historical because they were repealed or annulled.
-The remaining 294 relations across 214 publications retain their publication
+The remaining 266 relations across 201 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -174,6 +174,13 @@ federations, hospital services, port employment and Walloon hunting law.
 [Peripheral federations](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1976/01/23/37017.pdf#page=2) ·
 [Hospital services](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1982/07/27/29211.pdf#page=4) ·
 [Walloon hunting order](https://wallex.wallonie.be/contents/acts/2/2817/1.html)
+
+Thirteen more original Gazette scans verified 28 citations on topics including
+organ transplantation, criminal procedure, pipeline safety, adult education
+and the Brussels institutional reforms.
+[Organ transplantation](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/04/14/21005.pdf#page=1) ·
+[Judicial Code amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/12/31/22113.pdf#page=1) ·
+[Brussels institutional reform](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/05/12/17124.pdf#page=2)
 
 ## Official catalog comparison
 
