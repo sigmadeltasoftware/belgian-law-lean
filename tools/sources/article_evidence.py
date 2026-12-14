@@ -138,6 +138,11 @@ REVIEWED_PUBLICATIONS = {
     "1986021173": ("https://bib.kuleuven.be/rbib/collectie/archieven/boeken/ucl-contrattravailloi-1989.pdf#page=362",
                    "85b66aea02810f62b259a2474893f3d245b20bc9d589f0112f4573a104c67ff6",
                    ("1", "3", "4", "6")),
+    # Judgment 71/1988 identifies decree no. 472 and reviews each provision
+    # separately in sections 2.B.5.1–2.B.5.9.
+    "1986021188": ("https://fr.const-court.be/public/f/1988/1988-071f.pdf#page=7",
+                   "d0c2e175f252f9e95b02433ab669b1b0a3d986da90de0837386d5e7467fda0ab",
+                   tuple(map(str, range(1, 10)))),
     # Reprint of the one-person company law, printed pages 334–338.
     "1987009838": ("https://bib.kuleuven.be/rbib/collectie/archieven/rgen/1987-10.pdf#page=8",
                    "18f417c22032a834e19b4e83452683932fe6f91371f1b73020fbe24fc9e6ffa9",

@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations resolve to a publication. Of those,
-13,932 resolve to an article, 59 to a Constitutional Court disposition, and
+13,945 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 34 links to provisions explicitly marked as repealed.
-The remaining 939 relations across 359 publications retain their publication target and original
+The remaining 926 relations across 358 publications retain their publication target and original
 cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -38,6 +38,9 @@ amendment, the 1989 municipal decree, and amendments on public-service unions,
 employment, and insurance supervision. [Judicial Code amendment reprint](https://bib.kuleuven.be/rbib/collectie/archieven/rnb/1993-2842.pdf#page=41) ·
 [Annotated Walloon employment decree](https://wallex.wallonie.be/contents/acts/11/11374/4.html) ·
 [National Bank insurance coordination](https://www.nbb.be/doc/cp/fr/vo/wg/pdf/law_09-07-1975_03_2011.pdf#page=15)
+
+Judgment 71/1988 identifies each cited article of royal decree no. 472,
+verifying 13 further links. [Judgment 71/1988](https://fr.const-court.be/public/f/1988/1988-071f.pdf#page=7)
 
 ## Official catalog comparison
 
