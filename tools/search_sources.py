@@ -1,4 +1,6 @@
 """Read source metadata and cached text for the legal search index."""
+from collections import Counter, defaultdict
+from dataclasses import replace
 import hashlib
 import json
 from datetime import date, datetime
@@ -27,7 +29,7 @@ def local_documents(args):
     if args.codex_cache:
         yield from codex_documents(args.codex_cache)
     if args.gallilex_cache:
-        yield from gallilex_documents(args.gallilex_cache)
+        yield from gallilex_documents(args.gallilex_cache, args.archive)
     if args.wallex_dir:
         yield from wallex_documents(args.wallex_orders, args.wallex_dir, args.archive)
     yield from ruling_documents(args)
@@ -321,8 +323,35 @@ def codex_documents(directory):
                              "\n".join(body), document.get("WetgevingDocumentType") or "")
 
 
-def gallilex_documents(directory):
+def gallilex_title_key(title):
+    return " ".join(re.findall(r"[^\W_]+", refli.folded(title)))
+
+
+def gallilex_gazette_numbers(archive, locators):
+    counts = Counter(locators)
+    matches = defaultdict(set)
+    for identifier, source in iterata.archive_markdown(archive):
+        if source is None or not source.startswith("---\n"):
+            continue
+        opening, separator, _ = source[4:].partition("\n---\n")
+        if not separator:
+            continue
+        fields = dict(iterata.FRONT_FIELD.findall(opening))
+        key = (fields.get("date", ""), fields.get("publication", ""), fields.get("page", ""),
+               gallilex_title_key(fields.get("title-fr", "")))
+        if counts[key] != 1:
+            continue
+        entry = iterata.parse_markdown(identifier, source)
+        if entry and entry.date == key[0]:
+            matches[key].add(identifier)
+    return {key: next(iter(numbers)) for key, numbers in matches.items() if len(numbers) == 1}
+
+
+def gallilex_documents(directory, archive):
     cache = gallilex.offline_fetcher(directory)
+    documents, locators = [], {}
+    topic_fields = ("Mots-clés liés", "Expressions liées", "Thèmes")
+    search_fields = {*topic_fields, "Nature juridique", "Date de Moniteur", "Page Moniteur"}
     for sid in gallilex.sitemap_ids(cache)[gallilex.KIND]:
         url = gallilex.act_url(sid)
         try:
@@ -332,8 +361,27 @@ def gallilex_documents(directory):
         header, number = gallilex.HEADER.search(page), gallilex.NUMBER.search(page)
         if not header or not number or int(number[1]) != sid:
             raise ValueError(f"Gallilex cache: unexpected document identity for {sid}")
-        yield SearchDocument("gallilex", str(sid), "", "", header[1], "Legislation", "fr",
-                             gallilex._plain(header[2]) or str(sid), url, "")
+        sections = gallilex.FIELD.split(page)
+        fields = {label.strip(): gallilex._plain(content)
+                  for label, content in zip(sections[1::2], sections[2::2])
+                  if label.strip() in search_fields}
+        title = gallilex._plain(header[2])
+        body = "\n".join(fields[label] for label in topic_fields
+                         if fields.get(label, "") not in ("", "-", "–", "—"))
+        documents.append(SearchDocument("gallilex", str(sid), "", "", header[1], "Legislation", "fr",
+                                        title or str(sid), url, body, fields.get("Nature juridique", "")))
+        published, printed_page = fields.get("Date de Moniteur", ""), fields.get("Page Moniteur", "")
+        if not title or not re.fullmatch(r"\d{2}/\d{2}/\d{4}", published) or not re.fullmatch(r"[1-9]\d*", printed_page):
+            continue
+        try:
+            publication_date = datetime.strptime(published, "%d/%m/%Y").date().isoformat()
+        except ValueError:
+            continue
+        locators[str(sid)] = (header[1], publication_date, printed_page, gallilex_title_key(title))
+    numbers = gallilex_gazette_numbers(archive, locators.values())
+    for document in documents:
+        yield replace(document, numac=numbers.get(locators.get(document.identifier), ""))
+
 
 def court_documents(path):
     """Index the Court's public judgment descriptions, keywords and dispositions."""

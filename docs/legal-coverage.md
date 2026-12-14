@@ -169,6 +169,18 @@ foreign workers. The 1999 law expressly repealed that decree.
 
 ## Official catalog comparison
 
+The citation audit counts 111 distinct publication targets for Flemish
+government orders absent from the original Justel copy. The Vlaamse Codex
+matches 107 of them by exact Gazette identifier and date. The search index
+links 8,366 Gallilex cards to Gazette numbers using a unique match on title,
+promulgation date, publication date and printed page. These links confirm a
+Gallilex copy for eight cited French Community government orders, 14 cited
+royal decrees and one cited ministerial decree. The comparison groups by
+publication, since citations to distinct acts may share a publication.
+[Citation-level overlap](../results/coverage/cited-executive-overlaps.csv) ·
+[Vlaamse Codex](https://codex.vlaanderen.be/) ·
+[Gallilex](https://gallilex.cfwb.be/)
+
 | Scope | Public observation | Frozen Lex Iterata catalog |
 |---|---|---:|
 | Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 57,401 classified as royal decrees |
@@ -332,7 +344,10 @@ own Wallex record.
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
 The local index has 368,201 rows, including 41,365 ruling records. The
-Constitutional Court's annual catalogs match by judgment number, date and ECLI
+Gallilex input contributes 27,765 cards, of which 13,691 have searchable
+keywords, expressions or themes. The excerpts for those cards show the
+publisher's topic metadata. The Constitutional Court's annual catalogs match
+by judgment number, date and ECLI
 across both languages. The index searches descriptions, keywords and available
 dispositions and links to the official decisions. Of the 11,606 language records,
 10,030 have searchable text beyond their title. Eight English and three German

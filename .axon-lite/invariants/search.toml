@@ -288,3 +288,45 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Give partial keyword matches the same weight as complete matches."
 patch = { file = "tools/search.py", symbol = "search", find = "else 0.2", replace = "else 1.0" }
+
+[[declarations]]
+id = "inv:search:gallilex-gazette-identity"
+rule = "A Gallilex Gazette number requires a unique match on title, adoption date, publication date and printed page."
+why = "Gallilex document numbers are local IDs, and batches may repeat a title within the same Gazette edition."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "gallilex_documents"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "gallilex_gazette_numbers"
+
+[[declarations.proofs]]
+id = "proof:search:gallilex-gazette-identity"
+test = "tests.test_search.LegalSearch.test_gallilex_uses_only_unique_gazette_matches_and_indexes_topics"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept an ambiguous match across Gazette publications."
+patch = { file = "tools/search_sources.py", symbol = "gallilex_gazette_numbers", find = "if len(numbers) == 1", replace = "if numbers" }
+
+[[declarations]]
+id = "inv:search:gallilex-refresh-identity"
+rule = "An in-place Gallilex refresh preserves titles, row IDs and vector generation, and rolls back if any source identity has changed."
+why = "Existing embeddings resolve to specific source records and titles."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "refresh_gallilex"
+
+[[declarations.proofs]]
+id = "proof:search:gallilex-refresh-identity"
+test = "tests.test_search.LegalSearch.test_refresh_gallilex_preserves_vector_rows_and_rejects_a_different_identity"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow the refresh to attach new information to a changed title or source URL."
+patch = { file = "tools/search.py", symbol = "refresh_gallilex", find = " or row[1:4] != (doc.title, doc.date, doc.url)", replace = "" }

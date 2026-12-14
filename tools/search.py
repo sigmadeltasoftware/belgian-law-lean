@@ -109,6 +109,28 @@ def append_index(path, documents):
     return dict(counts)
 
 
+def refresh_gallilex(path, documents):
+    """Update Gazette links and topics without changing title embeddings or their row IDs."""
+    updated = 0
+    with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=rw", uri=True)) as connection, connection:
+        connection.execute("BEGIN IMMEDIATE")
+        for doc in documents:
+            row = connection.execute(
+                "SELECT d.rowid, d.title, d.date, d.url, d.numac, d.document_type, t.body "
+                "FROM documents d JOIN document_text t ON d.rowid=t.rowid "
+                "WHERE source='gallilex' AND identifier=? AND language=?",
+                (doc.identifier, doc.language),
+            ).fetchone()
+            if doc.source != "gallilex" or row is None or row[1:4] != (doc.title, doc.date, doc.url):
+                raise ValueError(f"Gallilex document identity changed for {doc.identifier}")
+            if row[4:] != (doc.numac, doc.document_type, doc.body):
+                connection.execute("UPDATE documents SET numac=?, document_type=? WHERE rowid=?",
+                                   (doc.numac, doc.document_type, row[0]))
+                connection.execute("UPDATE document_text SET body=? WHERE rowid=?", (doc.body, row[0]))
+                updated += 1
+    return {"gallilex": updated}
+
+
 def tokens(query):
     words = list(dict.fromkeys(re.findall(r"[^\W_]+", query.casefold())))
     return ([word for word in words if word not in STOP_WORDS] or words)[:16]
@@ -204,6 +226,9 @@ def main():
     notices = commands.add_parser("append-publications", help="add verified publications to the existing index")
     notices.add_argument("--official-publications", type=Path, default=DEFAULT_PUBLICATIONS)
     notices.add_argument("--wallex-archive", type=Path, help="Lex Iterata archive for verifying legacy Wallex pages")
+    refresh = commands.add_parser("refresh-gallilex", help="add verified Gazette links and Gallilex topics in place")
+    refresh.add_argument("--gallilex-cache", required=True, type=Path)
+    refresh.add_argument("--archive", required=True, type=Path)
     append = commands.add_parser("append-rulings", help="add new rulings to the existing index")
     for command in (build, notices):
         command.add_argument("--wallex-orders", type=Path, default=Path("data/wallex-search-orders.json"))
@@ -240,6 +265,10 @@ def main():
         if args.command == "build":
             from tools.search_sources import local_documents
             result = build_index(args.db, local_documents(args))
+        elif args.command == "refresh-gallilex":
+            from tools.search_sources import gallilex_documents
+            documents = list(gallilex_documents(args.gallilex_cache, args.archive))
+            result = refresh_gallilex(args.db, documents)
         elif args.command == "append-rulings":
             from tools.search_sources import ruling_documents
             if not (args.court_catalog or args.court_press or args.cassation_dir or args.competition_catalog

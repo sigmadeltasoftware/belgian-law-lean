@@ -10,6 +10,60 @@ from tools.search import SearchDocument, build_index, search
 
 
 class LegalSearch(unittest.TestCase):
+    def test_gallilex_uses_only_unique_gazette_matches_and_indexes_topics(self):
+        from unittest.mock import patch
+        from tools.search_sources import gallilex_documents
+        from tools.sources import gallilex
+
+        def metadata(sid, page, title):
+            fields = {"Date de Moniteur": "07/01/2025", "Page Moniteur": str(page),
+                      "Mots-clés liés": "Pédagogie adaptée", "Nature juridique": "Décret"}
+            return (f'<h1 class="node-title"><time datetime="2024-12-12">12 décembre</time>- {title}</h1>'
+                    f'Document n° {sid}' + ''.join(f'<div class="col-lg-3 col-md-4 node-data-label">'
+                                                  f'{key}</div><div>{value}</div>' for key, value in fields.items()))
+
+        def archive_record(numac, page, title):
+            return (numac, f'---\nnumber: {numac}\ndate: 2024-12-12\npublication: 2025-01-07\npage: {page}\n'
+                    f'title-fr: "{title}"\nurl: http://www.ejustice.just.fgov.be/cgi/article.pl?numac_search={numac}'
+                    '\n---\n')
+
+        titles = ("Décret relatif aux écoles", "Décret relatif aux internats", "Décret relatif aux stages")
+        pages = {gallilex.act_url(i): metadata(i, page, title) for i, (page, title) in enumerate(
+            ((42, titles[0]), (44, titles[1]), (45, titles[2]), (46, titles[0]), (46, titles[0])), 1)}
+        records = [archive_record("2025000001", 42, titles[0]), archive_record("2025000002", 43, titles[1]),
+                   archive_record("2025000003", 45, titles[2]), archive_record("2025000004", 45, titles[2]),
+                   archive_record("2025000005", 46, titles[0])]
+        with patch("tools.search_sources.gallilex.offline_fetcher") as reader, \
+                patch("tools.search_sources.gallilex.sitemap_ids", return_value={gallilex.KIND: list(range(1, 6))}), \
+                patch("tools.search_sources.iterata.archive_markdown", return_value=iter(records)):
+            reader.return_value.get_text.side_effect = pages.__getitem__
+            result = list(gallilex_documents(Path("fixture-cache"), Path("fixture-archive")))
+        self.assertEqual([doc.numac for doc in result], ["2025000001", "", "", "", ""])
+        self.assertEqual(result[0].body, "Pédagogie adaptée")
+        self.assertEqual(result[0].document_type, "Décret")
+
+    def test_refresh_gallilex_preserves_vector_rows_and_rejects_a_different_identity(self):
+        from tools.search import refresh_gallilex
+
+        old = SearchDocument("gallilex", "42", "", "", "2024-12-12", "Legislation", "fr",
+                             "Décret relatif aux écoles", "https://example.test/gallilex/42", "")
+        verified = replace(old, numac="2025000001", body="Pédagogie adaptée", document_type="Décret")
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "search.sqlite"
+            build_index(path, [old])
+            with closing(sqlite3.connect(path)) as db:
+                before = db.execute("SELECT title, rowid FROM documents").fetchall()
+                metadata = db.execute("SELECT * FROM metadata").fetchall()
+            self.assertEqual(refresh_gallilex(path, [verified]), {"gallilex": 1})
+            self.assertEqual(refresh_gallilex(path, [verified]), {"gallilex": 0})
+            with self.assertRaisesRegex(ValueError, "identity"):
+                refresh_gallilex(path, [replace(verified, body="Texte modifié"), replace(old, title="Wrong title")])
+            with closing(sqlite3.connect(path)) as db:
+                self.assertEqual(db.execute("SELECT title, rowid FROM documents").fetchall(), before)
+                self.assertEqual(db.execute("SELECT * FROM metadata").fetchall(), metadata)
+                self.assertEqual(search(db, "2025000001")[0]["excerpt"], verified.body)
+                self.assertEqual(search(db, "pédagogie adaptée")[0]["identifier"], old.identifier)
+
     def test_exact_publication_prefers_searchable_text(self):
         numac = "2026004596"
         metadata = SearchDocument("refli", numac, numac, "", "2026-06-04", "Legislation", "fr",

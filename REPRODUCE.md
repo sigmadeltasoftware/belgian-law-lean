@@ -327,7 +327,7 @@ cache/search-venv/bin/python -m tools.search query "ECLI:BE:GHCC:2025:ARR.031" -
 ```
 
 Search uses Markdown body text from Justel and Lex Iterata, Codex titles and headings,
-Gallilex titles, Constitutional Court descriptions and dispositions, and published Court
+Gallilex titles and topic metadata, Constitutional Court descriptions and dispositions, and published Court
 of Cassation abstracts. The [Belgian Competition Authority catalog](https://www.belgiancompetition.be/en/decisions)
 adds Brussels Court of Appeal listings with titles and official links. Entries in that
 catalog can carry the regulator's underlying decision as their text, so the search
@@ -344,6 +344,16 @@ across languages. In hybrid mode, matches to only some query terms receive
 less weight than complete keyword matches. Use `--source`, `--language`
 or `--kind Ruling` to narrow results.
 `--mode keyword` and `--mode semantic` select one ranking method.
+
+Gallilex cards use local record numbers. Search also supports exact Gazette
+number lookup for cards whose normalized title, promulgation date, publication
+date and printed page uniquely match the archive. The following refresh
+preserves the title vectors for existing Gallilex rows.
+
+```sh
+cache/search-venv/bin/python -m tools.search refresh-gallilex \
+  --gallilex-cache cache/gallilex --archive cache/iterata.tar.gz
+```
 
 Use `append-rulings` with the same court input flags to add decisions to an existing index,
 or `append-publications` to add new verified records. Pass `--wallex-dir`
