@@ -77,6 +77,22 @@
     "supplement": false
   },
   {
+    "identifier": "2026004923",
+    "date": "2026-05-28",
+    "published": "2026-06-29",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 34519,
+    "title": "Erlass der Regierung zur Abänderung des Erlasses der Regierung vom 13. April 2023 zur Bestellung der Mitglieder des Beirats für Menschen mit Beeinträchtigung",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI27-26.pdf#page=22",
+    "printed_number": "2026/004923",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "supplement": true
+  },
+  {
     "date": "2026-06-22",
     "published": "2026-08-13",
     "title": "Dekret zur Abänderung des dekretalen Teils des Gesetzbuches über die räumliche Entwicklung",
@@ -99,6 +115,42 @@
     "supplement": false
   },
   {
+    "identifier": "2026005277",
+    "date": "2026-06-18",
+    "published": "2026-07-14",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 37857,
+    "title": "Erlass der Regierung zur Abänderung des Erlasses der Regierung vom 14. Februar 2017 zur Bestellung der Mitglieder des Rates für Familienleistungen",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI29-26.pdf#page=66",
+    "printed_number": "2026/005277",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "supplement": true
+  },
+  {
+    "identifier": "2026005278",
+    "date": "2026-06-11",
+    "published": "2026-07-23",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 39267,
+    "title": "Erlass der Regierung zur Bestellung der Mitglieder des Förderausschusses",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI31-26.pdf#page=7",
+    "printed_number": "2026/005278",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "supplement": true
+  },
+  {
     "date": "2026-06-22",
     "published": "2026-10-29",
     "title": "Dekret zur ersten Anpassung des Dekrets vom 10. Dezember 2025 zur Festlegung des Haushaltsplans der Einnahmen und des allgemeinen Ausgabenhaushaltsplans der Deutschsprachigen Gemeinschaft für das Haushaltsjahr 2026",
@@ -108,6 +160,22 @@
     "identifier": "2026005304",
     "mirror_url": "https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&lg_txt=f&sum_date=2026-10-29&numac_search=2026005304",
     "supplement": false
+  },
+  {
+    "identifier": "2026005357",
+    "date": "2026-06-25",
+    "published": "2026-07-16",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 38414,
+    "title": "Erlass der Regierung zur Abänderung des Erlasses der Regierung vom 5. Juli 2018 zur Bestellung der Mitglieder des Aufnahmeausschusses für die Anlehre",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI30-26.pdf#page=17",
+    "printed_number": "2026/005357",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "supplement": true
   },
   {
     "date": "2026-06-30",
@@ -121,6 +189,57 @@
     "supplement": false
   },
   {
+    "identifier": "2026005662",
+    "date": "2026-07-02",
+    "published": "2026-08-20",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 45791,
+    "title": "Erlass der Regierung zur Abänderung des Erlasses der Regierung vom 22. Juni 2023 zur Bestellung der Mitglieder des Verwaltungsrats des Zentrums der Deutschsprachigen Gemeinschaft für Kinderbetreuung",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI35-26_.pdf#page=17",
+    "printed_number": "2026/005662",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "supplement": true
+  },
+  {
+    "identifier": "2026005663",
+    "date": "2026-07-02",
+    "published": "2026-08-31",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 47490,
+    "title": "Erlass der Regierung zur Bestellung der Mitglieder des Beirates für Mediendienste der Deutschsprachigen Gemeinschaft",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI36-26.pdf#page=14",
+    "printed_number": "2026/005663",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "supplement": true
+  },
+  {
+    "identifier": "2026005669",
+    "date": "2026-07-16",
+    "published": "2026-08-31",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 47490,
+    "title": "Erlass der Regierung zur Abänderung des Erlasses der Regierung vom 13. November 2025 zur Bestellung der Mitglieder des Verwaltungsausschusses für den Bereich Beschäftigungsförderung und Arbeitsvermittlung",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI36-26.pdf#page=14",
+    "printed_number": "2026/005669",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "supplement": true
+  },
+  {
     "date": "2026-07-16",
     "published": "2026-10-02",
     "title": "Erlass der Regierung zur Schließung der Sitzungsperiode 2025-2026 des Parlamentes der Deutschsprachigen Gemeinschaft",
@@ -130,6 +249,22 @@
     "identifier": "2026006692",
     "mirror_url": "https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&lg_txt=f&sum_date=2026-10-02&numac_search=2026006692",
     "supplement": false
+  },
+  {
+    "identifier": "2026006957",
+    "date": "2026-09-10",
+    "published": "2026-11-03",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 58832,
+    "title": "Erlass der Regierung zur Genehmigung der Geschäftsordnung der Kunstkommission der Deutschsprachigen Gemeinschaft",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI45-26.pdf#page=15",
+    "printed_number": "2026/006957",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "supplement": true
   },
   {
     "date": "2026-09-10",
@@ -243,6 +378,71 @@
     "supplement": false
   },
   {
+    "identifier": "2026007535",
+    "date": "2026-09-11",
+    "published": "2026-10-23",
+    "kind": "German-speaking Community ministerial order",
+    "gazette_page": 57352,
+    "title": "Ministerieller Erlass zur Anerkennung des ÖSHZ Kelmis als Träger einer Notaufnahmewohnung, gelegen in 4720 Kelmis, Guillaume-Hocké-Straße 11/4",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI44-26.pdf#page=22",
+    "printed_number": "2026/007535",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "supplement": true
+  },
+  {
+    "identifier": "2026007585",
+    "date": "2026-10-01",
+    "published": "2026-10-23",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 57348,
+    "title": "Erlass der Regierung zur Abänderung des Erlasses der Regierung vom 13. November 2025 zur Bestellung der Mitglieder der Einspruchskammer des Zentrums für die gesunde Entwicklung von Kindern und Jugendlichen",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI44-26.pdf#page=19",
+    "printed_number": "2026/007585",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "supplement": true
+  },
+  {
+    "identifier": "2026007587",
+    "date": "2026-10-01",
+    "published": "2026-10-23",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 57349,
+    "title": "Erlass der Regierung zur Abänderung des Erlasses der Regierung vom 15. Dezember 2022 zur Bestellung der Mitglieder der Einspruchskammer für das offizielle subventionierte Unterrichtswesen",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI44-26.pdf#page=19",
+    "printed_number": "2026/007587",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "supplement": true
+  },
+  {
+    "identifier": "2026007588",
+    "date": "2026-10-01",
+    "published": "2026-10-23",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 57350,
+    "title": "Erlass der Regierung zur Abänderung des Erlasses der Regierung vom 5. März 2026 zur Bestellung der Mitglieder der Einspruchskammer für das konfessionelle freie subventionierte Unterrichtswesen",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI44-26.pdf#page=20",
+    "printed_number": "2026/007588",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "supplement": true
+  },
+  {
     "date": "2026-06-01",
     "published": "2026-11-03",
     "title": "Dekret über Maßnahmen im Unterrichtswesen und in der Ausbildung 2026",
@@ -254,6 +454,57 @@
     "supplement": false
   },
   {
+    "identifier": "2026007803",
+    "date": "2026-10-08",
+    "published": "2026-10-23",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 57351,
+    "title": "Erlass der Regierung zur Abänderung des Erlasses der Regierung vom 27. Oktober 2005 zur Bezeichnung der Mitglieder der Reaffektierungskommission für das offizielle subventionierte und freie subventionierte Grundschulwesen sowie der Mitglieder der Reaffektierungskommission für das offizielle subventionierte und freie subventionierte Sekundar- und Hochschulwesen",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI44-26.pdf#page=21",
+    "printed_number": "2026/007803",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "supplement": true
+  },
+  {
+    "identifier": "2026007804",
+    "date": "2026-10-08",
+    "published": "2026-10-23",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 57351,
+    "title": "Erlass der Regierung zur Abänderung des Erlasses der Regierung vom 29. Februar 2024 zur Bestellung der Mitglieder der Paritätischen Kommission für das offizielle subventionierte Unterrichtswesen",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI44-26.pdf#page=22",
+    "printed_number": "2026/007804",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "supplement": true
+  },
+  {
+    "identifier": "2026007805",
+    "date": "2026-10-01",
+    "published": "2026-10-23",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 57350,
+    "title": "Erlass der Regierung zur Abänderung des Erlasses der Regierung vom 21. Mai 2026 zur Bestellung der Mitglieder des Rates für Studienbeihilfen",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI44-26.pdf#page=21",
+    "printed_number": "2026/007805",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "supplement": true
+  },
+  {
     "date": "2026-09-17",
     "published": "2026-11-03",
     "title": "Erlass der Regierung zur Abänderung des Erlasses der Regierung vom 29. Februar 2024 zur Umsetzung der Organisation des Ministeriums der Deutschsprachigen Gemeinschaft",
@@ -263,6 +514,22 @@
     "identifier": "2026007854",
     "mirror_url": "https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&lg_txt=f&sum_date=2026-11-03&numac_search=2026007854",
     "supplement": false
+  },
+  {
+    "identifier": "2026007855",
+    "date": "2026-09-17",
+    "published": "2026-11-03",
+    "kind": "German-speaking Community government order",
+    "gazette_page": 58833,
+    "title": "Erlass der Regierung zur Genehmigung der Geschäftsordnung der in Artikel 171bis des Gesetzbuches über nachhaltiges Wohnen erwähnten Beschwerdekammer",
+    "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI45-26.pdf#page=16",
+    "printed_number": "2026/007855",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "supplement": true
   },
   {
     "date": "2026-07-13",
