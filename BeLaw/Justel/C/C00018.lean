@@ -456,10 +456,10 @@ def artRels : List ArtRel := [
 theorem C00018_art_doc_faults_18 : artDocFaults index artRels = [] := by
   decide +kernel
 
-theorem C00018_art_no_content_18 : artNoContent index artRels = [7494, 7495, 7496, 7497, 7498, 7499, 7500, 7587, 7590] := by
+theorem C00018_art_no_content_18 : artNoContent index artRels = [7499, 7500, 7587, 7590] := by
   decide +kernel
 
-theorem C00018_art_faults_18 : artFaults index artRels = [] := by
+theorem C00018_art_faults_18 : artFaults index artRels = [7494, 7495, 7496, 7497, 7498] := by
   decide +kernel
 
 theorem C00018_art_nr_faults_18 : artNrFaults index artRels = [] := by

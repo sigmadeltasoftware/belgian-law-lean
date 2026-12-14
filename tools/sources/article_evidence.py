@@ -90,6 +90,13 @@ REVIEWED_PUBLICATIONS = {
     "1977021802": ("https://www.ejustice.just.fgov.be/mopdf/1977/03/12_1.pdf#page=7",
                    "70db155c9addaebd3cea4342056488bbc38b4cf23623ae02d4dea35aea088540",
                    ("10", "11", "12", "13")),
+    # Wallex attributes these changes to the 19 July 1983 public-service
+    # union law in its historical version of the 1974 parent act.
+    "1983021112": ("https://wallex.wallonie.be/files/pdfs/15/1218_Loi_organisant_les_relations_entre_"
+                   "les_autorit%C3%A9s_publiques_et_les_syndicats_des_agents_relevant_de_ces_"
+                   "autorit%C3%A9s_01-12-1984-01-07-2004.pdf#page=3",
+                   "b5e5647567e660626af9497f99f25d18405309f433f4bcceabd6d316f569c711",
+                   tuple("1 2 4 6 7 9 10 11 12 13".split())),
     # The operative text of public welfare decree no. 244 follows the report and opinion.
     "1984021014": ("https://www.ejustice.just.fgov.be/mopdf/1984/01/25_1.pdf#page=15",
                    "52c13e2b22ee9234cee34b593cb50d75612789f0cdf3e134d2d235686276a5fd",
@@ -99,6 +106,11 @@ REVIEWED_PUBLICATIONS = {
                    "52c13e2b22ee9234cee34b593cb50d75612789f0cdf3e134d2d235686276a5fd", ("1",)),
     "1984021017": ("https://www.ejustice.just.fgov.be/mopdf/1984/01/25_1.pdf#page=40",
                    "52c13e2b22ee9234cee34b593cb50d75612789f0cdf3e134d2d235686276a5fd", ("7",)),
+    # The UCL annex annotates the consolidated Labour Contracts Act with
+    # the date and article number of the July 1985 amendments.
+    "1985012689": ("https://bib.kuleuven.be/rbib/collectie/archieven/boeken/ucl-contrattravailloi-1989.pdf#page=352",
+                   "85b66aea02810f62b259a2474893f3d245b20bc9d589f0112f4573a104c67ff6",
+                   tuple("1 2 4 8 11 12 15 16 19 20".split())),
     # The 1986 fiscal law starts at printed page 11408 and ends at the Motril signature.
     "1986003953": ("https://www.ejustice.just.fgov.be/mopdf/1986/08/20_1.pdf#page=2",
                    "6f2ea9a18041fd2ffd8c093dfeb76183e80b718a2de27a39594f81f7d9254f17",
@@ -122,6 +134,14 @@ REVIEWED_PUBLICATIONS = {
                    ("1", "2", "5", "6", "7", "8", "14")),
     "1986021126": ("https://www.ejustice.just.fgov.be/mopdf/1986/08/21_1.pdf#page=54",
                    "eef96ee69c408d63c4a2013b5f1e1e0f0cd7a783236e0e5b11faf59d5f660320", ("4",)),
+    # The UCL annex independently attributes these changes to decree no. 465.
+    "1986021173": ("https://bib.kuleuven.be/rbib/collectie/archieven/boeken/ucl-contrattravailloi-1989.pdf#page=362",
+                   "85b66aea02810f62b259a2474893f3d245b20bc9d589f0112f4573a104c67ff6",
+                   ("1", "3", "4", "6")),
+    # Reprint of the one-person company law, printed pages 334–338.
+    "1987009838": ("https://bib.kuleuven.be/rbib/collectie/archieven/rgen/1987-10.pdf#page=8",
+                   "18f417c22032a834e19b4e83452683932fe6f91371f1b73020fbe24fc9e6ffa9",
+                   tuple("3 4 5 6 7 8 9 11 12 13 14".split())),
     # The operative text of decree no. 516 follows the report and advisory opinion.
     "1987021057": ("https://www.ejustice.just.fgov.be/mopdf/1987/04/16_1.pdf#page=7",
                    "e1c108a2dfd5d1a9d43694845a78b48c44f9dcccf90b9eebce253d9899ce8098", ("1",)),
@@ -154,9 +174,22 @@ REVIEWED_PUBLICATIONS = {
     "1988029401": ("https://www.ejustice.just.fgov.be/mopdf/1988/05/21_1.pdf#page=9",
                    "bb2c3c8625e1101f30e1ba14a06bb8e05faf71a208f015b21e57dfb4cdc4dd1e",
                    (*map(str, range(1, 16)), "19", "22")),
+    # Wallex's 2000 version of the municipal law names all four cited
+    # articles of the 30 May 1989 decree in its amendment annotations.
+    "1989000276": ("https://wallex.wallonie.be/files/pdfs/17/2069_Nouvelle_loi_communale%2C_codifi%C3%A9e_"
+                   "par_l%27arr%C3%AAt%C3%A9_royal_du_24_juin_1988%2C_ratifi%C3%A9_par_la_loi_du_"
+                   "26_mai_1989_01-01-2000-07-04-2000.pdf#page=4",
+                   "5885c59095bcaad6635b15106d6ce7b97e43a837e4f83d5a2d494898382bdd11", ("1", "6", "11", "12")),
     # The municipal-law ratification starts at printed page 9305.
     "1989000310": ("https://www.ejustice.just.fgov.be/mopdf/1989/05/30_1.pdf#page=3",
                    "97a4bc71af5723ac9932a7d59431f0a86120635d84faa9ac3201ae33508ff9dd", ("1", "2", "4")),
+    # The annotated Wallex version of the 1974 public-service union law
+    # also names the cited provisions of the 6 July 1989 amendment.
+    "1989000462": ("https://wallex.wallonie.be/files/pdfs/15/1218_Loi_organisant_les_relations_entre_"
+                   "les_autorit%C3%A9s_publiques_et_les_syndicats_des_agents_relevant_de_ces_"
+                   "autorit%C3%A9s_01-12-1984-01-07-2004.pdf#page=3",
+                   "b5e5647567e660626af9497f99f25d18405309f433f4bcceabd6d316f569c711",
+                   tuple("1 2 5 6 7 8 9 10".split())),
     # The company and securities law starts at printed page 10401.
     "1989003566": ("https://www.ejustice.just.fgov.be/mopdf/1989/06/09_1.pdf#page=3",
                    "f1826d9f0c62276177acd3aa8430bb13e0d15fbbc48995f2f36ca2d986f4df7f",
@@ -213,6 +246,10 @@ REVIEWED_PUBLICATIONS = {
     # The mine-damage guarantee fund law starts at printed page 12540.
     "1991011134": ("https://www.ejustice.just.fgov.be/mopdf/1991/06/06_1.pdf#page=4",
                    "1419613c67bd7b3d397ccf43356fc17f38d6a5171daf1103b38e05579da41ae5", ("1",)),
+    # Wallex's 1992 version of the parent decree attributes these provisions
+    # to the 4 July 1991 amendment governing the regional housing society.
+    "1991027374": ("https://wallex.wallonie.be/contents/acts/10/10668/4.html",
+                   "a26bb41c8781dc15cb088c34192685f067b731566613191277df2147bd9603a8", ("2", "3", "4")),
     # Two distinct Walloon waste amendments, at printed pages 20408 and 25916.
     "1991027418": ("https://www.ejustice.just.fgov.be/mopdf/1991/09/18_1.pdf#page=52",
                    "9035bb4b529a7379ce5d02d9e1534f14ec6560181227395387825845ef839eaa",
@@ -242,11 +279,26 @@ REVIEWED_PUBLICATIONS = {
     "1992031284": ("https://www.ejustice.just.fgov.be/mopdf/1992/08/19_1.pdf#page=26",
                    "a43659852c54c54351c18ee26c85e3d07e69861114b052183ffcfb00fd9fe5b9",
                    tuple("2 5 15 18 20 22 24 25 27 29 32 33 34 35 36 37 38 39".split())),
+    # The notarial journal reprints the Judicial Code amendment in full
+    # and identifies its Gazette publication as 20 February 1993, page 3894.
+    "1993009107": ("https://bib.kuleuven.be/rbib/collectie/archieven/rnb/1993-2842.pdf#page=41",
+                   "879380be16406c22918398bf61e52c7f0afc7f3a14123e5618b906dfa4b2327c",
+                   tuple("6 8 9 10 11 13 15".split())),
     # The original issue prints headings 1–18 on PDF pages 4–32. The Refli
     # publication record confirms the same date, title, and printed page 17176.
     "1993009679": ("https://www.ejustice.just.fgov.be/mopdf/1993/07/21_1.pdf#page=4",
                    "c6528b1b7c3b76e1de54c65d58529c18ea497178e420f543c39adfbd55760696",
                    tuple(str(i) for i in range(1, 19))),
+    # The National Bank's bilingual coordination names the exact decree
+    # and Gazette date in its notes to the insurance supervision law.
+    "1993011003": ("https://www.nbb.be/doc/cp/fr/vo/wg/pdf/law_09-07-1975_03_2011.pdf#page=15",
+                   "31414ffe69d6dcadf1c43e707422c17fbea980287e8d2606a52e70efaac6a19a",
+                   ("1", "2", "3", "5", "6")),
+    # Wallex publishes all five operative headings of the special law.
+    "1993021147": ("https://wallex.wallonie.be/files/pdfs/8/11423_Loi_sp%C3%A9ciale_sur_les_relations_"
+                   "internationales_des_Communaut%C3%A9s_et_des_R%C3%A9gions_18-05-1993-.pdf#page=1",
+                   "d86dcda2144e82377f59ef7dcdc11edba857a24df3854f70153f6a9323c1f682",
+                   ("1", "2", "3", "4", "5")),
     # Separate Brussels ordinances in the 26 November 1993 issue, at
     # printed pages 25407 and 25395 respectively.
     "1993031399": ("https://www.ejustice.just.fgov.be/mopdf/1993/11/26_1.pdf#page=21",
@@ -256,6 +308,11 @@ REVIEWED_PUBLICATIONS = {
     "1993031401": ("https://www.ejustice.just.fgov.be/mopdf/1993/11/26_1.pdf#page=9",
                    "d1474de88f9fefe66bd7bd2d936342a16da6421aebeb6e1f29d47465061e13a0",
                    tuple("7 8 9 13 15 16 17 18 21 25 27 28 29 30 31 32 33 34 35 36".split())),
+    # The 1997 Wallex text of the parent employment decree attributes
+    # amendments to each of Articles 1–6 of the 4 November 1993 decree.
+    "1994027058": ("https://wallex.wallonie.be/contents/acts/11/11374/4.html",
+                   "5217389748941835fa3d07905e491e04e3e112d19ca27dd910fd448ab0e096a7",
+                   ("1", "2", "3", "4", "5", "6")),
     # Separate French originals in the 23 February 1994 issue.
     "1994027091": ("https://www.ejustice.just.fgov.be/mopdf/1994/02/23_1.pdf#page=24",
                    "313157bec086cd6d6abcfa920cf9672ec8a9c65c066e581cf8d45357127feebb",

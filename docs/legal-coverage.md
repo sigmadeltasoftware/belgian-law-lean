@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations resolve to a publication. Of those,
-13,790 resolve to an article, 59 to a Constitutional Court disposition, and
+13,932 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 34 links to provisions explicitly marked as repealed.
-The remaining 1,081 relations across 367 publications retain their publication target and original
+The remaining 939 relations across 359 publications retain their publication target and original
 cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -31,6 +31,13 @@ Original Gazette scans verified another 36 links to the 1988 municipal and
 electoral amendment and the 1991 amendment governing the Office national du Ducroire.
 [Municipal and electoral amendment](https://www.ejustice.just.fgov.be/mopdf/1988/08/13_1.pdf#page=10) ·
 [Ducroire amendment](https://www.ejustice.just.fgov.be/mopdf/1991/07/19_1.pdf#page=3)
+
+Legal journal reprints and annotated versions from Wallex and the National
+Bank verified another 142 article links. These include the 1993 Judicial Code
+amendment, the 1989 municipal decree, and amendments on public-service unions,
+employment, and insurance supervision. [Judicial Code amendment reprint](https://bib.kuleuven.be/rbib/collectie/archieven/rnb/1993-2842.pdf#page=41) ·
+[Annotated Walloon employment decree](https://wallex.wallonie.be/contents/acts/11/11374/4.html) ·
+[National Bank insurance coordination](https://www.nbb.be/doc/cp/fr/vo/wg/pdf/law_09-07-1975_03_2011.pdf#page=15)
 
 ## Official catalog comparison
 
