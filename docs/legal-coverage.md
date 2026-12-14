@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,407 resolve to an article, 59 to a Constitutional Court disposition, and
+14,454 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 41 links to provisions marked as historical because they were repealed or annulled.
-The remaining 464 relations across 266 publications retain their publication
+The remaining 417 relations across 252 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -148,6 +148,14 @@ Community broadcasting and Walloon land planning.
 [Customs amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1983/03/31/27754.pdf#page=3) ·
 [German-speaking Community decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/05/19/10077.pdf#page=1) ·
 [Walloon land-planning decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/01/11/467.pdf#page=1)
+
+Fourteen original Gazette scans verified another 47 citations. They cover,
+among other subjects, workers’ compensation, the Industrial Renovation Fund,
+the Port of Brussels and the Walloon monuments and archaeology decree.
+[Workers’ compensation decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1984/04/13/26141.pdf#page=4) ·
+[Industrial Renovation Fund decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/01/15/23464.pdf#page=10) ·
+[Port of Brussels ordinance](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/01/21/13324.pdf#page=1) ·
+[Monuments and archaeology decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/01/01/24014.pdf#page=1)
 
 ## Official catalog comparison
 

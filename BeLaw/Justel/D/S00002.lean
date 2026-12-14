@@ -3,17 +3,17 @@ import BeLaw.Basic
 namespace BeLaw.Justel.D
 open BeLaw
 
-def d1984021115 : Doc := ⟨1984021115, 1984021115, "Order", "1984-03-31", false, false, false,
-  .leaf⟩
+def d1984021115 : Doc := ⟨1984021115, 1984021115, "Order", "1984-03-31", false, true, false,
+  .node (.node .leaf ⟨"article", "2", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d1984021116 : Doc := ⟨1984021116, 1984021116, "Order", "1984-03-31", false, false, false,
-  .leaf⟩
+def d1984021116 : Doc := ⟨1984021116, 1984021116, "Order", "1984-03-31", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "4", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d1984021117 : Doc := ⟨1984021117, 1984021117, "Order", "1984-03-31", false, false, false,
-  .leaf⟩
+def d1984021117 : Doc := ⟨1984021117, 1984021117, "Order", "1984-03-31", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "4", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "6", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d1984021119 : Doc := ⟨1984021119, 1984021119, "Order", "1984-03-31", false, false, false,
-  .leaf⟩
+def d1984021119 : Doc := ⟨1984021119, 1984021119, "Order", "1984-03-31", false, true, false,
+  .node .leaf ⟨"article", "4", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1984021120 : Doc := ⟨1984021120, 1984021120, "Order", "1984-03-31", false, false, false,
   .leaf⟩
@@ -98,8 +98,8 @@ def d1985912817 : Doc := ⟨1985912817, 1985912817, "Law", "1985-06-27", false, 
 def d1985922356 : Doc := ⟨1985922356, 1985922356, "Order", "1985-10-25", false, false, false,
   .leaf⟩
 
-def d1986000351 : Doc := ⟨1986000351, 1986000351, "Order", "1986-10-17", false, false, false,
-  .leaf⟩
+def d1986000351 : Doc := ⟨1986000351, 1986000351, "Order", "1986-10-17", false, true, false,
+  .node .leaf ⟨"article", "15", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1986003343 : Doc := ⟨1986003343, 1986003343, "Order", "1986-03-10", false, false, false,
   .leaf⟩
