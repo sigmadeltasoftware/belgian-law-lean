@@ -1,13 +1,15 @@
 <!-- Generated from tools/README.template.md by tools/render_readme.py. Edit the template. -->
 # belgian-law-lean
 
-Belgian law as Lean 4 data, from two sources:
+Belgian law as Lean 4 data, from three sources:
 
 - **Justel**, the consolidated legislation of all Belgian legislators:
   17,744 acts. That is the Constitution, the federal laws, the decrees
   of the regions and communities, and the Brussels ordinances.
-- **The [Vlaamse Codex](https://codex.vlaanderen.be)**: 200 documents of
+- **The [Vlaamse Codex](https://codex.vlaanderen.be)**: 40,010 documents of
   Flemish law, with their typed relations, as they were on 2026-12-09.
+- **[Gallilex](https://gallilex.cfwb.be)**, the legislation of the French Community:
+  27,765 normative texts, with their typed relations.
 
 The data is the structure of each act and the references between acts. The Lean proof checker
 then proves, for each block of references, the exact list of references that point at nothing.
@@ -18,7 +20,8 @@ then proves, for each block of references, the exact list of references that poi
 > authoritative text, use https://codex.vlaanderen.be, Justel and the Belgisch Staatsblad.
 
 Each number on this page comes from [`results/codex/counts.json`](results/codex/counts.json),
-[`results/justel/counts.json`](results/justel/counts.json) or
+[`results/justel/counts.json`](results/justel/counts.json),
+[`results/gallilex/counts.json`](results/gallilex/counts.json) or
 [`results/codex/build.json`](results/codex/build.json). `tools/render_readme.py` fills them in. No number is
 typed by hand.
 
@@ -27,14 +30,14 @@ typed by hand.
 Vlaamse Codex:
 
 - **40,010** documents are in the index. That is each document id of the Codex.
-- **200** documents have their structure in Lean: 12,422 headings and
-  articles, of which 9,293 are articles and 9,052 have a version in force.
-- **2,403** relation views point at a document. **1,634** relation views point at
+- **40,010** documents have their structure in Lean: 445,008 headings and
+  articles, of which 362,869 are articles and 360,063 have a version in force.
+- **91,159** relation views point at a document. **13,752** relation views point at
   one version of one article.
-- The Lean kernel checked all of them in **37** theorems.
-- **0** document relations point at a document that is not in the Codex.
-- **0** article relations point at an article that the target document does not have.
-- **0** article relations state an article number that the target article does not have.
+- The Lean kernel checked all of them in **438** theorems.
+- **1** document relations point at a document that is not in the Codex.
+- **6** article relations point at an article that the target document does not have.
+- **14** article relations state an article number that the target article does not have.
 
 The method is that of [lean-dutch-law](https://github.com/degrootruben/lean-dutch-law). The
 result is different, because the source is different. See [Limits](#limits).
@@ -65,10 +68,10 @@ result is different, because the source is different. See [Limits](#limits).
 
 | Class | Views |
 |---|---:|
-| Document relation, target not in the index | **0** |
+| Document relation, target not in the index | **1** |
 | Article relation, target document not in the index | **0** |
-| Article relation, no such article in the target | **0** |
-| Article relation, article number does not agree | **0** |
+| Article relation, no such article in the target | **6** |
+| Article relation, article number does not agree | **14** |
 
 Files:
 
@@ -80,16 +83,22 @@ Files:
 
 | Host | Target | Type id | Name | Views |
 |---|---|---:|---|---:|
-| document | article | 1 | Wijzigt | 1 |
-| document | article | 5 | Zie ook | 16 |
-| document | article | 7 | Opgeheven bij | 9 |
-| document | document | 1 | Wijzigt | 1,240 |
-| document | document | 2 | Heft op | 113 |
-| document | document | 3 | Bekrachtigt | 7 |
-| document | document | 5 | Zie ook | 368 |
-| document | document | 6 | Gewijzigd bij | 588 |
-| document | document | 7 | Opgeheven bij | 39 |
-| document | document | 8 | Bekrachtigd bij | 2 |
+| document | article | 1 | Wijzigt | 3 |
+| document | article | 3 | Bekrachtigt | 3 |
+| document | article | 5 | Zie ook | 9,932 |
+| document | article | 6 | Gewijzigd bij | 14 |
+| document | article | 7 | Opgeheven bij | 2,095 |
+| document | article | 8 | Bekrachtigd bij | 26 |
+| document | article | 9 | Ingetrokken bij | 19 |
+| document | document | 1 | Wijzigt | 31,042 |
+| document | document | 2 | Heft op | 6,780 |
+| document | document | 3 | Bekrachtigt | 359 |
+| document | document | 4 | Trekt in | 46 |
+| document | document | 5 | Zie ook | 14,669 |
+| document | document | 6 | Gewijzigd bij | 31,032 |
+| document | document | 7 | Opgeheven bij | 6,780 |
+| document | document | 8 | Bekrachtigd bij | 359 |
+| document | document | 9 | Ingetrokken bij | 46 |
 | article version | article | 1 | Gewijzigd bij | 767 |
 | article version | article | 2 | Vervangen bij | 28 |
 | article version | article | 3 | Ingevoegd bij | 244 |
@@ -108,6 +117,9 @@ the inverse name: "Wijzigt" on one side is "Gewijzigd bij" on the other side. Th
 stores each side that it downloaded as one **view**. Thus the numbers above count views, not
 source records.
 
+A document that amends itself gives one record with both names, from one side. Lean keeps the
+first view. The count check adds the 11 second views back.
+
 ### Checked by hand
 
 The first run of the slice reported three relations whose article number did not agree. Each
@@ -121,17 +133,23 @@ None is an error in the law. Thus the adapter now drops one period at the end of
 number, and a relation that states no number is not compared. This is the same rule that
 lean-dutch-law uses for its names.
 
-The one relation in the class "no version in force" is correct as reported: the target article
-is in the contents table of its document, and that article has no version on the snapshot date.
+In the first slice, the one relation in the class "no version in force" was correct as reported:
+the target article is in the contents table of its document, and that article has no version on
+the snapshot date.
+
+The full run reported 1 document fault(s). The fault of the run of 2026-12-12 was read
+against the source: its target is a ministerial decree of 2026-12-09 that has no date in the
+Belgisch Staatsblad yet. That decree is not in the document list of the API. The fault is thus
+in the source data, not in the reader.
 
 ## Kept apart, never added to the fault count
 
 | Class | Views | Note |
 |---|---:|---|
-| Target article has no version in force | 1 | the article is in the data, without a current version |
-| Target is not the version in force | 30 | an older or a future version of a live article |
-| Target document has no content in the Codex | 0 | the target cannot be checked |
-| Target document is outside the slice | 52 | not in Lean, not checked |
+| Target article has no version in force | 56 | the article is in the data, without a current version |
+| Target is not the version in force | 5,432 | an older or a future version of a live article |
+| Target document has no content in the Codex | 19 | the target cannot be checked |
+| Target document has no data in Lean | 0 | not in Lean, not checked |
 
 The Codex lists only the versions in force in its contents table. Thus an older version is not
 in the data, and the check cannot say if such a version exists.
@@ -154,19 +172,19 @@ of the regional governments are not in it.
 - A Justel act has one machine-readable reference: the amendment note, for example
   `<L 2003-01-23/42, art. 62, …>`. It cites an act by its dossier number and one article of that
   act. Each note gives one relation.
-- **134,856** relations point at an act of the copy. The kernel checked them in
+- **134,843** relations point at an act of the copy. The kernel checked them in
   2,028 theorems.
-- 14,985 relations point at an act that is not in the copy,
+- 14,984 relations point at an act that is not in the copy,
   for example a royal decree, a ministerial decree or an order of a regional government. They
   are not in Lean and are not checked.
-- 1,243 references name an act and no article, for example
+- 1,257 references name an act and no article, for example
   `<Voir CN : 1947-08-29/30>`. They are not relations.
 
 | Class | Relations |
 |---|---:|
 | Target act is not in the index | **0** |
 | Target act has no article in the copy | 661 |
-| No such article in the target act | **1,569** |
+| No such article in the target act | **1,556** |
 
 **Most entries of "no such article" are not errors in the law.** Justel shows an amending act
 without its amending articles: those articles are in the text of the act that they changed. A
@@ -179,6 +197,37 @@ because some of them are quoted text of an amendment. The list is exact, and eac
 
 The article order in the copy is not the order of the act. Thus the data holds the articles of
 each act, without the heading tree.
+
+## Gallilex: French Community
+
+[Gallilex](https://gallilex.cfwb.be) is the legislation database of the French Community
+(Fédération Wallonie-Bruxelles). It holds the decrees and the orders of its government. Its
+sitemap lists 42,585 documents: normative texts, circulars and acts of
+delegation. This project downloads each normative text at one request for each 10 seconds, as
+the `robots.txt` of the site asks. The download started on 2026-12-10. The
+adapter is `tools/sources/gallilex.py`.
+
+Each text page states the date, the legal kind, and typed relations to other Gallilex
+documents: "Modifie", "Est modifié par", "Abroge", "Est abrogé par", the reference texts and
+the connected texts. The text itself is a PDF. **The text is not in Lean, and the articles are
+not in Lean.** The data holds the acts and their relations.
+
+- **27,765** normative texts are in Lean. 0
+  texts of the sitemap are not downloaded; they are in the index without data.
+- **87,163** relation views. The kernel checked them in
+  218 theorems.
+- **40** relations point at a document that is not in the sitemap.
+
+The faults were read by hand: each target is a recent text whose id the sitemap of the
+download date does not list. The page of the host text names it, with a date in the four weeks before the download.
+
+80 relation rows on the pages are empty: they show no text and no link.
+They are not relations. The count check adds them back to the relation views, so that the total
+agrees with the rows on the pages.
+
+A relation is shown on the pages of both texts ("Modifie" and "Est modifié par"), so the numbers
+count views. A decree of the French Community is in Gallilex and in Justel, with two ids. This
+project does not link the two.
 
 ## How it works
 
@@ -196,27 +245,30 @@ each act, without the heading tree.
    [`BeLaw/Basic.lean`](BeLaw/Basic.lean). The kernel reads each claimed position and compares.
    One wrong position, or a list with one entry too many or too few, fails the build.
 
-`lake build` checks all theorems: 37 for the Codex and 2,028 for Justel.
-The Justel data follows the same steps from its adapter on. Core Lean 4.36.0 only: no Mathlib, no
+`lake build` checks all theorems: 438 for the Codex, 2,028 for Justel
+and 218 for Gallilex. The Justel and Gallilex data follow the same steps from
+their adapters on. Core Lean 4.36.0 only: no Mathlib, no
 `native_decide`, no `sorry`, no axioms. `tools/check_lean_source.py` enforces this.
 `tools/check_counts.py` compares the number of relations in the Lean text with `counts.json`
 and with the number that the source states.
 
 ## Limits
 
-- **A slice, not the full Codex.** The slice is a breadth-first walk over document relations
-  from one seed document ([`slice/codex-slice.json`](slice/codex-slice.json)). The full run
-  needs a download of more than one day. See [REPRODUCE.md](REPRODUCE.md).
+- **The full Codex, at document level.** Each of the 40,010 documents
+  of the index is in the data, with its document relations. Article-hosted relations come only from the documents of the `deep` list in
+  [`slice/codex-slice.json`](slice/codex-slice.json), and only for versions in force.
+  A relation from an article to an article is thus not in the data.
 - **Primary legislation only for Justel.** The copy has no royal decrees, ministerial decrees
   or orders of a regional government. Those are only in Justel itself, whose site disallows an
   automated download.
-- **Languages.** The Codex data is Dutch. The Justel data is French.
+- **Languages.** The Codex data is Dutch. The Justel and Gallilex data is French.
+- **No articles for Gallilex.** Its text is a PDF; only the acts and their relations are in Lean.
+- **Missing secondary legislation.** The orders of the Walloon, Brussels and German-speaking
+  governments are not in the data. Wallex, the Walloon database, has no public list of its acts.
 - **No link between the sources.** A Flemish decree is in both sources, with two ids.
 - **No history.** The data holds the versions in force on the snapshot date.
-- **Article-hosted relations** are downloaded only for a part of the slice (the `deep` list in
-  the slice file), and only for versions in force.
 - **No mirror check.** The two sides of a relation are one source record, so a check that each
-  relation has its inverse proves nothing. In the slice, each relation id that was downloaded
+  relation has its inverse proves nothing. In the first slice, each relation id that was downloaded
   from both sides is the same record with host and target exchanged.
 - **Type ids.** A relation type id has a meaning only together with the kind of the host and
   the kind of the target. The same id has another name in another of the four relation calls.
@@ -228,13 +280,14 @@ and with the number that the source states.
   licence of this API is not verified. Do not publish the generated data before that is clear.
 - **Justel:** the `legalize-be` copy, https://github.com/legalize-dev/legalize-be. A third
   party made the copy from Justel. Justel is not an official version of the law.
+- **Gallilex:** https://gallilex.cfwb.be, downloaded at one request for each 10 seconds.
 - **Code:** MIT, see [LICENSE](LICENSE). The licence covers the code, not the law.
 
 ## Reproduce
 
-`tools/run-all.sh` runs the full pipeline. The cache holds 4,392 replies. Each one
+`tools/run-all.sh` runs the full pipeline. The cache holds 121,616 replies. Each one
 is one request, at one request for each second. `lake build` from a clean state took
-366 seconds.
+332 seconds.
 Details: [REPRODUCE.md](REPRODUCE.md).
 
 ## Related work

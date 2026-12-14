@@ -1,0 +1,68 @@
+{
+ "source": "gallilex",
+ "snapshot_date": "2026-12-10",
+ "documents_indexed": 42585,
+ "documents_with_data": 27765,
+ "nodes": 0,
+ "articles": 0,
+ "articles_live": 0,
+ "doc_rels": 87163,
+ "art_rels": 0,
+ "art_rels_target_not_fetched": 0,
+ "source_doc_rels": 87243,
+ "source_art_rels": -1,
+ "source_without_article": 0,
+ "self_mirrors": 0,
+ "empty_rows": 80,
+ "theorems": 218,
+ "block_size": 400,
+ "doc_faults": 40,
+ "art_doc_faults": 0,
+ "art_no_content": 0,
+ "art_faults": 0,
+ "art_nr_faults": 0,
+ "art_not_live": 0,
+ "art_old_ver": 0,
+ "relation_types": {
+  "doc_doc": {
+   "1": {
+    "name": "Modifie",
+    "count": 13809
+   },
+   "2": {
+    "name": "Est modifié par",
+    "count": 13820
+   },
+   "3": {
+    "name": "Abroge",
+    "count": 2945
+   },
+   "4": {
+    "name": "Est abrogé par",
+    "count": 2945
+   },
+   "5": {
+    "name": "Textes de référence",
+    "count": 17714
+   },
+   "6": {
+    "name": "Est référencé par",
+    "count": 35774
+   },
+   "8": {
+    "name": "Textes connexes",
+    "count": 86
+   },
+   "9": {
+    "name": "Est indiqué comme texte connexe par",
+    "count": 70
+   }
+  }
+ },
+ "texts_not_downloaded": 0,
+ "documents_by_kind": {
+  "actes-de-delegation": 1923,
+  "circulaires": 12897,
+  "textes-normatifs": 27765
+ }
+}

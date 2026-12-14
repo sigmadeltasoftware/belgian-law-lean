@@ -190,6 +190,13 @@ not in Lean.** The data holds the acts and their relations.
   {{gallilex_theorems|,}} theorems.
 - **{{gallilex_doc_faults|,}}** relations point at a document that is not in the sitemap.
 
+The faults were read by hand: each target is a recent text whose id the sitemap of the
+download date does not list. The page of the host text names it, with a date in the four weeks before the download.
+
+{{gallilex_empty_rows|,}} relation rows on the pages are empty: they show no text and no link.
+They are not relations. The count check adds them back to the relation views, so that the total
+agrees with the rows on the pages.
+
 A relation is shown on the pages of both texts ("Modifie" and "Est modifié par"), so the numbers
 count views. A decree of the French Community is in Gallilex and in Justel, with two ids. This
 project does not link the two.
