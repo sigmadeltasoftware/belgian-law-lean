@@ -382,6 +382,20 @@
     ]
   },
   {
+    "identifier": "1987018026",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1987/03/20_1.pdf#page=3",
+    "sha256": "6c36de6f5541620f435ff384b4b45c53397eebe579feef1fe5cdadadc865325d",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
     "identifier": "1987021057",
     "url": "https://www.ejustice.just.fgov.be/mopdf/1987/04/16_1.pdf#page=7",
     "sha256": "e1c108a2dfd5d1a9d43694845a78b48c44f9dcccf90b9eebce253d9899ce8098",
@@ -541,6 +555,17 @@
       "11",
       "13"
     ]
+  },
+  {
+    "identifier": "1988025339",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1988/12/13_1.pdf#page=8",
+    "sha256": "889ce522a97f80be035f6d2c3def00839f2a727280ee618c3d4a0757aff37d8b",
+    "articles": [
+      "13"
+    ],
+    "aliases": {
+      "20": "13"
+    }
   },
   {
     "identifier": "1988029401",
@@ -1100,6 +1125,20 @@
     ]
   },
   {
+    "identifier": "1992014245",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1992/09/25_1.pdf#page=3",
+    "sha256": "cc77dc19bae766130ec810cf1b919dbb9c6da3403bd64ada307b19e25e5c842c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
     "identifier": "1992025226",
     "url": "https://wallex.wallonie.be/contents/acts/8/8317/1.html?doc=428",
     "sha256": "12f3656a13d2b83222b43a77ba9459d16823155e49d9be0c7068909a402c9de8",
@@ -1363,6 +1402,17 @@
       "35",
       "37"
     ]
+  },
+  {
+    "identifier": "1993031401",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1993/11/26_1.pdf#page=12",
+    "sha256": "d1474de88f9fefe66bd7bd2d936342a16da6421aebeb6e1f29d47465061e13a0",
+    "articles": [
+      "23"
+    ],
+    "aliases": {
+      "150": "23"
+    }
   },
   {
     "identifier": "1993031401",

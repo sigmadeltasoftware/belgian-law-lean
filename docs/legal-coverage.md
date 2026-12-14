@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,130 resolve to an article, 59 to a Constitutional Court disposition, and
+14,156 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 34 links to provisions explicitly marked as repealed.
-The remaining 741 relations across 312 publications retain their publication target and original
+The remaining 715 relations across 308 publications retain their publication target and original
 cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -63,6 +63,15 @@ links to Articles 1–3. The signed postal decree confirms 13 links to the
 provisions that modified postal laws and repealed a minimum-income provision.
 [German-speaking Community decree](https://www.ejustice.just.fgov.be/mopdf/1992/09/24_1.pdf#page=31) ·
 [Postal decree](https://www.ejustice.just.fgov.be/mopdf/1992/10/01_2.pdf#page=11)
+
+The signed transport and business-licensing amendments verified 24 further
+links. Two other notes give the number of the amended article. The Gazette
+confirms the amending provisions as Article 13 of the minimum-income decree
+and Article 23 of the Brussels planning ordinance.
+[Transport amendment](https://www.ejustice.just.fgov.be/mopdf/1992/09/25_1.pdf#page=3) ·
+[Business-licensing amendment](https://www.ejustice.just.fgov.be/mopdf/1987/03/20_1.pdf#page=3) ·
+[Minimum-income decree](https://www.ejustice.just.fgov.be/mopdf/1988/12/13_1.pdf#page=8) ·
+[Brussels planning amendment](https://www.ejustice.just.fgov.be/mopdf/1993/11/26_1.pdf#page=12)
 
 ## Official catalog comparison
 

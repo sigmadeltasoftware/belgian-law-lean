@@ -28,6 +28,14 @@ REVIEWED_LOCATORS = [
     {"identifier": "1984021233", "url": "https://refli.be/fr/lex/1984021233#art-10bis",
      "sha256": "f2b866008931e96c3b26d133cb13d644ac4a3359b8874a129670c528fcbe482b",
      "articles": ["10BIS"], "aliases": {"10bis": "10BIS"}},
+    # These notes cite the amended article's number. The signed texts identify
+    # the provision making the change and match the wording in the cited host.
+    {"identifier": "1988025339", "url": "https://www.ejustice.just.fgov.be/mopdf/1988/12/13_1.pdf#page=8",
+     "sha256": "889ce522a97f80be035f6d2c3def00839f2a727280ee618c3d4a0757aff37d8b",
+     "articles": ["13"], "aliases": {"20": "13"}},
+    {"identifier": "1993031401", "url": "https://www.ejustice.just.fgov.be/mopdf/1993/11/26_1.pdf#page=12",
+     "sha256": "d1474de88f9fefe66bd7bd2d936342a16da6421aebeb6e1f29d47465061e13a0",
+     "articles": ["23"], "aliases": {"150": "23"}},
     {"identifier": "1992027347", "url": "https://www.ejustice.just.fgov.be/mopdf/1992/08/28_1.pdf#page=30",
      "sha256": "9db62e3d6f99f23abc1f795b3fb09ebbc5e3f299fac66754c4eac9caa7106fb8",
      "articles": ["unique"], "aliases": {"1": "unique"}},
@@ -165,6 +173,11 @@ REVIEWED_PUBLICATIONS = {
     "1987021076": ("https://www.ejustice.just.fgov.be/mopdf/1987/04/16_1.pdf#page=31",
                    "e1c108a2dfd5d1a9d43694845a78b48c44f9dcccf90b9eebce253d9899ce8098",
                    tuple(map(str, range(1, 14)))),
+    # The business-licensing amendment starts at printed page 4243 and its
+    # Articles 1–7 precede the signatures on printed page 4245.
+    "1987018026": ("https://www.ejustice.just.fgov.be/mopdf/1987/03/20_1.pdf#page=3",
+                   "6c36de6f5541620f435ff384b4b45c53397eebe579feef1fe5cdadadc865325d",
+                   tuple(map(str, range(1, 8)))),
     # The apprenticeship amendment starts at printed page 12701.
     "1987012577": ("https://www.ejustice.just.fgov.be/mopdf/1987/08/28_1.pdf#page=3",
                    "ced6572c03c5caa42b7bf4a9f5c4d696036d43600881f73bd9652dd75e8358e7",
@@ -316,6 +329,11 @@ REVIEWED_PUBLICATIONS = {
     "1992014242": ("https://www.ejustice.just.fgov.be/mopdf/1992/10/01_2.pdf#page=11",
                    "c9c5e8bd2275cf046e99f480f7be5b7b086ad880c7d50d3296591c74ea227c2b",
                    tuple("2 4 5 6 7 8 9 11 13 24".split())),
+    # The transport amendment is dated 21 May 1991 and begins at printed
+    # page 20523 of the 25 September 1992 edition.
+    "1992014245": ("https://www.ejustice.just.fgov.be/mopdf/1992/09/25_1.pdf#page=3",
+                   "cc77dc19bae766130ec810cf1b919dbb9c6da3403bd64ada307b19e25e5c842c",
+                   tuple(map(str, range(1, 8)))),
     # The German original and French translation of the training decree
     # show Articles 1–3 on printed pages 20487–20488.
     "1992933102": ("https://www.ejustice.just.fgov.be/mopdf/1992/09/24_1.pdf#page=31",
