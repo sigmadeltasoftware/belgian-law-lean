@@ -467,6 +467,19 @@ alongside the indexed dates and verified Gazette numbers.
 [Brussels Environment regulatory catalog](https://environnement.brussels/pro/reglementation-et-inspection/obligations-et-autorisations/decouvrez-les-nouvelles-reglementations-en-rapport-avec-lenvironnement-lurbanisme-et-lenergie) ·
 [Shared-mobility order](https://etaamb.openjustice.be/fr/2023043869.html)
 
+The Bruxelles Pouvoirs Locaux catalogue supplies 188 listings across the order
+categories reviewed here. The 88 listings classified as government orders
+include two annex or consolidation entries. Of the 86 remaining listings,
+79 have an indexed Gazette record and seven add a signed order under the
+publisher’s catalogue ID. These seven supply 37 verified article headings and
+searchable summaries. They include the 9 July 2026 municipal investment subsidy,
+the 2022–2025 municipal funding allocations and the 2017 order creating the
+regional municipal accounting commission. The audit also records corrections
+to the catalogue link or adoption year verified against the Gazette records.
+[Publisher catalogue](https://pouvoirs-locaux.brussels/legislation-reglementation?ty=36) ·
+[Catalogue comparison](../results/coverage/brussels-local-powers-orders.csv) ·
+[Signed municipal investment order](https://pouvoirs-locaux.brussels/sites/default/files/legislation_pdf/260709_TY0901_TO071_IN0200_3.pdf)
+
 The order transferring roads in Jette had a generic Gazette heading. Its opening
 and signatures establish that the Brussels government adopted it. The frozen
 catalog and search now use the verified government order type when the Gazette
@@ -752,7 +765,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,001 rows, including 41,365 ruling records. Its semantic
+The local index has 434,008 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned

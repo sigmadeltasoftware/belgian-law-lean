@@ -345,6 +345,52 @@ class Coverage(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "publication identity"):
                     list(refli.read_official_publications(path))
 
+    def test_brussels_publisher_id_keeps_signed_articles_without_a_numac(self):
+        import json
+        from pathlib import Path
+        import sqlite3
+        import tempfile
+        from contextlib import closing
+        from tools.search import build_index, search
+        from tools.search_sources import official_documents
+
+        row = {"identifier": "BPL27890", "date": "2026-07-09", "articles": ["1", "2"],
+               "kind": "Brussels government order", "authority": "Région de Bruxelles-Capitale",
+               "title": "Arrêté accordant une subvention aux communes", "summary": True,
+               "url": "https://pouvoirs-locaux.brussels/sites/default/files/legislation_pdf/order.pdf",
+               "catalog_source": "https://pouvoirs-locaux.brussels/node/27890",
+               "catalog_sha256": "a" * 64, "signed_sha256": "b" * 64,
+               "body": "Article 1er. Une subvention est accordée.\nArt. 2. La commune réalise l’investissement."}
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "publications.json"
+            path.write_text(json.dumps([row]))
+            publication, = refli.read_official_publications(path)
+            lean = publication.entry.document()
+            self.assertEqual(lean.numac, 0)
+            self.assertEqual([node.label for node in lean.nodes], row["articles"])
+            document, = official_documents(path)
+            self.assertEqual((document.identifier, document.numac, document.source),
+                             (row["identifier"], "", "brussels-local-powers"))
+            db_path = Path(work) / "search.sqlite"
+            build_index(db_path, [document])
+            with closing(sqlite3.connect(db_path)) as db:
+                result, = search(db, "bpl27890", source="brussels-local-powers", keyword=False)
+                self.assertEqual((result["match"], result["url"]), ("exact", row["url"]))
+            root = Path(work)
+            snapshot = root / "refli.json.gz"
+            base_entry = refli.Entry("2026000001", "2026-07-01", "Law", "")
+            refli.write_catalog(refli.Catalog("2026-07-09", (), (base_entry,)), snapshot)
+            refli.main(["--out", work, "--snapshot", str(snapshot), "--official-publications", str(path),
+                        "--wallex-article-evidence", str(root / "no-wallex.json")])
+            supplement = (root / "BeLaw" / "Refli" / "D" / "S00000.lean").read_text()
+            self.assertIn(f'd{lean.sid} : Doc := ⟨{lean.sid}, 0, "Brussels government order"', supplement)
+            for change in ({"catalog_source": row["catalog_source"].replace("27890", "27891")},
+                           {"url": row["url"].replace("pouvoirs-locaux.brussels", "example.test")},
+                           {"articles": ["1", "3"]}, {"summary": False}, {"signed_sha256": "unknown"}):
+                path.write_text(json.dumps([row | change]))
+                with self.assertRaisesRegex(ValueError, "publication identity"):
+                    list(refli.read_official_publications(path))
+
     def test_article_evidence_belongs_to_the_publication(self):
         cited = legalize.dossier_code("2024-01-05/03")
         primary = Document("justel", 2024000005, 2024000005, "loi", "", "2024-01-05",

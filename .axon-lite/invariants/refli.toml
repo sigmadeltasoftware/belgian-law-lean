@@ -462,6 +462,47 @@ mutation = "Accept articles from a mirror link naming a different publication."
 patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'not re.fullmatch(rf"/fr/[^/]+_n{identifier}(?:\.html)?", article_source.path)', replace = "False" }
 
 [[declarations]]
+id = "inv:refli:brussels-publisher-order"
+rule = "A signed Brussels local-powers order with no verified NUMAC retains the matching publisher node ID, its official signed PDF, and only the consecutively verified article summaries."
+why = "The issuing administration publishes some signed orders under its own identifiers."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_official_publications"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "official_documents"
+
+[[declarations.proofs]]
+id = "proof:refli:brussels-publisher-identity"
+test = "tests.test_refli.Coverage.test_brussels_publisher_id_keeps_signed_articles_without_a_numac"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow a signed order to borrow a different publisher node ID."
+patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'invalid_source = (row.get("catalog_source") != catalog', replace = "invalid_source = (False" }
+
+[[declarations.proofs]]
+id = "proof:refli:brussels-publisher-pdf"
+test = "tests.test_refli.Coverage.test_brussels_publisher_id_keeps_signed_articles_without_a_numac"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept a signed order outside the publisher's official PDF route."
+patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'invalid_url = not re.fullmatch(BRUSSELS_LOCAL_PDF, row["url"])', replace = "invalid_url = False" }
+
+[[declarations.proofs]]
+id = "proof:refli:brussels-publisher-search-id"
+test = "tests.test_refli.Coverage.test_brussels_publisher_id_keeps_signed_articles_without_a_numac"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Treat the publisher's local identifier as a Gazette number in search."
+patch = { file = "tools/search_sources.py", symbol = "official_documents", find = 'source, numac = "brussels-local-powers", ""', replace = 'source, numac = "brussels-local-powers", entry.identifier' }
+
+[[declarations]]
 id = "inv:refli:chrono-scan-evidence"
 rule = "Article evidence can cite the Council of State's dated Gazette PDF route over HTTP. Other article sources require HTTPS."
 why = "The Court's archive provides original scans for older acts on its HTTP service."

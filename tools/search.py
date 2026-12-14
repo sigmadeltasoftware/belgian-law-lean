@@ -19,7 +19,7 @@ DEFAULT_ETAAMB = Path("data/etaamb-orders.csv.gz")
 DEFAULT_ETAAMB_SIGNED = Path("data/etaamb-signed-texts.json")
 KINDS = ("Legislation", "Ruling", "Gazette notice", "Other")
 EXACT = re.compile(r"(?:[0-9]{4}[0-9A-Z]{6}|[0-9]{4}-[0-9]{2}-[0-9]{2}/[0-9A-Z]+|[0-9]{4}/[A-Z]{1,4}/[0-9]+|"
-                   r"[0-9]+(?:/[0-9]{4})?|ECLI:[A-Z0-9:.]+|REFLEX[1-9][0-9]*|WALLEX[0-9A-F]{32}|"
+                   r"[0-9]+(?:/[0-9]{4})?|ECLI:[A-Z0-9:.]+|(?:REFLEX|BPL)[1-9][0-9]*|WALLEX[0-9A-F]{32}|"
                    r"[A-Z]\.[0-9]{2}\.[0-9]{4}\.[A-Z]@[0-9]{4}-[0-9]{2}-[0-9]{2})")
 LABOUR_DOCKET = re.compile(r"\b([0-9]{4})\s*/\s*([A-Z]{1,4})\s*/\s*"
                            r"([0-9]{1,3}(?:[. ][0-9]{3})+|[0-9]+)\b(?![./]\s*[0-9])", re.I)
@@ -323,7 +323,7 @@ def main():
     query.add_argument("query")
     query.add_argument("--limit", type=int, choices=range(1, 101), default=10, metavar="1..100")
     query.add_argument("--kind", choices=KINDS)
-    query.add_argument("--source", choices=("refli", "reflex-chrono", "justel", "codex", "gallilex", "wallex", "etaamb", "pdg-gazette",
+    query.add_argument("--source", choices=("refli", "reflex-chrono", "brussels-local-powers", "justel", "codex", "gallilex", "wallex", "etaamb", "pdg-gazette",
                                            "constitutional-court", "court-of-cassation", "brussels-court-of-appeal",
                                            "council-of-state", "unia", "terra-laboris"))
     query.add_argument("--language", choices=("fr", "nl", "en", "de"))

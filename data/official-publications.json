@@ -14373,5 +14373,147 @@
     "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=1733&lang=fr",
     "catalog_sha256": "470660357c540341ba49a9f47a85ba782e87f1c61d57ae92ffad8e1c71534800",
     "gazette_sha256": "9c5ce17120dac3b01b8f5691d89784c7aa14bbd696d7558eb767daa71b476278"
+  },
+  {
+    "identifier": "BPL26715",
+    "date": "2017-07-19",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "kind": "Brussels government order",
+    "authority": "Région de Bruxelles-Capitale",
+    "title": "Arrêté créant la Commission régionale de nouvelle comptabilité communale",
+    "summary": true,
+    "url": "https://pouvoirs-locaux.brussels/sites/default/files/170719_36_4_XX_3.pdf",
+    "catalog_source": "https://pouvoirs-locaux.brussels/node/26715",
+    "catalog_sha256": "f3085763f39d197604e6a9097e1180d14c559ed4770f3991ecc2c43442c0240a",
+    "signed_sha256": "4f2cdeffb0ad3d06b1bf7109aa063bfa296c6bd77d7ad4fb2dfb9a7fad4a7272",
+    "body": "Article 1er. L’arrêté règle une matière relevant de la compétence régionale.\nArt. 2. Une Commission régionale unique de nouvelle comptabilité est créée.\nArt. 3. La commission accompagne les pouvoirs locaux dans la mise en place de la nouvelle comptabilité. Elle conseille le ministre, les communes et les CPAS, rend des avis dans le cadre de la tutelle et exerce les missions d’expertise confiées par le ministre.\nArt. 4. La commission compte dix-sept membres nommés pour trois ans avec renouvellement tacite. La présidence et la vice-présidence sont d’expression linguistique différente. La commission peut créer des groupes de travail.\nArt. 5. L’arrêté désigne les titulaires et les suppléants représentant les experts, les communes, les CPAS et Bruxelles Pouvoirs locaux.\nArt. 6. Le président peut inviter un représentant de l’association des secrétaires de CPAS et le centralisateur du Service public.\nArt. 7. Les membres reçoivent un jeton de présence de 75 euros pour une réunion d’au moins deux heures. Les membres qui résident hors de la Région peuvent bénéficier du remboursement de leur trajet.\nArt. 8. Le ministre-président chargé des Pouvoirs locaux exécute l’arrêté.\nArt. 9. L’arrêté du 22 décembre 1994 créant la commission régionale antérieure est abrogé.\nArt. 10. L’arrêté produit ses effets le 1er août 2017."
+  },
+  {
+    "identifier": "BPL27282",
+    "date": "2022-05-12",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "kind": "Brussels government order",
+    "authority": "Région de Bruxelles-Capitale",
+    "title": "Arrêté répartissant la dotation générale aux communes et aux CPAS de Bruxelles pour 2022",
+    "summary": true,
+    "url": "https://pouvoirs-locaux.brussels/sites/default/files/legislation_pdf/220512_36_4_15_3.pdf",
+    "catalog_source": "https://pouvoirs-locaux.brussels/node/27282",
+    "catalog_sha256": "40dbaf08efb82f42c3b08fb3e2865e53c2352fa7ee9b042d6bb4ced7adf2c80f",
+    "signed_sha256": "417e0b5250149b0da62c67877d068c2029aed1fc7516d81e6cd8cff08d8599c2",
+    "body": "Article 1er. Le solde de 2 133 547,70 euros est alloué à la Commission communautaire commune pour attribution aux CPAS suivant le relevé n° 13 annexé.\nArt. 2. Pour l’année budgétaire 2022, le montant attribué aux communes de Bruxelles-Capitale (373 897 612 euros) est réparti suivant le relevé n° 14.\nArt. 3. Les montants alloués sont versés aux comptes financiers des bénéficiaires indiqués dans le relevé n° 14.\nArt. 4. L’arrêté produit ses effets à la date de sa signature."
+  },
+  {
+    "identifier": "BPL27377",
+    "date": "2022-11-24",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "kind": "Brussels government order",
+    "authority": "Région de Bruxelles-Capitale",
+    "title": "Arrêté attribuant aux communes bruxelloises leur quote-part de la dotation de l’article 46bis pour 2022",
+    "summary": true,
+    "url": "https://pouvoirs-locaux.brussels/sites/default/files/legislation_pdf/221124_36_8_15_3.pdf",
+    "catalog_source": "https://pouvoirs-locaux.brussels/node/27377",
+    "catalog_sha256": "7c42d86259610acb82e3cb6b1804caab3b5d69c8cfe44e2beddc446be4709612",
+    "signed_sha256": "e0717e8b5888ba7f83002e025801fdb88d137d4a1fc829636d4c557f3e9a3333",
+    "body": "Article 1er. La quote-part des communes bruxelloises dans la dotation prévue par l’article 46bis de la loi spéciale du 12 janvier 1989 pour l’année budgétaire 2022 figure dans la colonne C de l’annexe. Les montants sont imputés au budget général des dépenses de la Région.\nArt. 2. Les montants sont versés aux comptes financiers des bénéficiaires.\nArt. 3. L’arrêté produit ses effets à la date de sa signature."
+  },
+  {
+    "identifier": "BPL27313",
+    "date": "2023-03-30",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "kind": "Brussels government order",
+    "authority": "Région de Bruxelles-Capitale",
+    "title": "Arrêté répartissant la dotation générale aux communes et aux CPAS de Bruxelles pour 2023",
+    "summary": true,
+    "url": "https://pouvoirs-locaux.brussels/sites/default/files/legislation_pdf/230330_36_8_X_3.pdf",
+    "catalog_source": "https://pouvoirs-locaux.brussels/node/27313",
+    "catalog_sha256": "d6f9465aee03a4faef10b86be6d115d0825dc5b0ee322ad4eb91ea08595b3de0",
+    "signed_sha256": "00052208a086dac9b1414674baec3c009e1dcaa1991a56bbbddae41106fe778a",
+    "body": "Article 1er. Le solde de 6 399 441,09 euros est alloué à la Commission communautaire commune pour attribution aux CPAS suivant le relevé n° 2 annexé.\nArt. 2. Pour l’année budgétaire 2023, le montant attribué aux communes de Bruxelles-Capitale  est réparti suivant la colonne B du relevé n° 2.\nArt. 3. Les montants alloués sont versés aux comptes financiers des bénéficiaires indiqués dans le relevé n° 3.\nArt. 4. L’arrêté produit ses effets à la date de sa signature."
+  },
+  {
+    "identifier": "BPL27688",
+    "date": "2024-04-04",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "kind": "Brussels government order",
+    "authority": "Région de Bruxelles-Capitale",
+    "title": "Arrêté répartissant la dotation générale aux communes et aux CPAS de Bruxelles pour 2024",
+    "summary": true,
+    "url": "https://pouvoirs-locaux.brussels/sites/default/files/legislation_pdf/240404_36_15_4_3.pdf",
+    "catalog_source": "https://pouvoirs-locaux.brussels/node/27688",
+    "catalog_sha256": "40454685ef735f327ab23368249308ae01515748bb478dfc4bc2426aae00f235",
+    "signed_sha256": "e0053d5cba7ec5929b66373663298bc8d0c41ff2e4bcf9208080fda42966f22f",
+    "body": "Article 1er. Le solde de 10 750 652,33 euros est alloué à la Commission communautaire commune pour attribution aux CPAS suivant le relevé n° 2 annexé.\nArt. 2. Pour l’année budgétaire 2024, le montant attribué aux communes de Bruxelles-Capitale (380 472 166,53 euros) est réparti suivant la colonne B du relevé n° 2.\nArt. 3. Les montants alloués sont versés aux comptes financiers des bénéficiaires indiqués dans le relevé n° 3.\nArt. 4. L’arrêté produit ses effets à la date de sa signature."
+  },
+  {
+    "identifier": "BPL27689",
+    "date": "2025-03-26",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "kind": "Brussels government order",
+    "authority": "Région de Bruxelles-Capitale",
+    "title": "Arrêté répartissant la dotation générale aux communes et aux CPAS de Bruxelles pour 2025",
+    "summary": true,
+    "url": "https://pouvoirs-locaux.brussels/sites/default/files/legislation_pdf/250326_36_15_4_3.pdf",
+    "catalog_source": "https://pouvoirs-locaux.brussels/node/27689",
+    "catalog_sha256": "52de6e0980e5958848e4060ec3e757e95b614797c9146213a7dcd223c729fc74",
+    "signed_sha256": "ca7d175cd6f208905a79995855db122b201b95978c40d1c4f66255684fda74b4",
+    "body": "Article 1er. Le solde de 1 351 354,90 euros est alloué à la Commission communautaire commune pour attribution aux CPAS suivant le relevé n° 13 annexé.\nArt. 2. Pour l’année budgétaire 2025, le montant attribué aux communes de Bruxelles-Capitale (397 695 920,34 euros) est réparti suivant le relevé n° 14.\nArt. 3. Les montants alloués sont versés aux comptes financiers des bénéficiaires indiqués dans le relevé n° 14.\nArt. 4. L’arrêté produit ses effets à la date de sa signature."
+  },
+  {
+    "identifier": "BPL27890",
+    "date": "2026-07-09",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "kind": "Brussels government order",
+    "authority": "Région de Bruxelles-Capitale",
+    "title": "Arrêté attribuant aux communes bruxelloises une subvention pour leurs investissements",
+    "summary": true,
+    "url": "https://pouvoirs-locaux.brussels/sites/default/files/legislation_pdf/260709_TY0901_TO071_IN0200_3.pdf",
+    "catalog_source": "https://pouvoirs-locaux.brussels/node/27890",
+    "catalog_sha256": "13bd2ca34dc7d8b8dcbde60bccf771256768a6ab388bedcbb10dd27929d6a9a7",
+    "signed_sha256": "22e3bc776f6ceeafed8f5dca22f505a54b1fbba236978a6601ccfad14ef44327",
+    "body": "Article 1er. Une subvention de 7 millions d’euros est attribuée aux communes pour leurs investissements. Elle est répartie selon leur quote-part dans la dotation générale de 2026. La recette doit figurer au budget extraordinaire dans une modification budgétaire avant le 15 novembre 2026.\nArt. 2. La subvention couvre la période du 1er janvier 2026 au 31 décembre 2029.\nArt. 3. L’annexe fixe le montant par commune. Le paiement se fait en une seule tranche. La création ou la modification des coordonnées bancaires exige une attestation écrite.\nArt. 4. La commune mentionne le soutien de Bruxelles Pouvoirs locaux et son logo lors de l’événement et dans ses publications. Elle signale ce soutien dans ses contacts avec les médias.\nArt. 5. Le ministre chargé des Pouvoirs locaux peut demander des informations complémentaires et faire procéder à des vérifications sur place.\nArt. 6. La Direction Subventions et Égalité de Bruxelles Pouvoirs locaux assure la gestion administrative des crédits.\nArt. 7. L’arrêté produit ses effets à la date de sa signature.\nArt. 8. Le ministre chargé des Pouvoirs locaux exécute l’arrêté."
   }
 ]

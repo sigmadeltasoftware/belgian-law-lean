@@ -64,8 +64,10 @@ def official_documents(path):
         entry = row.entry
         chrono = re.fullmatch(refli.CHRONO_IDENTIFIER, entry.identifier)
         source, numac = ("reflex-chrono", "") if chrono else ("refli", entry.identifier)
+        if re.fullmatch(refli.BRUSSELS_LOCAL_IDENTIFIER, entry.identifier):
+            source, numac = "brussels-local-powers", ""
         document_type = entry.kind
-        if chrono:
+        if not numac:
             document_type += " (article summary)"
         elif row.summary:
             document_type += " (publication summary)"

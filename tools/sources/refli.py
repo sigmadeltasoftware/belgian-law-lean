@@ -27,6 +27,8 @@ WALLEX_ARTICLE_EVIDENCE = Path("data/wallex-article-evidence.json")
 OFFICIAL_PUBLICATIONS = Path("data/official-publications.json")
 PDG_GAZETTE = Path("data/pdg-gazette.json")
 CHRONO_IDENTIFIER = r"REFLEX([1-9][0-9]*)"
+BRUSSELS_LOCAL_IDENTIFIER = r"BPL([1-9][0-9]*)"
+BRUSSELS_LOCAL_PDF = r"https://pouvoirs-locaux\.brussels/sites/default/files/(?:legislation_pdf/)?[^/?#]+\.pdf"
 CHRONO_RECORD = r"http://reflex\.raadvst-consetat\.be/reflex/index\.reflex\?docid=[1-9][0-9]*&lang=fr"
 JOURNAL_RECORD = r"https://refli\.be/fr/lex/journal/(\d{4})/(\d{2})/(\d{2})"
 CHRONO_SCAN = (r"http://reflex\.raadvst-consetat\.be/reflex/pdf/Mbbs/"
@@ -173,13 +175,25 @@ def read_official_publications(path: Path):
         body = row.get("body", "")
         summary = row.get("summary") is True
         chrono = re.fullmatch(CHRONO_IDENTIFIER, identifier)
+        brussels_local = re.fullmatch(BRUSSELS_LOCAL_IDENTIFIER, identifier)
         journal = re.fullmatch(JOURNAL_RECORD, row.get("catalog_source", ""))
         pdf = row["url"] if chrono else row.get("gazette_source", "")
         chrono_scan = re.fullmatch(CHRONO_SCAN, pdf)
         invalid_url = (not re.fullmatch(IDENTIFIER, identifier) or url.scheme != "https"
                        or url.netloc != "www.ejustice.just.fgov.be"
                        or params.get("numac_search" if journal else "numac") != [identifier])
-        if "gazette_source" in row or chrono:
+        if brussels_local:
+            invalid_url = not re.fullmatch(BRUSSELS_LOCAL_PDF, row["url"])
+            catalog = f"https://pouvoirs-locaux.brussels/node/{brussels_local[1]}"
+            headings = tuple(norm_label(label) for label in GAZETTE_HEADING.findall(body))
+            invalid_source = (row.get("catalog_source") != catalog
+                              or row["kind"] != "Brussels government order"
+                              or row["authority"] != "Région de Bruxelles-Capitale"
+                              or not re.fullmatch(r"[a-f0-9]{64}", row.get("catalog_sha256", ""))
+                              or not re.fullmatch(r"[a-f0-9]{64}", row.get("signed_sha256", ""))
+                              or not summary or not headings or labels != headings
+                              or headings != tuple(map(str, range(1, len(headings) + 1))))
+        elif "gazette_source" in row or chrono:
             if chrono:
                 invalid_url = not chrono_scan or Path(url.path).stem != chrono[1]
             if chrono_scan:
@@ -643,6 +657,8 @@ def main(argv=None):
             document = replace(document, title=publication.title)
             if entry.identifier.isdigit() and re.fullmatch(CHRONO_SCAN, publication.url):
                 document = replace(document, source="reflex-chrono")
+            elif re.fullmatch(BRUSSELS_LOCAL_IDENTIFIER, entry.identifier):
+                document = replace(document, source="brussels-local-powers")
             elif entry.sid in pdg_publications:
                 document = replace(document, source="pdg-gazette")
         documents.append(document)

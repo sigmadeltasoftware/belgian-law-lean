@@ -374,6 +374,12 @@ identifier, such as `REFLEX9224`. These rows link to the original Gazette scan,
 label the searchable text as an article summary and preserve checksums for both
 the PDF and the catalogue record.
 
+The manifest also includes signed orders published by Bruxelles Pouvoirs Locaux
+with an unverified Gazette number. These entries use the stable catalogue node
+as their exact search key, such as `BPL27890`. The index links to the signed
+copy and shows reviewed article summaries. The [catalogue comparison](results/coverage/brussels-local-powers-orders.csv)
+records the catalogue and Gazette links and identifies each signed addition.
+
 The [Constitutional Court metadata API](https://fr.const-court.be/apis) supplies
 annual judgment lists in French and Dutch. The indexed snapshot covers the
 published catalog from 1985 through 14 December 2026. Cache each request and
