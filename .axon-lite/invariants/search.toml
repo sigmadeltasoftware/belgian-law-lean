@@ -19,7 +19,7 @@ runner = "command"
 command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Ignore an exact dossier match."
-patch = { file = "tools/search.py", symbol = "search", find = "if EXACT.fullmatch(lookup):", replace = 'if EXACT.fullmatch(lookup) and "/" not in lookup:'  }
+patch = { file = "tools/search.py", symbol = "search", find = "if lookup := exact_identifier(query):", replace = 'if (lookup := exact_identifier(query)) and "/" not in lookup:' }
 
 [[declarations.proofs]]
 id = "proof:search:exact-publication-text"
@@ -29,6 +29,25 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Give metadata-only and text-bearing results the same priority in exact Gazette lookups."
 patch = { file = "tools/search.py", symbol = "search", find = '''" ORDER BY (d.numac = ? AND t.body = ''), d.source, d.identifier LIMIT ?"''', replace = '''" ORDER BY (d.numac != ? AND t.body = ''), d.source, d.identifier LIMIT ?"''' }
+
+[[declarations]]
+id = "inv:search:exact-identifiers-use-sqlite"
+rule = "An exact publication, case or docket query resolves from SQLite regardless of the vector mode or whether embeddings are available."
+why = "AI tools often resolve a known citation while an embedding sidecar is being refreshed."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "open_index"
+
+[[declarations.proofs]]
+id = "proof:search:exact-identifiers-use-sqlite"
+test = "tests.test_search.LegalSearch.test_exact_queries_work_with_semantic_mode_during_vector_refresh"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Require an embedding sidecar for exact identifiers when semantic mode is selected."
+patch = { file = "tools/search.py", symbol = "open_index", find = "if exact_identifier(args.query) is None and use_vectors:", replace = "if use_vectors:" }
 
 [[declarations]]
 id = "inv:search:semantic-results"

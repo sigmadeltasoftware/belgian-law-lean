@@ -186,6 +186,13 @@ def tokens(query):
     return ([word for word in words if word not in STOP_WORDS] or words)[:16]
 
 
+def exact_identifier(query):
+    lookup = query.strip().upper()
+    if docket := LABOUR_DOCKET.fullmatch(lookup):
+        lookup = canonical_labour_docket(docket)
+    return lookup if EXACT.fullmatch(lookup) else None
+
+
 def search(connection, query, *, limit=10, kind=None, source=None, language=None, semantic=None,
            keyword=True):
     """Resolve identifiers exactly, and fuse keyword and semantic ranks for free text."""
@@ -196,10 +203,7 @@ def search(connection, query, *, limit=10, kind=None, source=None, language=None
             condition.append(f"d.{field} = ?")
             filters.append(value)
     where = (" AND " + " AND ".join(condition)) if condition else ""
-    lookup = query.strip().upper()
-    if docket := LABOUR_DOCKET.fullmatch(lookup):
-        lookup = canonical_labour_docket(docket)
-    if EXACT.fullmatch(lookup):
+    if lookup := exact_identifier(query):
         exact = connection.execute(
             "SELECT d.*, substr(t.body, 1, 420) AS excerpt "
             "FROM documents d JOIN document_text t ON d.rowid=t.rowid "
@@ -383,7 +387,8 @@ def open_index(args):
             return embed_index(connection, vectors_generation, path, args.model_dir, args.threads, rulings=rulings)
         semantic = None
         vector_path = args.db.with_suffix(".npz")
-        if args.mode in ("hybrid", "semantic") or (args.mode == "auto" and vector_path.exists()):
+        use_vectors = args.mode in ("hybrid", "semantic") or (args.mode == "auto" and vector_path.exists())
+        if exact_identifier(args.query) is None and use_vectors:
             from tools.search_vectors import semantic_search
             try:
                 ruling_path = args.db.with_suffix(".rulings.npz") if args.kind != "Legislation" else None

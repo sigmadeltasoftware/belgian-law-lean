@@ -164,6 +164,26 @@ class LegalSearch(unittest.TestCase):
                 self.assertEqual((hit["match"], hit["url"]), ("exact", wallex.url))
                 self.assertEqual(search(db, numac, source="refli")[0]["url"], metadata.url)
 
+    def test_exact_queries_work_with_semantic_mode_during_vector_refresh(self):
+        from argparse import Namespace
+        from unittest.mock import patch
+        from tools.search import open_index
+
+        law = SearchDocument("refli", "2025010001", "2025010001", "", "2025-01-03", "Legislation", "fr",
+                             "Ordre du jour", "https://example.test/2025010001", "Texte de l’acte.")
+        ruling = replace(law, source="terra-laboris", identifier="case", numac="", dossier="2015/AB/1021",
+                         kind="Ruling", title="Décision", body="Texte de la décision.")
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "search.sqlite"
+            build_index(path, [law, ruling])
+            with patch("tools.search_vectors.semantic_search", return_value=lambda *_: []) as vectors:
+                for query, doc in ((law.numac, law), ("2015/AB/1.021", ruling)):
+                    args = Namespace(db=path, command="query", query=query, kind=None, source=None, language=None,
+                                     limit=1, mode="semantic", model_dir=Path(work)/"missing-model")
+                    hit, = open_index(args)
+                    self.assertEqual((hit["identifier"], hit["excerpt"], hit["match"]), (doc.identifier, doc.body, "exact"))
+                vectors.assert_not_called()
+
     def test_labour_catalog_keeps_dated_citations_and_deduplicates_dockets(self):
         from tools.search_sources import labour_documents
 
