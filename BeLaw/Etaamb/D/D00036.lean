@@ -615,8 +615,8 @@ def d2006011001 : Doc := ⟨2006011001, 2006011001, "Federal ministerial decree"
 def d2006011004 : Doc := ⟨2006011004, 2006011004, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2006011006 : Doc := ⟨2006011006, 2006011006, "Royal decree", "2006-01-10", true, false, false,
-  .leaf⟩
+def d2006011006 : Doc := ⟨2006011006, 2006011006, "Royal decree", "2006-01-10", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2006011009 : Doc := ⟨2006011009, 2006011009, "Federal ministerial decree", "2006-01-09", true, false, false,
   .leaf⟩
@@ -762,8 +762,8 @@ def d2006011132 : Doc := ⟨2006011132, 2006011132, "Federal ministerial decree"
 def d2006011133 : Doc := ⟨2006011133, 2006011133, "Federal ministerial decree", "2006-03-14", true, false, false,
   .leaf⟩
 
-def d2006011134 : Doc := ⟨2006011134, 2006011134, "Royal decree", "2006-03-05", true, false, false,
-  .leaf⟩
+def d2006011134 : Doc := ⟨2006011134, 2006011134, "Royal decree", "2006-03-05", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, false, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, false, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, false, [], 0⟩ .leaf))⟩
 
 def d2006011136 : Doc := ⟨2006011136, 2006011136, "Federal ministerial decree", "2006-03-15", true, false, false,
   .leaf⟩
@@ -1401,8 +1401,8 @@ def d2006012018 : Doc := ⟨2006012018, 2006012018, "Gazette publication", "", f
 def d2006012019 : Doc := ⟨2006012019, 2006012019, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2006012020 : Doc := ⟨2006012020, 2006012020, "Federal ministerial decree", "2006-01-04", true, false, false,
-  .leaf⟩
+def d2006012020 : Doc := ⟨2006012020, 2006012020, "Federal ministerial decree", "2006-01-04", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2006012021 : Doc := ⟨2006012021, 2006012021, "Gazette publication", "", false, false, false,
   .leaf⟩

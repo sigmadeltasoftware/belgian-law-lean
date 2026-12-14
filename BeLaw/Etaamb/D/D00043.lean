@@ -3,6 +3,24 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2007011168 : Doc := ⟨2007011168, 2007011168, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2007011169 : Doc := ⟨2007011169, 2007011169, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2007011170 : Doc := ⟨2007011170, 2007011170, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2007011177 : Doc := ⟨2007011177, 2007011177, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2007011184 : Doc := ⟨2007011184, 2007011184, "Royal decree", "2007-04-25", true, false, false,
+  .leaf⟩
+
+def d2007011190 : Doc := ⟨2007011190, 2007011190, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d2007011191 : Doc := ⟨2007011191, 2007011191, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -466,6 +484,9 @@ def d2007011591 : Doc := ⟨2007011591, 2007011591, "Gazette publication", "", f
   .leaf⟩
 
 def d2007011592 : Doc := ⟨2007011592, 2007011592, "Federal ministerial decree", "2007-12-19", true, false, false,
+  .leaf⟩
+
+def d2007011593 : Doc := ⟨2007011593, 2007011593, "Federal ministerial decree", "2007-12-19", true, false, false,
   .leaf⟩
 
 def d2007011596 : Doc := ⟨2007011596, 2007011596, "Royal decree", "2007-12-19", true, false, false,
@@ -1480,27 +1501,6 @@ def d2007012587 : Doc := ⟨2007012587, 2007012587, "Royal decree", "2007-10-03"
   .leaf⟩
 
 def d2007012588 : Doc := ⟨2007012588, 2007012588, "Royal decree", "2007-10-03", true, false, false,
-  .leaf⟩
-
-def d2007012589 : Doc := ⟨2007012589, 2007012589, "Royal decree", "2007-10-03", true, false, false,
-  .leaf⟩
-
-def d2007012590 : Doc := ⟨2007012590, 2007012590, "Royal decree", "2007-10-03", true, false, false,
-  .leaf⟩
-
-def d2007012591 : Doc := ⟨2007012591, 2007012591, "Royal decree", "2007-10-03", true, false, false,
-  .leaf⟩
-
-def d2007012592 : Doc := ⟨2007012592, 2007012592, "Royal decree", "2007-10-03", true, false, false,
-  .leaf⟩
-
-def d2007012597 : Doc := ⟨2007012597, 2007012597, "Royal decree", "2007-10-10", true, false, false,
-  .leaf⟩
-
-def d2007012598 : Doc := ⟨2007012598, 2007012598, "Royal decree", "2007-10-10", true, false, false,
-  .leaf⟩
-
-def d2007012599 : Doc := ⟨2007012599, 2007012599, "Royal decree", "2007-10-10", true, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

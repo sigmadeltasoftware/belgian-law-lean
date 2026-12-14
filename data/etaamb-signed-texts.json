@@ -7197,6 +7197,18 @@
     ]
   },
   {
+    "identifier": "2004000407",
+    "date": "2004-07-04",
+    "published": "2004-07-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-04-juillet-2004_n2004000407.html",
+    "sha256": "34ab65bcdc0a20ee5aad27f7871440b967c9af7d1d520be7c37d5bb0effe34dc",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2004011112",
     "date": "2004-02-29",
     "published": "2004-03-22",
@@ -7216,6 +7228,41 @@
     ]
   },
   {
+    "identifier": "2004011329",
+    "date": "2004-07-13",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-juillet-2004_n2004011329.html",
+    "sha256": "33a281baf90d009b954dd42d8157c5eb74ed42ff82d8b58e609f82cbbfdbf88c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ]
+  },
+  {
     "identifier": "2004012085",
     "date": "2004-04-12",
     "published": "2004-05-12",
@@ -7230,6 +7277,19 @@
     ]
   },
   {
+    "identifier": "2004012175",
+    "date": "2004-06-07",
+    "published": "2004-07-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-07-juin-2004_n2004012175.html",
+    "sha256": "fd3c8ed594d9ed860350a188fbcd08cc3ef72b4b5a9e5da29381abcc828fb70b",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
     "identifier": "2004014032",
     "date": "2004-02-09",
     "published": "2004-02-23",
@@ -7241,6 +7301,18 @@
     ]
   },
   {
+    "identifier": "2004014197",
+    "date": "2004-09-13",
+    "published": "2004-10-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-septembre-2004_n2004014197.html",
+    "sha256": "5846f97ca63927933bc5878555d4b67248066e17cb4375cba8fecff8a9cc5393",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2004022493",
     "date": "2004-06-22",
     "published": "2004-07-28",
@@ -7249,6 +7321,52 @@
     "articles": [
       "1",
       "2"
+    ]
+  },
+  {
+    "identifier": "2004022589",
+    "date": "2004-07-04",
+    "published": "2004-08-10",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-04-juillet-2004_n2004022589.html",
+    "sha256": "c8e88c0c3f30acebaf913622fc6b7109b4c4609e524543a47a5bbc9bc8930533",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2004022619",
+    "date": "2004-07-19",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-19-juillet-2004_n2004022619.html",
+    "sha256": "d8f5239be091b9fae352a482af307e77506bdb92690b3d9c72809a5357eb56e1",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2004022821",
+    "date": "2004-05-04",
+    "published": "2004-10-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-04-mai-2004_n2004022821.html",
+    "sha256": "6768263e2ca04f9845fc1b60f9cb1d7144b98129c89e938ad87de2e14388946b",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2004023001",
+    "date": "2004-12-09",
+    "published": "2005-02-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-decembre-2004_n2004023001.html",
+    "sha256": "8e7b9ba22b01c25621d9126216e546cf11156e9ba59f172075ef52d9fc9a6f60",
+    "articles": [
+      "1",
+      "2",
+      "3"
     ]
   },
   {
@@ -7275,6 +7393,462 @@
       "2",
       "3",
       "4"
+    ]
+  },
+  {
+    "identifier": "2004027106",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027106.html",
+    "sha256": "8355829a63f5029e27979ef1436fdf0f1bdf65e517433c2be0991e41478be74d",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027107",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027107.html",
+    "sha256": "54a66c5f86a7e2cd334c15880b258b46bece2730c124b99499fb23bfcc0ce2d3",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027108",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027108.html",
+    "sha256": "ae05594f5f5e2cc7d0975d2558f5b7676a3bde3135d715b1f29a6b38df90aa4e",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027109",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027109.html",
+    "sha256": "df124ee8ce4517503499db160e1a427e77ed38159f93246fa205ba46b7bbcb68",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027110",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027110.html",
+    "sha256": "776e3a1dc517180608b42377bc0fc7b27cb7344eb37f468a72da6859243a833b",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027111",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027111.html",
+    "sha256": "a3a94838f7d1af3edbef8568a7163c4bf6094a0fa23fde8131313fe7ce84a67f",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2004027113",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027113.html",
+    "sha256": "c1fe27d20490a554ebc1d452ed646a36be631c4aaec8bebd01865b3b2c1307ba",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2004027114",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027114.html",
+    "sha256": "123c40f19c9d01a5047c22592a3aca9160171ceea929098371a60c107c408fb8",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "2004027115",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027115.html",
+    "sha256": "712fc21e11edcc54d0638d86344d809add3b9634776931d5e5493bac6326f327",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027116",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027116.html",
+    "sha256": "ab4322ced5d30de151cce6c28bb004d9d1a5a14e93e99f20074481c315daf985",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2004027117",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027117.html",
+    "sha256": "c59a5e952615344a97b405c21e60985b7953d1abd5441e49b0eb8c834af0a5b9",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2004027118",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027118.html",
+    "sha256": "32030514ca58544fbe12091736280dc92d62bc259756fb36854b3e97da894109",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027119",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027119.html",
+    "sha256": "8b7dce54edc803db432c024e0619aa787171d4945b113543390df2f6a4c6159e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2004027120",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027120.html",
+    "sha256": "ca4b664c986ddec4a1caa8564028a87e64ff4ccb934ac811e551cefecc2d44ac",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027121",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027121.html",
+    "sha256": "6230d7e28d7eadc6b63ebbd8a52cf4f9a50f9d394c85f3188e1935d339dfb8c7",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027122",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027122.html",
+    "sha256": "6ca6c4d13393c4817c271d770ea19ba16a775ffb6ded046132a8e0f06cff87d8",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027123",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027123.html",
+    "sha256": "8a8eb316601a89d2f8e5f1f8500c6a720b3008010b56b7fdce54bc06b2fd11c4",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2004027124",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027124.html",
+    "sha256": "2486b310b0a99f3178d2475fdc89c3dd853ccb0b0f51afaa043ca8caa42dde71",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2004027125",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027125.html",
+    "sha256": "ef5bcfbaf660422a2dc6a9129f13565eed76211b81f1b07478690e568e335ba4",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027127",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027127.html",
+    "sha256": "2cace69078ee86ff1950e4dd9dec8207abc5dfcf476bafe8593e167a6d12cc99",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2004027128",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027128.html",
+    "sha256": "f039ff270feea2ec0f9e792484c46ee9a871caa369ec969c235a8a441816f319",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2004027129",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027129.html",
+    "sha256": "6ebbf7dbb54d3afab5f150cfd2f74ba8629f342df2531a5c8c5aa13cc833af35",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027130",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027130.html",
+    "sha256": "2d717a5965ce32b189f1a2e953bbf7467620ceb8322bb9a63298614fcac2ddad",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2004027131",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027131.html",
+    "sha256": "0c189a9085f7d0179e19ac00a9496c76a2fedf379dc34d8f2a558edb18ae00c2",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2004027132",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027132.html",
+    "sha256": "2dcbb804afe601f7e87f6ae9ae87680aceab22636f4051738f5249af7cf28a8c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027134",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027134.html",
+    "sha256": "36f62edd56ea3b8461a50d6095f1f7518f7a3fe1eb9604e69ecd8e624c358a42",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027135",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027135.html",
+    "sha256": "8ed4d95e3457d27ae29b333511d623539c57fa93434dc12dbe0681c6c238aa75",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027136",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027136.html",
+    "sha256": "89bafc4b7c9c56094842cfd394b0dd474806a5e108779c96f0b3cb75a945a810",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027137",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027137.html",
+    "sha256": "8cd10b6fc726a5c793f671978877a4dd2087f7707953227e0451f99b9174ee45",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2004027138",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027138.html",
+    "sha256": "3087885d7d36d1707842b6c04302358066af261d9f6de35406e434f3af65cc91",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2004027139",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027139.html",
+    "sha256": "f57d2e620e263d99d886b182eaeb08cfb556b2ac15257bf2c7eb1d4ae39d5520",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2004027140",
+    "date": "2004-04-22",
+    "published": "2004-08-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-avril-2004_n2004027140.html",
+    "sha256": "c030b6a2c96389f509ecb3e3c4c81f46fb5435ad48c809a5cecbe7ab5b716e8b",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2004027244",
+    "date": "2004-09-30",
+    "published": "2004-10-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-30-septembre-2004_n2004027244.html",
+    "sha256": "8d70e0eab8eb6608e5a4ea7afd3d662ade05cbb91bea6d38b1e3bd31879dac76",
+    "articles": [
+      "1",
+      "2"
     ]
   },
   {
@@ -7346,6 +7920,19 @@
       "5",
       "6",
       "7"
+    ]
+  },
+  {
+    "identifier": "2004201359",
+    "date": "2004-06-02",
+    "published": "2004-07-29",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-02-juin-2004_n2004201359.html",
+    "sha256": "5fef6b826bc4c981104db10fee81d63d1c61fa0e94e7016056820e065dfb6883",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
     ]
   },
   {
@@ -7474,6 +8061,1098 @@
       "2",
       "3",
       "4"
+    ]
+  },
+  {
+    "identifier": "2004202485",
+    "date": "2004-07-08",
+    "published": "2004-07-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-08-juillet-2004_n2004202485.html",
+    "sha256": "5e483582d2ef29581a7bbb61eec0eaf613f727ab7c59181fd4b2caeb73f2516d",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2004203619",
+    "date": "2005-01-09",
+    "published": "2005-02-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-janvier-2005_n2004203619.html",
+    "sha256": "bb69028dc20915e8ba596f27b695f63062d1be2c01742bad32367479094871f8",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2004203651",
+    "date": "2005-01-09",
+    "published": "2005-02-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-janvier-2005_n2004203651.html",
+    "sha256": "9c5a1eaf272502f80165d3b8ea0e4a9163849c139e9247951b1bf4720de3c324",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2004203663",
+    "date": "2005-01-09",
+    "published": "2005-02-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-janvier-2005_n2004203663.html",
+    "sha256": "3672ca1ffbb7be553920eaca17c3479135a53396337ba0bbb2011022c195cdc6",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2004203731",
+    "date": "2005-01-09",
+    "published": "2005-02-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-janvier-2005_n2004203731.html",
+    "sha256": "095716b4fe64d6b6df7783f72697c8b387ceee9ea4a997384dc73eaed94a2702",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2004203848",
+    "date": "2005-01-28",
+    "published": "2005-02-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-28-janvier-2005_n2004203848.html",
+    "sha256": "b8fca2cd32d3b8855ac1fde94c2df45e3f837b7217f6cf0764ccdad84fdec8af",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2004203859",
+    "date": "2004-12-16",
+    "published": "2005-01-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-16-decembre-2004_n2004203859.html",
+    "sha256": "529dd864e30ed65f843957bd6229de8b2bb20c7ebc669e7f27982911334ba278",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2005000502",
+    "date": "2005-09-22",
+    "published": "2005-10-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-22-septembre-2005_n2005000502.html",
+    "sha256": "39ee5bc92d299780771fdbe3d961d8c06e866a5cf180e6a89f53374d4add5bf0",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2005000503",
+    "date": "2005-09-17",
+    "published": "2005-10-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-17-septembre-2005_n2005000503.html",
+    "sha256": "bb42e9ea7b59a10fd468ea93cf6d49d7ab9f87a2a697ae59fe152275ea1498e8",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2005002018",
+    "date": "2005-02-18",
+    "published": "2005-02-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-18-fevrier-2005_n2005002018.html",
+    "sha256": "f9011837b1cfadacd3cbc30c94e72cebd2bc3b28890a39fb6522b5e477d67456",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2005007216",
+    "date": "2005-08-10",
+    "published": "2005-08-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-10-aout-2005_n2005007216.html",
+    "sha256": "7d568e97464f8a817bbab93ce9162694285d738268cf484a8976b1385bfb8417",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2005007321",
+    "date": "2005-12-09",
+    "published": "2006-01-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-09-decembre-2005_n2005007321.html",
+    "sha256": "850ca9ffff5cdf3b72673ee9c3b76cab17a8b24bf87b44f741666531b19e2699",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005011079",
+    "date": "2005-02-13",
+    "published": "2005-02-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-fevrier-2005_n2005011079.html",
+    "sha256": "fe423b7a427ef90db8c8643691e878181fafd2161d904d9e9481432a5a3b1d39",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2005011080",
+    "date": "2005-02-13",
+    "published": "2005-02-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-fevrier-2005_n2005011080.html",
+    "sha256": "e6d93d770a57c746243f3a25483386613df11030cd4b5e8d5111c4aa44e0e250",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2005011346",
+    "date": "2005-08-10",
+    "published": "2005-08-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-aout-2005_n2005011346.html",
+    "sha256": "bb47948617f986903f1393b3f3c04a3aa818f1ea377d126fadf77b6673051345",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005011376",
+    "date": "2005-09-17",
+    "published": "2005-10-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-17-septembre-2005_n2005011376.html",
+    "sha256": "2be7365abd945b90189749462a50c0b07e14dccbe3d64190d2d10bf5379b8e23",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2005011456",
+    "date": "2005-11-10",
+    "published": "2005-11-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-novembre-2005_n2005011456.html",
+    "sha256": "692928397b2b45d365b49c1f9e9718fef6504d99c2232042043ba467bfc6a14a",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012299",
+    "date": "2005-08-24",
+    "published": "2005-12-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-aout-2005_n2005012299.html",
+    "sha256": "c4f8d955d6cdff29e56c558e806da2f40bd1da9831121e021840d7619f59c21b",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012308",
+    "date": "2005-08-24",
+    "published": "2005-12-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-aout-2005_n2005012308.html",
+    "sha256": "9450c8539010625a420f6179a8065d6277f1c19029b66ea62e462b4aaed1581d",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012310",
+    "date": "2005-08-24",
+    "published": "2005-12-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-aout-2005_n2005012310.html",
+    "sha256": "b168d5e73285a344afa01ac69946aee4f84caaa37252292a2c20eb27f8a4dca6",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012327",
+    "date": "2005-08-24",
+    "published": "2005-12-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-aout-2005_n2005012327.html",
+    "sha256": "824921840b7720cc446745d310d9ef256f9ece8646b93fb61cab0f88df080b60",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012330",
+    "date": "2005-08-24",
+    "published": "2005-11-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-aout-2005_n2005012330.html",
+    "sha256": "e7e4f0ad08869f41559ac5bef13a686db3b1f77a2ebeaaf456fcd0bd4b6ec2d3",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012338",
+    "date": "2005-08-10",
+    "published": "2005-11-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-aout-2005_n2005012338.html",
+    "sha256": "021cb3fc6537d3b8bc41f137f46ea317d9a4f624dee0e075e2c48fe662d7f576",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012339",
+    "date": "2005-08-24",
+    "published": "2005-11-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-aout-2005_n2005012339.html",
+    "sha256": "8f46a9c54846860282f646498290c46ae4f092f2fbe8a0e2c1f96abedf49b095",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012340",
+    "date": "2005-08-24",
+    "published": "2005-11-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-aout-2005_n2005012340.html",
+    "sha256": "6e1f43223957ad87cf10b9e42ea74cb98fc07ba4b4eac83803faece0341e48c1",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012345",
+    "date": "2005-08-24",
+    "published": "2005-11-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-24-aout-2005_n2005012345.html",
+    "sha256": "b63d5507be5cc7a31fbd8abca3bc45b0625d7518a5d9d3c16f94ddc10569d7f0",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012346",
+    "date": "2005-08-10",
+    "published": "2005-11-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-aout-2005_n2005012346.html",
+    "sha256": "6caade55299cdf2525ba441c3aba2c4a0256aacd9bb8ac034a0f220b577cefbc",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012439",
+    "date": "2005-09-17",
+    "published": "2005-12-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-17-septembre-2005_n2005012439.html",
+    "sha256": "c722f9845fc8ad55d0f14970170410f8f0630c518a315f1c51eeeeb10c6cd243",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012540",
+    "date": "2005-12-06",
+    "published": "2006-01-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-decembre-2005_n2005012540.html",
+    "sha256": "fa894a1516f90b9a5a74354e4b7e5ac654fafb0da73c4177579c619fa13ae143",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012545",
+    "date": "2005-12-06",
+    "published": "2006-01-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-decembre-2005_n2005012545.html",
+    "sha256": "0627dd1b54428c28f832dc5c6f0b4ddff3e49f8421d572fe0a44aeb37da2dabb",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012582",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012582.html",
+    "sha256": "3bab821700069d531058bb258ef8e84fd1b1f288bd2460ea341fdb97564828c4",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012590",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012590.html",
+    "sha256": "cc1ccd6ce64767cff12ae456a8ab0bebda32a5aeb7ea99a6f361a9ef1f38748f",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012591",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012591.html",
+    "sha256": "9d1401db9d69911bd7e53d3f1898453d28f88d9268cc5aa45b6705cd08158777",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012592",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012592.html",
+    "sha256": "5e3f99a22c54ff4e5177266433b5e22fa6fe0f29cd6a7859bcd0fe400bec2888",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012594",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012594.html",
+    "sha256": "93376bba5738bb9a445511a805971d01ed4e46e2cd1c78dd2816146c50f92930",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012595",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012595.html",
+    "sha256": "27b4a781c23d09782adc3cbd9572ecd9c99ad7ccdc42caf7c96a0f59362ade33",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012598",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012598.html",
+    "sha256": "570528fbe5a079200a669a22bb92b96c0662d33756acc17d6c497627c429616a",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012600",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012600.html",
+    "sha256": "a018b08c87ec5e24bcd5110d4e2853f107b5120942357302f7ec410a61ede1da",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012601",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012601.html",
+    "sha256": "29c55c13d266250a5b1b8e6f500d9194fd1fe6eafe90c86841760bae21ef88f8",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012608",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012608.html",
+    "sha256": "b715157f6ed58114a4bcd0714c948aba4dc61d664d029cefd05d3d10279d333c",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012609",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012609.html",
+    "sha256": "a502a12cd33aa468b247f19fa8874c34c98c98efdc2a6e19d7212226abd41ed4",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012612",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012612.html",
+    "sha256": "9b74cf44f11d4bc8132eb249d65e2f028423b25f6974ce1236ca07d45bbc4904",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012613",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012613.html",
+    "sha256": "3ea350deeccf09a234957ad1daa38295f647c8a67f0c0c41d37ce51062a8d1bb",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012614",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012614.html",
+    "sha256": "c771e188038d4cefcba0c10146582e6bbe6947cce723f1af56e923544e0cc57a",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012615",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012615.html",
+    "sha256": "ac9878926ea60d3f3d149d3931cdd3de52a920f751ec061724207a3de0e33c3f",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012616",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012616.html",
+    "sha256": "79e1b6bcf8c9bb9589b48179a1ef9e7b2d19c301b4ae72f7aa0546ea6f06ff51",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012617",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012617.html",
+    "sha256": "7532ae20ef3f9a74cfb7284c50821b34546e827bbf1c1e120776c7c1d44163a6",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012619",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012619.html",
+    "sha256": "94c972e0ea662f3fd42b1018ff9b168fa9f729bf43113425ad39ec879a718078",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012620",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012620.html",
+    "sha256": "ad4841a428f5d8dfd7702d35e952c6475f4737d81b380a301297a19213b937ff",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012629",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012629.html",
+    "sha256": "6d8e3eea0c11c9b1a620dadc7886f33619c64f7d10e94002950c28d32db91e7a",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012630",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012630.html",
+    "sha256": "24260d456af28912c01e1f3339a4a4e0cb558fbbc51d29ab5e066740512b53bb",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012631",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012631.html",
+    "sha256": "9b915a28d69ab49148b38d7732f4c8089f12cb6c04869acba8c261608a31fc55",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012632",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012632.html",
+    "sha256": "b6ae7eb6e9005ed064119442575fc848b04b34352e8b250e09811d56691034df",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012634",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012634.html",
+    "sha256": "ba1f1da37fcf0cbcb92f95edb56b921a2be5b809b82a139c480099b4ee4ad61e",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012637",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012637.html",
+    "sha256": "4908ef8512b6cee77f919e1f13ed450cfffa39783755c49eba54ecf03611766a",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012639",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012639.html",
+    "sha256": "51c578b91708b81fd5dfc2fbef6cbce30023f6e8ae1785266931f596af09d8b8",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012640",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012640.html",
+    "sha256": "808e2ae5c3f56a9658d4b0cceb622c7da428b36c66ca2c7711a43b8425a06cce",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012642",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012642.html",
+    "sha256": "adcf64a2bcbf566b0e25f983682754ede0ee576abf11f47144048ee44c3ba47d",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012643",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012643.html",
+    "sha256": "5e23b57851bfacd1c64ae7848ca82a45f353f043a3496f973fb8c9d57eb2848c",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012646",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012646.html",
+    "sha256": "ec06eaa0f3287bc43744429d2d175f298534c2f7a0ab6f70c7f198dc47fe6ea2",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012649",
+    "date": "2005-12-12",
+    "published": "2006-01-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012649.html",
+    "sha256": "7ab7fcb4cad10c3304984f633ec2e6b7779ac004c05faa13921a625c230b1f1e",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012650",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005012650.html",
+    "sha256": "eba15d489b026d0f3599accfc23700f725728917b91f452702fae27b7482d362",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005012673",
+    "date": "2005-12-30",
+    "published": "2006-01-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-30-decembre-2005_n2005012673.html",
+    "sha256": "47e9b9c41a783de5a26e458815ea1491edac551a8944c761a9e619f04ddc1e55",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2005022793",
+    "date": "2005-09-06",
+    "published": "2005-10-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-06-septembre-2005_n2005022793.html",
+    "sha256": "a7206dc784adcddbfd5f12c76236ae13cd4e28cfe1dab3098b605b988be27933",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2005023056",
+    "date": "2005-10-31",
+    "published": "2005-12-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-31-octobre-2005_n2005023056.html",
+    "sha256": "bc7cf20df7dc1e46a1b8e23be8340872222303df3084bfd80b036303df801eaf",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2005027048",
+    "date": "2005-02-03",
+    "published": "2005-02-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-03-fevrier-2005_n2005027048.html",
+    "sha256": "21560dcd64100c113c51ae7eb7387d388188a6f3ee99989ae450383a7385b468",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2005031406",
+    "date": "2005-10-13",
+    "published": "2005-11-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2005031406.html",
+    "sha256": "5f3558ca00c5ac1ba49e6b1ca56d1f2ad90c69ed7f89425770f2ae38a40ebd63",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2005031410",
+    "date": "2005-10-20",
+    "published": "2005-11-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2005031410.html",
+    "sha256": "a102ac3f10b5c6c45130e4523811d3991f141ee1bdb41c1f2fe1d2d08695c3fb",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2005033103",
+    "date": "2005-06-09",
+    "published": "2006-01-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-09-juin-2005_n2005033103.html",
+    "sha256": "24323cba0ff409208b9b82d3660514f9f486416cf5a4cd33a2a47214b5f2ea7a",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2005200905",
+    "date": "2005-03-17",
+    "published": "2005-04-08",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-17-mars-2005_n2005200905.html",
+    "sha256": "ff3b34b19f379a1428fd94c62744e4c36739681ecf0c0e09f6ac339d824db6dd",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2005202102",
+    "date": "2005-07-20",
+    "published": "2005-08-26",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-20-juillet-2005_n2005202102.html",
+    "sha256": "15fcda48379b6fa6e6f47c2737ebbce4b6d703278e215c1d5c91d61237db31cf",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2005202369",
+    "date": "2005-09-17",
+    "published": "2005-10-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-17-septembre-2005_n2005202369.html",
+    "sha256": "6bca5b14346325f793d6701b385f4e2fb2f530da75954dc521e3f9401b85555b",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005202564",
+    "date": "2005-12-12",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-decembre-2005_n2005202564.html",
+    "sha256": "0e40540d64d72b4f7a0e9578de27a372d5aa5390b965ca3718675f98d13c0b7e",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005202576",
+    "date": "2005-10-10",
+    "published": "2005-12-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-octobre-2005_n2005202576.html",
+    "sha256": "33f1b5d928baf872c810706f9759e0883652c80dd7696782e9e09dbf1856b3bf",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005202634",
+    "date": "2005-09-22",
+    "published": "2005-10-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-septembre-2005_n2005202634.html",
+    "sha256": "d73ba64b8246086586e1c9f07ef022929a098a753981e4fbae8d793780eef62a",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2005202635",
+    "date": "2005-09-22",
+    "published": "2005-10-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-septembre-2005_n2005202635.html",
+    "sha256": "a948b1c92841f8c91ea43fcb74c43f09d0cfa5d6c532e3e3e747978691b06ea9",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2005202680",
+    "date": "2005-09-22",
+    "published": "2005-10-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-septembre-2005_n2005202680.html",
+    "sha256": "db1b0c38759cad963199539cfddf7f6edbc98dda1816d471f980fd489bcbd5b3",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2005202688",
+    "date": "2005-10-10",
+    "published": "2005-12-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-octobre-2005_n2005202688.html",
+    "sha256": "8be66a941c573e9bfa25e5915c566f2d859a717533fd33c96e9d68cd024dab49",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005202850",
+    "date": "2005-10-12",
+    "published": "2005-12-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-octobre-2005_n2005202850.html",
+    "sha256": "f2a5444d3f8d5c7b8310a4b95ac6437fc2fb3a236308f0097e2694201003fdf4",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005202919",
+    "date": "2005-12-06",
+    "published": "2005-12-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-decembre-2005_n2005202919.html",
+    "sha256": "a7a551a42609128072102c157cd707583fb1cde2bb29bd74f9d234378467b7ab",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2005203185",
+    "date": "2005-11-10",
+    "published": "2005-11-23",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-10-novembre-2005_n2005203185.html",
+    "sha256": "cc698be8f940050253801637af10e59e80f253d758f7eae0ba1b155dd559bb9d",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2005203305",
+    "date": "2005-11-24",
+    "published": "2005-12-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-24-novembre-2005_n2005203305.html",
+    "sha256": "804c0f435b0b2d9a8a0e98f10b732ca5de6dd665b939481a87ba40fabbe73422",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2006011006",
+    "date": "2006-01-10",
+    "published": "2006-01-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-janvier-2006_n2006011006.html",
+    "sha256": "8bcdc09cc0f4d61ba37dce2cd2156c8f54499752a1e02b78cb82b90383732d04",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2006011134",
+    "date": "2006-03-05",
+    "published": "2006-03-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-05-mars-2006_n2006011134.html",
+    "sha256": "8dee663c0fc8cefd205f706de113625dea94211860d24f36af789a5405c66e13",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "2006012020",
+    "date": "2006-01-04",
+    "published": "2006-02-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-04-janvier-2006_n2006012020.html",
+    "sha256": "600b36561c235e09f2c53ef2a5c4371594c57293b3bb2d45004b8c4a9139d892",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2006021047",
+    "date": "2006-03-09",
+    "published": "2006-03-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-09-mars-2006_n2006021047.html",
+    "sha256": "3287bddfa0359f6a5edbd921f3f132116ffa7288996a61cf44d220799c895bfe",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2006022054",
+    "date": "2006-01-08",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-08-janvier-2006_n2006022054.html",
+    "sha256": "d696aa442733f0c56cf29dc5b050588112cfd487348a427fbee137f4c98a4796",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2006200030",
+    "date": "2005-12-22",
+    "published": "2006-01-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-decembre-2005_n2006200030.html",
+    "sha256": "9a21ea13190b84f18099a2eec111770fa9af0871eb201b7b007311b1e4f3b545",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2006200031",
+    "date": "2005-12-22",
+    "published": "2006-01-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-decembre-2005_n2006200031.html",
+    "sha256": "dcb4ba414867fbee79d9b9154189358cfaf41848612ee7b3680cb86a7858284e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2006200043",
+    "date": "2005-12-22",
+    "published": "2006-01-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-22-decembre-2005_n2006200043.html",
+    "sha256": "a2f2e323b24695e1cf78e59d15d16b26564f2c0dfecdd928b47310c4ebaf7708",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "2006200233",
+    "date": "2006-01-19",
+    "published": "2006-02-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-19-janvier-2006_n2006200233.html",
+    "sha256": "4ca666f0a2320364edd3f22a60823d6ba6e7957e896ae35311d7bf90a36f6fa0",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2006200447",
+    "date": "2006-02-02",
+    "published": "2006-02-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-02-fevrier-2006_n2006200447.html",
+    "sha256": "00a366cb2409585e46ffd4b86101a415de118346b20c3da27e313f8879ea42cc",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2006200569",
+    "date": "2006-03-05",
+    "published": "2006-03-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-05-mars-2006_n2006200569.html",
+    "sha256": "6d6539dbd46643f37c124ad4105875d44d890e43a2168155ead9dcf03473e758",
+    "articles": [
+      "1",
+      "2"
     ]
   },
   {

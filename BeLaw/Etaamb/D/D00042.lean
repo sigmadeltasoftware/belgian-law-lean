@@ -3,6 +3,21 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2007007295 : Doc := ⟨2007007295, 2007007295, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2007007300 : Doc := ⟨2007007300, 2007007300, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2007007301 : Doc := ⟨2007007301, 2007007301, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2007007302 : Doc := ⟨2007007302, 2007007302, "Royal decree", "2007-10-25", true, false, false,
+  .leaf⟩
+
+def d2007007303 : Doc := ⟨2007007303, 2007007303, "Royal decree", "2007-10-25", true, false, false,
+  .leaf⟩
+
 def d2007007304 : Doc := ⟨2007007304, 2007007304, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -61,6 +76,9 @@ def d2007007326 : Doc := ⟨2007007326, 2007007326, "Gazette publication", "", f
   .leaf⟩
 
 def d2007007327 : Doc := ⟨2007007327, 2007007327, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2007007332 : Doc := ⟨2007007332, 2007007332, "Gazette publication", "", false, false, false,
   .leaf⟩
 
 def d2007007333 : Doc := ⟨2007007333, 2007007333, "Gazette publication", "", false, false, false,
@@ -1483,24 +1501,6 @@ def d2007011166 : Doc := ⟨2007011166, 2007011166, "Gazette publication", "", f
   .leaf⟩
 
 def d2007011167 : Doc := ⟨2007011167, 2007011167, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007011168 : Doc := ⟨2007011168, 2007011168, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007011169 : Doc := ⟨2007011169, 2007011169, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007011170 : Doc := ⟨2007011170, 2007011170, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007011177 : Doc := ⟨2007011177, 2007011177, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007011184 : Doc := ⟨2007011184, 2007011184, "Royal decree", "2007-04-25", true, false, false,
-  .leaf⟩
-
-def d2007011190 : Doc := ⟨2007011190, 2007011190, "Gazette publication", "", false, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

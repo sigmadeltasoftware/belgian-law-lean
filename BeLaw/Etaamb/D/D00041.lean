@@ -1005,6 +1005,21 @@ def d2007003528 : Doc := ⟨2007003528, 2007003528, "Gazette publication", "", f
 def d2007003529 : Doc := ⟨2007003529, 2007003529, "Gazette publication", "", false, false, false,
   .leaf⟩
 
+def d2007003574 : Doc := ⟨2007003574, 2007003574, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2007003588 : Doc := ⟨2007003588, 2007003588, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2007003596 : Doc := ⟨2007003596, 2007003596, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2007003600 : Doc := ⟨2007003600, 2007003600, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2007003601 : Doc := ⟨2007003601, 2007003601, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d2007007011 : Doc := ⟨2007007011, 2007007011, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -1486,21 +1501,6 @@ def d2007007293 : Doc := ⟨2007007293, 2007007293, "Gazette publication", "", f
   .leaf⟩
 
 def d2007007294 : Doc := ⟨2007007294, 2007007294, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007007295 : Doc := ⟨2007007295, 2007007295, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007007300 : Doc := ⟨2007007300, 2007007300, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007007301 : Doc := ⟨2007007301, 2007007301, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007007302 : Doc := ⟨2007007302, 2007007302, "Royal decree", "2007-10-25", true, false, false,
-  .leaf⟩
-
-def d2007007303 : Doc := ⟨2007007303, 2007007303, "Royal decree", "2007-10-25", true, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

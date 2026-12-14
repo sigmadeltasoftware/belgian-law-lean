@@ -1080,6 +1080,12 @@ import BeLaw.Etaamb.D.D00046
 import BeLaw.Etaamb.D.D00047
 import BeLaw.Etaamb.D.D00048
 import BeLaw.Etaamb.D.D00049
+import BeLaw.Etaamb.D.D00050
+import BeLaw.Etaamb.D.D00051
+import BeLaw.Etaamb.D.D00052
+import BeLaw.Etaamb.D.D00053
+import BeLaw.Etaamb.D.D00054
+import BeLaw.Etaamb.D.D00055
 import BeLaw.Etaamb.Index
 import BeLaw.Gallilex.C.C00000
 import BeLaw.Gallilex.C.C00001

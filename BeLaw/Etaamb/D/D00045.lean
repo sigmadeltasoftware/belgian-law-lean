@@ -3,6 +3,84 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2007022877 : Doc := ⟨2007022877, 2007022877, "Royal decree", "2007-04-26", true, false, false,
+  .leaf⟩
+
+def d2007022879 : Doc := ⟨2007022879, 2007022879, "Federal ministerial decree", "2007-05-29", true, false, false,
+  .leaf⟩
+
+def d2007022881 : Doc := ⟨2007022881, 2007022881, "Royal decree", "2007-04-26", true, false, false,
+  .leaf⟩
+
+def d2007022882 : Doc := ⟨2007022882, 2007022882, "Royal decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022883 : Doc := ⟨2007022883, 2007022883, "Royal decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022884 : Doc := ⟨2007022884, 2007022884, "Royal decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022897 : Doc := ⟨2007022897, 2007022897, "Royal decree", "2007-04-26", true, false, false,
+  .leaf⟩
+
+def d2007022910 : Doc := ⟨2007022910, 2007022910, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2007022915 : Doc := ⟨2007022915, 2007022915, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022916 : Doc := ⟨2007022916, 2007022916, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022917 : Doc := ⟨2007022917, 2007022917, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022918 : Doc := ⟨2007022918, 2007022918, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022919 : Doc := ⟨2007022919, 2007022919, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022920 : Doc := ⟨2007022920, 2007022920, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022921 : Doc := ⟨2007022921, 2007022921, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022922 : Doc := ⟨2007022922, 2007022922, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022923 : Doc := ⟨2007022923, 2007022923, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022924 : Doc := ⟨2007022924, 2007022924, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022925 : Doc := ⟨2007022925, 2007022925, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022926 : Doc := ⟨2007022926, 2007022926, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022927 : Doc := ⟨2007022927, 2007022927, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022928 : Doc := ⟨2007022928, 2007022928, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022929 : Doc := ⟨2007022929, 2007022929, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022930 : Doc := ⟨2007022930, 2007022930, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022931 : Doc := ⟨2007022931, 2007022931, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
+def d2007022932 : Doc := ⟨2007022932, 2007022932, "Federal ministerial decree", "2007-04-27", true, false, false,
+  .leaf⟩
+
 def d2007022933 : Doc := ⟨2007022933, 2007022933, "Federal ministerial decree", "2007-04-27", true, false, false,
   .leaf⟩
 
@@ -427,6 +505,9 @@ def d2007023538 : Doc := ⟨2007023538, 2007023538, "Gazette publication", "", f
   .leaf⟩
 
 def d2007023554 : Doc := ⟨2007023554, 2007023554, "Federal ministerial decree", "2007-12-17", true, false, false,
+  .leaf⟩
+
+def d2007023558 : Doc := ⟨2007023558, 2007023558, "Federal ministerial decree", "2007-11-21", true, false, false,
   .leaf⟩
 
 def d2007023565 : Doc := ⟨2007023565, 2007023565, "Gazette publication", "", false, false, false,
@@ -1420,87 +1501,6 @@ def d2007200325 : Doc := ⟨2007200325, 2007200325, "Wallonia government order",
   .leaf⟩
 
 def d2007200333 : Doc := ⟨2007200333, 2007200333, "Wallonia government order", "2006-12-21", false, false, false,
-  .leaf⟩
-
-def d2007200377 : Doc := ⟨2007200377, 2007200377, "Wallonia government order", "2007-01-25", false, false, false,
-  .leaf⟩
-
-def d2007200379 : Doc := ⟨2007200379, 2007200379, "Wallonia government order", "2007-01-11", false, false, false,
-  .leaf⟩
-
-def d2007200380 : Doc := ⟨2007200380, 2007200380, "Wallonia government order", "2007-01-11", false, false, false,
-  .leaf⟩
-
-def d2007200398 : Doc := ⟨2007200398, 2007200398, "Royal decree", "2007-02-13", true, false, false,
-  .leaf⟩
-
-def d2007200399 : Doc := ⟨2007200399, 2007200399, "Royal decree", "2007-02-13", true, false, false,
-  .leaf⟩
-
-def d2007200429 : Doc := ⟨2007200429, 2007200429, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007200442 : Doc := ⟨2007200442, 2007200442, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007200477 : Doc := ⟨2007200477, 2007200477, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007200485 : Doc := ⟨2007200485, 2007200485, "Royal decree", "2007-02-13", true, false, false,
-  .leaf⟩
-
-def d2007200487 : Doc := ⟨2007200487, 2007200487, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007200488 : Doc := ⟨2007200488, 2007200488, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007200489 : Doc := ⟨2007200489, 2007200489, "Royal decree", "2007-02-13", true, false, false,
-  .leaf⟩
-
-def d2007200492 : Doc := ⟨2007200492, 2007200492, "Royal decree", "2007-02-13", true, false, false,
-  .leaf⟩
-
-def d2007200493 : Doc := ⟨2007200493, 2007200493, "Royal decree", "2007-02-13", true, false, false,
-  .leaf⟩
-
-def d2007200511 : Doc := ⟨2007200511, 2007200511, "Royal decree", "2007-02-13", true, false, false,
-  .leaf⟩
-
-def d2007200524 : Doc := ⟨2007200524, 2007200524, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007200548 : Doc := ⟨2007200548, 2007200548, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007200555 : Doc := ⟨2007200555, 2007200555, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2007200581 : Doc := ⟨2007200581, 2007200581, "Royal decree", "2007-03-05", true, false, false,
-  .leaf⟩
-
-def d2007200625 : Doc := ⟨2007200625, 2007200625, "Wallonia government order", "2007-02-15", false, false, false,
-  .leaf⟩
-
-def d2007200628 : Doc := ⟨2007200628, 2007200628, "Royal decree", "2007-03-05", true, false, false,
-  .leaf⟩
-
-def d2007200629 : Doc := ⟨2007200629, 2007200629, "Royal decree", "2007-03-05", true, false, false,
-  .leaf⟩
-
-def d2007200632 : Doc := ⟨2007200632, 2007200632, "Royal decree", "2007-03-05", true, false, false,
-  .leaf⟩
-
-def d2007200640 : Doc := ⟨2007200640, 2007200640, "Royal decree", "2007-03-05", true, false, false,
-  .leaf⟩
-
-def d2007200641 : Doc := ⟨2007200641, 2007200641, "Royal decree", "2007-03-05", true, false, false,
-  .leaf⟩
-
-def d2007200642 : Doc := ⟨2007200642, 2007200642, "Royal decree", "2007-03-05", true, false, false,
-  .leaf⟩
-
-def d2007200645 : Doc := ⟨2007200645, 2007200645, "Royal decree", "2007-03-05", true, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D
