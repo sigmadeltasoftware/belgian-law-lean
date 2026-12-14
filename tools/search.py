@@ -132,8 +132,8 @@ def search(connection, query, *, limit=10, kind=None, source=None, language=None
             "SELECT d.*, substr(t.body, 1, 420) AS excerpt "
             "FROM documents d JOIN document_text t ON d.rowid=t.rowid "
             "WHERE (d.identifier=? OR d.numac=? OR d.dossier=? OR d.ecli=?)"
-            + where + " ORDER BY d.source, d.identifier LIMIT ?",
-            [lookup] * 4 + filters + [limit],
+            + where + " ORDER BY (d.numac = ? AND t.body = ''), d.source, d.identifier LIMIT ?",
+            [lookup] * 4 + filters + [lookup, limit],
         )
         return [dict(row, match="exact") for row in exact]
 

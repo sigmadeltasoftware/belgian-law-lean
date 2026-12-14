@@ -10,6 +10,20 @@ from tools.search import SearchDocument, build_index, search
 
 
 class LegalSearch(unittest.TestCase):
+    def test_exact_publication_prefers_searchable_text(self):
+        numac = "2026004596"
+        metadata = SearchDocument("refli", numac, numac, "", "2026-06-04", "Legislation", "fr",
+                                  "Permis de chasse", "https://example.test/record", "")
+        wallex = replace(metadata, source="wallex", url="https://example.test/order",
+                         body="Le permis comporte un code-barres bidimensionnel.")
+        with tempfile.TemporaryDirectory() as work:
+            index = Path(work) / "search.sqlite"
+            build_index(index, (metadata, wallex))
+            with closing(sqlite3.connect(index)) as db:
+                hit, = search(db, numac, limit=1)
+                self.assertEqual((hit["match"], hit["url"]), ("exact", wallex.url))
+                self.assertEqual(search(db, numac, source="refli")[0]["url"], metadata.url)
+
     def test_labour_catalog_keeps_dated_citations_and_deduplicates_dockets(self):
         from tools.search_sources import labour_documents
 
