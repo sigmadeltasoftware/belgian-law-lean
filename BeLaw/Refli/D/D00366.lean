@@ -147,7 +147,7 @@ def d2018011378 : Doc := ⟨2018011378, 2018011378, "Federal ministerial decree"
 def d2018011380 : Doc := ⟨2018011380, 2018011380, "Flanders ministerial order", "2018-02-22", false, false, false,
   .leaf⟩
 
-def d2018011381 : Doc := ⟨2018011381, 2018011381, "Ministerial order, issuer unclassified", "2018-03-30", false, true, false,
+def d2018011381 : Doc := ⟨2018011381, 2018011381, "Federal ministerial decree", "2018-03-30", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d2018011383 : Doc := ⟨2018011383, 2018011383, "Royal decree", "2018-03-11", true, true, false,

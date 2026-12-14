@@ -872,7 +872,7 @@ def d2018014876 : Doc := ⟨2018014876, 2018014876, "Wallonia government order",
 def d2018014877 : Doc := ⟨2018014877, 2018014877, "Royal decree", "2018-11-13", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2018014885 : Doc := ⟨2018014885, 2018014885, "Ministerial order, issuer unclassified", "2018-11-06", false, true, false,
+def d2018014885 : Doc := ⟨2018014885, 2018014885, "Federal ministerial decree", "2018-11-06", true, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d2018014887 : Doc := ⟨2018014887, 2018014887, "Royal decree", "2018-11-13", true, true, false,

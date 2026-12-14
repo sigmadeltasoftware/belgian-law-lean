@@ -284,7 +284,7 @@ def d2018030039 : Doc := ⟨2018030039, 2018030039, "Flanders ministerial order"
 def d2018030040 : Doc := ⟨2018030040, 2018030040, "Royal decree", "2017-12-25", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2018030044 : Doc := ⟨2018030044, 2018030044, "Ministerial order, issuer unclassified", "2017-11-30", false, true, false,
+def d2018030044 : Doc := ⟨2018030044, 2018030044, "Federal ministerial decree", "2017-11-30", true, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d2018030048 : Doc := ⟨2018030048, 2018030048, "Royal decree", "2018-01-26", true, true, false,
@@ -765,7 +765,7 @@ def d2018030515 : Doc := ⟨2018030515, 2018030515, "Gazette publication", "2017
 def d2018030520 : Doc := ⟨2018030520, 2018030520, "Royal decree", "2018-02-07", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2018030521 : Doc := ⟨2018030521, 2018030521, "Ministerial order, issuer unclassified", "2018-02-09", false, true, false,
+def d2018030521 : Doc := ⟨2018030521, 2018030521, "Federal ministerial decree", "2018-02-09", true, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d2018030522 : Doc := ⟨2018030522, 2018030522, "Brussels government order", "2018-02-08", false, true, false,
@@ -1488,7 +1488,7 @@ def d2018031192 : Doc := ⟨2018031192, 2018031192, "Gazette publication", "2018
 def d2018031193 : Doc := ⟨2018031193, 2018031193, "Gazette publication", "2018-03-28", false, false, false,
   .leaf⟩
 
-def d2018031194 : Doc := ⟨2018031194, 2018031194, "Ministerial order, issuer unclassified", "2018-05-29", false, true, false,
+def d2018031194 : Doc := ⟨2018031194, 2018031194, "Federal ministerial decree", "2018-05-29", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2018031199 : Doc := ⟨2018031199, 2018031199, "Law", "2017-12-25", false, false, false,

@@ -1005,7 +1005,7 @@ def d2020040258 : Doc := ⟨2020040258, 2020040258, "Flanders government order",
 def d2020040259 : Doc := ⟨2020040259, 2020040259, "Flanders government order", "2020-01-10", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2020040268 : Doc := ⟨2020040268, 2020040268, "Ministerial order, issuer unclassified", "2020-01-27", false, true, false,
+def d2020040268 : Doc := ⟨2020040268, 2020040268, "Federal ministerial decree", "2020-01-27", true, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d2020040273 : Doc := ⟨2020040273, 2020040273, "Gazette publication", "2020-03-06", false, true, false,
@@ -1143,7 +1143,7 @@ def d2020040393 : Doc := ⟨2020040393, 2020040393, "Federal ministerial decree"
 def d2020040405 : Doc := ⟨2020040405, 2020040405, "Flanders government order", "2020-01-31", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2020040409 : Doc := ⟨2020040409, 2020040409, "Ministerial order, issuer unclassified", "1999-02-12", false, false, false,
+def d2020040409 : Doc := ⟨2020040409, 2020040409, "Federal ministerial decree", "1999-02-12", true, false, false,
   .leaf⟩
 
 def d2020040410 : Doc := ⟨2020040410, 2020040410, "Royal decree", "2018-07-30", true, false, false,
@@ -1278,7 +1278,7 @@ def d2020040587 : Doc := ⟨2020040587, 2020040587, "Brussels government order",
 def d2020040597 : Doc := ⟨2020040597, 2020040597, "Federal ministerial decree", "2020-03-09", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2020040598 : Doc := ⟨2020040598, 2020040598, "Ministerial order, issuer unclassified", "2019-07-08", false, false, false,
+def d2020040598 : Doc := ⟨2020040598, 2020040598, "Federal ministerial decree", "2019-07-08", true, false, false,
   .leaf⟩
 
 def d2020040599 : Doc := ⟨2020040599, 2020040599, "Order", "2019-12-18", false, false, false,
@@ -1378,7 +1378,7 @@ def d2020040671 : Doc := ⟨2020040671, 2020040671, "Brussels order", "2020-02-2
 def d2020040672 : Doc := ⟨2020040672, 2020040672, "Royal decree", "2020-03-18", true, false, false,
   .leaf⟩
 
-def d2020040674 : Doc := ⟨2020040674, 2020040674, "Ministerial order, issuer unclassified", "2020-03-16", false, true, false,
+def d2020040674 : Doc := ⟨2020040674, 2020040674, "Federal ministerial decree", "2020-03-16", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2020040675 : Doc := ⟨2020040675, 2020040675, "Federal ministerial decree", "2020-03-19", true, true, false,

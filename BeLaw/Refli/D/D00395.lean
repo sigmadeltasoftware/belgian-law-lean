@@ -1083,7 +1083,7 @@ def d2021030187 : Doc := ⟨2021030187, 2021030187, "Gazette publication", "2021
 def d2021030188 : Doc := ⟨2021030188, 2021030188, "Brussels gazette publication", "2020-12-17", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2021030195 : Doc := ⟨2021030195, 2021030195, "Ministerial order, issuer unclassified", "2021-01-15", false, true, false,
+def d2021030195 : Doc := ⟨2021030195, 2021030195, "Federal ministerial decree", "2021-01-15", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
 def d2021030204 : Doc := ⟨2021030204, 2021030204, "Royal decree", "2021-01-05", true, true, false,

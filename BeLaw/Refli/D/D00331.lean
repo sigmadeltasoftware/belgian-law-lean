@@ -1330,7 +1330,7 @@ def d2014024386 : Doc := ⟨2014024386, 2014024386, "Gazette publication", "2014
 def d2014024389 : Doc := ⟨2014024389, 2014024389, "Gazette publication", "2014-04-19", false, false, false,
   .leaf⟩
 
-def d2014024396 : Doc := ⟨2014024396, 2014024396, "Ministerial order, issuer unclassified", "2014-11-12", false, true, false,
+def d2014024396 : Doc := ⟨2014024396, 2014024396, "Federal ministerial decree", "2014-11-12", true, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d2014024398 : Doc := ⟨2014024398, 2014024398, "Federal ministerial decree", "2014-11-17", true, true, false,

@@ -1459,7 +1459,7 @@ def d2007022078 : Doc := ⟨2007022078, 2007022078, "Federal ministerial decree"
 def d2007022079 : Doc := ⟨2007022079, 2007022079, "Royal decree", "2007-02-06", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2007022081 : Doc := ⟨2007022081, 2007022081, "Ministerial order, issuer unclassified", "2007-01-22", false, false, false,
+def d2007022081 : Doc := ⟨2007022081, 2007022081, "Federal ministerial decree", "2007-01-22", true, false, false,
   .leaf⟩
 
 def d2007022083 : Doc := ⟨2007022083, 2007022083, "Federal ministerial decree", "2006-12-08", true, true, false,

@@ -83,6 +83,9 @@ def classify_entry(category: str, title: str, authority: str) -> str:
                 or issuer in {
                     "finances", "justice", "interieur", "defense", "securite sociale",
                     "emploi et travail", "affaires economiques", "affaires etrangeres",
+                    "autorite federale", "defense nationale", "premier ministre", "services du premier ministre",
+                    "agence federale pour la securite de la chaine alimentaire",
+                    "agence federale des medicaments et des produits de sante",
                 }):
             return "Federal ministerial decree"
         return "Ministerial order, issuer unclassified"

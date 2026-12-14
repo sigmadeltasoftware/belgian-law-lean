@@ -75,10 +75,10 @@ def d2003021065 : Doc := ⟨2003021065, 2003021065, "Royal decree", "2003-03-09"
 def d2003021068 : Doc := ⟨2003021068, 2003021068, "Royal decree", "2003-02-25", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2003021070 : Doc := ⟨2003021070, 2003021070, "Ministerial order, issuer unclassified", "2003-03-10", false, false, false,
+def d2003021070 : Doc := ⟨2003021070, 2003021070, "Federal ministerial decree", "2003-03-10", true, false, false,
   .leaf⟩
 
-def d2003021071 : Doc := ⟨2003021071, 2003021071, "Ministerial order, issuer unclassified", "2003-03-10", false, false, false,
+def d2003021071 : Doc := ⟨2003021071, 2003021071, "Federal ministerial decree", "2003-03-10", true, false, false,
   .leaf⟩
 
 def d2003021072 : Doc := ⟨2003021072, 2003021072, "Federal ministerial decree", "2003-03-28", true, true, false,
@@ -1020,7 +1020,7 @@ def d2003022472 : Doc := ⟨2003022472, 2003022472, "Royal decree", "2003-04-08"
 def d2003022473 : Doc := ⟨2003022473, 2003022473, "Royal decree", "2003-04-08", true, false, false,
   .leaf⟩
 
-def d2003022474 : Doc := ⟨2003022474, 2003022474, "Ministerial order, issuer unclassified", "2003-04-08", false, true, false,
+def d2003022474 : Doc := ⟨2003022474, 2003022474, "Federal ministerial decree", "2003-04-08", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d2003022476 : Doc := ⟨2003022476, 2003022476, "Federal ministerial decree", "2003-04-16", true, false, false,
@@ -1269,7 +1269,7 @@ def d2003022655 : Doc := ⟨2003022655, 2003022655, "Federal ministerial decree"
 def d2003022660 : Doc := ⟨2003022660, 2003022660, "Federal ministerial decree", "2003-06-05", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2003022661 : Doc := ⟨2003022661, 2003022661, "Ministerial order, issuer unclassified", "2003-05-07", false, true, false,
+def d2003022661 : Doc := ⟨2003022661, 2003022661, "Federal ministerial decree", "2003-05-07", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d2003022662 : Doc := ⟨2003022662, 2003022662, "Royal decree", "2003-06-03", true, true, false,

@@ -387,7 +387,7 @@ def d2023048024 : Doc := ⟨2023048024, 2023048024, "Gazette publication", "2023
 def d2023048028 : Doc := ⟨2023048028, 2023048028, "Gazette publication", "2023-12-04", false, true, false,
   .node .leaf ⟨"article", "unique", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2023048036 : Doc := ⟨2023048036, 2023048036, "Ministerial order, issuer unclassified", "2023-12-04", false, true, false,
+def d2023048036 : Doc := ⟨2023048036, 2023048036, "Federal ministerial decree", "2023-12-04", true, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d2023048042 : Doc := ⟨2023048042, 2023048042, "Gazette publication", "2024-01-21", false, true, false,

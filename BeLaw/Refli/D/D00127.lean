@@ -1399,7 +1399,7 @@ def d1981002229 : Doc := ⟨1981002229, 1981002229, "French Community order", "1
 def d1981002230 : Doc := ⟨1981002230, 1981002230, "Flanders order", "1981-11-27", false, false, false,
   .leaf⟩
 
-def d1981002231 : Doc := ⟨1981002231, 1981002231, "Ministerial order, issuer unclassified", "1981-12-15", false, false, false,
+def d1981002231 : Doc := ⟨1981002231, 1981002231, "Federal ministerial decree", "1981-12-15", true, false, false,
   .leaf⟩
 
 def d1981002232 : Doc := ⟨1981002232, 1981002232, "Royal decree", "1981-12-09", true, false, false,

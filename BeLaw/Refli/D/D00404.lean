@@ -312,7 +312,7 @@ def d2022020510 : Doc := ⟨2022020510, 2022020510, "Flanders government order",
 def d2022020515 : Doc := ⟨2022020515, 2022020515, "Flanders government order", "2022-03-11", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2022020522 : Doc := ⟨2022020522, 2022020522, "Ministerial order, issuer unclassified", "2022-03-28", false, true, false,
+def d2022020522 : Doc := ⟨2022020522, 2022020522, "Federal ministerial decree", "2022-03-28", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2022020524_n_0_39 : T Node :=

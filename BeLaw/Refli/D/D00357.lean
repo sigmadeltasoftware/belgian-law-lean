@@ -264,7 +264,7 @@ def d2017012461 : Doc := ⟨2017012461, 2017012461, "Royal decree", "2017-05-23"
 def d2017012462 : Doc := ⟨2017012462, 2017012462, "Royal decree", "2017-05-23", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2017012466 : Doc := ⟨2017012466, 2017012466, "Ministerial order, issuer unclassified", "2013-07-23", false, false, false,
+def d2017012466 : Doc := ⟨2017012466, 2017012466, "Federal ministerial decree", "2013-07-23", true, false, false,
   .leaf⟩
 
 def d2017012467 : Doc := ⟨2017012467, 2017012467, "Royal decree", "2012-08-03", true, false, false,
@@ -273,10 +273,10 @@ def d2017012467 : Doc := ⟨2017012467, 2017012467, "Royal decree", "2012-08-03"
 def d2017012468 : Doc := ⟨2017012468, 2017012468, "Royal decree", "2006-12-21", true, false, false,
   .leaf⟩
 
-def d2017012469 : Doc := ⟨2017012469, 2017012469, "Ministerial order, issuer unclassified", "2007-02-01", false, false, false,
+def d2017012469 : Doc := ⟨2017012469, 2017012469, "Federal ministerial decree", "2007-02-01", true, false, false,
   .leaf⟩
 
-def d2017012470 : Doc := ⟨2017012470, 2017012470, "Ministerial order, issuer unclassified", "2010-09-20", false, false, false,
+def d2017012470 : Doc := ⟨2017012470, 2017012470, "Federal ministerial decree", "2010-09-20", true, false, false,
   .leaf⟩
 
 def d2017012479 : Doc := ⟨2017012479, 2017012479, "Wallonia ministerial order", "2017-05-11", false, true, false,
@@ -435,7 +435,7 @@ def d2017012603 : Doc := ⟨2017012603, 2017012603, "Gazette publication", "2017
 def d2017012605 : Doc := ⟨2017012605, 2017012605, "Flanders government order", "2017-01-20", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2017012611 : Doc := ⟨2017012611, 2017012611, "Ministerial order, issuer unclassified", "2017-06-07", false, true, false,
+def d2017012611 : Doc := ⟨2017012611, 2017012611, "Federal ministerial decree", "2017-06-07", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2017012612 : Doc := ⟨2017012612, 2017012612, "Flanders ministerial order", "2017-05-30", false, true, false,

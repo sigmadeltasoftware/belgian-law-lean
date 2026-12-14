@@ -510,7 +510,7 @@ def d2001003569 : Doc := ⟨2001003569, 2001003569, "Federal ministerial decree"
 def d2001003570 : Doc := ⟨2001003570, 2001003570, "Royal decree", "2001-12-17", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2001003571 : Doc := ⟨2001003571, 2001003571, "Ministerial order, issuer unclassified", "2001-12-17", false, true, false,
+def d2001003571 : Doc := ⟨2001003571, 2001003571, "Federal ministerial decree", "2001-12-17", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d2001003572 : Doc := ⟨2001003572, 2001003572, "Royal decree", "2001-12-04", true, true, false,

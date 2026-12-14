@@ -1242,7 +1242,7 @@ def d1997051252 : Doc := ⟨1997051252, 1997051252, "Ministerial order, issuer u
 def d1997051253 : Doc := ⟨1997051253, 1997051253, "Flanders order", "1997-05-12", false, false, false,
   .leaf⟩
 
-def d1997051450 : Doc := ⟨1997051450, 1997051450, "Ministerial order, issuer unclassified", "1997-05-14", false, false, false,
+def d1997051450 : Doc := ⟨1997051450, 1997051450, "Federal ministerial decree", "1997-05-14", true, false, false,
   .leaf⟩
 
 def d1997051651 : Doc := ⟨1997051651, 1997051651, "French Community government order", "1997-05-16", false, true, false,

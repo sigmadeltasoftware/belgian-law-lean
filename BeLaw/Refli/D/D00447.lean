@@ -1507,7 +1507,7 @@ def d2026008196 : Doc := ⟨2026008196, 2026008196, "Gazette publication", "2026
 def d2026008197 : Doc := ⟨2026008197, 2026008197, "Gazette publication", "2026-10-27", false, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2026008203 : Doc := ⟨2026008203, 2026008203, "Ministerial order, issuer unclassified", "2026-11-06", false, true, false,
+def d2026008203 : Doc := ⟨2026008203, 2026008203, "Federal ministerial decree", "2026-11-06", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d2026008209 : Doc := ⟨2026008209, 2026008209, "Gazette publication", "1846-10-29", false, false, false,

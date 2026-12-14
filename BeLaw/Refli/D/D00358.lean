@@ -664,7 +664,7 @@ def d2017014288 : Doc := ⟨2017014288, 2017014288, "Royal decree", "2017-12-10"
 def d2017014293 : Doc := ⟨2017014293, 2017014293, "Royal decree", "2017-12-03", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2017014294 : Doc := ⟨2017014294, 2017014294, "Ministerial order, issuer unclassified", "2017-12-04", false, true, false,
+def d2017014294 : Doc := ⟨2017014294, 2017014294, "Federal ministerial decree", "2017-12-04", true, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d2017014295 : Doc := ⟨2017014295, 2017014295, "Brussels ministerial order", "2017-11-28", false, true, false,

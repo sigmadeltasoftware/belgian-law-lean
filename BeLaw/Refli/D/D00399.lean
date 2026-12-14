@@ -1167,7 +1167,7 @@ def d2021042395 : Doc := ⟨2021042395, 2021042395, "French Community government
 def d2021042398 : Doc := ⟨2021042398, 2021042398, "Flanders government order", "2021-05-21", false, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d2021042403 : Doc := ⟨2021042403, 2021042403, "Ministerial order, issuer unclassified", "2020-09-21", false, false, false,
+def d2021042403 : Doc := ⟨2021042403, 2021042403, "Federal ministerial decree", "2020-09-21", true, false, false,
   .leaf⟩
 
 def d2021042404 : Doc := ⟨2021042404, 2021042404, "Flanders government order", "2021-06-04", false, true, false,

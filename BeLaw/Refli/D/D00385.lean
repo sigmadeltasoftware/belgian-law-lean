@@ -703,7 +703,7 @@ def d2020020219 : Doc := ⟨2020020219, 2020020219, "Royal decree", "2020-01-31"
 def d2020020231 : Doc := ⟨2020020231, 2020020231, "Federal ministerial decree", "2020-02-10", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2020020239 : Doc := ⟨2020020239, 2020020239, "Ministerial order, issuer unclassified", "2018-03-09", false, false, false,
+def d2020020239 : Doc := ⟨2020020239, 2020020239, "Federal ministerial decree", "2018-03-09", true, false, false,
   .leaf⟩
 
 def d2020020252 : Doc := ⟨2020020252, 2020020252, "Federal ministerial decree", "2019-10-28", true, false, false,

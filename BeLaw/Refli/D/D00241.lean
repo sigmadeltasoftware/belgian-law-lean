@@ -1418,7 +1418,7 @@ def d2002023093 : Doc := ⟨2002023093, 2002023093, "Royal decree", "2002-12-19"
 def d2002023094 : Doc := ⟨2002023094, 2002023094, "Royal decree", "2002-12-10", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2002023095 : Doc := ⟨2002023095, 2002023095, "Ministerial order, issuer unclassified", "2002-12-18", false, true, false,
+def d2002023095 : Doc := ⟨2002023095, 2002023095, "Federal ministerial decree", "2002-12-18", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d2002023096 : Doc := ⟨2002023096, 2002023096, "Royal decree", "2002-12-16", true, true, false,

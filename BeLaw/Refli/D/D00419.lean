@@ -1334,7 +1334,7 @@ def d2023047501 : Doc := ⟨2023047501, 2023047501, "Federal ministerial decree"
 def d2023047502 : Doc := ⟨2023047502, 2023047502, "Flanders ministerial order", "2023-11-08", false, true, false,
   .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2023047503 : Doc := ⟨2023047503, 2023047503, "Ministerial order, issuer unclassified", "2023-11-22", false, true, false,
+def d2023047503 : Doc := ⟨2023047503, 2023047503, "Federal ministerial decree", "2023-11-22", true, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d2023047504 : Doc := ⟨2023047504, 2023047504, "Flanders ministerial order", "2023-11-08", false, true, false,

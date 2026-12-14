@@ -403,7 +403,7 @@ def d2017040826 : Doc := ⟨2017040826, 2017040826, "Flanders government order",
 def d2017040830 : Doc := ⟨2017040830, 2017040830, "French Community government order", "2017-09-20", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2017040832 : Doc := ⟨2017040832, 2017040832, "Ministerial order, issuer unclassified", "2017-10-23", false, true, false,
+def d2017040832 : Doc := ⟨2017040832, 2017040832, "Federal ministerial decree", "2017-10-23", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N1", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2017040833 : Doc := ⟨2017040833, 2017040833, "Royal decree", "2017-11-12", true, true, false,

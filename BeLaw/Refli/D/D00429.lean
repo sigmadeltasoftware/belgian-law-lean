@@ -1384,7 +1384,7 @@ def d2024009143 : Doc := ⟨2024009143, 2024009143, "Law", "2023-04-16", false, 
 def d2024009144 : Doc := ⟨2024009144, 2024009144, "Law", "2022-10-30", false, false, false,
   .leaf⟩
 
-def d2024009145 : Doc := ⟨2024009145, 2024009145, "Ministerial order, issuer unclassified", "2024-08-27", false, false, false,
+def d2024009145 : Doc := ⟨2024009145, 2024009145, "Federal ministerial decree", "2024-08-27", true, false, false,
   .leaf⟩
 
 def d2024009150 : Doc := ⟨2024009150, 2024009150, "Law", "2022-03-20", false, false, false,

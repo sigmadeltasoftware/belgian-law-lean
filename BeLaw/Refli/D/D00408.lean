@@ -760,7 +760,7 @@ def d2022041140 : Doc := ⟨2022041140, 2022041140, "Gazette publication", "2022
 def d2022041142 : Doc := ⟨2022041142, 2022041142, "Royal decree", "2022-05-05", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "N1", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "N2", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2022041147 : Doc := ⟨2022041147, 2022041147, "Ministerial order, issuer unclassified", "2022-04-27", false, true, false,
+def d2022041147 : Doc := ⟨2022041147, 2022041147, "Federal ministerial decree", "2022-04-27", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d2022041152 : Doc := ⟨2022041152, 2022041152, "Royal decree", "2022-05-01", true, true, false,

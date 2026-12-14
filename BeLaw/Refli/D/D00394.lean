@@ -141,7 +141,7 @@ def d2021020579 : Doc := ⟨2021020579, 2021020579, "Wallonia government order",
 def d2021020581 : Doc := ⟨2021020581, 2021020581, "Royal decree", "2021-03-22", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2021020582 : Doc := ⟨2021020582, 2021020582, "Ministerial order, issuer unclassified", "2021-03-30", false, true, false,
+def d2021020582 : Doc := ⟨2021020582, 2021020582, "Federal ministerial decree", "2021-03-30", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2021020585 : Doc := ⟨2021020585, 2021020585, "Flanders government order", "2021-02-26", false, true, false,

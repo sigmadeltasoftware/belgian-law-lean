@@ -452,6 +452,17 @@ Texte <span class="link"><span class="linktitle">applicable</span><span class="l
             refli.read_evidence(entry, detail.replace("2024000042", "2024000043").replace("2024-01-05/03", ""))
         self.assertFalse(refli.read_evidence(entry, detail.replace("Consolidé,", "Original,")).articles)
 
+    def test_named_federal_ministerial_issuers(self):
+        title = "Arrêté ministériel fixant les conditions d’application"
+        for issuer in ("Agence fédérale pour la sécurité de la chaîne alimentaire",
+                       "Agence fédérale des médicaments et des produits de santé",
+                       "Défense nationale", "Services du Premier Ministre", "Autorité fédérale"):
+            self.assertEqual(refli.classify_entry("order", title, issuer), "Federal ministerial decree", issuer)
+        self.assertEqual(refli.classify_entry("order", title, "Agriculture"),
+                         "Ministerial order, issuer unclassified")
+        self.assertEqual(refli.classify_entry("order", title, "Région wallonne, Agriculture"),
+                         "Wallonia ministerial order")
+
     def test_shared_dossier_uses_cited_kind(self):
         cited = legalize.dossier_code("2024-01-05/03")
         rel = ArtRelation(1, 2024000001, 0, 1, "L", cited, 0, 0, "1")

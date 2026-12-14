@@ -391,7 +391,7 @@ publication, since citations to distinct acts may share a publication.
 | Scope | Public observation | Frozen Lex Iterata catalog |
 |---|---|---:|
 | Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 100,496 classified as royal decrees |
-| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 11,646 federal and 19,065 with issuer unclassified |
+| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 12,330 federal and 18,381 with issuer unclassified |
 | Walloon orders | Justel displayed 8,026 alongside `Besluit Waalse Gewest` | 8,656 classified as Walloon government orders |
 | Brussels orders | Justel displayed 5,453 alongside `Besluit (Brussel)` | 4,084 classified as Brussels government orders |
 | German-speaking Community | DGLex listed 966 records under `DG - Erlasse` and 626 under `DG - Dekrete`. The corresponding Justel lists ended at pages 59 and 37. | 1,931 classified as government orders and 1,094 as decrees |
@@ -402,6 +402,12 @@ government orders, 750 Brussels government orders and 562 German-speaking
 Community government orders. Each refinement preserves its Gazette number.
 The [refinement audit](../results/coverage/refli-order-type-refinements.csv.gz)
 records the previous and verified types.
+
+Verified federal agency and department names classify another 684 archived
+ministerial decrees. The new assignments use the issuer field for the same
+Gazette number and adoption date. The orders without a verified issuer remain
+searchable under their published titles. [Issuer audit](../results/coverage/refli-federal-ministerial-issuers.csv.gz) ·
+[Federal department and agency directory](https://www.federalombudsman.be/fr/services-publics-federaux)
 
 The four Justel figures appeared on result forms that also displayed the
 10,000-result cap. The Justel ministerial category spans authorities.

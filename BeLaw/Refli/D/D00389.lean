@@ -1070,7 +1070,7 @@ def d2020042984 : Doc := ⟨2020042984, 2020042984, "Gazette publication", "2020
 def d2020042986 : Doc := ⟨2020042986, 2020042986, "Royal decree", "2014-05-22", true, false, false,
   .leaf⟩
 
-def d2020042987 : Doc := ⟨2020042987, 2020042987, "Ministerial order, issuer unclassified", "2018-07-25", false, false, false,
+def d2020042987 : Doc := ⟨2020042987, 2020042987, "Federal ministerial decree", "2018-07-25", true, false, false,
   .leaf⟩
 
 def d2020042992 : Doc := ⟨2020042992, 2020042992, "French Community government order", "2019-12-18", false, false, false,
