@@ -188,8 +188,8 @@ checksum of each retrieved page. Fill the listing cache with the collector
 before running the legacy comparison.
 
 ```sh
-python3 -m tools.sources.wallex_legacy --archive cache/iterata.tar.gz --limit 1400 \
-  --out results/coverage/wallex-legacy-first-1400.csv
+python3 -m tools.sources.wallex_legacy --archive cache/iterata.tar.gz --limit 2000 \
+  --out results/coverage/wallex-legacy-first-2000.csv
 ```
 
 After caching the search pages below, regenerate the historical Wallex headings

@@ -255,8 +255,8 @@ def d1997027185 : Doc := ⟨1997027185, 1997027185, "Wallonia order", "1997-03-2
 def d1997027187 : Doc := ⟨1997027187, 1997027187, "Wallonia order", "1997-03-06", false, false, false,
   .leaf⟩
 
-def d1997027190 : Doc := ⟨1997027190, 1997027190, "Wallonia order", "1997-03-27", false, false, false,
-  .leaf⟩
+def d1997027190 : Doc := ⟨1997027190, 1997027190, "Wallonia order", "1997-03-27", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, false, [], 0⟩ .leaf)⟩
 
 def d1997027191 : Doc := ⟨1997027191, 1997027191, "Wallonia order", "1997-03-12", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩

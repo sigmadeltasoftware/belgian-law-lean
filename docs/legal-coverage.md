@@ -342,22 +342,28 @@ Justel cap limits inspection of broad categories, and its robots file disallows
 the search and Gazette PDF paths for automated clients.
 [Justel robots file](https://www.ejustice.just.fgov.be/robots.txt)
 
-The first 1,400 historical cards with local Wallex identifiers yielded 986
-verified Gazette matches. Of those, 120 already had searchable provisions,
-853 gained searchable provisions from Wallex, and 13 Wallex pages had no
-provisions to index. The 853 include historical provisions recovered where the
-other archive carried only a repeal notice. Of the 414 remaining cards,
-408 had no exact archive match, three had no unique printed locator and three
+The first 2,000 historical cards with local Wallex identifiers yielded 1,408
+verified Gazette matches. Of those, 420 already had searchable provisions,
+975 gained searchable provisions from Wallex, and 13 Wallex pages had no
+provisions to index. The 975 include historical provisions recovered where the
+other archive carried only a repeal notice. Of the 592 remaining cards,
+582 had no exact archive match, seven had no unique printed locator and three
 matched multiple archive entries. Seven 2026 orders also have searchable
 provisions from Wallex.
-[Historical comparison](../results/coverage/wallex-legacy-first-1400.csv) ·
+[Historical comparison](../results/coverage/wallex-legacy-first-2000.csv) ·
 [Wallex search manifest](../data/wallex-search-orders.json)
 
-Lean now includes 4,439 historical article headings across 543 Walloon orders.
+Lean now includes 5,864 historical article headings across 653 Walloon orders.
 Each heading comes from a verified Wallex page that explicitly identifies the
 displayed version as no longer applicable.
 [Historical Wallex article evidence](../data/wallex-article-evidence.json) ·
 [Lean coverage counts](../results/refli/counts.json)
+
+Five orders promulgated in 1997 matched Wallex and Etaamb by Gazette
+identifier, promulgation date and title. Their Wallex provisions are now
+searchable, including the orders for the Pays des Collines nature park and
+the Cornelysmillen nature reserve.
+[Wallex and Gazette comparison](../results/coverage/wallex-etaamb-confirmed-orders.csv)
 
 Some Wallex links use `1111111111` or a zero-padded local identifier. The
 comparison keeps these as locators. Wallex gives `1992202272` for the 9 April
@@ -402,7 +408,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 370,943 rows, including 41,365 ruling records. The
+The local index has 371,070 rows, including 41,365 ruling records. The
 Gallilex input contributes 27,765 cards, of which 13,691 have searchable
 keywords, expressions or themes. The excerpts for those cards show the
 publisher's topic metadata. The Constitutional Court's annual catalogs match
