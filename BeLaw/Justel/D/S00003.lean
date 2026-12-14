@@ -3,9 +3,6 @@ import BeLaw.Basic
 namespace BeLaw.Justel.D
 open BeLaw
 
-def d1986021173 : Doc := ⟨1986021173, 1986021173, "Royal decree", "1986-10-01", true, true, false,
-  .node (.node (.node .leaf ⟨"article", "9", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "1", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 5, 0, true, [], 0⟩ .leaf)⟩
-
 def d1986021188 : Doc := ⟨1986021188, 1986021188, "Royal decree", "1986-10-28", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))⟩
 
@@ -152,5 +149,8 @@ def d1987029402 : Doc := ⟨1987029402, 1987029402, "Flanders decree", "1987-04-
 
 def d1988004396 : Doc := ⟨1988004396, 1988004396, "Law", "1988-12-07", false, true, false,
   .node (.node .leaf ⟨"article", "42", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "43", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "35", 3, 0, true, [], 0⟩ .leaf)⟩
+
+def d1988009873 : Doc := ⟨1988009873, 1988009873, "Law", "1988-08-03", false, true, false,
+  .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 end BeLaw.Justel.D

@@ -12,15 +12,23 @@ the year as 2108. [Archive revision](https://github.com/hypered/iterata-md/tree/
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,788 resolve to an article, nine to complete article ranges, 59 to a
-Constitutional Court disposition, and 54 to the passage announcing adjusted
+14,803 resolve to an article, nine to complete article ranges, 59 to a
+Constitutional Court disposition, and 60 to the passage announcing adjusted
 amounts in one of twelve Gazette notices.
-The article total includes 52 links to provisions marked as historical because they were repealed or annulled.
-The remaining 68 relations across 57 publications retain their publication
+The article total includes 56 links to provisions marked as historical because they were repealed or annulled.
+The remaining 53 relations across 46 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
 [Justel counts](../results/justel/counts.json)
+
+The signed Gazette texts for 1967–1983 and the coordinated occupational-disease
+statutes verified another 15 citation links. The 1970 reference to Article 53
+now points to the annexed statutes. The 1980 publication of the tobacco decree
+confirms that its Article 8 repealed the 1975 law on cigarette smoking.
+[Occupational-disease coordination order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1970/08/27/60672.pdf#page=1) ·
+[Coordinated statutes](https://refli.be/fr/lex/1970060309) ·
+[Original tobacco decree](https://www.ejustice.just.fgov.be/mopdf/1980/03/14_1.pdf#page=13)
 
 Original Gazette scans catalogued by the Conseil d'État supplied 15 additional
 article headings for acts signed between 1982 and 1986. These include Article 9
