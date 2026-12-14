@@ -286,6 +286,25 @@ mutation = "Accept articles from a mirror link naming a different publication."
 patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'not re.fullmatch(rf"/fr/[^/]+_n{identifier}(?:\.html)?", article_source.path)', replace = "False" }
 
 [[declarations]]
+id = "inv:refli:chrono-catalog-entry"
+rule = "A Chrono-only supplement has an official Gazette number and a checksummed Council of State record. It carries no article headings."
+why = "A verified catalogue record can precede the publication text in the local archive."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_official_publications"
+
+[[declarations.proofs]]
+id = "proof:refli:chrono-catalog-entry"
+test = "tests.test_refli.Coverage.test_chrono_supplement_carries_only_verified_catalog_metadata"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow article headings from a catalogue page that does not contain them."
+patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'not labels and re.fullmatch(CHRONO_RECORD', replace = 'True and re.fullmatch(CHRONO_RECORD' }
+
+[[declarations]]
 id = "inv:refli:article-coverage-report"
 rule = "A README generated from earlier counts derives the remaining article citations from the restored and matched totals."
 why = "A new report field must agree with the underlying counts in earlier snapshots."

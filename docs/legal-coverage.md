@@ -149,6 +149,20 @@ article headings. Search includes their titles and official Gazette links.
 [Brussels government powers list](https://be.brussels/fr/propos-de-la-region/structure-et-organisation/parlement-ministres/le-gouvernement-regional/accords-et-arretes) ·
 [Imported publications](../data/official-publications.json)
 
+The Council of State's refLex Chrono returned 109 records for November 2026.
+The comparison covered 38 royal decrees, eleven federal ministerial decrees,
+eight Walloon government orders and two Brussels government orders. Forty-six
+matched indexed publications by NUMAC and date. One additional NUMAC was
+already indexed. Its title gives 18 October, while Chrono's date field gives
+18 November, after its recorded publication on 6 November. The other 12
+publications appeared in the Gazette on 14 December. Ten now have
+searchable titles and Gazette links, and two are recorded in the comparison
+with incomplete titles. These new records have no verified article headings.
+Chrono selects acts for their relevance to the Council of State's work.
+[Council of State catalogue](http://reflex.raadvst-consetat.be/reflex/?page=chrono&c=list_get&d=list&year=2026&month=11&lang=fr) ·
+[November comparison](../results/coverage/reflex-chrono-2026-11.csv) ·
+[Chrono scope](https://belgiquelex.be/fr/conseil-detat-reflex-partie-chrono/)
+
 The first Gazette edition of 11 December 2026 provided an independent check
 of 72 printed NUMACs. The table counts a publication as present when its exact
 NUMAC occurs in at least one local search source.
@@ -203,7 +217,7 @@ join the seven 2026 orders whose searchable provisions also came from Wallex.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 367,732 rows, including 41,365 ruling records. The
+The local index has 367,742 rows, including 41,365 ruling records. The
 Constitutional Court's annual catalogs match by judgment number, date and ECLI
 across both languages. The index searches descriptions, keywords and available
 dispositions and links to the official decisions. Of the 11,606 language records,

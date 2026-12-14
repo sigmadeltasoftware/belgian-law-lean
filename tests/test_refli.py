@@ -96,6 +96,28 @@ class Coverage(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "publication identity"):
                 list(refli.read_official_publications(path))
 
+    def test_chrono_supplement_carries_only_verified_catalog_metadata(self):
+        import json
+        from pathlib import Path
+        import tempfile
+
+        row = {"identifier": "2026009067", "date": "2026-11-29", "articles": [],
+               "kind": "Royal decree", "authority": "Autorité fédérale", "title": "Arrêté royal",
+               "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-12-14&numac=2026009067",
+               "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=160351&lang=fr",
+               "catalog_sha256": "a" * 64}
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "publications.json"
+            path.write_text(json.dumps([row]))
+            record, = refli.read_official_publications(path)
+            self.assertEqual((record.entry.identifier, record.entry.articles), ("2026009067", ()))
+            for changes in ({"articles": ["1"]}, {"catalog_sha256": "bad-digest"},
+                            {"catalog_source": "https://example.com/reflex/index.reflex?docid=160351&lang=fr"},
+                            {"url": row["url"].replace("9067", "9068")}):
+                path.write_text(json.dumps([row | changes]))
+                with self.assertRaisesRegex(ValueError, "publication identity"):
+                    list(refli.read_official_publications(path))
+
     def test_article_evidence_belongs_to_the_publication(self):
         cited = legalize.dossier_code("2024-01-05/03")
         primary = Document("justel", 2024000005, 2024000005, "loi", "", "2024-01-05",

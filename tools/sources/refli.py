@@ -24,6 +24,7 @@ SNAPSHOT = Path("data/refli.json.gz")
 DOSSIER_CORRECTIONS = Path("data/justel-dossier-corrections.json")
 ARTICLE_EVIDENCE = Path("data/justel-article-evidence.json")
 OFFICIAL_PUBLICATIONS = Path("data/official-publications.json")
+CHRONO_RECORD = r"http://reflex\.raadvst-consetat\.be/reflex/index\.reflex\?docid=[1-9][0-9]*&lang=fr"
 CATEGORIES = {"constitution": "constitution", "order": "arrete", "decree": "decret", "law": "loi", "ordinance": "ordonnance"}
 IDENTIFIER = r"[0-9]{4}[0-9A-Z]{6}"
 CODED_ID = 10**17
@@ -112,12 +113,17 @@ def read_official_publications(path: Path):
     for row in json.loads(path.read_text(encoding="utf-8")):
         identifier, labels = row["identifier"], tuple(row["articles"])
         url = urlsplit(row["url"])
-        article_source = urlsplit(row["article_source"])
+        if "article_source" in row:
+            article_source = urlsplit(row["article_source"])
+            invalid_source = (article_source.scheme != "https" or article_source.netloc != "etaamb.openjustice.be"
+                              or not re.fullmatch(rf"/fr/[^/]+_n{identifier}(?:\.html)?", article_source.path)
+                              or "catalog_source" in row or "catalog_sha256" in row)
+        else:
+            invalid_source = not (not labels and re.fullmatch(CHRONO_RECORD, row.get("catalog_source", ""))
+                                  and re.fullmatch(r"[a-f0-9]{64}", row.get("catalog_sha256", "")))
         if (not re.fullmatch(IDENTIFIER, identifier) or identifier in seen or not row["title"] or not row["kind"]
                 or url.scheme != "https" or url.netloc != "www.ejustice.just.fgov.be"
-                or parse_qs(url.query).get("numac") != [identifier]
-                or article_source.scheme != "https" or article_source.netloc != "etaamb.openjustice.be"
-                or not re.fullmatch(rf"/fr/[^/]+_n{identifier}(?:\.html)?", article_source.path)
+                or parse_qs(url.query).get("numac") != [identifier] or invalid_source
                 or any(not label or label != norm_label(label) for label in labels)):
             raise ValueError(f"{path}: inconsistent publication identity or articles for {identifier}")
         seen.add(identifier)

@@ -48,5 +48,115 @@
     "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2014-09-10&numac=2014031840",
     "article_source": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-juillet-2014_n2014031840.html",
     "articles": ["1", "2", "3", "4"]
+  },
+  {
+    "identifier": "2026009058",
+    "date": "2026-11-30",
+    "kind": "Royal decree",
+    "authority": "Autorité fédérale",
+    "title": "Arrêté royal du 30 novembre 2026 précisant le contenu de la prescription d’antibiotiques",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-12-14&numac=2026009058",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=160347&lang=fr",
+    "catalog_sha256": "7afedc15213cdf83410057a62259033e552dfa21a5704dc40857373d14e6e045",
+    "articles": []
+  },
+  {
+    "identifier": "2026009067",
+    "date": "2026-11-29",
+    "kind": "Royal decree",
+    "authority": "Autorité fédérale",
+    "title": "Arrêté royal du 29 novembre 2026 portant prolongation des cadres linguistiques de la Bibliothèque royale de Belgique",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-12-14&numac=2026009067",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=160351&lang=fr",
+    "catalog_sha256": "a372715b5e90c84c8e25b3e065ca650b3e56d6af2ce3a0369d96e126758afd06",
+    "articles": []
+  },
+  {
+    "identifier": "2026009068",
+    "date": "2026-11-29",
+    "kind": "Royal decree",
+    "authority": "Autorité fédérale",
+    "title": "Arrêté royal du 29 novembre 2026 portant prolongation des cadres linguistiques de l'Institut royal d'Aéronomie spatiale de Belgique",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-12-14&numac=2026009068",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=160352&lang=fr",
+    "catalog_sha256": "a61bca95929cbac7163aeba98f5843672fa9ce85f7201802dcc54b8ee8d82fcd",
+    "articles": []
+  },
+  {
+    "identifier": "2026009069",
+    "date": "2026-11-29",
+    "kind": "Royal decree",
+    "authority": "Autorité fédérale",
+    "title": "Arrêté royal du 29 novembre 2026 portant prolongation des cadres linguistiques des Musées royaux d'Art et d'Histoire",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-12-14&numac=2026009069",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=160353&lang=fr",
+    "catalog_sha256": "9b522ae9f64321fd73b37504381e2b8fb53818a9e6d3a2f5ae59bbae52a69785",
+    "articles": []
+  },
+  {
+    "identifier": "2026009070",
+    "date": "2026-11-29",
+    "kind": "Royal decree",
+    "authority": "Autorité fédérale",
+    "title": "Arrêté royal du 29 novembre 2026 portant prolongation des cadres linguistiques des Archives générales du Royaume et Archives de l'Etat dans les Provinces",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-12-14&numac=2026009070",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=160354&lang=fr",
+    "catalog_sha256": "40310cd17d442fce6a0c1f7a7ca61965e129de79b560824d8efa1ecf38a65cc9",
+    "articles": []
+  },
+  {
+    "identifier": "2026009071",
+    "date": "2026-11-29",
+    "kind": "Royal decree",
+    "authority": "Autorité fédérale",
+    "title": "Arrêté royal du 29 novembre 2026 portant prolongation des cadres linguistiques des Musées royaux des Beaux-Arts de Belgique",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-12-14&numac=2026009071",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=160355&lang=fr",
+    "catalog_sha256": "b4fdc5be302372f694ac123aeeb2a4d60e58c545e09652244ffa520bf8853464",
+    "articles": []
+  },
+  {
+    "identifier": "2026009072",
+    "date": "2026-11-29",
+    "kind": "Royal decree",
+    "authority": "Autorité fédérale",
+    "title": "Arrêté royal du 29 novembre 2026 portant prolongation des cadres linguistiques du Musée royal de l'Afrique centrale",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-12-14&numac=2026009072",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=160356&lang=fr",
+    "catalog_sha256": "c4cbee50593d914647818432bcd72d2064858b3d8f4d7522934c720bdecd59a5",
+    "articles": []
+  },
+  {
+    "identifier": "2026009073",
+    "date": "2026-11-29",
+    "kind": "Royal decree",
+    "authority": "Autorité fédérale",
+    "title": "Arrêté royal du 29 novembre 2026 portant prolongation des cadres linguistiques de l'Observatoire royal de Belgique",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-12-14&numac=2026009073",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=160357&lang=fr",
+    "catalog_sha256": "781246c99e4bc46a8107ff9d70a028bf638d94ea8206a9ad521640afb46a8c14",
+    "articles": []
+  },
+  {
+    "identifier": "2026009075",
+    "date": "2026-11-29",
+    "kind": "Royal decree",
+    "authority": "Autorité fédérale",
+    "title": "Arrêté royal du 29 novembre 2026 portant prolongation des cadres linguistiques de l'Institut royal météorologique de Belgique",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-12-14&numac=2026009075",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=160358&lang=fr",
+    "catalog_sha256": "ff5d41d3860c6b7def0024e0a1fcfc4296323e9de6202342dc8fe903ac99f950",
+    "articles": []
+  },
+  {
+    "identifier": "2026009144",
+    "date": "2026-11-26",
+    "kind": "Brussels government order",
+    "authority": "Région de Bruxelles-Capitale",
+    "title": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 26 novembre 2026 modifiant l'arrêté du Gouvernement de la Région de Bruxelles-Capitale du 13 novembre 2008 déterminant les actes et travaux dispensés de permis d'urbanisme, de l'avis du fonctionnaire délégué, de la commune, de la commission royale des Monuments et des Sites, de Bruxelles Mobilité, de Bruxelles Environnement, de la commission de concertation ainsi que des mesures particulières de publicité ou de l'intervention d'un architecte",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-12-14&numac=2026009144",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=160363&lang=fr",
+    "catalog_sha256": "8990b5ab7241a0e8f1e004d9932a253ee0be95ef77162fa6627c670e46cc4686",
+    "articles": []
   }
 ]

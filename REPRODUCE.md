@@ -196,7 +196,11 @@ python3 -m tools.sources.wallex_legacy --archive cache/iterata.tar.gz --limit 20
 
 The search index uses the pinned Iterata archive, the Justel Markdown clone and the
 Codex and Gallilex caches. It also reads the verified official publications in
-`data/official-publications.json`.
+`data/official-publications.json`. For records confirmed by the Council of
+State's Chrono catalogue, the manifest preserves the catalogue URL and page
+checksum. These entries supply a title and Gazette link. Their article list
+is empty until a text can be verified. The [November comparison](results/coverage/reflex-chrono-2026-11.csv)
+records the exact Gazette identifiers and the disposition of each reviewed entry.
 
 The [Constitutional Court metadata API](https://fr.const-court.be/apis) supplies
 annual judgment lists in French and Dutch. The indexed snapshot covers the
