@@ -158,7 +158,8 @@ and in the frozen snapshot.
 `data/pdg-gazette.json` supplies German Gazette titles and publication links
 from the German-speaking Parliament’s weekly bulletins. A reviewed record
 cites a same-day Gazette listing for the same act or includes the number
-printed on the original German publication. `python3 -m tools.sources.refli`
+printed on the original German publication. Reviewed German article summaries
+appear in search under their verified article headings. `python3 -m tools.sources.refli`
 includes acts recovered from the printed originals. A search build and
 `python3 -m tools.search append-publications` both include the German records.
 Run `python3 -m tools.search embed` to extend the existing title vectors. The

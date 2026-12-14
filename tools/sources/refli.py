@@ -144,6 +144,11 @@ def read_pdg_gazette(path: Path):
                            and mirror.path == "/cgi/article.pl" and query.get("numac_search") == [identifier]
                            and query.get("sum_date") == [published])
         articles = tuple(row.get("articles", ()))
+        summaries = row.get("article_summaries", [])
+        if "article_summaries" in row and (not isinstance(summaries, list) or not articles
+                                           or len(summaries) != len(articles)
+                                           or any(not isinstance(text, str) or not text.strip() for text in summaries)):
+            raise ValueError(f"{path}: inconsistent German publication identity or article summaries for {identifier}")
         supplement = row.get("supplement", False)
         if (not re.fullmatch(r"[0-9]{10}", identifier) or identifier in seen or kind not in kinds
                 or not re.fullmatch(r"https://pdg\.be/PortalData/34/Resources/dokumente/aadi/"
@@ -157,7 +162,8 @@ def read_pdg_gazette(path: Path):
             raise ValueError(f"{path}: inconsistent German publication identity for {identifier}")
         seen.add(identifier)
         entry = Entry(identifier, signed, kind, "Deutschsprachige Gemeinschaft", articles=articles)
-        yield OfficialPublication(entry, row["title"], original or source), supplement
+        body = "\n".join(f"Artikel {label}. {text}" for label, text in zip(articles, summaries))
+        yield OfficialPublication(entry, row["title"], original or source, body, bool(summaries)), supplement
 
 
 def pdg_supplements(path: Path, known: set[int]):

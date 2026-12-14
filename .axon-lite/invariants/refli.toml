@@ -829,3 +829,35 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Accept a direct Gazette page from a different publication date."
 patch = { file = "tools/sources/refli.py", symbol = "read_pdg_gazette", find = '"-".join(scan.groups()) != published', replace = "False" }
+
+[[declarations]]
+id = "inv:refli:pdg-gazette-article-summaries"
+rule = "A German Gazette article summary is attached to one verified numbered article of its signed publication and appears with that heading in search."
+why = "German orders with the same title and signing date can have different provisions and publication numbers."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_pdg_gazette"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "pdg_gazette_documents"
+
+[[declarations.proofs]]
+id = "proof:refli:pdg-summary-matches-heading"
+test = "tests.test_pdg.Gazette.test_signed_german_article_summaries_keep_the_published_headings"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow incomplete summaries to appear alongside a different set of verified headings."
+patch = { file = "tools/sources/refli.py", symbol = "read_pdg_gazette", find = 'len(summaries) != len(articles)', replace = 'False' }
+
+[[declarations.proofs]]
+id = "proof:refli:pdg-summary-search-body"
+test = "tests.test_pdg.Gazette.test_signed_german_article_summaries_keep_the_published_headings"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Drop reviewed article summaries from the indexed German publication."
+patch = { file = "tools/search_sources.py", symbol = "pdg_gazette_documents", find = 'publication.url, publication.body, document_type', replace = 'publication.url, "", document_type' }

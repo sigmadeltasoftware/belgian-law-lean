@@ -80,8 +80,9 @@ def pdg_gazette_documents(path):
     if path.is_file():
         for publication, _ in refli.read_pdg_gazette(path):
             entry = publication.entry
+            document_type = f"{entry.kind} (article summary)" if publication.summary else entry.kind
             yield SearchDocument("pdg-gazette", entry.identifier, entry.identifier, "", entry.date,
-                                 "Legislation", "de", publication.title, publication.url, "", entry.kind)
+                                 "Legislation", "de", publication.title, publication.url, publication.body, document_type)
 
 
 def etaamb_documents(path, text_directory=None, signed_evidence=etaamb_catalog.SIGNED_EVIDENCE):

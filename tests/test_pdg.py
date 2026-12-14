@@ -8,6 +8,27 @@ from tools.sources import refli
 
 
 class Gazette(unittest.TestCase):
+    def test_signed_german_article_summaries_keep_the_published_headings(self):
+        order = {
+            "identifier": "2026003316", "date": "2025-10-09", "published": "2026-05-13",
+            "gazette_page": 26895, "kind": "German-speaking Community government order",
+            "title": "Erlass über die Geschäftsordnung der Kinderbetreuung",
+            "source": "https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI21-26.pdf#page=16",
+            "printed_number": "2026/003316", "articles": ["1", "2"], "supplement": True,
+            "article_summaries": ["Die Geschäftsordnung wird genehmigt.", "Der Erlass wirkt ab Juli 2025."],
+        }
+        with tempfile.TemporaryDirectory() as work:
+            manifest = Path(work) / "pdg-gazette.json"
+            manifest.write_text(json.dumps([order]), encoding="utf-8")
+            document, = search_sources.pdg_gazette_documents(manifest)
+            self.assertEqual(document.body, "Artikel 1. Die Geschäftsordnung wird genehmigt.\n"
+                             "Artikel 2. Der Erlass wirkt ab Juli 2025.")
+            self.assertEqual(document.document_type, f'{order["kind"]} (article summary)')
+            for summaries in ([], ["Nur ein Artikel."], ["Unvollständig.", " "]):
+                manifest.write_text(json.dumps([dict(order, article_summaries=summaries)]), encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "publication identity"):
+                    list(search_sources.pdg_gazette_documents(manifest))
+
     def test_german_publication_number_binds_the_search_and_lean_record(self):
         data = {
             "identifier": "2026007101", "date": "2026-09-10", "published": "2026-10-09",
