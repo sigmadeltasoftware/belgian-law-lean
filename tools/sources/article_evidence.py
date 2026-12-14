@@ -91,6 +91,16 @@ REVIEWED_LOCATORS.append({
 })
 
 REVIEWED_PUBLICATIONS = {
+    # Decree no. 63 amends the Code of Taxes Assimilated to Stamp Duties.
+    "1939112802": ("https://www.ejustice.just.fgov.be/mopdf/1939/12/01_1.pdf#page=10",
+                   "a5795e5c891c68b66de29c27a66d4a55338e08003f500f96b15e3f3effeb692a", ("9", "10", "11")),
+    # The cited amendments to the same Code appear on printed pages 8432–8435.
+    "1947081302": ("https://www.ejustice.just.fgov.be/mopdf/1947/09/17_1.pdf#page=18",
+                   "bca68a49b9f826415f8de56b8dd82e8fe9b1415599414ec21df7d50daf2ea4d7", ("50", "56", "60")),
+    # The contemporaneous Revue générale reprints the decree of 25 November
+    # 1947, including the text of Article 6 that added Title XVI to the Code.
+    "1947112501": ("https://bib.kuleuven.be/rbib/collectie/archieven/rgen/1948.pdf#page=161",
+                   "343af9f705a506e72abce25fa3c31051dd803dbaaf2648aa67b760d4d417979c", ("2", "5", "6")),
     # Original VAT Code, printed page 7069, under the repeal provisions.
     "1969070305": ("https://www.ejustice.just.fgov.be/mopdf/1969/07/17_1.pdf#page=25",
                    "f0299af855e2c33d6190511132abed9d7a0b431198ea81fd1ff1062fcf7fa70f", ("94",)),
@@ -244,6 +254,10 @@ REVIEWED_PUBLICATIONS = {
     # Election of the German-speaking Community Council, printed pages 14328–14355.
     "1990000342": ("https://www.ejustice.just.fgov.be/mopdf/1990/07/20_1.pdf#page=28",
                    "94345ffdb6a821e2fe44a63faa1443ab9a2e9173a6ff09074a63a298be2fd895", ("51", "52")),
+    # Adopted text of the decree on the Flemish Social and Economic Council.
+    "1990029750": ("https://docs.vlaamsparlement.be/files/pfile?id=1030134#page=1",
+                   "01dd81e7a8caf1a3dcaaaf20956a44cee9938300d6488324c7c9d1a5151fc320",
+                   tuple(map(str, range(3, 13)))),
     # Gallilex prints the entire amendment in its original numbering.
     "1990027467": ("https://gallilex.cfwb.be/sites/default/files/imports/20267_000.pdf#page=1",
                    "c4770209762078c6938126e3b6a8a9913a96b8cd7f59d8db466027cc701fb567",
@@ -258,6 +272,10 @@ REVIEWED_PUBLICATIONS = {
     # Articles 2 and 3 follow the provisions inserted into the municipal law.
     "1991000237": ("https://www.ejustice.just.fgov.be/mopdf/1991/06/06_1.pdf#page=5",
                    "1419613c67bd7b3d397ccf43356fc17f38d6a5171daf1103b38e05579da41ae5", ("2", "3")),
+    # The signed opinion-polling amendment runs from printed page 16919 to 16923.
+    "1991000356": ("https://www.ejustice.just.fgov.be/mopdf/1991/08/01_1.pdf#page=3",
+                   "7db63220bffbb4497dc31f022d94841a22b8e8f5fe525ab4520cea94f1332d94",
+                   tuple(map(str, range(1, 9)))),
     # The Ducroire amendment starts at printed page 16091 and ends with Article 13.
     "1991003387": ("https://www.ejustice.just.fgov.be/mopdf/1991/07/19_1.pdf#page=3",
                    "b3bbacc07b16f3a910940b4e60d6716dc25aa763ece842fb8019d138b55a0236",
@@ -370,6 +388,9 @@ REVIEWED_PUBLICATIONS = {
     # Kustcodex reproduces the operative Article 1 of the dunes decree.
     "1993036019": ("https://www.kustcodex.be/kustcodex-consult/plainWettekstServlet?lang=nl&wettekstId=700",
                    "72e11f56c95cf6a0d50e18ece105d8dcf2492c1a38412936aaf5f5c75624118e", ("1",)),
+    # The royal decree adapting the radiocommunications law starts at printed page 9969.
+    "1994014068": ("https://www.ejustice.just.fgov.be/mopdf/1994/04/15_1.pdf#page=3",
+                   "680ea8a691d2dddb5af79c8e8b89b78526c3926a0f341b35322e0dcd4e7e0632", ("1", "3")),
     # The 1997 Wallex text of the parent employment decree attributes
     # amendments to each of Articles 1–6 of the 4 November 1993 decree.
     "1994027058": ("https://wallex.wallonie.be/contents/acts/11/11374/4.html",

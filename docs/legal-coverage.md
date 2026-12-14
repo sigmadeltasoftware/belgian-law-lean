@@ -5,11 +5,11 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,156 resolve to an article, 59 to a Constitutional Court disposition, and
+14,221 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 34 links to provisions explicitly marked as repealed.
-The remaining 715 relations across 308 publications retain their publication target and original
-cited label. Their dossiers, publication IDs and relation IDs are in the
+The remaining 650 relations across 302 publications retain their publication
+target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
 [Justel counts](../results/justel/counts.json)
@@ -72,6 +72,17 @@ and Article 23 of the Brussels planning ordinance.
 [Business-licensing amendment](https://www.ejustice.just.fgov.be/mopdf/1987/03/20_1.pdf#page=3) ·
 [Minimum-income decree](https://www.ejustice.just.fgov.be/mopdf/1988/12/13_1.pdf#page=8) ·
 [Brussels planning amendment](https://www.ejustice.just.fgov.be/mopdf/1993/11/26_1.pdf#page=12)
+
+Four original Gazette editions, the Flemish Parliament's adopted text and a
+contemporaneous tax-law reprint verified 65 further article links. These cover
+amendments to the stamp-duty code, the Flemish Social and Economic Council,
+opinion polling and radiocommunications.
+[1939 tax decree](https://www.ejustice.just.fgov.be/mopdf/1939/12/01_1.pdf#page=10) ·
+[August 1947 tax law](https://www.ejustice.just.fgov.be/mopdf/1947/09/17_1.pdf#page=18) ·
+[November 1947 tax decree reprint](https://bib.kuleuven.be/rbib/collectie/archieven/rgen/1948.pdf#page=161) ·
+[Flemish Parliament adopted text](https://docs.vlaamsparlement.be/files/pfile?id=1030134#page=1) ·
+[Opinion-polling amendment](https://www.ejustice.just.fgov.be/mopdf/1991/08/01_1.pdf#page=3) ·
+[Radiocommunications decree](https://www.ejustice.just.fgov.be/mopdf/1994/04/15_1.pdf#page=3)
 
 ## Official catalog comparison
 

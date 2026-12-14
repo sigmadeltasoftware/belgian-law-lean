@@ -18,6 +18,36 @@
     ]
   },
   {
+    "identifier": "1939112802",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1939/12/01_1.pdf#page=10",
+    "sha256": "a5795e5c891c68b66de29c27a66d4a55338e08003f500f96b15e3f3effeb692a",
+    "articles": [
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "identifier": "1947081302",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1947/09/17_1.pdf#page=18",
+    "sha256": "bca68a49b9f826415f8de56b8dd82e8fe9b1415599414ec21df7d50daf2ea4d7",
+    "articles": [
+      "50",
+      "56",
+      "60"
+    ]
+  },
+  {
+    "identifier": "1947112501",
+    "url": "https://bib.kuleuven.be/rbib/collectie/archieven/rgen/1948.pdf#page=161",
+    "sha256": "343af9f705a506e72abce25fa3c31051dd803dbaaf2648aa67b760d4d417979c",
+    "articles": [
+      "2",
+      "5",
+      "6"
+    ]
+  },
+  {
     "identifier": "1959052901",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1000722/VolledigDocument",
     "sha256": "9c4a03b803f34cca814059ea0b870095d87182525f3dcc60a3e7e375bea92337",
@@ -825,6 +855,23 @@
     ]
   },
   {
+    "identifier": "1990029750",
+    "url": "https://docs.vlaamsparlement.be/files/pfile?id=1030134#page=1",
+    "sha256": "01dd81e7a8caf1a3dcaaaf20956a44cee9938300d6488324c7c9d1a5151fc320",
+    "articles": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ]
+  },
+  {
     "identifier": "1990029980",
     "url": "https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1000439/VolledigDocument",
     "sha256": "52f210fb6bd32c232eb82401b10c53532b144fa8127631aa660582e3f52f77ca",
@@ -848,6 +895,21 @@
     "articles": [
       "2",
       "3"
+    ]
+  },
+  {
+    "identifier": "1991000356",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1991/08/01_1.pdf#page=3",
+    "sha256": "7db63220bffbb4497dc31f022d94841a22b8e8f5fe525ab4520cea94f1332d94",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
     ]
   },
   {
@@ -1484,6 +1546,15 @@
     "sha256": "52d6b189ed28192282f6c120b8fce4f5707eb91f80c335fc04e745ebdc6ecc70",
     "articles": [
       "31"
+    ]
+  },
+  {
+    "identifier": "1994014068",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1994/04/15_1.pdf#page=3",
+    "sha256": "680ea8a691d2dddb5af79c8e8b89b78526c3926a0f341b35322e0dcd4e7e0632",
+    "articles": [
+      "1",
+      "3"
     ]
   },
   {
