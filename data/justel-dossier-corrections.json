@@ -1325,5 +1325,47 @@
       "https://bib.kuleuven.be/rbib/collectie/archieven/pasin/1962.pdf#page=567"
     ],
     "reason": "Articles 46–48 of the 14 January 1975 law amend or insert articles 71, 15 and 71bis in the coordinated military-service laws. The coordinated text has its own Gazette identifier and dossier. The 30 April implementing order has only Articles 1–3."
+  },
+  {
+    "dossier": "1988-12-21/37",
+    "kind": "DCFL",
+    "identifier": "1989029072",
+    "evidence": [
+      "https://www.vlaamsparlement.be/nl/parlementaire-documenten/parlementaire-initiatieven/393580",
+      "https://docs.vlaamsparlement.be/files/pfile?id=1035985#page=1",
+      "https://refli.be/fr/lex/1978030307"
+    ],
+    "reason": "Article 4 of the adopted Flemish decree amends Article 10 of the 3 March 1978 adult education subsidy decree, exactly as the citation says. The hospital standards order shares the adoption date and has a different subject."
+  },
+  {
+    "dossier": "1990-07-06/30",
+    "kind": "AR",
+    "identifier": "1990018057",
+    "evidence": [
+      "https://www.const-court.be/public/f/1991/1991-002f.pdf#page=3",
+      "https://etaamb.openjustice.be/fr/arrete-royal-du-03-juin-1998_n1998000329.html#document_text",
+      "https://refli.be/fr/lex/1939022050"
+    ],
+    "reason": "The host note refers to the annex added to the 1939 architects law. The Constitutional Court judgment and official German translation both identify Article 3 of the 6 July 1990 architects decree as adding that annex. The student employment order concerns a different subject."
+  },
+  {
+    "dossier": "1994-12-08/35",
+    "kind": "ORD",
+    "identifier": "1995031598",
+    "evidence": [
+      "https://github.com/legalize-dev/legalize-be/blob/8092d7344a399b7fd54c5c2df4910c089addcf10/be/1995031598.md",
+      "https://github.com/legalize-dev/legalize-be/blob/8092d7344a399b7fd54c5c2df4910c089addcf10/be/1994031341.md"
+    ],
+    "reason": "Article 10 of the second Brussels budget adjustment inserts the base allocation 43.50 wording into Article 3 of the 7 July 1994 ordinance, matching the cited amendment."
+  },
+  {
+    "dossier": "1999-05-03/01",
+    "kind": "L",
+    "identifier": "1999021210",
+    "evidence": [
+      "https://etaamb.openjustice.be/fr/loi-du-03-mai-1999_n1999021210.html#document_text",
+      "https://github.com/legalize-dev/legalize-be/blob/8092d7344a399b7fd54c5c2df4910c089addcf10/be/1997014079.md"
+    ],
+    "reason": "The published Article 23 changes the expiry date of the TGV financing law powers to 30 June 1999, exactly as the consolidation says."
   }
 ]
