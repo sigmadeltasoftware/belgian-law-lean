@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,454 resolve to an article, 59 to a Constitutional Court disposition, and
+14,554 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
-The article total includes 41 links to provisions marked as historical because they were repealed or annulled.
-The remaining 417 relations across 252 publications retain their publication
+The article total includes 48 links to provisions marked as historical because they were repealed or annulled.
+The remaining 317 relations across 224 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -156,6 +156,16 @@ the Port of Brussels and the Walloon monuments and archaeology decree.
 [Industrial Renovation Fund decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/01/15/23464.pdf#page=10) ·
 [Port of Brussels ordinance](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/01/21/13324.pdf#page=1) ·
 [Monuments and archaeology decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/01/01/24014.pdf#page=1)
+
+Original Gazette scans, a National Bank reprint and legislative amendments
+verified 100 further citations. The 1935 reprint identifies Article 1 of the
+order abolishing stamp duty on certain secured loans and repurchase transactions.
+The amending legislation verifies seven provisions of royal decree no. 34 on
+foreign workers. The 1999 law expressly repealed that decree.
+[1935 National Bank reprint](https://www.nbb.be/doc/ts/publications/economicreview/1935/1935.03.10-bull.pdf#page=27) ·
+[1993 amendments](https://refli.be/fr/lex/1993012317) ·
+[1999 repeal](https://etaamb.openjustice.be/fr/loi-du-30-avril-1999_n1999012338.html) ·
+[1985 judicial service amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1985/06/12/23959.pdf#page=1)
 
 ## Official catalog comparison
 

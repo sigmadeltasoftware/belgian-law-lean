@@ -8,6 +8,14 @@
     ]
   },
   {
+    "identifier": "1935022703",
+    "url": "https://www.nbb.be/doc/ts/publications/economicreview/1935/1935.03.10-bull.pdf#page=27",
+    "sha256": "a2ad28d97d9081d5e9f59481bef1840f15d0a450f3b646c024f0f979245981f7",
+    "articles": [
+      "1"
+    ]
+  },
+  {
     "identifier": "1935070950",
     "url": "https://refli.be/fr/lex/1935070950",
     "sha256": "17bfe3c8ce08ecb20f09a82bf7e1d3417bc7eef0c0970afab0086f033bf0b537",
@@ -53,6 +61,27 @@
     "sha256": "9c4a03b803f34cca814059ea0b870095d87182525f3dcc60a3e7e375bea92337",
     "articles": [
       "12"
+    ]
+  },
+  {
+    "identifier": "1967072003",
+    "url": "https://refli.be/fr/lex/1993012317",
+    "sha256": "9d147ff6ab97991b2015dd8e0779eddc35a623e81b5194f7d38aec0733a50ab0",
+    "historical_articles": [
+      "6bis",
+      "27",
+      "28",
+      "29",
+      "31",
+      "32bis"
+    ]
+  },
+  {
+    "identifier": "1967072003",
+    "url": "https://www.dekamer.be/FLWB/pdf/49/0870/49K0870006.pdf#page=53",
+    "sha256": "2cfc60ea704cfad65f41676f6a7e24ccb2a094dd509839b332cae6064a57db2c",
+    "historical_articles": [
+      "23"
     ]
   },
   {
@@ -218,6 +247,15 @@
     ]
   },
   {
+    "identifier": "1983021328",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1983/01/12/29576.pdf#page=2",
+    "sha256": "759f68b29252ce5149f7ff52eec24102d91c95b53bd43a8ab5714517b4fcaaec",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "1983021335",
     "url": "https://refli.be/fr/lex/1983021335",
     "sha256": "f6adda92630e56ef9c21013b37bfe7485839027c960e6a5392910aa16763cb4f",
@@ -331,6 +369,29 @@
     "aliases": {
       "10bis": "10BIS"
     }
+  },
+  {
+    "identifier": "1985009473",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1985/06/12/23959.pdf#page=1",
+    "sha256": "ebd4d2e1750618d654e4aaa2e9a825e921e438dc2cdc92881eb583ca9ac8c89e",
+    "articles": [
+      "2",
+      "3",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "1985009674",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1985/08/15/24591.pdf#page=2",
+    "sha256": "1298f12947d3c795d7675aeae81addf791af236123939470f6fc40b631026310",
+    "articles": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ]
   },
   {
     "identifier": "1985010577",
@@ -511,6 +572,14 @@
     ]
   },
   {
+    "identifier": "1986021130",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1986/08/30/22955.pdf#page=4",
+    "sha256": "8d2ce0e7103739b88a2adbb9c58d20944e8164137438b2177c812f7ffc0a9d24",
+    "articles": [
+      "2"
+    ]
+  },
+  {
     "identifier": "1986021173",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1986/10/18/23159.pdf#page=4",
     "sha256": "0206d6e479b3922439f1daba32eff27ea1330fb3c7787ca907348fe77a415b4a",
@@ -558,6 +627,14 @@
     "sha256": "4f48b72e82cd1a56cdcad021a4f4e1d92d64af46143cbc7a924c36ab69bf0ef0",
     "articles": [
       "1"
+    ]
+  },
+  {
+    "identifier": "1987004544",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/01/01/23420.pdf#page=19",
+    "sha256": "f343506108e1aebc4d5e081bdb972b542a6576389fb416bedb9e29b0e2b083b7",
+    "articles": [
+      "8"
     ]
   },
   {
@@ -711,6 +788,22 @@
       "2",
       "3",
       "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1987021251",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/01/23/23476.pdf#page=6",
+    "sha256": "8afe44778612922ae7cd467243ca5d795fe62b1a34d379405eec615dd0d60848",
+    "articles": [
+      "3"
+    ]
+  },
+  {
+    "identifier": "1987021253",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/01/23/24155.pdf#page=5",
+    "sha256": "b1f5d6189958df73df4a4c5ba4dbf44b3874cf5e4c7e1724250b43af56e61310",
+    "articles": [
       "5"
     ]
   },
@@ -994,6 +1087,17 @@
     ]
   },
   {
+    "identifier": "1989015193",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/12/23/17273.pdf#page=1",
+    "sha256": "c4f8073b51724f6fcace9b6538fd889263cf3700c927c97db71e371ba2df5829",
+    "articles": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
     "identifier": "1989022228",
     "url": "https://www.ejustice.just.fgov.be/mopdf/1989/10/26_1.pdf#page=4",
     "sha256": "440d39f490c3bb6750dcea91ebf82ad9dff8dd12a17c68083441b147c3c6e46d",
@@ -1019,6 +1123,14 @@
     "identifier": "1989022359",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/11/04/17840.pdf#page=1",
     "sha256": "3cec7eed0702b963d2461cdd0d8f0a4d14a8f359f3fc6f2f9fe1a4f491d889c9",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "1989025124",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/06/01/17123.pdf#page=1",
+    "sha256": "19744bf80cc52ba96604f6667f199f07172640fa126e56505c28f4324f01bf65",
     "articles": [
       "1"
     ]
@@ -1148,6 +1260,38 @@
     ]
   },
   {
+    "identifier": "1990018057",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/07/28/8233.pdf#page=1",
+    "sha256": "775eccbbccc07d6bf792fb99ee887ae0ed1d30142ec261e7211f3327fd2e46bd",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1990018081",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/10/19/8400.pdf#page=2",
+    "sha256": "74ede1b1ac082be39dc95de9d6c91b424e1776d7c85866a1fda4b9edf033366f",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "6",
+      "8"
+    ]
+  },
+  {
+    "identifier": "1990027096",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/02/13/18051.pdf#page=1",
+    "sha256": "ef21f9da6638790abba848e46abf9e9176ab6127e394209bb574589497fd2f5f",
+    "articles": [
+      "unique"
+    ],
+    "aliases": {
+      "1": "unique"
+    }
+  },
+  {
     "identifier": "1990027467",
     "url": "https://gallilex.cfwb.be/sites/default/files/imports/20267_000.pdf#page=1",
     "sha256": "c4770209762078c6938126e3b6a8a9913a96b8cd7f59d8db466027cc701fb567",
@@ -1163,6 +1307,14 @@
       "9",
       "10",
       "11"
+    ]
+  },
+  {
+    "identifier": "1990027705",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/07/04/2539.pdf#page=1",
+    "sha256": "7ddffcc6b4dccf610357688b8e10009d61a0d64c6565f0f7a832d59c5875d917",
+    "articles": [
+      "1"
     ]
   },
   {
@@ -1214,6 +1366,15 @@
       "106",
       "167",
       "168"
+    ]
+  },
+  {
+    "identifier": "1990030033",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/09/11/16288.pdf#page=1",
+    "sha256": "e553dc4ab9d0538dafbb3ae987e8bfded73fc5f5188a1fcafec6a6877b0f45f0",
+    "articles": [
+      "3",
+      "4"
     ]
   },
   {
@@ -1277,6 +1438,17 @@
       "3",
       "4",
       "5"
+    ]
+  },
+  {
+    "identifier": "1991009038",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/02/19/10980.pdf#page=1",
+    "sha256": "0a3a8cd9783cad2e2bf79322556179ce2fd3bb8ee8391d5cc1dba9e1e08e5f15",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
     ]
   },
   {
@@ -1430,6 +1602,14 @@
   },
   {
     "identifier": "1991027374",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/08/28/513.pdf#page=1",
+    "sha256": "10c18f5a4b3bba207812b2623972caf53c2126e61e3aefdc83e6046c6f8fa62b",
+    "articles": [
+      "1"
+    ]
+  },
+  {
+    "identifier": "1991027374",
     "url": "https://wallex.wallonie.be/contents/acts/10/10668/4.html",
     "sha256": "a26bb41c8781dc15cb088c34192685f067b731566613191277df2147bd9603a8",
     "articles": [
@@ -1500,6 +1680,31 @@
       "17bis",
       "18",
       "19"
+    ]
+  },
+  {
+    "identifier": "1991029494",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/09/26/347.pdf#page=2",
+    "sha256": "b0deecd20faaece93d69174aaee24d3d1552e1c1a5cc3f691a1002db72310706",
+    "articles": [
+      "4"
+    ]
+  },
+  {
+    "identifier": "1991036465",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/11/19/15697.pdf#page=2",
+    "sha256": "a80816dba9ec92023c50bae4e00d12ceff456d8568ab8c7035b57cf501d4fe07",
+    "articles": [
+      "3"
+    ]
+  },
+  {
+    "identifier": "1992009333",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/05/13/10723.pdf#page=4",
+    "sha256": "90b0611002c1223d73b6395da2ce7412ae4d7d760e8ec1f116b5f94a13bfcb85",
+    "articles": [
+      "13",
+      "21"
     ]
   },
   {
@@ -1734,6 +1939,17 @@
     }
   },
   {
+    "identifier": "1992027525",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/12/12/533.pdf#page=1",
+    "sha256": "b28ea7a6b9f844483c820e3ef5186f2442f16d51e4a0b7b3c9d8f72e2d54cc33",
+    "articles": [
+      "unique"
+    ],
+    "aliases": {
+      "1": "unique"
+    }
+  },
+  {
     "identifier": "1992027565",
     "url": "https://wallex.wallonie.be/sites/wallex/contents/acts/9/9515/1.html",
     "sha256": "3f5fc7415cf6d6b7c7127d9fb7b3957c4fa31bc259a35d1ed97ef9c363ba3a16",
@@ -1815,6 +2031,35 @@
     "sha256": "b0d53b3edc6ed367c9d69b1e08d5b51603f52187f1c9c9b9732aeeb50406f764",
     "articles": [
       "1"
+    ]
+  },
+  {
+    "identifier": "1993000398",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/08/07/10465.pdf#page=2",
+    "sha256": "4ea4ad643a94a7990346356b8b3adc500c812360deea8b7099cb5f3b0f2eeb86",
+    "articles": [
+      "8",
+      "9",
+      "11"
+    ]
+  },
+  {
+    "identifier": "1993000601",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/01/08/10770.pdf#page=1",
+    "sha256": "0706150eaf073bcd7d7a8af8d3a7d33812fbc1006f91c8fdb2ecd3b8d5e3f0fe",
+    "articles": [
+      "unique"
+    ],
+    "aliases": {
+      "1": "unique"
+    }
+  },
+  {
+    "identifier": "1993003084",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/02/19/10774.pdf#page=3",
+    "sha256": "d60ffd1f85c16e923eec0d809398c3f24c031b953d19cb63bc2ec96268362499",
+    "articles": [
+      "25"
     ]
   },
   {
@@ -1902,6 +2147,24 @@
     }
   },
   {
+    "identifier": "1993018031",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/04/22/10452.pdf#page=1",
+    "sha256": "a4c5ae61155da2d7a17503b81184edb6a62228bdd514d370915811e4206d317d",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1993021146",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/05/08/10455.pdf#page=1",
+    "sha256": "b45c731e1a9bc659ec945cd3824a387acbddadee2fd93ec672a2406f4ca2308b",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "1993021147",
     "url": "https://wallex.wallonie.be/files/pdfs/8/11423_Loi_sp%C3%A9ciale_sur_les_relations_internationales_des_Communaut%C3%A9s_et_des_R%C3%A9gions_18-05-1993-.pdf#page=1",
     "sha256": "d86dcda2144e82377f59ef7dcdc11edba857a24df3854f70153f6a9323c1f682",
@@ -1911,6 +2174,18 @@
       "3",
       "4",
       "5"
+    ]
+  },
+  {
+    "identifier": "1993027237",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/06/08/449.pdf#page=1",
+    "sha256": "4ccf55a54432a039b42ac70492f903577053997f416c9d3768bf476b4f1c8e48",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6"
     ]
   },
   {
