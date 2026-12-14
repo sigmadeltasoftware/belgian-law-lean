@@ -391,7 +391,7 @@ def artRels : List ArtRel := [
   ⟨51931, 39323, 0, 1988029455, 6024, D.d1988029455, 2, 0, "2", 2⟩,
   ⟨51932, 3145343, 0, 1987029173, 8584, D.d1987029173, 2, 0, "7", 2⟩,
   ⟨51933, 39323, 0, 1988029458, 12168, D.d1988029458, 12, 0, "3", 7⟩,
-  ⟨51934, 39323, 0, 1988029457, 3976, D.d1988029457, 0, 0, "3", 0⟩,
+  ⟨51934, 39323, 0, 1988029457, 3976, D.d1988029457, 1, 0, "3", 1⟩,
   ⟨51935, 39323, 0, 1988029456, 14216, D.d1988029456, 5, 0, "2", 3⟩,
   ⟨51936, 50732, 0, 2009203077, 10401, D.d2009203077, 130, 0, "130", 71⟩,
   ⟨51937, 647, 0, 2000003467, 8092, D.d2000003467, 6, 0, "6", 5⟩,
@@ -462,7 +462,7 @@ def artRels : List ArtRel := [
 theorem C00129_art_doc_faults_129 : artDocFaults index artRels = [] := by
   decide +kernel
 
-theorem C00129_art_no_content_129 : artNoContent index artRels = [51925, 51926, 51928, 51929, 51934] := by
+theorem C00129_art_no_content_129 : artNoContent index artRels = [51925, 51926, 51928, 51929] := by
   decide +kernel
 
 theorem C00129_art_faults_129 : artFaults index artRels = [51601, 51611, 51612, 51614, 51616, 51620, 51623, 51625, 51627, 51628, 51630, 51631, 51632, 51635, 51637, 51640, 51648, 51650, 51743, 51747, 51748, 51768, 51769, 51770, 51775, 51781, 51783, 51790, 51793, 51795, 51796, 51800, 51801, 51802, 51803, 51804, 51826, 51828, 51837, 51848, 51852] := by
@@ -471,7 +471,7 @@ theorem C00129_art_faults_129 : artFaults index artRels = [51601, 51611, 51612, 
 theorem C00129_art_nr_faults_129 : artNrFaults index artRels = [] := by
   decide +kernel
 
-theorem C00129_art_not_live_129 : artNotLive index artRels = [51933, 51935] := by
+theorem C00129_art_not_live_129 : artNotLive index artRels = [51933, 51934, 51935] := by
   decide +kernel
 
 theorem C00129_art_old_ver_129 : artOldVer index artRels = [] := by

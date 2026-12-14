@@ -12,14 +12,14 @@ def d1986021191 : Doc := ⟨1986021191, 1986021191, "Royal decree", "1986-10-28"
 def d1986021212 : Doc := ⟨1986021212, 1986021212, "Royal decree", "1986-11-19", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d1986021213 : Doc := ⟨1986021213, 1986021213, "Royal decree", "1986-11-19", true, false, false,
-  .leaf⟩
+def d1986021213 : Doc := ⟨1986021213, 1986021213, "Royal decree", "1986-11-19", true, true, false,
+  .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1986021225 : Doc := ⟨1986021225, 1986021225, "Royal decree", "1986-12-05", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf))⟩
 
-def d1986029308 : Doc := ⟨1986029308, 1986029308, "Flanders decree", "1986-06-04", false, false, false,
-  .leaf⟩
+def d1986029308 : Doc := ⟨1986029308, 1986029308, "Flanders decree", "1986-06-04", false, true, false,
+  .node .leaf ⟨"article", "2", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1986029699 : Doc := ⟨1986029699, 1986029699, "Flanders decree", "1986-10-22", false, true, false,
   .node .leaf ⟨"article", "3", 1, 0, true, [], 0⟩ .leaf⟩
@@ -27,8 +27,8 @@ def d1986029699 : Doc := ⟨1986029699, 1986029699, "Flanders decree", "1986-10-
 def d1987000022 : Doc := ⟨1987000022, 1987000022, "Law", "1986-12-30", false, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d1987003090 : Doc := ⟨1987003090, 1987003090, "Law", "1987-01-12", false, false, false,
-  .leaf⟩
+def d1987003090 : Doc := ⟨1987003090, 1987003090, "Law", "1987-01-12", false, true, false,
+  .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1987003682 : Doc := ⟨1987003682, 1987003682, "Law", "1987-05-22", false, false, false,
   .leaf⟩
@@ -36,8 +36,8 @@ def d1987003682 : Doc := ⟨1987003682, 1987003682, "Law", "1987-05-22", false, 
 def d1987004544 : Doc := ⟨1987004544, 1987004544, "Royal decree", "1986-12-22", true, true, false,
   .node .leaf ⟨"article", "8", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d1987009411 : Doc := ⟨1987009411, 1987009411, "Law", "1987-03-31", false, false, false,
-  .leaf⟩
+def d1987009411 : Doc := ⟨1987009411, 1987009411, "Law", "1987-03-31", false, true, false,
+  .node .leaf ⟨"article", "unique", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1987009412 : Doc := ⟨1987009412, 1987009412, "Law", "1987-02-17", false, true, false,
   .node .leaf ⟨"article", "unique", 1, 0, true, [], 0⟩ .leaf⟩
@@ -129,8 +129,8 @@ def d1987021265 : Doc := ⟨1987021265, 1987021265, "Royal decree", "1986-12-31"
 def d1987022172 : Doc := ⟨1987022172, 1987022172, "Order", "1987-07-06", false, true, false,
   .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "1bis", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "5ter", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8bis", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8ter", 9, 0, true, [], 0⟩ .leaf))) ⟨"article", "9", 10, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "9bis", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "9ter", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "9quater", 13, 0, true, [], 0⟩ (.node .leaf ⟨"article", "28", 14, 0, true, [], 0⟩ .leaf)) ⟨"article", "32", 15, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "39", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "40", 17, 0, true, [], 0⟩ .leaf) ⟨"article", "41", 18, 0, true, [], 0⟩ (.node .leaf ⟨"article", "42", 19, 0, true, [], 0⟩ .leaf)))⟩
 
-def d1987025106 : Doc := ⟨1987025106, 1987025106, "Law", "1987-03-17", false, false, false,
-  .leaf⟩
+def d1987025106 : Doc := ⟨1987025106, 1987025106, "Law", "1987-03-17", false, true, false,
+  .node .leaf ⟨"article", "unique", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1987025212 : Doc := ⟨1987025212, 1987025212, "Law", "1987-06-22", false, true, false,
   .node .leaf ⟨"article", "unique", 1, 0, true, [], 0⟩ .leaf⟩

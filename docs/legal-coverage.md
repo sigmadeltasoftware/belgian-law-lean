@@ -12,15 +12,23 @@ the year as 2108. [Archive revision](https://github.com/hypered/iterata-md/tree/
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,803 resolve to an article, nine to complete article ranges, 59 to a
+14,825 resolve to an article, nine to complete article ranges, 59 to a
 Constitutional Court disposition, and 60 to the passage announcing adjusted
 amounts in one of twelve Gazette notices.
-The article total includes 56 links to provisions marked as historical because they were repealed or annulled.
-The remaining 53 relations across 46 publications retain their publication
+The article total includes 59 links to provisions marked as historical because they were repealed or annulled.
+The remaining 31 relations across 28 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
 [Justel counts](../results/justel/counts.json)
+
+Eighteen signed Gazette acts from 1982–1988 supplied 22 more article links.
+Article 24 of the 25 October 1985 order repealed Article 81 of the coordinated
+family allowances laws. The 1986 and 1987 Judicial Code amendment laws each
+contain a single article, identified as `unique` in Lean.
+[Family allowances order](https://www.ejustice.just.fgov.be/mopdf/1985/11/08_1.pdf#page=18) ·
+[1986 Judicial Code amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1986/04/04/22538.pdf#page=1) ·
+[1987 Judicial Code amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/04/22/21192.pdf#page=1)
 
 The signed Gazette texts for 1967–1983 and the coordinated occupational-disease
 statutes verified another 15 citation links. The 1970 reference to Article 53
