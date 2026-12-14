@@ -711,8 +711,8 @@ def d2008014074 : Doc := ⟨2008014074, 2008014074, "Royal decree", "2008-02-12"
 def d2008014076 : Doc := ⟨2008014076, 2008014076, "Royal decree", "2008-02-29", true, false, false,
   .leaf⟩
 
-def d2008014102 : Doc := ⟨2008014102, 2008014102, "Royal decree", "2008-03-17", true, false, false,
-  .leaf⟩
+def d2008014102 : Doc := ⟨2008014102, 2008014102, "Royal decree", "2008-03-17", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2008014106 : Doc := ⟨2008014106, 2008014106, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -726,8 +726,8 @@ def d2008014118 : Doc := ⟨2008014118, 2008014118, "Gazette publication", "", f
 def d2008014119 : Doc := ⟨2008014119, 2008014119, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2008014120 : Doc := ⟨2008014120, 2008014120, "Federal ministerial decree", "2008-04-14", true, false, false,
-  .leaf⟩
+def d2008014120 : Doc := ⟨2008014120, 2008014120, "Federal ministerial decree", "2008-04-14", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
 def d2008014126 : Doc := ⟨2008014126, 2008014126, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -1356,8 +1356,8 @@ def d2008022181 : Doc := ⟨2008022181, 2008022181, "Gazette publication", "", f
 def d2008022185 : Doc := ⟨2008022185, 2008022185, "Royal decree", "2008-03-11", true, false, false,
   .leaf⟩
 
-def d2008022189 : Doc := ⟨2008022189, 2008022189, "Royal decree", "2008-03-10", true, false, false,
-  .leaf⟩
+def d2008022189 : Doc := ⟨2008022189, 2008022189, "Royal decree", "2008-03-10", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2008022190 : Doc := ⟨2008022190, 2008022190, "Royal decree", "2008-03-11", true, false, false,
   .leaf⟩

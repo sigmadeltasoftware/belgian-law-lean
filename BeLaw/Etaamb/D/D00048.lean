@@ -729,8 +729,8 @@ def d2008011161 : Doc := ⟨2008011161, 2008011161, "Federal ministerial decree"
 def d2008011165 : Doc := ⟨2008011165, 2008011165, "Federal ministerial decree", "2008-05-05", true, false, false,
   .leaf⟩
 
-def d2008011166 : Doc := ⟨2008011166, 2008011166, "Federal ministerial decree", "2008-04-15", true, false, false,
-  .leaf⟩
+def d2008011166 : Doc := ⟨2008011166, 2008011166, "Federal ministerial decree", "2008-04-15", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2008011167 : Doc := ⟨2008011167, 2008011167, "Royal decree", "2008-04-22", true, false, false,
   .leaf⟩
@@ -1278,8 +1278,8 @@ def d2008012011 : Doc := ⟨2008012011, 2008012011, "Royal decree", "2008-01-27"
 def d2008012015 : Doc := ⟨2008012015, 2008012015, "Royal decree", "2008-01-27", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
-def d2008012016 : Doc := ⟨2008012016, 2008012016, "Royal decree", "2008-01-27", true, false, false,
-  .leaf⟩
+def d2008012016 : Doc := ⟨2008012016, 2008012016, "Royal decree", "2008-01-27", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2008012017 : Doc := ⟨2008012017, 2008012017, "Royal decree", "2008-01-27", true, false, false,
   .leaf⟩

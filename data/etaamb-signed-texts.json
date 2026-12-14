@@ -12210,6 +12210,29 @@
     ]
   },
   {
+    "identifier": "2008007127",
+    "date": "2008-06-13",
+    "published": "2008-07-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-13-juin-2008_n2008007127.html",
+    "sha256": "f281c1643cd48d34b482bd525732678d6835bbb0d0b859ee085e23866d947786",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008011166",
+    "date": "2008-04-15",
+    "published": "2008-05-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-15-avril-2008_n2008011166.html",
+    "sha256": "87ea28b59a2d5bb995eddcdcd3db2a8c34fb6060c5fcd5d9277840605aa52670",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
     "identifier": "2008012005",
     "date": "2008-01-14",
     "published": "2008-01-18",
@@ -12226,6 +12249,17 @@
     "published": "2008-04-14",
     "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-janvier-2008_n2008012015.html",
     "sha256": "1730816da2e3c5011f092de3e263feb8256ebf307484d44b30a33fbfd74edba1",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008012016",
+    "date": "2008-01-27",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-janvier-2008_n2008012016.html",
+    "sha256": "248425699c67fe8440a46b2e333c242cb3e6894c5c2db284dc564e83dd41add6",
     "articles": [
       "1",
       "2"
@@ -12265,6 +12299,17 @@
     ]
   },
   {
+    "identifier": "2008012206",
+    "date": "2008-02-19",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-fevrier-2008_n2008012206.html",
+    "sha256": "6d8352c3ee1f8b378a53a7cdad569e15e77d4b9f4453e13a560c9ee6c34465c1",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "2008012210",
     "date": "2008-02-19",
     "published": "2008-03-21",
@@ -12298,6 +12343,17 @@
     ]
   },
   {
+    "identifier": "2008012224",
+    "date": "2008-02-20",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-20-fevrier-2008_n2008012224.html",
+    "sha256": "af9048cbce38ab00c9426238c4b3de407e9c26643072a312118e927fe7a3a3f9",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
     "identifier": "2008012256",
     "date": "2008-03-10",
     "published": "2008-04-07",
@@ -12313,6 +12369,140 @@
     ]
   },
   {
+    "identifier": "2008012257",
+    "date": "2008-03-05",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-05-mars-2008_n2008012257.html",
+    "sha256": "c8e759415060468999922021769c16dc879774ca79bcbba4ddd1751179fda116",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008012272",
+    "date": "2008-03-05",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-05-mars-2008_n2008012272.html",
+    "sha256": "cc0e29b34dbb2db920d5bb37897c495c7297a8c361ecee912f3246bfbaf3ac61",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008012275",
+    "date": "2008-03-05",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-05-mars-2008_n2008012275.html",
+    "sha256": "455ee661ad5f9d14e0adf4ce9f246b83eb881eb397645a372f03ae8a7db72cb1",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008012278",
+    "date": "2008-03-05",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-05-mars-2008_n2008012278.html",
+    "sha256": "3808e0a2bf3ab56e1a66ad1fadd8b7c27fc43ad8c3ef0e293bd5b90236755925",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008012290",
+    "date": "2008-03-05",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-05-mars-2008_n2008012290.html",
+    "sha256": "c11e8a88c280658f87a9bd953597241b1ec1964d024de0ac07558004c269036f",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008012307",
+    "date": "2008-03-05",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-05-mars-2008_n2008012307.html",
+    "sha256": "220b02dcc7f8046cf3c1a7d1583ba3740c348e7ae28345f5f04cf373e6493de8",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008012335",
+    "date": "2008-03-10",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-mars-2008_n2008012335.html",
+    "sha256": "0fe1d231f46d0582338721d4bd1608981fe6eecefdf00a8482f588cbd23a2e22",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008012336",
+    "date": "2008-03-10",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-mars-2008_n2008012336.html",
+    "sha256": "0af14d54dd62800daccb10b7203ab3639225b0e58eab79ad0f6d7028237c970a",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008012338",
+    "date": "2008-03-10",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-mars-2008_n2008012338.html",
+    "sha256": "4da9a65eced9d5a3c7676ab881c92e3aeeacdcfea32d2ad811379a9b9cd0a1e0",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008012458",
+    "date": "2008-03-19",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-mars-2008_n2008012458.html",
+    "sha256": "446e77dfae1d671164023ae3efe1622330a97629481c678efe875b79faaf3aa5",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008014102",
+    "date": "2008-03-17",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-17-mars-2008_n2008014102.html",
+    "sha256": "0fb82388ec1bb477f16dbfd1627981791f5016100ae5167b12cc2a08f3b41b5a",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008014120",
+    "date": "2008-04-14",
+    "published": "2008-05-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-14-avril-2008_n2008014120.html",
+    "sha256": "71ecaacf4dbc4f2d91912680b383a30d10086cd0a8b4bc3f44c72c1c854b6b4b",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
     "identifier": "2008022009",
     "date": "2007-12-20",
     "published": "2008-01-18",
@@ -12322,6 +12512,17 @@
       "1",
       "2",
       "3"
+    ]
+  },
+  {
+    "identifier": "2008022189",
+    "date": "2008-03-10",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-mars-2008_n2008022189.html",
+    "sha256": "ba98e5b058e8bd55d010e2a6edf2548cf13e1e68d9e09104328f8be76128a825",
+    "articles": [
+      "1",
+      "2"
     ]
   },
   {
@@ -12607,6 +12808,1548 @@
     "articles": [
       "1",
       "2"
+    ]
+  },
+  {
+    "identifier": "2008201187",
+    "date": "2008-03-14",
+    "published": "2008-04-14",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-14-mars-2008_n2008201187.html",
+    "sha256": "520ae23574a5e8eb4e693d8e9addde53d397ba8ab229648f49517877806add3b",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2008201673",
+    "date": "2008-04-24",
+    "published": "2008-05-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-24-avril-2008_n2008201673.html",
+    "sha256": "6ab35c8fb81e9c635d127f42717d17c2df66c2cc1397121946ce910fe4384fd2",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2008201674",
+    "date": "2008-04-24",
+    "published": "2008-05-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-24-avril-2008_n2008201674.html",
+    "sha256": "51989342a6b25b6bbd5f04a2ba8493f5149bf1ee50fb019b3ee42b1df2dfe36f",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2008202427",
+    "date": "2008-06-19",
+    "published": "2008-07-07",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-19-juin-2008_n2008202427.html",
+    "sha256": "0edcb44f3e622efdf3b755bda4f133090bebff122f1034532f7dd3bee5772e3d",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2008203846",
+    "date": "2008-10-27",
+    "published": "2009-06-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-octobre-2008_n2008203846.html",
+    "sha256": "bf9be37b4d58dca3a6fa99de27b9306cdecd46d3df5f182f95eef708bbfb161a",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008204371",
+    "date": "2008-12-10",
+    "published": "2009-03-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-decembre-2008_n2008204371.html",
+    "sha256": "aa0dff6ce673748918a14bad6ac394867a957095a7a083a3f430034b53d43d9b",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008204375",
+    "date": "2008-12-10",
+    "published": "2009-03-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-decembre-2008_n2008204375.html",
+    "sha256": "980f822b95afae4815f5fc59793f59fb4df245012a4337ee514d905a5378b620",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008204376",
+    "date": "2008-12-10",
+    "published": "2009-03-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-decembre-2008_n2008204376.html",
+    "sha256": "abc176bc2fba863396c80df1a72401076b138ed1e63b50c2117e9f84372cfe3e",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008204377",
+    "date": "2008-12-10",
+    "published": "2009-03-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-decembre-2008_n2008204377.html",
+    "sha256": "47e54280d02fc35e8bc3f507ec4eae5968a3e9a36fd840016ce288b49fd63581",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008204378",
+    "date": "2008-12-10",
+    "published": "2009-03-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-decembre-2008_n2008204378.html",
+    "sha256": "d664f92a81986f40c033031fce85537ef49de11be06ca28605cd4af748d1659a",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008204379",
+    "date": "2008-12-10",
+    "published": "2009-03-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-decembre-2008_n2008204379.html",
+    "sha256": "d1de8f932509cfa1c714d3feb700fe02fa5a9aebf4795457a1e70bd9e1e8116b",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2008204431",
+    "date": "2008-12-10",
+    "published": "2009-03-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-decembre-2008_n2008204431.html",
+    "sha256": "9e6047df3fd6c0976134de9d44d99c6ef5b6d3f377d1cf688e63732283f6a33d",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009003078",
+    "date": "2009-03-04",
+    "published": "2009-03-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-04-mars-2009_n2009003078.html",
+    "sha256": "ef52ce75e4ba3eedc36735285d0ec65de40cf7cc39151b83f174e8f4333ebe6e",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2009003419",
+    "date": "2009-11-04",
+    "published": "2009-11-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-04-novembre-2009_n2009003419.html",
+    "sha256": "e79833d7412b9cdeb656d79391f4e5ac9255331edf798ef95dd36bd7f12f2ada",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009009846",
+    "date": "2009-12-03",
+    "published": "2009-12-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-03-decembre-2009_n2009009846.html",
+    "sha256": "e9cc11dca8a3288a1c736bac004e4c0dde067b23f89cbe819b15599a7a9ef112",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "identifier": "2009011100",
+    "date": "2009-03-09",
+    "published": "2009-03-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-mars-2009_n2009011100.html",
+    "sha256": "ece619ef55e225871aeaa5fc0e583396ce1b66d32b71a8b289f0c4b1c3b140a3",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2009011135",
+    "date": "2009-03-17",
+    "published": "2009-03-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-17-mars-2009_n2009011135.html",
+    "sha256": "519dfa938274df39dc280027aac38a09a2746415cc9b9f59085a21665739dd36",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2009011136",
+    "date": "2009-03-17",
+    "published": "2009-03-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-17-mars-2009_n2009011136.html",
+    "sha256": "f907f8c37210a0159043aa7da53487a0cf9d4641e5952440398985117979d9ca",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2009011137",
+    "date": "2009-03-17",
+    "published": "2009-03-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-17-mars-2009_n2009011137.html",
+    "sha256": "55bd954a41fe3ecf969965d671b762a6bfc557b8338e20df14b8a68438f0a797",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2009011138",
+    "date": "2009-03-17",
+    "published": "2009-03-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-17-mars-2009_n2009011138.html",
+    "sha256": "7ef8e33a7d79bc236334c945af993b2b5f8235a68e836cd09c1f4c8c9fa89b6a",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2009011259",
+    "date": "2009-06-09",
+    "published": "2009-06-19",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-juin-2009_n2009011259.html",
+    "sha256": "6b5b61924e34f9e3641d2cf785b92abd07b902a1a1b469acf924d3d7abb70ed0",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2009011276",
+    "date": "2009-06-19",
+    "published": "2009-06-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-juin-2009_n2009011276.html",
+    "sha256": "acf7897caf6620f6c5767868aa9527d32e6fdbf7ef466d9d23b5e549c99563b6",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2009011485",
+    "date": "2009-11-10",
+    "published": "2009-11-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-10-novembre-2009_n2009011485.html",
+    "sha256": "d580219c4ce0c063251b4af821e245b0537ba8c1a1af9dcae4b437b617ba6214",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009011486",
+    "date": "2009-11-10",
+    "published": "2009-11-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-10-novembre-2009_n2009011486.html",
+    "sha256": "4bc677ac945058e2f60afe1892f0924c8dcdc3a8a90ceb29f1aafa59d67536f5",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009011496",
+    "date": "2009-11-16",
+    "published": "2009-11-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-16-novembre-2009_n2009011496.html",
+    "sha256": "affcbedcc54dd73408328e9aaf164c515d918af22caadbd28544ee123a1be53b",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009011497",
+    "date": "2009-11-16",
+    "published": "2009-11-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-16-novembre-2009_n2009011497.html",
+    "sha256": "ef5fbd16be37a292e8591155628499c998159e2c30a90a2e35b9629d1ad47569",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009011498",
+    "date": "2009-11-10",
+    "published": "2009-11-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-10-novembre-2009_n2009011498.html",
+    "sha256": "eaf9b31be9ec4f95786bc580985abfd8940667531096bee475bc2350ba4858c5",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009011502",
+    "date": "2009-11-13",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-novembre-2009_n2009011502.html",
+    "sha256": "fa7dd59d93b216bcb26f735e692526fdfbebe90fc1410bdeb5532630266577e4",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "2009012039",
+    "date": "2009-02-06",
+    "published": "2009-03-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-fevrier-2009_n2009012039.html",
+    "sha256": "2ea8b20effa10473a5ef12ee7bce99dc7635898661446845f300f82581a4020b",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009012052",
+    "date": "2009-02-17",
+    "published": "2009-03-11",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-17-fevrier-2009_n2009012052.html",
+    "sha256": "7fab0e70f6a80eea4f1f875cc880beb536e594f72a969944302d8102be087c1f",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009012065",
+    "date": "2009-03-08",
+    "published": "2009-03-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-08-mars-2009_n2009012065.html",
+    "sha256": "1eba1284927025ea7b740b849c8d9e39d8258f755307a29b743d4f03df4e1cf4",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009012142",
+    "date": "2009-03-26",
+    "published": "2009-06-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-26-mars-2009_n2009012142.html",
+    "sha256": "6180ff48a9160f95fd92a013ab4821e629ae56d8cc489dc5728816a6e4e760c4",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009012175",
+    "date": "2009-05-19",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-mai-2009_n2009012175.html",
+    "sha256": "44625c130b8974b7331b90cc71500408b054b84a879bb6275b7650344fdba09b",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009012207",
+    "date": "2009-05-19",
+    "published": "2009-07-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-mai-2009_n2009012207.html",
+    "sha256": "335795c66fa8134df40eec505bb4deb6822a1b56c4476f58a146518fbd195ed7",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009012246",
+    "date": "2009-11-10",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-novembre-2009_n2009012246.html",
+    "sha256": "87f8f519673ee317c6928e9ce8c0d1d1ddb64c2efdeaf7c16a1c7a275cb1755f",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009012262",
+    "date": "2009-11-10",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-novembre-2009_n2009012262.html",
+    "sha256": "1687c64eb72b71bdd69cd899dd6d0bf09f09e7f593302bed220071776346003f",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009018117",
+    "date": "2009-03-10",
+    "published": "2009-03-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-mars-2009_n2009018117.html",
+    "sha256": "c80a0b00f480b88e63712a35ee098806e3a6bb4a28021204ae0d08c3b2936535",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2009018485",
+    "date": "2009-11-10",
+    "published": "2009-11-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-novembre-2009_n2009018485.html",
+    "sha256": "a0c9f16ab4671b023090d65950bd21532d97b19c26a62b9304ff958feb5783a9",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009018487",
+    "date": "2009-11-10",
+    "published": "2009-11-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-10-novembre-2009_n2009018487.html",
+    "sha256": "23df9d9a993b444ce6e57ac9d5b09fd76fa58c8059cbb742da95620ef45fcde0",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009021113",
+    "date": "2009-11-24",
+    "published": "2009-11-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-24-novembre-2009_n2009021113.html",
+    "sha256": "d975254168166e1344b0511f17101e5e4a9e1a18912e5197839f74f4dd72c1d9",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009021123",
+    "date": "2009-12-07",
+    "published": "2009-12-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-07-decembre-2009_n2009021123.html",
+    "sha256": "14342cdf47486ecdd3e946621ad78588a0dbe4d3b9fe8a7c0a67997084830c48",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2009024167",
+    "date": "2009-04-30",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-30-avril-2009_n2009024167.html",
+    "sha256": "4d85c66e643b3ce28847d362c60e44911960f8d1f86e41c7dd8bb1f22c00ebc0",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009024168",
+    "date": "2009-04-30",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-30-avril-2009_n2009024168.html",
+    "sha256": "c9d8011a10a8d97bb8f8f8b64fdaa6879d5bb92c5350424f9436a44a1027708b",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009024169",
+    "date": "2009-04-30",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-30-avril-2009_n2009024169.html",
+    "sha256": "ed8872e10869dc6fc47efa9e708311b764f94fd990a9db83a39f4855a2f0d903",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009024170",
+    "date": "2009-04-30",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-30-avril-2009_n2009024170.html",
+    "sha256": "e5a20b06f2952a4b400e3aef3d3b6c02ba13df8f78469450c1abc9c9eed31323",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009024193",
+    "date": "2009-06-02",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-02-juin-2009_n2009024193.html",
+    "sha256": "12013519cf9342146c23a11c1d9440a49da9212520d4ce2f7cdf03c4460c9a8a",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009024196",
+    "date": "2009-04-26",
+    "published": "2009-06-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-26-avril-2009_n2009024196.html",
+    "sha256": "832f271778ce24f7121644a4eea1cc5a0579a1dce1e3e74905d6edb5b4a3253b",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2009024197",
+    "date": "2009-04-27",
+    "published": "2009-06-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-avril-2009_n2009024197.html",
+    "sha256": "72e125a84c988dff58b1ecb0a9c2ed636799b79ad63a9d6b99e074b27de4a7c2",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2009024198",
+    "date": "2009-04-26",
+    "published": "2009-06-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-26-avril-2009_n2009024198.html",
+    "sha256": "592652a8bb5cec8c6ac9dd59d5d1c1087e37f06fe2a871130a3c9388a049e411",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2009024199",
+    "date": "2009-04-26",
+    "published": "2009-06-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-26-avril-2009_n2009024199.html",
+    "sha256": "58b394ac408a4b243d46028c5e82e9b62a17d8066f0a73d48eb0024bd0f1052a",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2009024200",
+    "date": "2009-04-26",
+    "published": "2009-06-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-26-avril-2009_n2009024200.html",
+    "sha256": "62e46251e90c8ab8c7db89c2a26986806347a186a3e889e7c1618bb891bc9ffa",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2009024201",
+    "date": "2009-05-29",
+    "published": "2009-06-19",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-29-mai-2009_n2009024201.html",
+    "sha256": "185a010c3a06568d17fd423da72f699b1810ebde270607cee616cdeb29fa86cc",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009024202",
+    "date": "2009-05-29",
+    "published": "2009-06-19",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-29-mai-2009_n2009024202.html",
+    "sha256": "bb4585e0e6cb2c827915227948ceaaa7ba19759c7460c1be7e59e443a0c3a9cb",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009024234",
+    "date": "2009-06-09",
+    "published": "2009-07-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-09-juin-2009_n2009024234.html",
+    "sha256": "8e05ea9f5f2f56355afc35bb739cf2277def2d42ded36e9df0c3d540ac81cb7d",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2009024407",
+    "date": "2009-10-07",
+    "published": "2009-11-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-07-octobre-2009_n2009024407.html",
+    "sha256": "6a6d1fc6ab0b5cf4aaf9b53a71249604946ab6b87646cf225c0d1b1ff9adac25",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009027171",
+    "date": "2009-04-30",
+    "published": "2009-11-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-30-avril-2009_n2009027171.html",
+    "sha256": "2f2cd0064cb239e8db9f32bdc22b37b804493857ee03b74a677bf8c351d68645",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "2009027172",
+    "date": "2009-04-30",
+    "published": "2009-11-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-30-avril-2009_n2009027172.html",
+    "sha256": "724f35ee09fa6835476e573d7aeab6fb2d9a9b5418f3939c65472016b7a3441a",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "2009027173",
+    "date": "2009-04-30",
+    "published": "2009-11-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-30-avril-2009_n2009027173.html",
+    "sha256": "22e9bb493d768f3caa77862767a2f5af6fa3eb9e594b736c7e3fc9d40ab834c9",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "2009027174",
+    "date": "2009-04-30",
+    "published": "2009-11-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-30-avril-2009_n2009027174.html",
+    "sha256": "815dd3c2f9004d6c12360df952f4d2c636775bc6a786b1f104ff3d5ace34382e",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "2009027175",
+    "date": "2009-04-30",
+    "published": "2009-11-24",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-30-avril-2009_n2009027175.html",
+    "sha256": "10c339634d11aafe202cc9bc347216525bca99b72fbcb7dbe2f7808b072bb23c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "2009027176",
+    "date": "2009-04-30",
+    "published": "2009-11-24",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-30-avril-2009_n2009027176.html",
+    "sha256": "0dd4a06eb741450f51fcd6b0619149d01be293e9de65f21ff03522b651bf74b6",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "2009027177",
+    "date": "2009-04-30",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-30-avril-2009_n2009027177.html",
+    "sha256": "14707cd99c9e836b879d509b53ded1023756798010d7a8f0cf92ae6f222a3e5e",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "2009027178",
+    "date": "2009-04-30",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-30-avril-2009_n2009027178.html",
+    "sha256": "490602adedef7de85216aef02d23d44e953e7736839e3c3bff1db033a4cc7f92",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "identifier": "2009031088",
+    "date": "2009-02-12",
+    "published": "2009-03-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2009031088.html",
+    "sha256": "d02d6be489855fe37df8ad8873411aa1f01838f8f5853c18a28e5d0768920329",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2009031358",
+    "date": "2009-06-04",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2009031358.html",
+    "sha256": "4a08bfa3f93da0c1a1713df687dfab582870617be1c31979e4c23d5d0788d611",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009031359",
+    "date": "2009-05-28",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2009031359.html",
+    "sha256": "2e8a5775fac7a7a913ee05a0a71b4de70a0964c862ab898bc3471199a2462a03",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009031361",
+    "date": "2009-05-28",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2009031361.html",
+    "sha256": "4cf85bb74aba013bc06311e20a3aa9c892a879673dec558ead015157d0f6afd0",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009031362",
+    "date": "2009-05-28",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2009031362.html",
+    "sha256": "fc40ac2cb9ecf2601504cab18bbac309d3a4352412e035c1b5865241c1e6ca68",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009031363",
+    "date": "2009-05-28",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2009031363.html",
+    "sha256": "8d6b9478f73726ca08158a9fda3e19b5c8f7623eb83a9b04e5529745985cef17",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009031364",
+    "date": "2009-06-04",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2009031364.html",
+    "sha256": "232fc0eeb9d118f3f7e61a318610941c6ad599474d383a40b2d1b5b0642396d6",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009031559",
+    "date": "2009-09-03",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2009031559.html",
+    "sha256": "8598c20111d86c2e0a1d453d85d4ae925c6c06ab680a6b61739fd858fcead11c",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2009031560",
+    "date": "2009-10-29",
+    "published": "2009-11-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2009031560.html",
+    "sha256": "ee7d35e818b4e5c479af2ad67fd846e080b9f68e8d886ebc7182fc8f78b44348",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2009031562",
+    "date": "2009-10-08",
+    "published": "2009-11-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2009031562.html",
+    "sha256": "9b4e20829c265cd413c5c3620f6338f6c8bafbeb897f53727c096e62b430d9bf",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009031563",
+    "date": "2009-09-24",
+    "published": "2009-11-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2009031563.html",
+    "sha256": "c0423a5241ab50774376797b540cd12ea18eb35e3529245944e06a7d4c782b87",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2009031587",
+    "date": "2009-10-29",
+    "published": "2009-12-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2009031587.html",
+    "sha256": "8b27327a7109f79ff0c1576d74c57f4a1709a0c71677581e992d19a674c152b2",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2009200268",
+    "date": "2009-02-06",
+    "published": "2009-06-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-fevrier-2009_n2009200268.html",
+    "sha256": "a73acd91f01dbb49100086d1a9f96b531215894f74ea7b586dbb21640b7808b4",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009200304",
+    "date": "2009-02-06",
+    "published": "2009-06-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-fevrier-2009_n2009200304.html",
+    "sha256": "b481b5259ee2c17798985b62bd190f60d940db06cf8ca6d91c9fd713bae0afda",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009200305",
+    "date": "2009-02-06",
+    "published": "2009-06-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-fevrier-2009_n2009200305.html",
+    "sha256": "2cc2adac1cf88df04eb1edf705ac0b119084012f636ea4c0a60dfbd70b22a345",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009200306",
+    "date": "2009-02-06",
+    "published": "2009-06-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-fevrier-2009_n2009200306.html",
+    "sha256": "248aa940269a3fa8c4db71ebea14cfd932f2651cd2dd59539b15ce26cb814ebe",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009200307",
+    "date": "2009-02-06",
+    "published": "2009-06-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-fevrier-2009_n2009200307.html",
+    "sha256": "7ceba5728a069098662338a58fe6ff707f041fe1a26180842d39ad8110b82b1d",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009200308",
+    "date": "2009-02-06",
+    "published": "2009-06-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-06-fevrier-2009_n2009200308.html",
+    "sha256": "f36169573e0292e5c0c5c5c46021f9799513c6698492f1afc592cfe89bc1f72c",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009200463",
+    "date": "2009-02-13",
+    "published": "2009-06-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-13-fevrier-2009_n2009200463.html",
+    "sha256": "f30e937da781d8eed38c82a5cbd36688da431ccfe3bdc378e12f796b5d6a56a8",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009200665",
+    "date": "2009-03-08",
+    "published": "2009-06-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-08-mars-2009_n2009200665.html",
+    "sha256": "e16af86285bc8041f6bd3908cb5cf75d0d63f4f804c14f1c8c588a3ed94b3580",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009200671",
+    "date": "2008-12-07",
+    "published": "2009-06-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-07-decembre-2008_n2009200671.html",
+    "sha256": "414dfcd9245fe06689ca06433134772bb8bd2fc2233a5603a6fa7459511d310d",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009200872",
+    "date": "2009-02-19",
+    "published": "2009-03-06",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-19-fevrier-2009_n2009200872.html",
+    "sha256": "1501be50792824a8ff99ef135b4d3bcfad2410dc47e163f822702e4dca57bf9f",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2009201272",
+    "date": "2009-03-06",
+    "published": "2009-03-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-06-mars-2009_n2009201272.html",
+    "sha256": "e6f7ec10196185ec4ebab98cc5b6ea05eea07b22584448dffcb0f5b1dddeb447",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009201276",
+    "date": "2009-03-06",
+    "published": "2009-03-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-06-mars-2009_n2009201276.html",
+    "sha256": "16b04a98d5f5e4d8bb78181ab91bd53e1e8a5297dc3f27ede9b7a77cadca8f2e",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009201334",
+    "date": "2009-03-12",
+    "published": "2009-03-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-12-mars-2009_n2009201334.html",
+    "sha256": "74f2424cc777c8945ec9a9fd4af1c92a6c988f04efa7fe4e1515e7f58895f06a",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2009201341",
+    "date": "2009-03-06",
+    "published": "2009-03-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-06-mars-2009_n2009201341.html",
+    "sha256": "e27c6d3d899059ac9866b587e051160c9ed4438ff7eee1daa331a367f324f067",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2009201343",
+    "date": "2009-03-06",
+    "published": "2009-03-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-06-mars-2009_n2009201343.html",
+    "sha256": "635c9153506b28feabc6c30ace654937fa69aa0dfb00d16c2a85c7a92659faa9",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2009201344",
+    "date": "2009-03-06",
+    "published": "2009-03-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-06-mars-2009_n2009201344.html",
+    "sha256": "8822d1fb328bc7716c838712916428a85989a4f21a7eb49b7a71b43a39a9175a",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "2009201362",
+    "date": "2009-03-26",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-26-mars-2009_n2009201362.html",
+    "sha256": "70dec5dc3f58da80f0d7ed15fcb5681fa70e048533cbb55da11275213b4310e7",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009201767",
+    "date": "2009-05-19",
+    "published": "2009-07-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-mai-2009_n2009201767.html",
+    "sha256": "320e4c9d07a1a02bf14d640474b10448273ec333aff3b7c3dbac0f81b41856f8",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009201770",
+    "date": "2009-05-19",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-mai-2009_n2009201770.html",
+    "sha256": "c8a533ddbd4cc1b7b1a4ec162eba0d34bc25e57dd2ceca2a82f494496e7e5d68",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009202030",
+    "date": "2009-05-19",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-mai-2009_n2009202030.html",
+    "sha256": "749612883eb22f4a3b70d26373e0b50683ca28d1475033603930d2618ed73322",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009202031",
+    "date": "2009-05-19",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-mai-2009_n2009202031.html",
+    "sha256": "13494803060ed28ceaa24294bfd2ca93291ebbdf8a1f0756534c686e48d83834",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009202061",
+    "date": "2009-05-19",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-mai-2009_n2009202061.html",
+    "sha256": "364ad1e4d4ac3eba74cbc7cf7a52b5a1b71ee88dbd398c86d9c0a2695a8a2f67",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009202062",
+    "date": "2009-05-19",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-mai-2009_n2009202062.html",
+    "sha256": "3cd9ce1b1fedb247a5dff3e1ba69703be73b4710ead0b96733e90a88bb4c56d4",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009202083",
+    "date": "2009-05-19",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-19-mai-2009_n2009202083.html",
+    "sha256": "1126e42166c4695dc6ecadc14ef0089cac491b1a81fd1b41f0f8f4c1beb838dc",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "2009202345",
+    "date": "2009-06-07",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-07-juin-2009_n2009202345.html",
+    "sha256": "306e0ce636eb27a5ecdc11c2e9b3641466c3f345c7f2a84023158fe32f564a4d",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "2009202418",
+    "date": "2009-04-30",
+    "published": "2009-06-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-30-avril-2009_n2009202418.html",
+    "sha256": "a947d438d80d13a2088faf5268c9197bc7d34860a5b16bc5b267eebe7248a9b5",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "2009202571",
+    "date": "2009-05-14",
+    "published": "2009-06-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-14-mai-2009_n2009202571.html",
+    "sha256": "0e7be5a1f558f0dec42be2034fcc9b05bde22a35f1dda310fd3e7f5fb7db2881",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2009202583",
+    "date": "2009-05-14",
+    "published": "2009-06-16",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-14-mai-2009_n2009202583.html",
+    "sha256": "0555362b35e5b74395b3bfbc188ed4042641c29ed9973c838be621957d234572",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2009202746",
+    "date": "2009-04-23",
+    "published": "2009-06-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-23-avril-2009_n2009202746.html",
+    "sha256": "88581d29394828f27732f0dd165c37874fd0d5c970e6672ed0f2f89d6601ee83",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009202747",
+    "date": "2009-05-27",
+    "published": "2009-06-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-27-mai-2009_n2009202747.html",
+    "sha256": "2d975fdaa32839c48d3c4b886f138b61e2e86bced87affe24f2de83874b0622e",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "2009203063",
+    "date": "2009-05-27",
+    "published": "2009-07-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-27-mai-2009_n2009203063.html",
+    "sha256": "dd5c0bba44123bbea666dcf9019a18532cf5b34593ccc451bd47ebc39424638b",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2009203081",
+    "date": "2009-05-27",
+    "published": "2009-07-17",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-27-mai-2009_n2009203081.html",
+    "sha256": "9da69934019473c22452a0e9cb0581854fc42e4129f6f485c040c952ba88f2fc",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009205316",
+    "date": "2009-09-20",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-20-septembre-2009_n2009205316.html",
+    "sha256": "79aef122b6ddfba216d6b2aee143620095c870ba98184687478c6867dd93e7a2",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2009205317",
+    "date": "2009-10-23",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-23-octobre-2009_n2009205317.html",
+    "sha256": "4404ccc5f738502a9b259b66829ff3dbf43e4d90d1df172657c508bbbd7ffe0d",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "identifier": "2009205318",
+    "date": "2009-09-20",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-20-septembre-2009_n2009205318.html",
+    "sha256": "a9c5757c6fe40f486e50caaf8a01ee3dee6d50b3a531587f18c02811023f1384",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009205319",
+    "date": "2009-10-15",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-15-octobre-2009_n2009205319.html",
+    "sha256": "2056ff17a18a27aa509b2926589de1c6cca4020f5cb2739dd3b709ebffea9143",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "identifier": "2009205326",
+    "date": "2009-09-20",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-20-septembre-2009_n2009205326.html",
+    "sha256": "32b3d5f655087686aa798edbddff02118dabdd2af450863828df0af1755f13db",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2009205327",
+    "date": "2009-10-12",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-12-octobre-2009_n2009205327.html",
+    "sha256": "ddad602de203fb71bf4f08d7b0c41cfa316f27e644841b337a09b7c98902dcbb",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009205328",
+    "date": "2009-10-27",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-27-octobre-2009_n2009205328.html",
+    "sha256": "a5a7a7a8629235ac6d2648312a36a94770ea39a8272920a14dfd2c58cf587e58",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "identifier": "2009205342",
+    "date": "2009-11-13",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-13-novembre-2009_n2009205342.html",
+    "sha256": "b063151d145e4cd54dfb851655473b48d24115a3ae90a8daaaac335c76db586a",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009205345",
+    "date": "2009-11-13",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-13-novembre-2009_n2009205345.html",
+    "sha256": "0874b16d0d5ebd8a4665690628af39708887223a3d13ab4caa70d1cf8e2123d1",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "identifier": "2009205348",
+    "date": "2009-11-13",
+    "published": "2009-11-25",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-13-novembre-2009_n2009205348.html",
+    "sha256": "2b23beaebcd153d2203a33fa88bfadfbfb63aea6d556b8030e98fbbd82e8d562",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "identifier": "2009205443",
+    "date": "2009-10-22",
+    "published": "2009-11-30",
+    "url": "https://etaamb.openjustice.be/fr/arrete-de-la-communaute-germanophone-du-22-octobre-2009_n2009205443.html",
+    "sha256": "bf20a1c6b2032f5f45d3ff11fa5b91ea68fd4675e5a6e05df769fd647fc8ef33",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "identifier": "2009205462",
+    "date": "2009-11-19",
+    "published": "2009-11-27",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-19-novembre-2009_n2009205462.html",
+    "sha256": "ddd2ec5b852f78b7f4d8695da4f8e766c98f4e3e15d5815fa5a9c7b7bf1f32c8",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
     ]
   },
   {
