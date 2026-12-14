@@ -1,0 +1,41 @@
+schema_version = 4
+id = "wallex"
+enforced = true
+
+[[declarations]]
+id = "inv:wallex:uncapped-catalog"
+rule = "A capped Wallex date window is split into disjoint inclusive windows before its entries are counted."
+why = "The public search returns at most 100 records, including when a date window contains more."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/wallex.py"
+symbol = "enumerate_orders"
+
+[[declarations.proofs]]
+id = "proof:wallex:uncapped-catalog"
+test = "tests.test_wallex.Catalog.test_splits_capped_windows_and_refuses_a_capped_day"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Only split windows with more than 100 reported results even though the service caps its reported total at 100."
+patch = { file = "tools/sources/wallex.py", symbol = "enumerate_orders", find = "total >= RESULT_CAP", replace = "total > RESULT_CAP" }
+
+[[declarations]]
+id = "inv:wallex:listing-identity"
+rule = "A Wallex listing contributes a Gazette identifier only when the ELI date agrees with the indexed promulgation date."
+why = "Consolidated Wallex URLs also carry an effective date that can differ from the date of the order."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/wallex.py"
+symbol = "listing_identity"
+
+[[declarations.proofs]]
+id = "proof:wallex:listing-identity"
+test = "tests.test_wallex.Catalog.test_matches_the_promulgation_date_and_keeps_legacy_orders"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept a listing ELI even if it is for an order promulgated on a different date."
+patch = { file = "tools/sources/wallex.py", symbol = "listing_identity", find = 'date.fromisoformat("-".join(eli.groups()[:3])) == act.day', replace = "True" }

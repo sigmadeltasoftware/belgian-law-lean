@@ -140,11 +140,19 @@ edition's publication coverage and cannot establish historical Justel or
 Wallex completeness. [NUMAC-level comparison](../results/coverage/gazette-2026-12-11.csv) ·
 [Official Gazette edition](https://www.ejustice.just.fgov.be/mopdf/2026/12/11_1.pdf)
 
-A complete overlap count needs an official inventory with a publication identifier
-per record and a defined treatment of versions. The Wallex filters returned no
-usable result list during the check. The Justel cap limits inspection of broad
-categories, and its robots file disallows the search and Gazette PDF paths for
-automated clients. [Justel robots file](https://www.ejustice.just.fgov.be/robots.txt)
+The public Wallex search returned 84 publications classified by Wallex as
+Walloon government orders promulgated between 1 January and 14 December 2026.
+Each card supplied a distinct Gazette identifier, and Lex Iterata contained
+all 84. The collector splits capped date ranges and keeps legacy records
+whose cards lack a Gazette identifier. The wider historical comparison
+remains open. [Wallex search](https://wallex.wallonie.be/home/recherche.html) ·
+[2026 identifier-level comparison](../results/coverage/wallex-orders-2026.csv)
+
+A complete Justel overlap count still needs an official inventory with a
+publication identifier per record and a defined treatment of versions. The
+Justel cap limits inspection of broad categories, and its robots file disallows
+the search and Gazette PDF paths for automated clients.
+[Justel robots file](https://www.ejustice.just.fgov.be/robots.txt)
 
 ## Local ruling search
 
