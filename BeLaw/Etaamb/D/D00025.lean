@@ -1407,8 +1407,8 @@ def d2004011106 : Doc := ⟨2004011106, 2004011106, "Royal decree", "2004-02-18"
 def d2004011108 : Doc := ⟨2004011108, 2004011108, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2004011112 : Doc := ⟨2004011112, 2004011112, "Royal decree", "2004-02-29", true, false, false,
-  .leaf⟩
+def d2004011112 : Doc := ⟨2004011112, 2004011112, "Royal decree", "2004-02-29", true, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, false, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, false, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, false, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, false, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, false, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, false, [], 0⟩ .leaf))⟩
 
 def d2004011113 : Doc := ⟨2004011113, 2004011113, "Gazette publication", "", false, false, false,
   .leaf⟩

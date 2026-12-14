@@ -150,6 +150,9 @@ def d2005202642 : Doc := ⟨2005202642, 2005202642, "Royal decree", "2005-10-10"
 def d2005202643 : Doc := ⟨2005202643, 2005202643, "Royal decree", "2005-10-10", true, false, false,
   .leaf⟩
 
+def d2005202644 : Doc := ⟨2005202644, 2005202644, "Royal decree", "2005-10-12", true, false, false,
+  .leaf⟩
+
 def d2005202645 : Doc := ⟨2005202645, 2005202645, "Royal decree", "2005-10-12", true, false, false,
   .leaf⟩
 
@@ -1498,9 +1501,6 @@ def d2006003020 : Doc := ⟨2006003020, 2006003020, "Gazette publication", "", f
   .leaf⟩
 
 def d2006003021 : Doc := ⟨2006003021, 2006003021, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2006003022 : Doc := ⟨2006003022, 2006003022, "Gazette publication", "", false, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

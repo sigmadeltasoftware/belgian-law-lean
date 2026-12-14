@@ -177,11 +177,11 @@ def d1998031226 : Doc := ⟨1998031226, 1998031226, "Brussels government order",
 def d1998031227 : Doc := ⟨1998031227, 1998031227, "Brussels government order", "1998-04-02", false, false, false,
   .leaf⟩
 
-def d1998031234 : Doc := ⟨1998031234, 1998031234, "Brussels government order", "1998-04-02", false, false, false,
-  .leaf⟩
+def d1998031234 : Doc := ⟨1998031234, 1998031234, "Brussels government order", "1998-04-02", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
-def d1998031238 : Doc := ⟨1998031238, 1998031238, "Brussels government order", "1997-11-27", false, false, false,
-  .leaf⟩
+def d1998031238 : Doc := ⟨1998031238, 1998031238, "Brussels government order", "1997-11-27", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d1998031240 : Doc := ⟨1998031240, 1998031240, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -729,8 +729,8 @@ def d1999002004 : Doc := ⟨1999002004, 1999002004, "Federal ministerial decree"
 def d1999002012 : Doc := ⟨1999002012, 1999002012, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d1999002016 : Doc := ⟨1999002016, 1999002016, "Royal decree", "1999-02-11", true, false, false,
-  .leaf⟩
+def d1999002016 : Doc := ⟨1999002016, 1999002016, "Royal decree", "1999-02-11", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, false, [], 0⟩ .leaf)⟩
 
 def d1999002019 : Doc := ⟨1999002019, 1999002019, "Federal ministerial decree", "1999-02-09", true, false, false,
   .leaf⟩
