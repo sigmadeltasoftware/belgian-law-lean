@@ -19,7 +19,7 @@ DEFAULT_ETAAMB = Path("data/etaamb-orders.csv.gz")
 DEFAULT_ETAAMB_SIGNED = Path("data/etaamb-signed-texts.json")
 KINDS = ("Legislation", "Ruling", "Gazette notice", "Other")
 EXACT = re.compile(r"(?:[0-9]{4}[0-9A-Z]{6}|[0-9]{4}-[0-9]{2}-[0-9]{2}/[0-9A-Z]+|[0-9]{4}/[A-Z]{1,4}/[0-9]+|"
-                   r"[0-9]+(?:/[0-9]{4})?|ECLI:[A-Z0-9:.]+|REFLEX[1-9][0-9]*|"
+                   r"[0-9]+(?:/[0-9]{4})?|ECLI:[A-Z0-9:.]+|REFLEX[1-9][0-9]*|WALLEX[0-9A-F]{32}|"
                    r"[A-Z]\.[0-9]{2}\.[0-9]{4}\.[A-Z]@[0-9]{4}-[0-9]{2}-[0-9]{2})")
 LABOUR_DOCKET = re.compile(r"\b([0-9]{4})\s*/\s*([A-Z]{1,4})\s*/\s*"
                            r"([0-9]{1,3}(?:[. ][0-9]{3})+|[0-9]+)\b(?![./]\s*[0-9])", re.I)
@@ -265,6 +265,7 @@ def main():
         command.add_argument("--etaamb-text-dir", type=Path, required=command is etaamb_text)
     for command in (build, notices):
         command.add_argument("--wallex-orders", type=Path, default=Path("data/wallex-search-orders.json"))
+        command.add_argument("--wallex-local-orders", type=Path, help="manifest for cached local Wallex listings")
         command.add_argument("--wallex-dir", type=Path, help="directory with the saved Wallex order pages")
     for command in (build, append):
         command.add_argument("--court-catalog", type=Path, action="append", default=[],
@@ -316,8 +317,8 @@ def main():
                 raise ValueError("specify at least one source of rulings")
             result = append_index(args.db, ruling_documents(args))
         elif args.command == "append-publications":
-            from tools.search_sources import etaamb_documents, official_documents, wallex_documents
-            regional = wallex_documents(args.wallex_orders, args.wallex_dir, args.wallex_archive) if args.wallex_dir else ()
+            from tools.search_sources import etaamb_documents, official_documents, wallex_index_documents
+            regional = wallex_index_documents(args, args.wallex_archive)
             etaamb = (etaamb_documents(args.etaamb_catalog, args.etaamb_text_dir, args.etaamb_signed_evidence)
                       if args.etaamb_catalog.is_file() else ())
             result = append_index(args.db, chain(official_documents(args.official_publications), regional, etaamb))

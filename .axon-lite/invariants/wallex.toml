@@ -3,6 +3,51 @@ id = "wallex"
 enforced = true
 
 [[declarations]]
+id = "inv:wallex:local-publication-identity"
+rule = "A verified Wallex card without a confirmed Gazette number keeps its local identity, title and date in Lean and search."
+why = "Historical Walloon provisions need to remain discoverable without assigning another publication's number."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/wallex_local.py"
+symbol = "search_documents"
+
+[[declarations.targets]]
+file = "tools/sources/wallex_local.py"
+symbol = "generate"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "wallex_index_documents"
+
+[[declarations.proofs]]
+id = "proof:wallex:local-publication-identity"
+test = "tests.test_wallex.Catalog.test_local_publication_has_no_unverified_gazette_number"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Attach an unverified Gazette number to a Wallex-only search result."
+patch = { file = "tools/sources/wallex_local.py", symbol = "search_documents", find = '"wallex", identifier, "", "", record["date"]', replace = '"wallex", identifier, "1982000123", "", record["date"]' }
+
+[[declarations.proofs]]
+id = "proof:wallex:local-lean-identity"
+test = "tests.test_wallex.Catalog.test_local_publication_has_no_unverified_gazette_number"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Emit a Gazette number for a verified local Wallex record."
+patch = { file = "tools/sources/wallex_local.py", symbol = "generate", find = '"wallex", (1 << 128) + uid.int, 0, KIND', replace = '"wallex", (1 << 128) + uid.int, 1982000123, KIND' }
+
+[[declarations.proofs]]
+id = "proof:wallex:legacy-search-input-compatibility"
+test = "tests.test_wallex.Catalog.test_search_links_the_same_order_and_indexes_its_provisions"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Require the local Wallex snapshots when indexing older Gazette-linked caches."
+patch = { file = "tools/search_sources.py", symbol = "wallex_index_documents", find = 'any(args.wallex_dir.glob("WALLEX*.listing.html"))', replace = "True" }
+
+[[declarations]]
 id = "inv:wallex:uncapped-catalog"
 rule = "A capped Wallex date window is split into disjoint inclusive windows before its entries are counted."
 why = "The public search returns at most 100 records, including when a date window contains more."

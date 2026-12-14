@@ -7,6 +7,54 @@ from tools.sources import wallex
 
 
 class Catalog(unittest.TestCase):
+    def test_local_publication_has_no_unverified_gazette_number(self):
+        from contextlib import closing
+        import hashlib
+        import json
+        from pathlib import Path
+        import sqlite3
+        from tempfile import TemporaryDirectory
+
+        from tools.search import build_index, search
+        from tools.sources import wallex_local
+
+        uuid = str(UUID(int=42))
+        identifier = "WALLEX" + UUID(uuid).hex.upper()
+        listing = wallex.BASE + "/fr/sites/wallex/contents/acts/10/10240/1.listing.html.ajax"
+        path = "/contents/acts/10/10240/1.html"
+        url = wallex.BASE + path
+        title = "Arrêté de l'Exécutif régional wallon relatif aux cultures"
+        card = f'<div class="legal-text-status"><a href="{path}">{title}</a></div>'
+        page = (f'<meta property="og:url" content="{url}">'
+                f'<div id="title">30 décembre 1981 - {title}</div>'
+                '<div class="metadatas-container">M.B. du 15/01/1982, p. 123</div>'
+                '<div class="data-container"><p class="article-title">Art. 1er.</p>'
+                '<p class="article-paragraph">Protection des céréales.</p></div>')
+        record = dict(wallex_id=uuid, date="1981-12-30", listing=listing, url=url, title=title,
+                      listing_sha256=hashlib.sha256(card.encode()).hexdigest(),
+                      sha256=hashlib.sha256(page.encode()).hexdigest(), articles=["1"], archived=False,
+                      gazette_date="1982-01-15", gazette_page="123")
+        with TemporaryDirectory() as work:
+            root = Path(work)
+            manifest = root / "orders.json"
+            manifest.write_text(json.dumps([record]), encoding="utf-8")
+            (root / f"{identifier}.listing.html").write_text(card, encoding="utf-8")
+            (root / f"{identifier}.html").write_text(page, encoding="utf-8")
+            index = root / "search.sqlite"
+            self.assertEqual(build_index(index, wallex_local.search_documents(manifest, root)), {"wallex": 1})
+            with closing(sqlite3.connect(index)) as db:
+                hit, = search(db, identifier)
+                self.assertEqual((hit["match"], hit["numac"], hit["url"]), ("exact", "", url))
+                self.assertEqual(search(db, "1982000123"), [])
+            wallex_local.generate(manifest, root, "2026-12-14")
+            generated = (root / "BeLaw/Wallex/D/D00000.lean").read_text()
+            sid = (1 << 128) + 42
+            self.assertIn(f'def d{sid} : Doc := ⟨{sid}, 0, "Walloon government order"', generated)
+            record["date"] = "1981-12-29"
+            manifest.write_text(json.dumps([record]), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Wallex page identity"):
+                list(wallex_local.search_documents(manifest, root))
+
     def test_splits_capped_windows_and_refuses_a_capped_day(self):
         first, last = date(2026, 12, 1), date(2026, 12, 2)
         calls = []
@@ -53,9 +101,10 @@ class Catalog(unittest.TestCase):
         from pathlib import Path
         import sqlite3
         from tempfile import TemporaryDirectory
+        from types import SimpleNamespace
 
         from tools.search import build_index, search
-        from tools.search_sources import wallex_documents
+        from tools.search_sources import wallex_documents, wallex_index_documents
 
         numac = "2026004596"
         url = f"{wallex.BASE}/eli/arrete/2026/06/04/{numac}/2026/06/04"
@@ -75,7 +124,12 @@ class Catalog(unittest.TestCase):
 
             save(url)
             index = root / "search.sqlite"
-            self.assertEqual(build_index(index, wallex_documents(path, root)), {"wallex": 1})
+            args = SimpleNamespace(wallex_orders=path, wallex_dir=root, wallex_local_orders=None)
+            try:
+                counts = build_index(index, wallex_index_documents(args, None))
+            except OSError as error:
+                self.fail(f"Gazette-linked Wallex pages can be indexed on their own: {error}")
+            self.assertEqual(counts, {"wallex": 1})
             with closing(sqlite3.connect(index)) as db:
                 hit, = search(db, "code-barres bidimensionnel")
                 self.assertEqual((hit["numac"], hit["url"]), (numac, url))

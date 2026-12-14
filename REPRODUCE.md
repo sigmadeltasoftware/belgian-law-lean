@@ -198,7 +198,16 @@ python3 -m tools.sources.wallex_legacy --archive cache/iterata.tar.gz \
   --out cache/wallex-legacy-1980-2026.csv
 gzip -n -c cache/wallex-legacy-1980-2026.csv \
   > results/coverage/wallex-legacy-1980-2026.csv.gz
+python3 -m tools.sources.wallex_local --date 2026-12-14 \
+  --legacy-audit results/coverage/wallex-legacy-1980-2026.csv.gz
 ```
+
+The local Wallex generator keeps the official listing ID for each legacy
+card whose Gazette number remains unresolved. It verifies the cached listing
+and version page, saves both checksums and generates `BeLaw.Wallex`.
+The search build and `append-publications` load these records through the
+same `--wallex-dir` option as the number-matched Wallex orders. Use
+`--wallex-local-orders` to select a different local manifest.
 
 After caching the search pages below, regenerate the historical Wallex headings
 from versions that Wallex explicitly marks as no longer applicable. The Refli

@@ -11,7 +11,7 @@ import zipfile
 
 from tools.fetch import FetchError, Fetcher
 from tools.search import LABOUR_DOCKET, SearchDocument, canonical_labour_docket
-from tools.sources import codex, etaamb_catalog, gallilex, iterata, legalize, refli, wallex, wallex_legacy
+from tools.sources import codex, etaamb_catalog, gallilex, iterata, legalize, refli, wallex, wallex_legacy, wallex_local
 
 RULING = re.compile(r"^(?:arrêt(?!é)|jugement|vonnis|arrest|urteil)(?:\b|\s)", re.I)
 ECLI = re.compile(r"\bECLI:[A-Z]{2}:[A-Z0-9.]+:[0-9]{4}:[A-Z0-9.]+\b", re.I)
@@ -32,8 +32,7 @@ def local_documents(args):
         yield from codex_documents(args.codex_cache)
     if args.gallilex_cache:
         yield from gallilex_documents(args.gallilex_cache, args.archive)
-    if args.wallex_dir:
-        yield from wallex_documents(args.wallex_orders, args.wallex_dir, args.archive)
+    yield from wallex_index_documents(args, args.archive)
     yield from ruling_documents(args)
 
 
@@ -92,6 +91,16 @@ def etaamb_documents(path, text_directory=None, signed_evidence=etaamb_catalog.S
 
 WALLEX_CANONICAL = re.compile(r'<meta property="og:url" content="([^"]+)"')
 WALLEX_PARAGRAPH = re.compile(r'<p\b[^>]*class="article-(?:title|paragraph)"[^>]*>(.*?)</p>', re.S)
+
+
+def wallex_index_documents(args, archive):
+    if args.wallex_dir:
+        yield from wallex_documents(args.wallex_orders, args.wallex_dir, archive)
+        manifest = args.wallex_local_orders
+        if manifest is None and any(args.wallex_dir.glob("WALLEX*.listing.html")):
+            manifest = wallex_local.MANIFEST
+        if manifest is not None:
+            yield from wallex_local.search_documents(manifest, args.wallex_dir)
 
 
 def wallex_documents(manifest, directory, archive=None):
