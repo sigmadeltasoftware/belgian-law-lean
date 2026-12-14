@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,286 resolve to an article, 59 to a Constitutional Court disposition, and
+14,292 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 34 links to provisions explicitly marked as repealed.
-The remaining 585 relations across 293 publications retain their publication
+The remaining 579 relations across 292 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -110,6 +110,11 @@ These sources verified 18 further links.
 [Urban revitalisation decree](https://wallex.wallonie.be/contents/acts/11/11032/1.html?doc=1543) ·
 [Animal-welfare amendment](https://www.dekamer.be/FLWB/PDF/48/0879/48K0879001.pdf#page=1) ·
 [Budget-law amendment](https://www.dekamer.be/FLWB/PDF/48/0457/48K0457004.pdf#page=1)
+
+The German coordination of the Judicial Code attributes the insertion of
+Article 1016bis to Article 3 of the 20 May 1987 adultery law. This verified
+six more citations to that law.
+[Judicial Code coordination](https://etaamb.openjustice.be/fr/2017012141.html#document_text)
 
 ## Official catalog comparison
 

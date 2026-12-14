@@ -415,6 +415,14 @@
     ]
   },
   {
+    "identifier": "1987009637",
+    "url": "https://etaamb.openjustice.be/fr/2017012141.html#document_text",
+    "sha256": "c3def46a8eaa83332422fadf1bcc4939503d31fb85d6a4e648884338c0a31ac0",
+    "articles": [
+      "3"
+    ]
+  },
+  {
     "identifier": "1987009838",
     "url": "https://bib.kuleuven.be/rbib/collectie/archieven/rgen/1987-10.pdf#page=8",
     "sha256": "18f417c22032a834e19b4e83452683932fe6f91371f1b73020fbe24fc9e6ffa9",
