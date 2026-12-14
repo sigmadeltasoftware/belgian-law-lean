@@ -283,18 +283,18 @@ Justel cap limits inspection of broad categories, and its robots file disallows
 the search and Gazette PDF paths for automated clients.
 [Justel robots file](https://www.ejustice.just.fgov.be/robots.txt)
 
-The first 900 historical cards with local Wallex identifiers yielded 654
-verified Gazette matches. Of those, 59 already had searchable provisions,
-585 gained searchable provisions from Wallex, and ten Wallex pages had no
-provisions to index. The 585 include historical provisions recovered where the
-other archive carried only a repeal notice. Of the 246 remaining cards,
-241 had no exact archive match, two had no unique printed locator and three
+The first 1,400 historical cards with local Wallex identifiers yielded 986
+verified Gazette matches. Of those, 120 already had searchable provisions,
+853 gained searchable provisions from Wallex, and 13 Wallex pages had no
+provisions to index. The 853 include historical provisions recovered where the
+other archive carried only a repeal notice. Of the 414 remaining cards,
+408 had no exact archive match, three had no unique printed locator and three
 matched multiple archive entries. Seven 2026 orders also have searchable
 provisions from Wallex.
-[Historical comparison](../results/coverage/wallex-legacy-first-900.csv) ·
+[Historical comparison](../results/coverage/wallex-legacy-first-1400.csv) ·
 [Wallex search manifest](../data/wallex-search-orders.json)
 
-Lean now includes 2,953 historical article headings across 370 Walloon orders.
+Lean now includes 4,439 historical article headings across 543 Walloon orders.
 Each heading comes from a verified Wallex page that explicitly identifies the
 displayed version as no longer applicable.
 [Historical Wallex article evidence](../data/wallex-article-evidence.json) ·
@@ -343,7 +343,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 368,201 rows, including 41,365 ruling records. The
+The local index has 368,469 rows, including 41,365 ruling records. The
 Gallilex input contributes 27,765 cards, of which 13,691 have searchable
 keywords, expressions or themes. The excerpts for those cards show the
 publisher's topic metadata. The Constitutional Court's annual catalogs match
