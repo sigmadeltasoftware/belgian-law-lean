@@ -251,14 +251,15 @@ Justel cap limits inspection of broad categories, and its robots file disallows
 the search and Gazette PDF paths for automated clients.
 [Justel robots file](https://www.ejustice.just.fgov.be/robots.txt)
 
-The first 450 historical cards with local Wallex identifiers yielded 351
-verified Gazette matches. Of those, 19 already had searchable text,
-324 gained searchable provisions from Wallex, and eight Wallex pages had no
-provisions to index. The 324 include 40 orders whose archive text contains only
-a repeal marker and its annotations. The other 99 cards include 98 without an
-exact archive match and one without a unique Gazette locator. The historical
-orders join seven 2026 orders with searchable provisions from Wallex.
-[Historical comparison](../results/coverage/wallex-legacy-first-450.csv) ·
+The first 900 historical cards with local Wallex identifiers yielded 654
+verified Gazette matches. Of those, 59 already had searchable provisions,
+585 gained searchable provisions from Wallex, and ten Wallex pages had no
+provisions to index. The 585 include historical provisions recovered where the
+other archive carried only a repeal notice. Of the 246 remaining cards,
+241 had no exact archive match, two had no unique printed locator and three
+matched multiple archive entries. Seven 2026 orders also have searchable
+provisions from Wallex.
+[Historical comparison](../results/coverage/wallex-legacy-first-900.csv) ·
 [Wallex search manifest](../data/wallex-search-orders.json)
 
 Some Wallex links use `1111111111` or a zero-padded local identifier. The
@@ -304,7 +305,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 367,935 rows, including 41,365 ruling records. The
+The local index has 368,196 rows, including 41,365 ruling records. The
 Constitutional Court's annual catalogs match by judgment number, date and ECLI
 across both languages. The index searches descriptions, keywords and available
 dispositions and links to the official decisions. Of the 11,606 language records,
