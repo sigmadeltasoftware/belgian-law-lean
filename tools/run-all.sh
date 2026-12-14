@@ -17,9 +17,18 @@ mkdir -p results/codex
 python3 -m tools.generate --slice "$SLICE" --cache cache --out . --results results/codex
 if [ -d "$COPY/be" ]; then
   if [ -d justel-html ]; then echo "note: Justel comes from $COPY; justel-html/ is not used" >&2; fi
-  python3 -m tools.sources.legalize --dir "$COPY/be" --out . --results results/justel
+  if [ -f data/refli.json.gz ]; then
+    set -- --refli data/refli.json.gz
+  else
+    set --
+  fi
+  python3 -m tools.sources.legalize --dir "$COPY/be" --out . --results results/justel "$@"
 elif [ -d justel-html ]; then
   python3 -m tools.sources.justel --html-dir justel-html --date "$JUSTEL_DATE" --out . --results results/justel
+fi
+
+if [ -f data/refli.json.gz ]; then
+  python3 -m tools.sources.refli
 fi
 
 # Gallilex: from its cache only. The download is a separate step (see REPRODUCE.md).
@@ -38,6 +47,7 @@ t1=$(date +%s)
 python3 -m tools.check_counts codex .
 if [ -d BeLaw/Justel ]; then python3 -m tools.check_counts justel .; fi
 if [ -d BeLaw/Gallilex ]; then python3 -m tools.check_counts gallilex .; fi
+if [ -d BeLaw/Refli ]; then python3 -m tools.check_counts refli .; fi
 
 python3 - "$((t1 - t0))" <<'PY'
 import json, subprocess, sys

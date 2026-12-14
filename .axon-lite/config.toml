@@ -1,0 +1,15 @@
+schema_version = 2
+authority = "git"
+target_branch = "main"
+
+[ivi]
+packs_dir = ".axon-lite/invariants"
+
+[assurance]
+text_anchors = "refuse"
+
+[[assurance.commands]]
+id = "python-invariant"
+program = "python3"
+args = ["-m", "unittest", "{test}"]
+report = "unittest"

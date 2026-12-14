@@ -280,10 +280,15 @@ class Readme(unittest.TestCase):
             counts = generate.write_all(hand_snapshot(), pkg, Path(d) / "r", block=4, docs_per_module=2)
             build = {"build_seconds": 12, "cached_replies": 34, "lean_version": "4.36.0"}
             justel_counts = dict(counts, snapshot_date="2026-12-10", source_commit="8092d7344a39",
-                                 repeated_labels=3, cited_plain_lines=2)
+                                 repeated_labels=3, cited_plain_lines=2, source_copy_documents=2,
+                                 refli_documents=1, refli_restored_relations=1,
+                                 refli_restored_article_matches=1, unresolved_cited_dossiers=1)
+            refli_counts = dict(counts, mirror_index_pages=1, matched_codex_numacs=1,
+                                verified_dossiers=1, documents_with_articles=1)
             out = render_readme.render((ROOT / "tools" / "README.template.md").read_text(),
                                        render_readme.values(counts, build, {"justel": justel_counts,
-                                                                            "gallilex": dict(counts, texts_not_downloaded=0)},
+                                                                            "gallilex": dict(counts, texts_not_downloaded=0),
+                                                                            "refli": refli_counts},
                                                     {"codex": "checked", "gallilex": "checked"}))
             justel = out.split("## Justel")[1].split("\n## ")[0]
             self.assertIn("legalize-be", justel)

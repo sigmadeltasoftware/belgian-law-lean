@@ -104,3 +104,30 @@ python3 -m tools.sources.gallilex --download --cache cache/gallilex
 
 The cache keeps each page. `tools/run-all.sh` then writes the Lean data from the cache only.
 The snapshot date is the first day of the download, in `cache/gallilex/snapshot-date`.
+
+## Supplemental legislation from Lex Iterata
+
+The committed input, `data/refli.json.gz`, is an offline snapshot of the French annual indexes
+and selected detail pages from [Lex Iterata](https://refli.be/fr/lex). The index records preserve
+the publication identifier, ELI date and issuing authority. Detail records add the exact dossier
+and article labels when the page confirms the identifier and supplies a consolidated view.
+
+To regenerate the two affected Lean namespaces using the committed primary copy and supplement:
+
+```sh
+python3 -m tools.sources.legalize --refli data/refli.json.gz
+python3 -m tools.sources.refli
+python3 -m tools.check_counts justel .
+python3 -m tools.check_counts refli .
+python3 -m tools.render_readme .
+```
+
+The catalog generator uses the existing primary Justel and Codex declarations for exact
+NUMAC matching. To refresh the offline input from saved pages, name annual indexes
+`index/<category>-<year>.html` and detail pages `detail/<identifier>.html` below a cache directory.
+The source URLs are `https://refli.be/fr/lex/<category>/<year>` and
+`https://refli.be/fr/lex/<identifier>`. Then run:
+
+```sh
+python3 -m tools.sources.refli --freeze cache/refli --date YYYY-MM-DD
+```

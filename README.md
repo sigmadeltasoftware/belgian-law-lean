@@ -1,28 +1,31 @@
 <!-- Generated from tools/README.template.md by tools/render_readme.py. Edit the template. -->
 # belgian-law-lean
 
-Belgian law as Lean 4 data, from three sources:
+Belgian law as Lean 4 data:
 
 - **Justel**, the consolidated legislation of all Belgian legislators:
-  17,744 acts. That is the Constitution, the federal laws, the decrees
-  of the regions and communities, and the Brussels ordinances.
+  17,880 acts from a primary-legislation copy and verified supplements.
 - **The [Vlaamse Codex](https://codex.vlaanderen.be)**: 40,010 documents of
   Flemish law, with their typed relations, as they were on 2026-12-09.
 - **[Gallilex](https://gallilex.cfwb.be)**, the legislation of the French Community:
   27,765 normative texts, with their typed relations.
+- **[Lex Iterata](https://refli.be/fr/lex)**: 185,324 publication identifiers
+  beyond the Justel primary-legislation copy. The catalog includes federal, regional and community
+  orders and decrees.
 
 The data is the structure of each act and the references between acts. The Lean proof checker
 then proves, for each block of references, the exact list of references that point at nothing.
 
 > [!IMPORTANT]
 > **This is not an official version of Belgian law.** It is a research project built from the
-> open data of the Vlaamse Codex, on a copy of Justel and on Gallilex. It can contain errors. For
-> the authoritative text, use https://codex.vlaanderen.be, Justel, Gallilex and the Belgisch
+> open data of the Vlaamse Codex, on a copy of Justel and on Gallilex, with supplemental data
+> from Lex Iterata. For the authoritative text, use https://codex.vlaanderen.be, Justel, Gallilex and the Belgisch
 > Staatsblad.
 
 Each number on this page comes from [`results/codex/counts.json`](results/codex/counts.json),
 [`results/justel/counts.json`](results/justel/counts.json),
-[`results/gallilex/counts.json`](results/gallilex/counts.json) or
+[`results/gallilex/counts.json`](results/gallilex/counts.json),
+[`results/refli/counts.json`](results/refli/counts.json) or
 [`results/codex/build.json`](results/codex/build.json). `tools/render_readme.py` fills them in. No count is
 typed by hand.
 
@@ -153,7 +156,7 @@ Document faults of the full run: The fault was read against the source: its targ
 The Codex lists only the versions in force in its contents table. Thus an older version is not
 in the data, and the check cannot say if such a version exists.
 
-## Justel: all primary legislation
+## Justel citations and supplemental coverage
 
 [Justel](https://www.ejustice.just.fgov.be/cgi_loi/welcome.pl) is the consolidated legislation of
 the Belgisch Staatsblad. Its site disallows automated download of act pages in `robots.txt`, and
@@ -163,27 +166,28 @@ Justel acts in French, as Markdown. The data is of commit `8092d7344a399b7fd54c5
 states the licence "Licence ouverte / open data fédéral belge (CC0 par défaut)".
 The adapter is `tools/sources/legalize.py`.
 
-The copy holds the primary legislation only. Royal decrees, ministerial decrees and the orders
-of the regional governments are not in it.
+The copy contributes **17,744** acts. Verified dossier numbers from
+Lex Iterata add **136** citation targets with
+**5,724** relations, including **4,647**
+for which the displayed consolidation supplies the referenced article label.
 
-- **17,744** acts are in Lean, with 355,258 articles.
-  3,263 article headings repeat a label of the same act; the first one counts.
+- The combined Justel namespace holds 361,595 article nodes.
+  3,263 article headings repeat a label of the same act. The first one counts.
 - A Justel act has one machine-readable reference: the amendment note, for example
   `<L 2003-01-23/42, art. 62, …>`. It cites an act by its dossier number and one article of that
   act. Each note gives one relation.
-- **134,843** relations point at an act of the copy. The kernel checked them in
-  2,028 theorems.
-- 14,984 relations point at an act that is not in the copy,
-  for example a royal decree, a ministerial decree or an order of a regional government. They
-  are not in Lean and are not checked.
+- **140,567** relations have a target document. The kernel checked them in
+  2,112 theorems.
+- 9,260 relations still lack target data across
+  2,019 cited dossiers. They are counted separately from the checked relations.
 - 1,257 references name an act and no article, for example
   `<Voir CN : 1947-08-29/30>`. They are not relations.
 
 | Class | Relations |
 |---|---:|
 | Target act is not in the index | **0** |
-| Target act has no article in the copy | 661 |
-| No such article in the target act | **1,538** |
+| Target act has no imported article structure | 1,731 |
+| No such article in the target act | **1,545** |
 
 **Most entries of "no such article" are not errors in the law.** Justel shows an amending act
 without its amending articles: those articles are in the text of the act that they changed. A
@@ -247,12 +251,31 @@ project does not link the two.
    [`BeLaw/Basic.lean`](BeLaw/Basic.lean). The kernel reads each claimed position and compares.
    One wrong position, or a list with one entry too many or too few, fails the build.
 
-`lake build` checks all theorems: 438 for the Codex, 2,028 for Justel
+`lake build` checks all theorems: 438 for the Codex, 2,112 for Justel
 and 218 for Gallilex. The Justel and Gallilex data follow the same steps from
 their adapters on. Core Lean 4.36.0 only: no Mathlib, no
 `native_decide`, no `sorry`, no axioms. `tools/check_lean_source.py` enforces this.
 `tools/check_counts.py` compares the number of relations in the Lean text with `counts.json`
 and with the number that the source states.
+
+## Lex Iterata publication catalog
+
+`BeLaw.Refli` includes the publication identifier, act date and a category derived from the
+mirror index title and issuing authority. This snapshot covers 227 French
+annual index pages, dated 2026-12-14 in the repository. Its
+[category counts](results/refli/counts.json) include federal royal and ministerial decrees and
+Walloon, Brussels and German-speaking Community orders. The catalog also includes
+24,431 identifiers with exact numeric NUMAC matches in
+[the Codex crosswalk](results/refli/codex_links.csv.gz). A crosswalk row includes the Justel
+dossier when the mirror confirms it.
+
+The [frozen inputs](data/refli.json.gz) record the index pages and the original publication
+identifiers. The mirror pages provide exact dossier evidence for 464
+catalog records and article labels for 381. In this source
+`inForce = false` means the import does not assert current force. For alphanumeric identifiers,
+`sid = 10^17 + base36(identifier)` and the numeric-only `numac` field is zero.
+Catalog entries count publication identifiers, including separately indexed translations or
+corrections where the mirror lists them.
 
 ## Limits
 
@@ -261,15 +284,15 @@ and with the number that the source states.
   [`slice/codex-slice.json`](slice/codex-slice.json), and only for versions in force.
   A relation from an article to an article is thus in the data only for the documents of
   the `deep` list.
-- **Primary legislation only for Justel.** The copy has no royal decrees, ministerial decrees
-  or orders of a regional government. Those are only in Justel itself, whose site disallows an
-  automated download.
+- **Partial Justel coverage.** The primary copy, mirror indexes and confirmed dossier evidence
+  have different scopes. The annual indexes give no official Justel total and mostly supply
+  metadata. Remaining citation gaps need a matching dossier and, for article checks, article data.
 - **Languages.** The Codex data is Dutch. The Justel and Gallilex data is French.
 - **No articles for Gallilex.** Its text is a PDF; only the acts and their relations are in Lean.
-- **Missing secondary legislation.** The orders of the Walloon, Brussels and German-speaking
-  governments are not in the data. Wallex, the Walloon database, has no public list of its acts.
-- **No link between the sources.** A Flemish decree is in both sources, with two ids.
-- **No history.** The data holds the versions in force on the snapshot date.
+- **Regional completeness.** The mirror provides regional secondary legislation at catalog level.
+  Completeness against Wallex or the other official catalogs remains unverified.
+- **Source-local IDs.** The Codex crosswalk uses exact NUMAC matches. Gallilex uses its own IDs.
+- **No version history.** The datasets provide snapshots of the source views.
 - **No mirror check.** The two sides of a relation are one source record, so a check that each
   relation has its inverse proves nothing. In the first slice, each relation id that was downloaded
   from both sides is the same record with host and target exchanged.
@@ -281,6 +304,7 @@ and with the number that the source states.
 
 - **Data:** Vlaamse Codex open data API, `https://codex.opendata.api.vlaanderen.be/api`. The
   licence of this API is not verified. Do not publish the generated data before that is clear.
+- **Lex Iterata:** public French ELI indexes and act pages at https://refli.be/fr/lex.
 - **Justel:** the `legalize-be` copy, https://github.com/legalize-dev/legalize-be. A third
   party made the copy from Justel. Justel is not an official version of the law.
 - **Gallilex:** https://gallilex.cfwb.be, downloaded at one request for each 10 seconds.
@@ -289,8 +313,8 @@ and with the number that the source states.
 ## Reproduce
 
 `tools/run-all.sh` runs the full pipeline. The Codex cache holds 121,616 replies. Each one
-is one request, at one request for each second. `lake build` from a clean state took
-363 seconds.
+is one request, at one request for each second. The recorded clean build before the
+Lex Iterata supplement took 363 seconds.
 Details: [REPRODUCE.md](REPRODUCE.md).
 
 ## Related work

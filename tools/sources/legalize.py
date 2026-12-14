@@ -12,6 +12,7 @@ dossier number is 2003-01-23/42. Each note gives one article relation.
 Usage: python3 -m tools.sources.legalize --dir cache/legalize-be/be --date 2026-12-09 --out . --results results/justel
 """
 import argparse
+from collections import Counter
 import re
 import subprocess
 import sys
@@ -167,7 +168,7 @@ def cited_plain_lines(snap: Snapshot, md_dir: Path) -> int:
     """The number of citations into an act of the copy whose article is missing, but whose label
     is on a plain `Article` line of that act. These entries of `art_faults` can come from the copy."""
     misses = [r for r in snap.art_rels if r.art == 0 and r.nr and r.target < 10_000_000_000]
-    with_data = {d.sid for d in snap.documents}
+    with_data = {d.sid for d in snap.documents if d.source == SOURCE}
     plain = {sid: plain_labels((Path(md_dir) / f"{sid}.md").read_text(encoding="utf-8"))
              for sid in {r.target for r in misses} if sid in with_data}
     return sum(1 for r in misses if r.nr in plain.get(r.target, ()))
@@ -191,10 +192,12 @@ def copy_commit(copy: Path):
 
 def main(argv=None) -> int:
     from tools import generate
+    from tools.sources import refli
     ap = argparse.ArgumentParser()
     ap.add_argument("--dir", default="cache/legalize-be/be")
     ap.add_argument("--date", help="the snapshot date, YYYY-MM-DD; default: the date of the commit of the copy")
     ap.add_argument("--out", default=".")
+    ap.add_argument("--refli", type=Path, help="frozen Refli catalog with verified dossier evidence")
     ap.add_argument("--results", default="results/justel")
     a = ap.parse_args(argv)
     found = copy_commit(Path(a.dir).parent)
@@ -208,10 +211,30 @@ def main(argv=None) -> int:
     except LegalizeError as e:
         print(f"error: {e}", file=sys.stderr)
         return 1
+    base = snap
+    if a.refli:
+        evidence_date, _, entries = refli.read_snapshot(a.refli)
+        snap = refli.attach_evidence(base, entries)
+    coverage = {
+        "source_copy_documents": len(base.documents),
+        "refli_documents": len(snap.documents) - len(base.documents),
+        "refli_restored_relations": base.not_fetched - snap.not_fetched,
+        "unresolved_cited_dossiers": len({r.target for r in snap.art_rels if r.target >= 10**10}
+                                       - {doc.sid for doc in snap.documents}),
+    }
+    if a.refli:
+        recovered = [after for before, after in zip(base.art_rels, snap.art_rels)
+                     if before.target != after.target]
+        coverage.update({
+            "refli_snapshot_date": evidence_date,
+            "refli_restored_article_matches": sum(bool(r.art) for r in recovered),
+            "refli_restored_relations_by_cited_kind": dict(sorted(Counter(r.rtype_name for r in recovered).items())),
+        })
     counts = generate.write_all(snap, Path(a.out), Path(a.results),
                                 extra={"source_copy": "legalize-be", "source_commit": commit,
                                        "repeated_labels": repeated_labels(snap),
-                                       "cited_plain_lines": cited_plain_lines(snap, Path(a.dir))})
+                                       "cited_plain_lines": cited_plain_lines(snap, Path(a.dir)),
+                                       **coverage})
     print({k: v for k, v in counts.items() if k != "relation_types"}, file=sys.stderr)
     return 0
 
