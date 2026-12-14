@@ -158,6 +158,14 @@
     ]
   },
   {
+    "identifier": "1983003303",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1983/03/31/27754.pdf#page=3",
+    "sha256": "336455b73dbd6b4a37b373110144bd309e640b8c0fefaf39371896ff5701f2d7",
+    "articles": [
+      "2"
+    ]
+  },
+  {
     "identifier": "1983021112",
     "url": "https://wallex.wallonie.be/files/pdfs/15/1218_Loi_organisant_les_relations_entre_les_autorit%C3%A9s_publiques_et_les_syndicats_des_agents_relevant_de_ces_autorit%C3%A9s_01-12-1984-01-07-2004.pdf#page=3",
     "sha256": "b5e5647567e660626af9497f99f25d18405309f433f4bcceabd6d316f569c711",
@@ -457,6 +465,14 @@
   },
   {
     "identifier": "1986021173",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1986/10/18/23159.pdf#page=4",
+    "sha256": "0206d6e479b3922439f1daba32eff27ea1330fb3c7787ca907348fe77a415b4a",
+    "articles": [
+      "9"
+    ]
+  },
+  {
+    "identifier": "1986021173",
     "url": "https://bib.kuleuven.be/rbib/collectie/archieven/boeken/ucl-contrattravailloi-1989.pdf#page=362",
     "sha256": "85b66aea02810f62b259a2474893f3d245b20bc9d589f0112f4573a104c67ff6",
     "articles": [
@@ -612,6 +628,18 @@
       "11",
       "12",
       "13"
+    ]
+  },
+  {
+    "identifier": "1987021244",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/01/23/23488.pdf#page=4",
+    "sha256": "37d94b340aa2217ea2631a6e1c1d493b645c2480f18e360bd2aebe74233b53f5",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
     ]
   },
   {
@@ -1055,6 +1083,23 @@
     ]
   },
   {
+    "identifier": "1990028073",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/09/04/427.pdf#page=1",
+    "sha256": "af5548a4f2d765060c11df0a31cddbc5d7c23836539f4e38071e275bae98aa77",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1990029557",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/05/19/10077.pdf#page=1",
+    "sha256": "03cf07a25ffa8d315f80d1c8d9650bc9829a5b9347edf9868367a836e6fae40d",
+    "articles": [
+      "1"
+    ]
+  },
+  {
     "identifier": "1990029750",
     "url": "https://docs.vlaamsparlement.be/files/pfile?id=1030134#page=1",
     "sha256": "01dd81e7a8caf1a3dcaaaf20956a44cee9938300d6488324c7c9d1a5151fc320",
@@ -1127,6 +1172,18 @@
       "10",
       "11",
       "13"
+    ]
+  },
+  {
+    "identifier": "1991003452",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/08/20/10705.pdf#page=1",
+    "sha256": "0515cce1c26c741d99567f74c646b1f71412ff91906f8578e929e00f267ac445",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
     ]
   },
   {
@@ -1393,6 +1450,14 @@
       "51",
       "54",
       "58"
+    ]
+  },
+  {
+    "identifier": "1992010369",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/12/31/10766.pdf#page=1",
+    "sha256": "86e818daa4fc0c3ce8f2af8b3d7b0fc0c5b1f042164bea322a8ad2d0488f92fe",
+    "articles": [
+      "1"
     ]
   },
   {
@@ -1710,6 +1775,18 @@
     ]
   },
   {
+    "identifier": "1993011131",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/04/24/3176.pdf#page=1",
+    "sha256": "a005e7e938c72b6f0c770c8cc7bae825e73fc5d17c6b70b091a54d385b4d2770",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
     "identifier": "1993016108",
     "url": "https://www.dekamer.be/FLWB/PDF/48/0879/48K0879001.pdf#page=1",
     "sha256": "bf0e7019f215fff577035849054a5b20fd567a5b9ba337c84b0d612ab0fd6257",
@@ -1912,6 +1989,28 @@
       "7",
       "8",
       "10"
+    ]
+  },
+  {
+    "identifier": "1994027599",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/01/11/467.pdf#page=1",
+    "sha256": "f2b041af447ea4dd34566af572def1639c6586765b70a1eb1ac7befbf18e7981",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ]
+  },
+  {
+    "identifier": "1994035002",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/02/02/14913.pdf#page=1",
+    "sha256": "94b9e07b8eda91562a2a06d5ae59129c41a5164ae758d9382c837d7f6bc4a168",
+    "articles": [
+      "2",
+      "3",
+      "4",
+      "5"
     ]
   },
   {

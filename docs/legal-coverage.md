@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,359 resolve to an article, 59 to a Constitutional Court disposition, and
+14,407 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 41 links to provisions marked as historical because they were repealed or annulled.
-The remaining 512 relations across 276 publications retain their publication
+The remaining 464 relations across 266 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -141,6 +141,13 @@ family allowances verified a further 16 citations.
 [Overtime](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1983/12/15/28481.pdf#page=13) ·
 [Employment contracts](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1984/01/21/28675.pdf#page=5) ·
 [Family allowances](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1984/01/13/28657.pdf#page=6)
+
+Ten original Gazette scans verified 48 more citations. They include amendments
+on customs, guaranteed pay during sickness, commercial registers, German-speaking
+Community broadcasting and Walloon land planning.
+[Customs amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1983/03/31/27754.pdf#page=3) ·
+[German-speaking Community decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/05/19/10077.pdf#page=1) ·
+[Walloon land-planning decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/01/11/467.pdf#page=1)
 
 ## Official catalog comparison
 
