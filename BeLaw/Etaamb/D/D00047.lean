@@ -3,6 +3,21 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2008002028 : Doc := ⟨2008002028, 2008002028, "Federal ministerial decree", "2008-02-28", true, false, false,
+  .leaf⟩
+
+def d2008002039 : Doc := ⟨2008002039, 2008002039, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2008002047 : Doc := ⟨2008002047, 2008002047, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2008002052 : Doc := ⟨2008002052, 2008002052, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2008002055 : Doc := ⟨2008002055, 2008002055, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d2008002058 : Doc := ⟨2008002058, 2008002058, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -114,8 +129,8 @@ def d2008002167 : Doc := ⟨2008002167, 2008002167, "Gazette publication", "", f
 def d2008002168 : Doc := ⟨2008002168, 2008002168, "Royal decree", "2008-12-16", true, false, false,
   .leaf⟩
 
-def d2008003015 : Doc := ⟨2008003015, 2008003015, "Royal decree", "2007-12-19", true, false, false,
-  .leaf⟩
+def d2008003015 : Doc := ⟨2008003015, 2008003015, "Royal decree", "2007-12-19", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2008003017 : Doc := ⟨2008003017, 2008003017, "Federal ministerial decree", "2008-01-10", true, false, false,
   .leaf⟩
@@ -1486,21 +1501,6 @@ def d2008009598 : Doc := ⟨2008009598, 2008009598, "Gazette publication", "", f
   .leaf⟩
 
 def d2008009599 : Doc := ⟨2008009599, 2008009599, "Federal ministerial decree", "2008-06-30", true, false, false,
-  .leaf⟩
-
-def d2008009600 : Doc := ⟨2008009600, 2008009600, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2008009601 : Doc := ⟨2008009601, 2008009601, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2008009602 : Doc := ⟨2008009602, 2008009602, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2008009609 : Doc := ⟨2008009609, 2008009609, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2008009611 : Doc := ⟨2008009611, 2008009611, "Gazette publication", "", false, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D
