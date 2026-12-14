@@ -207,6 +207,16 @@ class Load(unittest.TestCase):
         self.assertEqual([r.rtype for r in s.doc_rels if r.rid == 1099999], [1])
         self.assertEqual((s.source_doc_rels, s.self_mirrors), (5, 1))
 
+    def test_exact_repeat_of_a_self_relation_is_not_a_mirror(self):
+        replies = replies_for_load()
+        rels = fx("docrels_1018092.json")
+        own = dict(rels["ResultatenLijst"][0], WetgevingDocumentId=1018092, Id=1099999)
+        rels["ResultatenLijst"] = rels["ResultatenLijst"] + [own, dict(own)]
+        rels["TotaalAantal"] = len(rels["ResultatenLijst"])
+        replies[f"{B}/WetgevingDocument/1018092/DocumentRelaties?take=500&skip=0"] = rels
+        s = codex.load(FakeFetcher(replies), [1018092], [])
+        self.assertEqual((s.source_doc_rels, s.self_mirrors), (5, 0), "a page overlap must still fail the guard")
+
     def test_other_repeat_is_not_a_mirror(self):
         replies = replies_for_load()
         doubled = fx("docrels_1018092.json")
