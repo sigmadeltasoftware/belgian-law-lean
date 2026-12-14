@@ -5,15 +5,22 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,636 resolve to an article, nine to complete article ranges, 59 to a
+14,662 resolve to an article, nine to complete article ranges, 59 to a
 Constitutional Court disposition, and 54 to the passage announcing adjusted
 amounts in one of ten Gazette notices.
 The article total includes 48 links to provisions marked as historical because they were repealed or annulled.
-The remaining 226 relations across 180 publications retain their publication
+The remaining 200 relations across 170 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
 [Justel counts](../results/justel/counts.json)
+
+A contemporary legal reprint identifies Articles 1, 3 and 7 of the
+14 December 1984 royal decree on employment-contract remuneration. The
+reprint names the same Gazette edition as the Conseil d'État catalogue and
+resolves five references from the employment-contract law.
+[KU Leuven's digitized reprint](https://bib.kuleuven.be/rbib/collectie/archieven/rnb/1985-2744.pdf#page=16) ·
+[Conseil d'État catalogue entry](http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=59384&lang=fr)
 
 [The verified article ranges](../results/justel/article_ranges.csv.gz) record
 each numbered article in order. Lean checks the heading at every recorded

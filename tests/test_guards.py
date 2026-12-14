@@ -298,6 +298,10 @@ class Readme(unittest.TestCase):
             self.assertIn("amending articles", justel, "the README explains the art_faults class of Justel")
             self.assertIn("plain line", justel, "the README names the entries that come from the copy")
             self.assertIn("0 restored relations still awaiting a verified provision", justel)
+            self.assertIn("**0** to an article range", justel)
+            with_range = dict(justel_counts, refli_restored_relations=2, refli_restored_article_ranges=1)
+            range_values = render_readme.values(counts, build, {"justel": with_range})
+            self.assertEqual(range_values["justel_refli_unmatched_article_relations"], 0)
             self.assertNotIn("cannot tell", justel)
             gallilex = out.split("## Gallilex")[1].split("\n## ")[0]
             self.assertIn("10 seconds", gallilex)

@@ -442,7 +442,7 @@ patch = { file = "tools/sources/refli.py", symbol = "Entry.document", find = 'or
 
 [[declarations]]
 id = "inv:refli:article-coverage-report"
-rule = "A README generated from earlier counts derives the remaining article citations from the restored and matched totals."
+rule = "A README generated from earlier counts derives the remaining citations from every available provision match type, including article ranges."
 why = "A new report field must agree with the underlying counts in earlier snapshots."
 category = "behavioral"
 
@@ -458,6 +458,15 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Report a missing citation when all restored relations match."
 patch = { file = "tools/render_readme.py", symbol = "values", find = 'out["justel_refli_restored_relations"] - out["justel_refli_restored_article_matches"]', replace = 'out["justel_refli_restored_relations"]' }
+
+[[declarations.proofs]]
+id = "proof:refli:article-range-coverage-report"
+test = "tests.test_guards.Readme.test_template_renders_with_generated_counts"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Count verified ranges as unresolved when rendering an earlier snapshot."
+patch = { file = "tools/render_readme.py", symbol = "values", find = "- dispositions - notices - ranges", replace = "- dispositions - notices" }
 
 [[declarations]]
 id = "inv:refli:reversed-citation-prose"

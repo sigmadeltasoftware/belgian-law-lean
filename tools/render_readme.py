@@ -41,7 +41,9 @@ def values(counts: dict, build: dict, extra: dict = None, hand_checks: dict = No
     if "justel_refli_restored_relations" in out and "justel_refli_restored_article_matches" in out:
         dispositions = out.setdefault("justel_refli_restored_disposition_matches", 0)
         notices = out.setdefault("justel_refli_restored_notice_matches", 0)
-        unresolved = out["justel_refli_restored_relations"] - out["justel_refli_restored_article_matches"] - dispositions - notices
+        ranges = out.setdefault("justel_refli_restored_article_ranges", 0)
+        unresolved = (out["justel_refli_restored_relations"] - out["justel_refli_restored_article_matches"]
+                      - dispositions - notices - ranges)
         out.setdefault("justel_refli_unmatched_article_relations", unresolved)
     names = {"doc": "document", "ver": "article version", "art": "article"}
     rows = [f"| {names[kind.split('_')[0]]} | {names[kind.split('_')[1]]} | {tid} | {t['name']} | {t['count']:,} |"

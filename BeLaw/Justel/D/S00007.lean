@@ -109,8 +109,8 @@ def d1993003909 : Doc := ⟨1993003909, 1993003909, "Law", "1993-12-27", false, 
 def d1993009107 : Doc := ⟨1993009107, 1993009107, "Law", "1993-01-14", false, true, false,
   .node (.node (.node .leaf ⟨"article", "6", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "10", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "11", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "15", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d1993009653 : Doc := ⟨1993009653, 1993009653, "Law", "1993-06-16", false, false, false,
-  .leaf⟩
+def d1993009653 : Doc := ⟨1993009653, 1993009653, "Law", "1993-06-16", false, true, false,
+  .node .leaf ⟨"article", "unique", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1993009677 : Doc := ⟨1993009677, 1993009677, "Law", "1993-07-15", false, false, false,
   .leaf⟩
