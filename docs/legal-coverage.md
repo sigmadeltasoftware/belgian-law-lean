@@ -5,11 +5,11 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,721 resolve to an article, nine to complete article ranges, 59 to a
+14,740 resolve to an article, nine to complete article ranges, 59 to a
 Constitutional Court disposition, and 54 to the passage announcing adjusted
 amounts in one of ten Gazette notices.
 The article total includes 50 links to provisions marked as historical because they were repealed or annulled.
-The remaining 141 relations across 121 publications retain their publication
+The remaining 122 relations across 102 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -26,6 +26,11 @@ made the quoted amendments. The Flemish subsidy decree and the architects
 royal decree were verified against the adopted text and the official German
 translation, respectively. [Adopted Flemish decree](https://docs.vlaamsparlement.be/files/pfile?id=1035985#page=1) ·
 [Architects decree translation](https://etaamb.openjustice.be/fr/arrete-royal-du-03-juin-1998_n1998000329.html#document_text)
+
+Original Gazette scans verified another 18 citations from 1989–1992. The
+1995 Flemish budget decree independently confirms that Article 105 of the
+25 June 1992 decree amended the real-estate fund provisions in the 1990
+budget decree. [1995 Flemish budget decree](https://refli.be/fr/lex/1996035111)
 
 A contemporary legal reprint identifies Articles 1, 3 and 7 of the
 14 December 1984 royal decree on employment-contract remuneration. The

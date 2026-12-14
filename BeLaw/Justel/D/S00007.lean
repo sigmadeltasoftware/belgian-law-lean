@@ -6,9 +6,6 @@ open BeLaw
 def d1992016031 : Doc := ⟨1992016031, 1992016031, "Order", "1992-02-17", false, false, false,
   .leaf⟩
 
-def d1992022216 : Doc := ⟨1992022216, 1992022216, "Order", "1992-06-05", false, false, false,
-  .leaf⟩
-
 def d1992025013 : Doc := ⟨1992025013, 1992025013, "Order", "1992-01-09", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
@@ -28,8 +25,8 @@ def d1992025228 : Doc := ⟨1992025228, 1992025228, "Law", "1992-09-02", false, 
 def d1992025256 : Doc := ⟨1992025256, 1992025256, "Law", "1992-08-05", false, true, false,
   .node .leaf ⟨"article", "unique", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d1992027288 : Doc := ⟨1992027288, 1992027288, "Wallonia decree", "1992-06-04", false, false, false,
-  .leaf⟩
+def d1992027288 : Doc := ⟨1992027288, 1992027288, "Wallonia decree", "1992-06-04", false, true, false,
+  .node .leaf ⟨"article", "unique", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1992027339 : Doc := ⟨1992027339, 1992027339, "Wallonia order", "1992-06-18", false, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
@@ -64,11 +61,11 @@ def d1992035609 : Doc := ⟨1992035609, 1992035609, "Flanders decree", "1992-07-
 def d1992035725 : Doc := ⟨1992035725, 1992035725, "Flanders decree", "1992-05-20", false, false, false,
   .leaf⟩
 
-def d1992035779 : Doc := ⟨1992035779, 1992035779, "Flanders decree", "1992-07-01", false, false, false,
-  .leaf⟩
+def d1992035779 : Doc := ⟨1992035779, 1992035779, "Flanders decree", "1992-07-01", false, true, false,
+  .node .leaf ⟨"article", "2", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d1992036002 : Doc := ⟨1992036002, 1992036002, "Flanders order", "1992-07-31", false, false, false,
-  .leaf⟩
+def d1992036002 : Doc := ⟨1992036002, 1992036002, "Flanders order", "1992-07-31", false, true, false,
+  .node .leaf ⟨"article", "12", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1992933102 : Doc := ⟨1992933102, 1992933102, "German-speaking Community decree", "1992-06-29", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
@@ -156,5 +153,8 @@ def d1993022380 : Doc := ⟨1993022380, 1993022380, "Order", "1993-09-09", false
 
 def d1993022460 : Doc := ⟨1993022460, 1993022460, "Order", "1992-12-17", false, false, false,
   .leaf⟩
+
+def d1993027237 : Doc := ⟨1993027237, 1993027237, "Wallonia decree", "1993-05-06", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 5, 0, true, [], 0⟩ .leaf)⟩
 
 end BeLaw.Justel.D

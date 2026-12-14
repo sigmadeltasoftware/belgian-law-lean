@@ -50,7 +50,7 @@ import BeLaw.Justel.D.S00011
 import BeLaw.Justel.D.S00012
 import BeLaw.Justel.D.S00013
 import BeLaw.Justel.D.S00031
-import BeLaw.Justel.D.S00042
+import BeLaw.Justel.D.S00041
 import BeLaw.Justel.Index
 namespace BeLaw.Justel.C.C00189
 open BeLaw BeLaw.Justel

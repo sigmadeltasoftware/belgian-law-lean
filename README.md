@@ -4,7 +4,7 @@
 Belgian law as Lean 4 data:
 
 - **Justel**, the consolidated legislation of all Belgian legislators:
-  19,848 acts from a primary-legislation copy and verified supplements.
+  19,847 acts from a primary-legislation copy and verified supplements.
 - **The [Vlaamse Codex](https://codex.vlaanderen.be)**: 40,010 documents of
   Flemish law, with their typed relations, as they were on 2026-12-09.
 - **[Gallilex](https://gallilex.cfwb.be)**, the legislation of the French Community:
@@ -167,22 +167,22 @@ states the licence "Licence ouverte / open data fédéral belge (CC0 par défaut
 The adapter is `tools/sources/legalize.py`.
 
 The copy contributes **17,744** acts. Verified dossiers from
-Lex Iterata and reviewed official sources add **2,104** citation targets with
+Lex Iterata and reviewed official sources add **2,103** citation targets with
 **14,984** relations. Verified locators resolve
-**14,721** to an article,
+**14,740** to an article,
 **9** to an article range,
 **59** to a judgment disposition and
 **54** to a Gazette notice passage. Reviewed corrections account
-for 572 restored relations and preserve the original citation
+for 573 restored relations and preserve the original citation
 kind. Each correction records its source in [the dossier corrections](data/justel-dossier-corrections.json).
 Additional headings are recorded with their source and checksum in the
 [article evidence](data/justel-article-evidence.json).
 The [article range report](results/justel/article_ranges.csv.gz) lists each
 verified member of a range.
 The [unmatched citations](results/justel/unmatched_articles.csv.gz) list the
-141 restored relations still awaiting a verified provision.
+122 restored relations still awaiting a verified provision.
 
-- The combined Justel namespace holds 380,094 article nodes.
+- The combined Justel namespace holds 380,112 article nodes.
   3,263 article headings repeat a label of the same act. The first one counts.
 - A Justel act has one machine-readable reference: the amendment note, for example
   `<L 2003-01-23/42, art. 62, …>`. It cites an act by its dossier number and one article of that
@@ -199,7 +199,7 @@ The [unmatched citations](results/justel/unmatched_articles.csv.gz) list the
 | Class | Relations |
 |---|---:|
 | Target act is not in the index | **0** |
-| Target act has no imported article structure | 788 |
+| Target act has no imported article structure | 769 |
 | No such article in the target act | **1,561** |
 
 **Most entries of "no such article" are not errors in the law.** Justel shows an amending act

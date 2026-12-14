@@ -1367,5 +1367,15 @@
       "https://github.com/legalize-dev/legalize-be/blob/8092d7344a399b7fd54c5c2df4910c089addcf10/be/1997014079.md"
     ],
     "reason": "The published Article 23 changes the expiry date of the TGV financing law powers to 30 June 1999, exactly as the consolidation says."
+  },
+  {
+    "dossier": "1992-06-05/31",
+    "kind": "DCFL",
+    "identifier": "1992035738",
+    "evidence": [
+      "https://refli.be/fr/lex/1996035111",
+      "https://github.com/legalize-dev/legalize-be/blob/8092d7344a399b7fd54c5c2df4910c089addcf10/be/1992035738.md"
+    ],
+    "reason": "Article 105 of the 25 June 1992 Flemish budget measures amends Article 19, sections 2 and 3 of the 21 December 1990 decree. The later 22 November 1995 budget decree independently states that date and article for both paragraphs."
   }
 ]
