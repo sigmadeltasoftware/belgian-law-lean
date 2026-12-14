@@ -147,3 +147,49 @@ python3 -m tools.sources.refli --archive cache/iterata.tar.gz \
 
 The archive is read as a stream. The recorded SHA-256 appears in `results/refli/counts.json`
 and in the frozen snapshot.
+
+## Local search index
+
+The search index reads source files and caches without changing the Lean corpus.
+Use the pinned Iterata archive described above, the Justel Markdown clone and the
+Codex and Gallilex caches. The optional court catalogs are the Constitutional
+Court's recent public judgment metadata. Download each annual list once per
+language and keep it in the local cache.
+
+```sh
+for lang in fr nl; do
+  for year in 2025 2026; do
+    curl -fsSL "https://${lang}.const-court.be/api/v2/juris/judgments?lang=$lang&flat=1&year=$year" \
+      -o "cache/search-court-$lang-$year.json"
+  done
+done
+
+python3 -m tools.search build \
+  --archive cache/iterata.tar.gz \
+  --justel-dir cache/legalize-be/be --codex-cache cache --gallilex-cache cache/gallilex \
+  --court-catalog cache/search-court-fr-2025.json --court-catalog cache/search-court-nl-2025.json \
+  --court-catalog cache/search-court-fr-2026.json --court-catalog cache/search-court-nl-2026.json
+```
+
+The SQLite index supports exact identifiers and BM25 keyword search immediately.
+For hybrid topic search, use a Python environment that supports ONNX Runtime,
+download the checksum-pinned multilingual E5 model, and build vectors once.
+
+```sh
+uv venv --python 3.13 cache/search-venv
+uv pip install --python cache/search-venv/bin/python -r tools/requirements-search.txt
+cache/search-venv/bin/python -m tools.search model
+cache/search-venv/bin/python -m tools.search embed
+cache/search-venv/bin/python -m tools.search status
+cache/search-venv/bin/python -m tools.search query "energy contract cancellation" --limit 5
+```
+
+Search uses available Markdown body text from Justel and Lex Iterata, Codex
+titles and headings, Gallilex titles, and Constitutional Court descriptions,
+keywords and available dispositions. The Court results link to the judgment
+and its PDF. This is coverage of the selected Court catalogs and the rulings
+found in the Gazette archive. Keyword search covers the indexed text, while
+embedding search ranks titles and court keywords across languages. Use
+`--source`, `--language` or `--kind Ruling` to narrow results.
+`--mode keyword` and `--mode semantic` select one ranking method.
+Rebuild the vectors after replacing the SQLite index.

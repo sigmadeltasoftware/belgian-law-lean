@@ -87,3 +87,12 @@ class Coverage(unittest.TestCase):
             path.write_text(json.dumps([row]))
             with self.assertRaisesRegex(ValueError, "official dossier"):
                 refli.read_corrections(path)
+
+            row["justel_record"]["dossier"] = "2006-10-23/39"
+            path.write_text(json.dumps([row]))
+            corrections, documents = refli.read_corrections(path)
+            self.assertEqual(documents[0].articles, ("1", "2"))
+            original = (legalize.dossier_code("2006-10-23/38"), "CN")
+            verified = (legalize.dossier_code("2006-10-23/39"), "CN")
+            self.assertEqual(corrections, {original: documents[0].sid})
+            self.assertNotIn(verified, corrections)

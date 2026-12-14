@@ -1,0 +1,220 @@
+"""Build and query the local Belgian legal search index."""
+import argparse
+from collections import Counter
+from dataclasses import astuple, dataclass
+import json
+from pathlib import Path
+import re
+import sqlite3
+import sys
+import tempfile
+from uuid import uuid4
+
+DEFAULT_INDEX = Path("cache/search.sqlite")
+DEFAULT_MODEL = Path("cache/search-model")
+KINDS = ("Legislation", "Ruling", "Gazette notice", "Other")
+EXACT = re.compile(r"(?:[0-9]{4}[0-9A-Z]{6}|[0-9]{4}-[0-9]{2}-[0-9]{2}/[0-9A-Z]+|[0-9]+(?:/[0-9]{4})?|ECLI:[A-Z0-9:.]+)")
+STOP_WORDS = set("""a an and are as at by for from in is of on or the to with
+                       au aux dans de des du en et la le les ou par pour sur un une
+                       aan de den een en het in met naar of op te tot uit van voor""".split())
+SCHEMA = """
+CREATE TABLE metadata (name TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE documents (
+    source TEXT NOT NULL, identifier TEXT NOT NULL, numac TEXT NOT NULL, dossier TEXT NOT NULL,
+    date TEXT NOT NULL, kind TEXT NOT NULL, language TEXT NOT NULL, title TEXT NOT NULL,
+    url TEXT NOT NULL, document_type TEXT NOT NULL, ecli TEXT NOT NULL,
+    UNIQUE (source, identifier, language)
+);
+CREATE INDEX documents_numac ON documents(numac);
+CREATE INDEX documents_dossier ON documents(dossier);
+CREATE INDEX documents_identifier ON documents(identifier);
+CREATE INDEX documents_ecli ON documents(ecli);
+CREATE VIRTUAL TABLE document_text USING fts5(title, body, tokenize='unicode61 remove_diacritics 2');
+"""
+
+
+@dataclass(frozen=True)
+class SearchDocument:
+    source: str
+    identifier: str
+    numac: str
+    dossier: str
+    date: str
+    kind: str
+    language: str
+    title: str
+    url: str
+    body: str
+    document_type: str = ""
+    ecli: str = ""
+
+
+def build_index(path, documents):
+    """Build on the same filesystem and publish only a complete index."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    counts = Counter()
+    with tempfile.TemporaryDirectory(dir=path.parent, prefix=".search-") as directory:
+        temporary = Path(directory) / "index.sqlite"
+        with sqlite3.connect(temporary) as connection:
+            connection.executescript(SCHEMA)
+            for doc in documents:
+                metadata = astuple(doc)[:9] + (doc.document_type, doc.ecli)
+                rowid = connection.execute(
+                    "INSERT INTO documents VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", metadata
+                ).lastrowid
+                connection.execute("INSERT INTO document_text(rowid, title, body) VALUES (?, ?, ?)",
+                                   (rowid, doc.title, doc.body))
+                counts[doc.source] += 1
+            if not counts:
+                raise ValueError("the supplied sources contain no searchable documents")
+            connection.execute("INSERT INTO document_text(document_text) VALUES ('optimize')")
+            connection.executemany("INSERT INTO metadata VALUES (?, ?)",
+                                   [("generation", uuid4().hex), ("schema", "1")])
+        connection.close()
+        temporary.replace(path)
+    return dict(counts)
+
+
+def tokens(query):
+    words = list(dict.fromkeys(re.findall(r"[^\W_]+", query.casefold())))
+    return ([word for word in words if word not in STOP_WORDS] or words)[:16]
+
+
+def search(connection, query, *, limit=10, kind=None, source=None, language=None, semantic=None,
+           keyword=True):
+    """Resolve identifiers exactly, and fuse keyword and semantic ranks for free text."""
+    connection.row_factory = sqlite3.Row
+    condition, filters = [], []
+    for field, value in (("kind", kind), ("source", source), ("language", language)):
+        if value is not None:
+            condition.append(f"d.{field} = ?")
+            filters.append(value)
+    where = (" AND " + " AND ".join(condition)) if condition else ""
+    lookup = query.strip().upper()
+    if EXACT.fullmatch(lookup):
+        exact = connection.execute(
+            "SELECT d.*, substr(t.body, 1, 420) AS excerpt "
+            "FROM documents d JOIN document_text t ON d.rowid=t.rowid "
+            "WHERE (d.identifier=? OR d.numac=? OR d.dossier=? OR d.ecli=?)"
+            + where + " ORDER BY d.source, d.identifier LIMIT ?",
+            [lookup] * 4 + filters + [limit],
+        )
+        return [dict(row, match="exact") for row in exact]
+
+    candidates = max(limit * 5, 40)
+    words = tokens(query)
+    by_id, keyword_rank = {}, []
+    if keyword and words:
+        for operator in (" AND ", " OR ") if len(words) > 1 else (" OR ",):
+            phrase = operator.join(f'"{word}"' for word in words)
+            rows = connection.execute(
+                "SELECT d.rowid, d.*, snippet(document_text, 1, '', '', ' … ', 32) AS excerpt "
+                "FROM document_text JOIN documents d ON document_text.rowid=d.rowid "
+                "WHERE document_text MATCH ?" + where
+                + " ORDER BY bm25(document_text, 7.0, 1.0), d.rowid LIMIT ?",
+                [phrase, *filters, candidates],
+            )
+            for row in rows:
+                if row["rowid"] not in by_id:
+                    by_id[row["rowid"]] = dict(row)
+                    keyword_rank.append(row["rowid"])
+            if len(keyword_rank) >= candidates:
+                break
+
+    semantic_rank = []
+    if semantic and words:
+        allowed = None
+        if where:
+            allowed = [row[0] for row in connection.execute(
+                "SELECT d.rowid FROM documents d WHERE " + " AND ".join(condition), filters)]
+        semantic_rank = semantic(query, candidates, allowed)
+
+    scores = Counter()
+    for ranking in (keyword_rank, semantic_rank):
+        for rank, rowid in enumerate(ranking, 1):
+            scores[rowid] += 1 / (60 + rank)
+    result = []
+    for rowid, _ in scores.most_common(limit):
+        hit = by_id.get(rowid)
+        if hit is None:
+            hit = dict(connection.execute(
+                "SELECT d.*, substr(t.body, 1, 420) AS excerpt "
+                "FROM documents d JOIN document_text t ON d.rowid=t.rowid WHERE d.rowid=?", (rowid,),
+            ).fetchone(), match="semantic")
+        else:
+            hit.pop("rowid")
+            hit["match"] = "hybrid" if rowid in semantic_rank else "keyword"
+        result.append(hit)
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--db", type=Path, default=DEFAULT_INDEX)
+    commands = parser.add_subparsers(dest="command", required=True)
+    build = commands.add_parser("build", help="index local source files")
+    build.add_argument("--archive", required=True, type=Path)
+    build.add_argument("--catalog", type=Path, default=Path("data/refli.json.gz"))
+    build.add_argument("--justel-dir", type=Path)
+    build.add_argument("--codex-cache", type=Path)
+    build.add_argument("--gallilex-cache", type=Path)
+    build.add_argument("--court-catalog", type=Path, action="append", default=[],
+                       help="local Constitutional Court judgment metadata (can be repeated)")
+    for name in ("model", "embed"):
+        command = commands.add_parser(name, help="download the pinned encoder" if name == "model" else
+                                      "embed the indexed titles")
+        command.add_argument("--model-dir", type=Path, default=DEFAULT_MODEL)
+        if name == "embed":
+            command.add_argument("--threads", type=int, default=6)
+    query = commands.add_parser("query", help="return ranked evidence as JSON")
+    query.add_argument("query")
+    query.add_argument("--limit", type=int, choices=range(1, 101), default=10, metavar="1..100")
+    query.add_argument("--kind", choices=KINDS)
+    query.add_argument("--source", choices=("refli", "justel", "codex", "gallilex", "constitutional-court"))
+    query.add_argument("--language", choices=("fr", "nl"))
+    query.add_argument("--mode", choices=("auto", "hybrid", "semantic", "keyword"), default="auto")
+    query.add_argument("--model-dir", type=Path, default=DEFAULT_MODEL)
+    commands.add_parser("status", help="show indexed sources and vector availability")
+    args = parser.parse_args()
+    try:
+        if args.command == "build":
+            from tools.search_sources import local_documents
+            result = build_index(args.db, local_documents(args))
+        elif args.command == "model":
+            from tools.search_vectors import download_model
+            result = download_model(args.model_dir)
+        else:
+            result = open_index(args)
+    except (OSError, sqlite3.Error, ValueError, ImportError) as error:
+        parser.exit(1, f"search: {error}\n")
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+
+
+def open_index(args):
+    with sqlite3.connect(args.db.resolve().as_uri() + "?mode=ro", uri=True) as connection:
+        generation = connection.execute("SELECT value FROM metadata WHERE name='generation'").fetchone()[0]
+        if args.command == "status":
+            return {"documents": dict(connection.execute("SELECT source, count(*) FROM documents GROUP BY source")),
+                    "rulings": connection.execute("SELECT count(*) FROM documents WHERE kind='Ruling'").fetchone()[0],
+                    "with_body": connection.execute("SELECT count(*) FROM document_text WHERE body != ''").fetchone()[0],
+                    "vector_file": str(args.db.with_suffix(".npz"))}
+        if args.command == "embed":
+            from tools.search_vectors import embed_index
+            return embed_index(connection, generation, args.db.with_suffix(".npz"), args.model_dir, args.threads)
+        semantic = None
+        vector_path = args.db.with_suffix(".npz")
+        if args.mode in ("hybrid", "semantic") or (args.mode == "auto" and vector_path.exists()):
+            from tools.search_vectors import semantic_search
+            try:
+                semantic = semantic_search(vector_path, generation, args.model_dir)
+            except (OSError, ValueError, ImportError) as error:
+                if args.mode != "auto":
+                    raise
+                print(f"search: keyword search only ({error})", file=sys.stderr)
+        return search(connection, args.query, limit=args.limit, kind=args.kind, source=args.source,
+                      language=args.language, semantic=semantic, keyword=args.mode != "semantic")
+
+
+if __name__ == "__main__":
+    main()

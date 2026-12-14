@@ -63,8 +63,8 @@ def parse_markdown(identifier: str, text: str) -> Entry | None:
     return Entry(identifier, act_date, classify_entry(category, title, authority), authority, dossier, articles)
 
 
-def archive_entries(path):
-    """Yield the filename identifier and its record, or None for a quarantined record."""
+def archive_markdown(path):
+    """Stream publication identifiers and decoded Markdown from the archive."""
     with tarfile.open(path, "r|gz") as archive:
         for member in archive:
             match = MARKDOWN.search(member.name)
@@ -72,10 +72,16 @@ def archive_entries(path):
                 continue
             with archive.extractfile(member) as file:
                 try:
-                    record = parse_markdown(match[1], file.read().decode("utf-8"))
+                    text = file.read().decode("utf-8")
                 except UnicodeDecodeError:
-                    record = None
-            yield match[1], record
+                    text = None
+            yield match[1], text
+
+
+def archive_entries(path):
+    """Yield the filename identifier and its record, or None for a quarantined record."""
+    for identifier, text in archive_markdown(path):
+        yield identifier, parse_markdown(identifier, text) if text is not None else None
 
 
 def merge_archive(catalog, path, revision, snapshot_date):

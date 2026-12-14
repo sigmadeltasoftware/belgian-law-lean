@@ -1,0 +1,41 @@
+schema_version = 4
+id = "search"
+enforced = true
+
+[[declarations]]
+id = "inv:search:identity"
+rule = "A citation lookup returns only exact publication identities, and topic hits preserve the matched document and its source link."
+why = "A search result can support a citation only when the evidence belongs to that publication."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "search"
+
+[[declarations.proofs]]
+id = "proof:search:identity"
+test = "tests.test_search.LegalSearch.test_exact_identity_and_ruling_evidence"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore an exact dossier match."
+patch = { file = "tools/search.py", symbol = "search", find = "if EXACT.fullmatch(lookup):", replace = 'if EXACT.fullmatch(lookup) and "/" not in lookup:'  }
+
+[[declarations]]
+id = "inv:search:semantic-results"
+rule = "Unconstrained keyword and semantic candidates contribute to ranking, and semantic candidates obey the same document filters."
+why = "A translated topic remains discoverable while a court-ruling filter still limits hybrid results."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "search"
+
+[[declarations.proofs]]
+id = "proof:search:semantic-results"
+test = "tests.test_search.LegalSearch.test_semantic_results_obey_the_same_filters"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Let semantic search ignore the selected document filters."
+patch = { file = "tools/search.py", symbol = "search", find = "semantic(query, candidates, allowed)", replace = "semantic(query, candidates, None)" }

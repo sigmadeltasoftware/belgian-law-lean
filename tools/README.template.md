@@ -138,8 +138,8 @@ Justel acts in French, as Markdown. The data is of commit `{{justel_source_commi
 states the licence "Licence ouverte / open data fédéral belge (CC0 par défaut)".
 The adapter is `tools/sources/legalize.py`.
 
-The copy contributes **{{justel_source_copy_documents|,}}** acts. Verified dossier numbers from
-Lex Iterata add **{{justel_refli_documents|,}}** citation targets with
+The copy contributes **{{justel_source_copy_documents|,}}** acts. Verified dossiers from
+Lex Iterata and reviewed official sources add **{{justel_refli_documents|,}}** citation targets with
 **{{justel_refli_restored_relations|,}}** relations, including **{{justel_refli_restored_article_matches|,}}**
 for which the imported text supplies the referenced article label. Reviewed corrections account
 for {{justel_reviewed_correction_relations|,}} restored relations and preserve the original citation
@@ -253,12 +253,27 @@ fingerprint. The [Codex crosswalk](results/refli/codex_links.csv.gz) contains
 {{refli_matched_codex_numacs|,}} exact NUMAC matches and includes the Justel dossier where verified.
 Catalog counts include separately indexed translations or corrections where the sources list them.
 
+## Search for AI tools
+
+The local search command returns JSON with publication identifiers, dates, source links
+and excerpts. It accepts French, Dutch and English topic queries in hybrid mode. Exact
+NUMAC, dossier, Constitutional Court judgment numbers and ECLI queries use the indexed
+identifiers. The index searches the Belgian legal sources above and can include public
+Constitutional Court judgment metadata with the Court's own links.
+
+```sh
+cache/search-venv/bin/python -m tools.search query "privacy limits on passenger data retention" --kind Ruling
+cache/search-venv/bin/python -m tools.search query "ECLI:BE:GHCC:2025:ARR.031"
+```
+
+[Build and query the search index](REPRODUCE.md#local-search-index).
+
 ## Limits
 
 {{codex_scope}}
 - **Partial Justel coverage.** The primary copy, mirror indexes and confirmed dossier evidence
   have different scopes. The catalog counts publications and the source provides article headings
-  for a subset. Remaining citations need a verified identity and, for article checks, article data.
+  for a subset. Some cited publications still lack the article structure needed to verify the cited label.
 - **Languages.** The Codex data is Dutch. The Justel and Gallilex data is French.
 - **No articles for Gallilex.** Its text is a PDF; only the acts and their relations are in Lean.
 - **Regional completeness.** The mirror provides regional secondary legislation at catalog level.

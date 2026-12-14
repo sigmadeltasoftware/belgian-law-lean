@@ -179,15 +179,18 @@ def read_corrections(path: Path) -> tuple[dict[tuple[int, str], int], tuple[Entr
                 raise ValueError(f"{path}: Gazette notice has no source URL confirming {identifier}")
             notices[identifier] = Entry(identifier, "", "Gazette notice", "")
         if official := row.get("justel_record"):
-            key = dossier.replace("-", "").replace("/", "")
+            verified_dossier = official.get("dossier", dossier)
+            if not DOSSIER.fullmatch(verified_dossier):
+                raise ValueError(f"{path}: invalid official dossier for {dossier}")
+            search = verified_dossier.replace("-", "").replace("/", "")
             official_link = ("https://www.ejustice.just.fgov.be/cgi_loi/article.pl"
-                             f"?language=fr&lg_txt=f&cn_search={key}")
+                             f"?language=fr&lg_txt=f&cn_search={search}")
             if official_link not in row["evidence"]:
-                raise ValueError(f"{path}: correction requires the official dossier link for {dossier}")
+                raise ValueError(f"{path}: correction requires the official dossier link for {verified_dossier}")
             articles = tuple(official["articles"])
             if not official["type"] or any(not label or label != norm_label(label) for label in articles):
                 raise ValueError(f"{path}: invalid article labels for {dossier}")
-            notices[identifier] = Entry(identifier, dossier.split("/")[0], official["type"], "",
+            notices[identifier] = Entry(identifier, verified_dossier.split("/")[0], official["type"], "",
                                         articles=tuple(dict.fromkeys(articles)))
     return corrections, tuple(notices.values())
 

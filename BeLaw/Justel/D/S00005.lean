@@ -3,6 +3,18 @@ import BeLaw.Basic
 namespace BeLaw.Justel.D
 open BeLaw
 
+def d1990003168 : Doc := ⟨1990003168, 1990003168, "Law", "1990-02-22", false, false, false,
+  .leaf⟩
+
+def d1990003178 : Doc := ⟨1990003178, 1990003178, "Law", "1990-02-13", false, false, false,
+  .leaf⟩
+
+def d1990003382 : Doc := ⟨1990003382, 1990003382, "Order", "1990-06-20", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf)) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf)))⟩
+
+def d1990003485 : Doc := ⟨1990003485, 1990003485, "Order", "1990-07-05", false, false, false,
+  .leaf⟩
+
 def d1990007253 : Doc := ⟨1990007253, 1990007253, "Law", "1990-07-21", false, false, false,
   .leaf⟩
 
@@ -139,18 +151,6 @@ def d1990030033 : Doc := ⟨1990030033, 1990030033, "Flanders decree", "1990-07-
   .leaf⟩
 
 def d1990030439 : Doc := ⟨1990030439, 1990030439, "German-speaking Community decree", "1990-06-27", false, false, false,
-  .leaf⟩
-
-def d1991000237 : Doc := ⟨1991000237, 1991000237, "Law", "1991-05-24", false, false, false,
-  .leaf⟩
-
-def d1991000252 : Doc := ⟨1991000252, 1991000252, "Law", "1991-05-21", false, false, false,
-  .leaf⟩
-
-def d1991000356 : Doc := ⟨1991000356, 1991000356, "Law", "1991-06-21", false, false, false,
-  .leaf⟩
-
-def d1991000563 : Doc := ⟨1991000563, 1991000563, "Law", "1990-12-19", false, false, false,
   .leaf⟩
 
 end BeLaw.Justel.D

@@ -1,5 +1,46 @@
 [
   {
+    "dossier": "1844-07-21/01",
+    "kind": "L",
+    "identifier": "1844072101",
+    "evidence": [
+      "https://refli.be/fr/lex/1844072101",
+      "https://refli.be/fr/lex/1991021203"
+    ],
+    "reason": "The pensions chapter of the 1991 law amends article 15 of the general civil and ecclesiastical pensions law. The publication number of the 1844 law ends in 01 and its dossier ends in 30."
+  },
+  {
+    "dossier": "1939-07-19/30",
+    "kind": "L",
+    "identifier": "1930071950",
+    "evidence": [
+      "https://refli.be/fr/lex/1930071950",
+      "https://refli.be/fr/lex/1989021109",
+      "https://refli.be/fr/lex/1989021231"
+    ],
+    "reason": "The Belgacom chapter amends article 27 of the law creating the telegraph and telephone authority. The July 1989 programme law names the same article with the 1930 dossier."
+  },
+  {
+    "dossier": "1948-08-04/32",
+    "kind": "L",
+    "identifier": "1948080901",
+    "evidence": [
+      "https://refli.be/fr/lex/1948080901",
+      "https://www.dekamer.be/digidoc/DPS/S0643/S06430214/S06430214.pdf#page=139"
+    ],
+    "reason": "The Chamber text identifies article 1 of the 9 August road law as the replacement of provincial-law article 78. The Gazette date of 25 August matches the note."
+  },
+  {
+    "dossier": "1966-07-18/02",
+    "kind": "L",
+    "identifier": "1966071850",
+    "evidence": [
+      "https://refli.be/fr/lex/1966071850",
+      "https://refli.be/fr/lex/1991009963"
+    ],
+    "reason": "Article 1, paragraph 1, item 3 of the coordinated language laws contains the addition for the staff of the parliamentary police and intelligence oversight committees made by the citing law."
+  },
+  {
     "dossier": "1973-04-03/01",
     "kind": "L",
     "identifier": "1973040301",
@@ -10,6 +51,26 @@
     "reason": "This is the law on provincial clerks published on 16 May 1973, the date given in the note to the provincial law. The archive has the ELI and Gazette page with an incomplete dossier."
   },
   {
+    "dossier": "1977-10-21/30",
+    "kind": "L",
+    "identifier": "1997009872",
+    "evidence": [
+      "https://refli.be/fr/lex/1997009872",
+      "https://refli.be/fr/lex/1879082150"
+    ],
+    "reason": "Article 3 of the 21 October 1997 law modifies the cited wording in Commercial Code Book II and the publication date gives the 7 December 1997 commencement in the note."
+  },
+  {
+    "dossier": "1981-03-30/06",
+    "kind": "L",
+    "identifier": "1981000637",
+    "evidence": [
+      "https://refli.be/fr/lex/1981000637",
+      "https://refli.be/fr/lex/1978070303"
+    ],
+    "reason": "The 30 March law expressly amends articles 43 and 46 of the 1978 employment contracts law, the two provisions that cite its articles 1 and 2."
+  },
+  {
     "dossier": "1981-07-22/01",
     "kind": "L",
     "identifier": "1981001414",
@@ -18,6 +79,78 @@
       "https://refli.be/fr/lex/1971041001"
     ],
     "reason": "The Gazette metadata for the law of 22 July explicitly identifies Article 8, paragraph 2, of the workplace accidents law, the provision amended in both citations."
+  },
+  {
+    "dossier": "1982-02-15/02",
+    "kind": "AR4",
+    "identifier": "1982000251",
+    "evidence": [
+      "https://refli.be/fr/lex/1982000251",
+      "https://refli.be/fr/lex/1971062850"
+    ],
+    "reason": "The Gazette identifies royal decree no. 4 of 15 February as the amendment to the cited 1971 annual leave laws."
+  },
+  {
+    "dossier": "1982-07-22/02",
+    "kind": "AR59",
+    "identifier": "1982001101",
+    "evidence": [
+      "https://refli.be/fr/lex/1982001101",
+      "https://refli.be/fr/lex/1978062706",
+      "https://wallex.wallonie.be/nl/contents/acts/11/11603/1.html?doc=8838&rev=7965-3899"
+    ],
+    "reason": "The Gazette identifies royal decree no. 59 on page 8564 of the 27 July issue as the decree replacing article 5 of the cited hospitals and care law."
+  },
+  {
+    "dossier": "1983-07-16/31",
+    "kind": "L",
+    "identifier": "1993021259",
+    "evidence": [
+      "https://refli.be/fr/lex/1993021259",
+      "https://refli.be/fr/lex/1963123106"
+    ],
+    "reason": "Article 353 of the 16 July 1993 law replaces article 13 of the civil protection law with the wording in the source note and matches its commencement in July 1993."
+  },
+  {
+    "dossier": "1986-08-05/54",
+    "kind": "AR431",
+    "identifier": "1986021112",
+    "evidence": [
+      "https://refli.be/fr/lex/1986021112",
+      "https://refli.be/fr/lex/1954031601"
+    ],
+    "reason": "Royal decree no. 431 expressly amends the cited law on public-interest bodies. The official publication is indexed under dossier 1986-08-05/34."
+  },
+  {
+    "dossier": "1988-05-05/01",
+    "kind": "L",
+    "identifier": "1888050501",
+    "evidence": [
+      "https://refli.be/fr/lex/1888050501",
+      "https://www.lachambre.be/doc/flwb/pdf/digidoc/DPS/K2049/K20493182/K20493182.pdf#page=86"
+    ],
+    "reason": "Article 218 of the programme bill as adopted by the Chamber committees names the 5 May 1888 inspection law and replaces its article 1. The source note gives the year as 1988."
+  },
+  {
+    "dossier": "1988-07-20/33",
+    "kind": "DCFR",
+    "identifier": "1988027723",
+    "evidence": [
+      "https://refli.be/fr/lex/1988027723",
+      "https://refli.be/fr/lex/1984023951"
+    ],
+    "reason": "The Gazette identifies the 20 July decree on page 12730 as the amendment to the cited 1984 retirement homes decree."
+  },
+  {
+    "dossier": "1991-05-26/42",
+    "kind": "L",
+    "identifier": "1991022310",
+    "evidence": [
+      "https://refli.be/fr/lex/1991022310",
+      "https://www.sfpd.fgov.be/files/1371/cdpen_recueil_total_201709.pdf#page=457",
+      "https://www.senate.be/handann/S0025/S00252353/S00252353.pdf#page=15"
+    ],
+    "reason": "The Federal Pension Service and Senate proceedings give the same amendment to article 49 of the 1844 pensions law. It was made by article 29 of the 21 May 1991 law. The cited article 21 in the mirror is retained as a source discrepancy."
   },
   {
     "dossier": "1994-11-23/31",
@@ -40,6 +173,43 @@
     "reason": "Article 71 of the 25 June law inserts Article 140-6, matching the quoted article and its commencement date."
   },
   {
+    "dossier": "1997-07-25/42",
+    "kind": "CN",
+    "identifier": "1997072552",
+    "justel_record": {
+      "type": "Cooperation agreement",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=1997072542"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists these articles for the cooperation agreement."
+  },
+  {
+    "dossier": "1998-12-22/28",
+    "kind": "L",
+    "identifier": "1999009059",
+    "evidence": [
+      "https://refli.be/fr/lex/1999009059",
+      "https://refli.be/fr/lex/1967101053"
+    ],
+    "reason": "Article 12 of the 22 December law inserts Judicial Code article 150bis and its Council of Crown Prosecutors. The law is indexed under dossier 1998-12-22/48."
+  },
+  {
     "dossier": "1999-04-19/20",
     "kind": "L",
     "identifier": "1999021177",
@@ -48,6 +218,16 @@
       "https://refli.be/fr/lex/1836043001"
     ],
     "reason": "Article 17 of the 19 April law changes the opening words of provincial-law Article 135 to the precise words in the cited provision."
+  },
+  {
+    "dossier": "1999-05-15/43",
+    "kind": "DCFL",
+    "identifier": "1999035817",
+    "evidence": [
+      "https://refli.be/fr/lex/1999035817",
+      "https://refli.be/fr/lex/1976070810"
+    ],
+    "reason": "Article 3 of the 18 May decree adds the same words on associations to article 79 of the cited law. Adjacent notes give the May 18 dossier and the same commencement."
   },
   {
     "dossier": "2001-02-14/08",
@@ -70,6 +250,16 @@
     "reason": "Article 17 of the 4 July law replaces Article 28, paragraph 4, second subparagraph of the cited detention compensation statute."
   },
   {
+    "dossier": "2001-07-08/22",
+    "kind": "DVR",
+    "identifier": "2011035660",
+    "evidence": [
+      "https://refli.be/fr/lex/2011035660",
+      "https://refli.be/fr/lex/2009035580"
+    ],
+    "reason": "Article 36 of the Flemish decree of 8 July 2011 inserts Title VII/1 and its articles, matching the amendments and the 26 August 2011 commencement in the energy decree notes."
+  },
+  {
     "dossier": "2001-10-30/30",
     "kind": "DIVERS",
     "identifier": "2001013006",
@@ -79,6 +269,86 @@
       "https://refli.be/fr/lex/1978070303"
     ],
     "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €25,277 on 1 January 2002, matching the cited note."
+  },
+  {
+    "dossier": "2002-10-15/34",
+    "kind": "AM",
+    "identifier": "2003027062",
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/mopdf/2003/02/06_2.pdf#page=79",
+      "https://refli.be/fr/lex/2003027062"
+    ],
+    "reason": "Gazette page 5133 prints the French version of the October 15 Walloon 2002 budget transfer order and its publication number. The Dutch version starts on page 5135."
+  },
+  {
+    "dossier": "2002-11-07/30",
+    "kind": "DIVERS",
+    "identifier": "2002013230",
+    "justel_record": {
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2002110730"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists article M for the notice."
+  },
+  {
+    "dossier": "2002-12-07/35",
+    "kind": "AM",
+    "identifier": "2002027151",
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/mopdf/2002/02/13_1.pdf#page=42",
+      "https://refli.be/fr/lex/2002027151"
+    ],
+    "reason": "The cited Gazette page 4890 contains article 2 of this Walloon budget transfer order. The issue prints its publication number and the signing date 2001-12-07."
+  },
+  {
+    "dossier": "2002-12-07/64",
+    "kind": "AM",
+    "identifier": "2002027150",
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/mopdf/2002/02/13_1.pdf#page=39",
+      "https://refli.be/fr/lex/2002027150"
+    ],
+    "reason": "The cited Gazette page 4887 contains article 2 of this Walloon budget transfer order. The issue prints its publication number and the signing date 2001-12-07."
+  },
+  {
+    "dossier": "2002-12-11/51",
+    "kind": "AM",
+    "identifier": "2002027154",
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/mopdf/2002/02/13_1.pdf#page=45",
+      "https://refli.be/fr/lex/2002027154"
+    ],
+    "reason": "The cited Gazette page 4893 contains article 2 of this Walloon budget transfer order. The issue prints its publication number and the signing date 2001-12-11."
+  },
+  {
+    "dossier": "2002-12-14/68",
+    "kind": "AM",
+    "identifier": "2002027153",
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/mopdf/2002/02/13_1.pdf#page=52",
+      "https://refli.be/fr/lex/2002027153"
+    ],
+    "reason": "The cited Gazette page 4900 contains article 2 of this Walloon budget transfer order. The issue prints its publication number and the signing date 2001-12-14."
+  },
+  {
+    "dossier": "2003-11-28/30",
+    "kind": "DIVERS",
+    "identifier": "2003201924",
+    "justel_record": {
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2003112830"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists article M for the notice."
   },
   {
     "dossier": "2004-04-09/43",
@@ -101,6 +371,17 @@
     "reason": "Article 2 inserts Article 1412ter on immunity for temporarily exhibited cultural property and the publication and commencement date are 29 June 2004."
   },
   {
+    "dossier": "2004-11-22/34",
+    "kind": "AM",
+    "identifier": "2005200049",
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/mopdf/2005/01/20_2.pdf#page=47",
+      "https://refli.be/fr/lex/2005200049",
+      "https://refli.be/fr/lex/2004027003"
+    ],
+    "reason": "The budget notes follow French Gazette entries 133 through 138 in order. Entry 137, between the two adjacent orders cited in the notes, is the 12 November order with dossier 2004-11-12/34. Its publication date matches the commencement in the note."
+  },
+  {
     "dossier": "2004-12-10/30",
     "kind": "DIVERS",
     "identifier": "2004012347",
@@ -112,6 +393,26 @@
     "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €26,912 on 1 January 2005, matching the cited note."
   },
   {
+    "dossier": "2004-12-29/53",
+    "kind": "L",
+    "identifier": "2004022975",
+    "evidence": [
+      "https://refli.be/fr/lex/2004022975",
+      "https://refli.be/fr/lex/2000022108"
+    ],
+    "reason": "Articles 18 and 19 of the 9 December food agency financing law amend article 14 of the cited act. Article 19 expressly repeals the two paragraphs marked repealed in the notes."
+  },
+  {
+    "dossier": "2005-03-31/41",
+    "kind": "AM",
+    "identifier": "2005202047",
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/mopdf/2005/08/11_1.pdf#page=30",
+      "https://refli.be/fr/lex/2005202047"
+    ],
+    "reason": "The cited Gazette page 34742 contains article 2 of this Walloon budget transfer order. The issue prints its publication number and the signing date 2005-03-21."
+  },
+  {
     "dossier": "2005-05-07/50",
     "kind": "DCFL",
     "identifier": "2004035801",
@@ -120,6 +421,16 @@
       "https://refli.be/fr/lex/1989029592"
     ],
     "reason": "Article 12 of the 7 May 2004 decree expressly repeals the cited 31 May 1989 decree creating the Flemish sports fund."
+  },
+  {
+    "dossier": "2005-05-07/63",
+    "kind": "DCFL",
+    "identifier": "2004035927",
+    "evidence": [
+      "https://refli.be/fr/lex/2004035927",
+      "https://refli.be/fr/lex/1995035716"
+    ],
+    "reason": "Article 2 of the 7 May 2004 decree amends the same environmental policy provisions. The translation has dossier 2004-05-07/63."
   },
   {
     "dossier": "2005-12-02/30",
@@ -153,6 +464,26 @@
     "reason": "The 2 June decree amends the cited arts-education decree and its article 66 sets the date stated in the notes. The notes to annexes I and II name the June dossier correctly."
   },
   {
+    "dossier": "2006-03-03/39",
+    "kind": "AM",
+    "identifier": "2006201573",
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/mopdf/2006/05/12_1.pdf#page=142",
+      "https://refli.be/fr/lex/2006201573"
+    ],
+    "reason": "The cited Gazette page 24602 contains article 2 of this Walloon budget transfer order. The issue prints its publication number and the signing date 2006-04-03."
+  },
+  {
+    "dossier": "2006-03-28/41",
+    "kind": "AM",
+    "identifier": "2006201580",
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/mopdf/2006/05/12_1.pdf#page=167",
+      "https://refli.be/fr/lex/2006201580"
+    ],
+    "reason": "The cited Gazette page 24627 contains article 2 of this Walloon budget transfer order. The issue prints its publication number and the signing date 2006-04-03."
+  },
+  {
     "dossier": "2006-10-23/38",
     "kind": "CN",
     "identifier": "2007A00177",
@@ -175,6 +506,21 @@
     "reason": "The official Justel dossier displays NUMAC 2007A00177 and articles 1 through 7 for the tourism agreement. The separately numbered assent decree reproduces the agreement in its annex."
   },
   {
+    "dossier": "2006-12-07/31",
+    "kind": "DIVERS",
+    "identifier": "2006012539",
+    "justel_record": {
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2006120731"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists article M for the notice."
+  },
+  {
     "dossier": "2007-07-25/56",
     "kind": "DCFL",
     "identifier": "2007036173",
@@ -194,6 +540,71 @@
       "https://refli.be/fr/lex/1978070303"
     ],
     "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €28,580 on 1 January 2008, matching the cited note."
+  },
+  {
+    "dossier": "2008-03-20/43",
+    "kind": "CN",
+    "identifier": "2008A01771",
+    "justel_record": {
+      "type": "Cooperation agreement",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2008032043"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists these articles for the cooperation agreement."
+  },
+  {
+    "dossier": "2008-10-24/66",
+    "kind": "CN",
+    "identifier": "2009A00861",
+    "justel_record": {
+      "type": "Cooperation agreement",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "2bis",
+        "2ter",
+        "13/1",
+        "17bis"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2008102466"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists these articles for the cooperation agreement."
   },
   {
     "dossier": "2008-11-12/30",
@@ -250,6 +661,22 @@
     "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €31,467 on 1 January 2012, matching the cited note."
   },
   {
+    "dossier": "2012-07-20/10",
+    "kind": "DIVERS",
+    "identifier": "2012204401",
+    "justel_record": {
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2012072010",
+      "https://www.ejustice.just.fgov.be/mopdf/2012/08/03_1.pdf#page=113"
+    ],
+    "reason": "Gazette page 46067 prints the Walloon notice indexing the cited tax from 2013. Justel confirms the same NUMAC, dossier and article M."
+  },
+  {
     "dossier": "2012-10-23/04",
     "kind": "DIVERS",
     "identifier": "2012205818",
@@ -261,6 +688,36 @@
     "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €32,254 on 1 January 2013, matching the cited note."
   },
   {
+    "dossier": "2013-07-25/01",
+    "kind": "DIVERS",
+    "identifier": "2013204282",
+    "justel_record": {
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2013072501"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists article M for the notice."
+  },
+  {
+    "dossier": "2013-10-25/01",
+    "kind": "DIVERS",
+    "identifier": "2013205671",
+    "justel_record": {
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2013102501"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists article M for the notice."
+  },
+  {
     "dossier": "2013-11-18/24",
     "kind": "DCG",
     "identifier": "2013206806",
@@ -269,6 +726,97 @@
       "https://refli.be/fr/lex/2002033050"
     ],
     "reason": "Article 93 of the German-speaking Community culture decree of 18 November amends Article 35 of the infrastructure decree."
+  },
+  {
+    "dossier": "2014-01-22/01",
+    "kind": "DIVERS",
+    "identifier": "2014200226",
+    "justel_record": {
+      "dossier": "2014-01-22/03",
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2014012203",
+      "https://refli.be/fr/lex/1971041001"
+    ],
+    "reason": "The Justel notice on indexation of the remuneration ceilings in article 39 of the 1971 workplace accidents law is listed under dossier 2014-01-22/03 and has article M."
+  },
+  {
+    "dossier": "2014-02-13/31",
+    "kind": "CN",
+    "identifier": "2014029241",
+    "justel_record": {
+      "type": "Cooperation agreement",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2014021331"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists these articles for the cooperation agreement."
   },
   {
     "dossier": "2014-04-24/M4",
@@ -291,6 +839,36 @@
     "reason": "This citation names the twelve repeal clauses of article 59, formerly article 43, in the Brussels environmental inspection code. The numbered clauses identify the host statutes and the renumbering note records the 1 January 2015 date."
   },
   {
+    "dossier": "2014-12-09/01",
+    "kind": "DIVERS",
+    "identifier": "2014206709",
+    "justel_record": {
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2014120901"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists article M for the notice."
+  },
+  {
+    "dossier": "2015-01-15/02",
+    "kind": "DIVERS",
+    "identifier": "2015200081",
+    "justel_record": {
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2015011502"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists article M for the notice."
+  },
+  {
     "dossier": "2015-09-01/19",
     "kind": "DCG",
     "identifier": "2015204120",
@@ -299,6 +877,46 @@
       "https://refli.be/fr/lex/1999033025"
     ],
     "reason": "Article 36 of the 29 June education decree amends the cited 14 December 1998 staff decree, with the 1 September 2015 commencement stated in the notes."
+  },
+  {
+    "dossier": "2015-11-04/01",
+    "kind": "DIVERS",
+    "identifier": "2015204902",
+    "justel_record": {
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2015110401"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists article M for the notice."
+  },
+  {
+    "dossier": "2016-02-12/03",
+    "kind": "DIVERS",
+    "identifier": "2016200645",
+    "justel_record": {
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2016021203"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists article M for the notice."
+  },
+  {
+    "dossier": "2016-06-05/11",
+    "kind": "L",
+    "identifier": "2016009064",
+    "evidence": [
+      "https://refli.be/fr/lex/2016009064",
+      "https://refli.be/fr/lex/1867060850"
+    ],
+    "reason": "Articles 42 and 55 of the 5 February law make the two changes to the earlier criminal-law acts described in the three notes."
   },
   {
     "dossier": "2016-06-17/13",
@@ -319,6 +937,68 @@
       "https://refli.be/fr/lex/1939121950"
     ],
     "reason": "Article 18 of this 14 July cooperation agreement amends Article 42bis of the family allowances law, matching the notes. The competing same-day agreement is about connecting factors and lacks the amendment."
+  },
+  {
+    "dossier": "2016-09-20/09",
+    "kind": "DCG",
+    "identifier": "2016205142",
+    "evidence": [
+      "https://refli.be/fr/lex/2016205142",
+      "https://refli.be/fr/lex/1998037687"
+    ],
+    "reason": "The 20 June education decree is cited with its correct date in the same chapter of the schools decree. Its article 60 applies to the German text."
+  },
+  {
+    "dossier": "2017-02-02/01",
+    "kind": "DIVERS",
+    "identifier": "2017200513",
+    "justel_record": {
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2017020201"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists article M for the notice."
+  },
+  {
+    "dossier": "2017-12-29/03",
+    "kind": "CN",
+    "identifier": "2018030146",
+    "justel_record": {
+      "type": "Cooperation agreement",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2017122903"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists these articles for the cooperation agreement."
+  },
+  {
+    "dossier": "2018-01-15/01",
+    "kind": "DIVERS",
+    "identifier": "2018200010",
+    "justel_record": {
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2018011501"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists article M for the notice."
   },
   {
     "dossier": "2018-05-30/02",
@@ -351,6 +1031,73 @@
     "reason": "Article 21 of the 15 March decree inserts the child-abuse notification wording in Article 42 of the cited Flemish assistance decree."
   },
   {
+    "dossier": "2019-06-26/01",
+    "kind": "L",
+    "identifier": "2019202602",
+    "evidence": [
+      "https://refli.be/fr/lex/2019202602",
+      "https://refli.be/fr/lex/2006202312",
+      "https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&lg_txt=f&numac_search=2019202959"
+    ],
+    "reason": "The date in the note refers to the June erratum. Article 21 of the corrected May law supplies the exact amendments to programme law article 55."
+  },
+  {
+    "dossier": "2019-12-18/05",
+    "kind": "DIVERS",
+    "identifier": "2019042902",
+    "justel_record": {
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2019121805"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists article M for the notice."
+  },
+  {
+    "dossier": "2020-12-24/13",
+    "kind": "DIVERS",
+    "identifier": "2021020019",
+    "justel_record": {
+      "type": "Gazette notice",
+      "articles": [
+        "M"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2020122413"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists article M for the notice."
+  },
+  {
+    "dossier": "2021-03-12/06",
+    "kind": "CN",
+    "identifier": "2021A20757",
+    "justel_record": {
+      "type": "Cooperation agreement",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021031206"
+    ],
+    "reason": "The official Justel dossier shows this publication number and lists these articles for the cooperation agreement."
+  },
+  {
     "dossier": "2021-12-09/40",
     "kind": "ACC",
     "identifier": "2021205921",
@@ -369,6 +1116,17 @@
       "https://refli.be/fr/lex/2021206151"
     ],
     "reason": "The original statute's annulment note matches the subject and date of Constitutional Court judgment 187/2021. Its separately numbered Gazette extract carries this NUMAC."
+  },
+  {
+    "dossier": "2022-03-24/23",
+    "kind": "CN",
+    "identifier": "2022034548",
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/mopdf/2022/12/15_1.pdf#page=110",
+      "https://etaamb.openjustice.be/fr/decret-du-24-novembre-2022_n2022206875",
+      "https://refli.be/fr/lex/2022A43191"
+    ],
+    "reason": "The Gazette prints the agreement abrogating the cited open-data decrees on page 97308 and supplies its numbered articles. Justel indexes the same agreement under the adjacent dossier 2022-03-24/24."
   },
   {
     "dossier": "2023-02-16/16",

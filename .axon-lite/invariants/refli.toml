@@ -99,7 +99,7 @@ patch = { file = "tools/sources/refli.py", symbol = "attach_evidence", find = "c
 
 [[declarations]]
 id = "inv:refli:official-supplement"
-rule = "A browser-verified publication must cite the official Justel URL for the exact dossier recorded in its correction."
+rule = "A browser-verified publication must cite the official Justel URL for its verified dossier, and the correction applies to the cited dossier."
 why = "Article headings from a different official dossier cannot support the correction."
 category = "behavioral"
 
