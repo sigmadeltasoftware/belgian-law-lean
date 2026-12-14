@@ -191,3 +191,22 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Accept articles from a mirror link naming a different publication."
 patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'not re.fullmatch(rf"/fr/[^/]+_n{identifier}(?:\.html)?", article_source.path)', replace = "False" }
+
+[[declarations]]
+id = "inv:refli:article-coverage-report"
+rule = "A README generated from earlier counts derives the remaining article citations from the restored and matched totals."
+why = "A new report field must agree with the underlying counts in earlier snapshots."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/render_readme.py"
+symbol = "values"
+
+[[declarations.proofs]]
+id = "proof:refli:article-coverage-report"
+test = "tests.test_guards.Readme.test_template_renders_with_generated_counts"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Report a missing citation when all restored relations match."
+patch = { file = "tools/render_readme.py", symbol = "values", find = 'out["justel_refli_restored_relations"] - out["justel_refli_restored_article_matches"]', replace = 'out["justel_refli_restored_relations"]' }
