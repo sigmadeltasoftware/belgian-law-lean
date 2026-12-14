@@ -5,12 +5,13 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations resolve to a publication. Of those,
-13,118 now resolve to an article, up from 12,395. The latest review restored
-723 article links, including citations to the original VAT Code, the 1988
-farm-tenancy law and the 1992 Judicial Code amendment. It also corrected
+13,288 now resolve to an article, up from 12,395. The latest review restored
+893 article links, including citations to the original VAT Code, the 1988
+farm-tenancy law, the German-speaking Community election law, two Walloon waste
+decrees and the 1992 Judicial Code amendment. It also corrected
 amendment notes where `article modifié` preceded the explicit article number.
 The source manifest records the evidence URL and checksum.
-The remaining 1,866 relations retain their publication target and original
+The remaining 1,696 relations retain their publication target and original
 article label. Their cited dossiers, publication IDs and relation IDs are in
 the unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·

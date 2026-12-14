@@ -34,6 +34,13 @@ REVIEWED_PUBLICATIONS = {
                    "0325e1541e58076fddbfdc4072cce50c630058bcfaf0085071ea5311ca01f7bc",
                    tuple("70 72 73 75 76 77 78 82 83 84 85 86 91 92 93 94 95 96 99 100 101 102 103 104 "
                          "106 109 228 231 232 233 234 235 236 237 238 240 303 311".split())),
+    # The consumer protection amendment starts at printed page 17998.
+    "1989022228": ("https://www.ejustice.just.fgov.be/mopdf/1989/10/26_1.pdf#page=4",
+                   "440d39f490c3bb6750dcea91ebf82ad9dff8dd12a17c68083441b147c3c6e46d",
+                   tuple("1 2 3 4 5 6 8 9 10 13 14 15 16 17 18".split())),
+    # Election of the German-speaking Community Council, printed pages 14328–14355.
+    "1990000342": ("https://www.ejustice.just.fgov.be/mopdf/1990/07/20_1.pdf#page=28",
+                   "94345ffdb6a821e2fe44a63faa1443ab9a2e9173a6ff09074a63a298be2fd895", ("51", "52")),
     # The road-traffic law runs from printed page 21184 to its signature
     # in the 8 November 1990 issue.
     "1990014221": ("https://www.ejustice.just.fgov.be/mopdf/1990/11/08_1.pdf#page=4",
@@ -46,11 +53,23 @@ REVIEWED_PUBLICATIONS = {
                    "e3b54b3d1556d9bcf56e0e8a137ea35e47770069bd4a2c30418fb1c955bf11e7",
                    tuple("1 2 3 4 5 6 8 10 11 12 15 16 18 19 20 21 22 24 25 27 28 29 30 31 32 33 "
                          "34 35 36 37 38 39 40 41 42 43 45 46 47 49 51 54".split())),
+    # Two distinct Walloon waste amendments, at printed pages 20408 and 25916.
+    "1991027418": ("https://www.ejustice.just.fgov.be/mopdf/1991/09/18_1.pdf#page=52",
+                   "9035bb4b529a7379ce5d02d9e1534f14ec6560181227395387825845ef839eaa",
+                   (*map(str, range(1, 25)), "24bis", *map(str, range(25, 30)))),
+    "1991027530": ("https://www.ejustice.just.fgov.be/mopdf/1991/11/20_1.pdf#page=64",
+                   "8327db146bb92c47c2bb1386d6e39a30b16aab4da21a22fb28c94f715378f887",
+                   (*map(str, range(1, 18)), "17bis", "18", "19")),
     # The Judicial Code amendment starts at printed page 19066 and ends
     # at the signature of 3 August 1992. Both language columns were checked.
     "1992009825": ("https://www.ejustice.just.fgov.be/mopdf/1992/08/31_1.pdf#page=2",
                    "c014fb658de98d458129fb740cddace9bf3641c5e4f4c26d04a7f6b7c3167b66",
                    tuple("1 7 9 10 13 15 16 17 21 25 27 29 31 33 40 41 43 44 46 47 48 50 51 54 58".split())),
+    # The child-labour law starts at printed page 18860. Its own headings
+    # are distinct from the replacement provisions quoted under Article 1.
+    "1992012719": ("https://www.ejustice.just.fgov.be/mopdf/1992/08/28_1.pdf#page=4",
+                   "9db62e3d6f99f23abc1f795b3fb09ebbc5e3f299fac66754c4eac9caa7106fb8",
+                   ("1", "5", "6", "7", "8")),
     # The original issue prints headings 1–18 on PDF pages 4–32. The Refli
     # publication record confirms the same date, title, and printed page 17176.
     "1993009679": ("https://www.ejustice.just.fgov.be/mopdf/1993/07/21_1.pdf#page=4",
