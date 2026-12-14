@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,247 resolve to an article, 59 to a Constitutional Court disposition, and
+14,268 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 34 links to provisions explicitly marked as repealed.
-The remaining 624 relations across 299 publications retain their publication
+The remaining 603 relations across 296 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -93,6 +93,15 @@ law. The parliamentary records show the insertion of Articles 10bis and
 [Article 14bis](https://www.dekamer.be/FLWB/PDF/digidoc/DPS/K2048/K20482839/K20482839.pdf#page=18) ·
 [Income tax reform](https://www.dekamer.be/digidoc/DPS/K2046/K20463622/K20463622.pdf#page=22) ·
 [Confiscation law](https://www.dekamer.be/digidoc/DPS/K2049/K20493547/K20493547.pdf#page=10)
+
+The German Gazette coordinations of the employment contracts law and
+Judicial Code identify the numbered changes made in 1985 and 1987. The
+parliamentary text on the taxation of company mergers and divisions matches
+the numbered changes in the 1992 income tax code. These sources verified
+21 more links.
+[Employment contracts coordination](https://etaamb.openjustice.be/fr/loi-du-03-juillet-1978_n2008000527.html#document_text) ·
+[Judicial Code coordination](https://etaamb.openjustice.be/fr/code-judiciaire-du-10-octobre-1967_n1998000388.html#document_text) ·
+[Company mergers and divisions bill](https://www.dekamer.be/digidoc/DPS/K2344/K23441986/K23441986.pdf#page=1)
 
 ## Official catalog comparison
 

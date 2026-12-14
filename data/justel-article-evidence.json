@@ -254,6 +254,19 @@
     ]
   },
   {
+    "identifier": "1985012687",
+    "url": "https://etaamb.openjustice.be/fr/loi-du-03-juillet-1978_n2008000527.html#document_text",
+    "sha256": "24208be1be5d3baf3ef2028db028496990de7b5104aa1e0a66259eaa56a72ed0",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6",
+      "7"
+    ]
+  },
+  {
     "identifier": "1985012689",
     "url": "https://bib.kuleuven.be/rbib/collectie/archieven/boeken/ucl-contrattravailloi-1989.pdf#page=352",
     "sha256": "85b66aea02810f62b259a2474893f3d245b20bc9d589f0112f4573a104c67ff6",
@@ -417,6 +430,17 @@
       "12",
       "13",
       "14"
+    ]
+  },
+  {
+    "identifier": "1987009857",
+    "url": "https://etaamb.openjustice.be/fr/code-judiciaire-du-10-octobre-1967_n1998000388.html#document_text",
+    "sha256": "6a13af99b425c846b1431eadacef93117dc5f3f9d645cfeeb50b6bfae2cead50",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
     ]
   },
   {
@@ -1408,6 +1432,19 @@
       "1",
       "2",
       "3"
+    ]
+  },
+  {
+    "identifier": "1993003563",
+    "url": "https://www.dekamer.be/digidoc/DPS/K2344/K23441986/K23441986.pdf#page=1",
+    "sha256": "49424216906ce24c9504c5a3e53ba8d897b10345346f3f130d5392d3b1a07279",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
     ]
   },
   {

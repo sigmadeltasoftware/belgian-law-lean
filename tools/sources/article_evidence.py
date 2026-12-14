@@ -254,6 +254,13 @@ REVIEWED_PUBLICATIONS = {
                    "0325e1541e58076fddbfdc4072cce50c630058bcfaf0085071ea5311ca01f7bc",
                    tuple("70 72 73 75 76 77 78 82 83 84 85 86 91 92 93 94 95 96 99 100 101 102 103 104 "
                          "106 109 228 231 232 233 234 235 236 237 238 240 303 311".split())),
+    # The Gazette's German coordination names the amending articles and dates.
+    "1985012687": ("https://etaamb.openjustice.be/fr/loi-du-03-juillet-1978_n2008000527.html#document_text",
+                   "24208be1be5d3baf3ef2028db028496990de7b5104aa1e0a66259eaa56a72ed0",
+                   ("1", "2", "3", "4", "6", "7")),
+    "1987009857": ("https://etaamb.openjustice.be/fr/code-judiciaire-du-10-octobre-1967_n1998000388.html#document_text",
+                   "6a13af99b425c846b1431eadacef93117dc5f3f9d645cfeeb50b6bfae2cead50",
+                   ("1", "2", "3", "4")),
     # The consumer protection amendment starts at printed page 17998.
     "1989022228": ("https://www.ejustice.just.fgov.be/mopdf/1989/10/26_1.pdf#page=4",
                    "440d39f490c3bb6750dcea91ebf82ad9dff8dd12a17c68083441b147c3c6e46d",
@@ -403,6 +410,10 @@ REVIEWED_PUBLICATIONS = {
     "1993031401": ("https://www.ejustice.just.fgov.be/mopdf/1993/11/26_1.pdf#page=9",
                    "d1474de88f9fefe66bd7bd2d936342a16da6421aebeb6e1f29d47465061e13a0",
                    tuple("7 8 9 13 15 16 17 18 21 25 27 28 29 30 31 32 33 34 35 36".split())),
+    # The Senate text matches the enacted Code provisions for company mergers and divisions.
+    "1993003563": ("https://www.dekamer.be/digidoc/DPS/K2344/K23441986/K23441986.pdf#page=1",
+                   "49424216906ce24c9504c5a3e53ba8d897b10345346f3f130d5392d3b1a07279",
+                   ("1", "2", "3", "4", "5", "6")),
     # Kustcodex reproduces the operative Article 1 of the dunes decree.
     "1993036019": ("https://www.kustcodex.be/kustcodex-consult/plainWettekstServlet?lang=nl&wettekstId=700",
                    "72e11f56c95cf6a0d50e18ece105d8dcf2492c1a38412936aaf5f5c75624118e", ("1",)),
