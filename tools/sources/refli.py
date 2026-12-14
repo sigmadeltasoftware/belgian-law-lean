@@ -106,9 +106,9 @@ class Entry:
         history = tuple(label for label in historical_articles if label not in active)
         nodes = tuple(Node(i, "article", label, 0, label in active, (), 0)
                       for i, label in enumerate(self.articles + history, 1))
+        federal = self.kind in ("Royal decree", "Federal ministerial decree") or self.authority == "Autorité fédérale"
         return Document("refli", self.sid, int(self.identifier) if self.identifier.isdigit() else 0,
-                        self.kind, "", self.date, self.kind in ("Royal decree", "Federal ministerial decree"),
-                        bool(nodes), False, nodes)
+                        self.kind, "", self.date, federal, bool(nodes), False, nodes)
 
 
 @dataclass(frozen=True)
@@ -117,6 +117,7 @@ class OfficialPublication:
     title: str
     url: str
     body: str = ""
+    summary: bool = False
 
 
 def read_official_publications(path: Path):
@@ -126,29 +127,35 @@ def read_official_publications(path: Path):
         url = urlsplit(row["url"])
         params = parse_qs(url.query)
         body = row.get("body", "")
+        summary = row.get("summary") is True
         chrono = re.fullmatch(CHRONO_IDENTIFIER, identifier)
+        pdf = row["url"] if chrono else row.get("gazette_source", "")
+        chrono_scan = re.fullmatch(CHRONO_SCAN, pdf)
         invalid_url = (not re.fullmatch(IDENTIFIER, identifier) or url.scheme != "https"
                        or url.netloc != "www.ejustice.just.fgov.be" or params.get("numac") != [identifier])
         if "gazette_source" in row or chrono:
             if chrono:
-                edition = "-".join(url.path.split("/")[-4:-1])
-                invalid_url = (not re.fullmatch(CHRONO_SCAN, row["url"])
-                               or Path(url.path).stem != chrono[1])
+                invalid_url = not chrono_scan or Path(url.path).stem != chrono[1]
+            if chrono_scan:
+                scan_path = urlsplit(pdf).path
+                edition = "-".join(scan_path.split("/")[-4:-1])
                 catalog = ("http://reflex.raadvst-consetat.be/reflex/index.reflex"
-                           f"?docid={chrono[1]}&lang=fr")
+                           f"?docid={Path(scan_path).stem}&lang=fr")
                 invalid_scan = (row.get("catalog_source") != catalog or row.get("gazette_date") != edition
                                 or type(row.get("gazette_page")) is not int or row["gazette_page"] < 1
                                 or not re.fullmatch(r"[a-f0-9]{64}", row.get("catalog_sha256", ""))
-                                or "gazette_source" in row)
+                                or (chrono and "gazette_source" in row)
+                                or (not chrono and params.get("pd") != [edition]))
             else:
-                scan = re.fullmatch(GAZETTE_SCAN, row["gazette_source"])
+                scan = re.fullmatch(GAZETTE_SCAN, pdf)
                 invalid_scan = (not scan or params.get("pd") != ["-".join(scan.groups())]
                                 or "catalog_source" in row or "catalog_sha256" in row)
             headings = tuple(norm_label(label) for label in GAZETTE_HEADING.findall(body))
             consecutive = tuple(map(str, range(1, len(headings) + 1)))
             invalid_source = (invalid_scan
                               or not re.fullmatch(r"[a-f0-9]{64}", row.get("gazette_sha256", ""))
-                              or not headings or headings != consecutive or labels != headings or "article_source" in row)
+                              or (not headings and not (chrono_scan and summary and body.strip()))
+                              or headings != consecutive or labels != headings or "article_source" in row)
         elif "article_source" in row:
             article_source = urlsplit(row["article_source"])
             invalid_source = (article_source.scheme != "https" or article_source.netloc != "etaamb.openjustice.be"
@@ -163,7 +170,7 @@ def read_official_publications(path: Path):
         seen.add(identifier)
         entry = Entry(identifier, date.fromisoformat(row["date"]).isoformat(), row["kind"], row["authority"],
                       articles=tuple(dict.fromkeys(labels)))
-        yield OfficialPublication(entry, row["title"], row["url"], body)
+        yield OfficialPublication(entry, row["title"], pdf if chrono_scan else row["url"], body, summary)
 
 
 def parse_index(page: str, category: str, year: int) -> list[Entry]:
@@ -524,7 +531,11 @@ def main(argv=None):
     for entry in additional:
         reviewed = evidence.get(entry.identifier)
         document = entry.document(historical_articles=reviewed.historical_articles if reviewed else ())
-        documents.append(replace(document, title=official[entry.sid].title) if entry.sid in official else document)
+        if publication := official.get(entry.sid):
+            document = replace(document, title=publication.title)
+            if entry.identifier.isdigit() and re.fullmatch(CHRONO_SCAN, publication.url):
+                document = replace(document, source="reflex-chrono")
+        documents.append(document)
     snapshot = Snapshot("refli", catalog.date, tuple(sorted(doc.sid for doc in documents)),
                         tuple(documents), (), (), 0)
     results = args.out / "results/refli"

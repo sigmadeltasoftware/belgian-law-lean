@@ -226,6 +226,16 @@ for all five orders.
 [Brussels consultation commissions](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/08/05/113030.pdf#page=1) ·
 [German-speaking Community disability office](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/08/23/10219.pdf#page=1)
 
+Five historical federal publications absent from the archive match the Gazette
+numbers and editions identified by Chrono. They include the two Council of
+Ministers decisions on the King's incapacity to reign, a 1993 health-fee
+decision, a notice on recognition of states and the decree recognising Eritrea.
+Search links to the scans and supplies publication summaries. Lean includes
+the three numbered articles of the Eritrea decree.
+[Decision of 3 April 1990](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/04/04/16495.pdf#page=1) ·
+[Decision of 4 April 1990](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/04/05/16496.pdf#page=1) ·
+[Decree recognising Eritrea](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/07/02/16531.pdf#page=1)
+
 The first Gazette edition of 11 December 2026 provided an independent check
 of 72 printed NUMACs. The table counts a publication as present when its exact
 NUMAC occurs in at least one local search source.
@@ -321,7 +331,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 368,196 rows, including 41,365 ruling records. The
+The local index has 368,201 rows, including 41,365 ruling records. The
 Constitutional Court's annual catalogs match by judgment number, date and ECLI
 across both languages. The index searches descriptions, keywords and available
 dispositions and links to the official decisions. Of the 11,606 language records,

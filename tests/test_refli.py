@@ -192,9 +192,57 @@ class Coverage(unittest.TestCase):
                 self.assertEqual(search(db, "organise la formation")[0]["url"], row["url"])
             for change in ({"url": row["url"].replace("9224.pdf", "9225.pdf")},
                            {"catalog_source": row["catalog_source"].replace("9224", "9225")},
+                           {"url": row["url"].replace("9224.pdf", "9225.pdf"),
+                            "catalog_source": row["catalog_source"].replace("9224", "9225")},
                            {"gazette_date": "1991-12-05"}, {"gazette_page": 0},
                            {"articles": ["1", "3"]}, {"gazette_sha256": "bad-digest"},
                            {"article_source": "https://example.test/unrelated"}):
+                path.write_text(json.dumps([row | change]))
+                with self.assertRaisesRegex(ValueError, "publication identity"):
+                    list(refli.read_official_publications(path))
+
+    def test_chrono_scan_preserves_a_verified_numac_and_unnumbered_text(self):
+        import json
+        from pathlib import Path
+        import tempfile
+        from tools.search_sources import official_documents
+
+        row = {"identifier": "1993015109", "date": "1993-06-14", "articles": ["1", "2", "3"],
+               "kind": "Royal decree", "authority": "Autorité fédérale", "title": "Reconnaissance de l’Érythrée",
+               "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=1993-07-02&numac=1993015109",
+               "gazette_source": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/07/02/16531.pdf#page=1",
+               "gazette_sha256": "a" * 64, "gazette_date": "1993-07-02", "gazette_page": 15841,
+               "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=16531&lang=fr",
+               "catalog_sha256": "b" * 64, "summary": True,
+               "body": "Article 1er. Reconnaissance de l’Érythrée.\nArt. 2. Publication.\nArt. 3. Exécution."}
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "publications.json"
+            path.write_text(json.dumps([row]))
+            doc, = official_documents(path)
+            self.assertEqual((doc.identifier, doc.numac, doc.url),
+                             (row["identifier"], row["identifier"], row["gazette_source"]))
+            self.assertEqual(doc.document_type, "Royal decree (publication summary)")
+            root = Path(work)
+            snapshot = root / "refli.json.gz"
+            catalog = refli.Catalog("1993-07-02", (), (refli.Entry("1993015110", "1993-07-01", "Law", ""),))
+            refli.write_catalog(catalog, snapshot)
+            refli.main(["--out", work, "--snapshot", str(snapshot), "--official-publications", str(path),
+                        "--wallex-article-evidence", str(root / "no-wallex.json")])
+            documents = root / "BeLaw" / "Refli" / "D"
+            archive = (documents / "D00000.lean").read_text()
+            self.assertIn("d1993015110", archive)
+            self.assertNotIn("d1993015109", archive)
+            self.assertIn("d1993015109", (documents / "S00000.lean").read_text())
+            unnumbered = row | {"kind": "Council of Ministers order", "articles": [],
+                                "body": "La décision de reconnaissance est publiée au Moniteur."}
+            path.write_text(json.dumps([unnumbered]))
+            unnumbered_entry = next(refli.read_official_publications(path)).entry
+            self.assertEqual(unnumbered_entry.articles, ())
+            self.assertTrue(unnumbered_entry.document().federal)
+            for change in ({"catalog_source": row["catalog_source"].replace("16531", "16532")},
+                           {"url": row["url"].replace("1993-07-02", "1993-07-03")},
+                           {"gazette_page": 0}, {"articles": []}, {"gazette_sha256": "bad-digest"},
+                           {"body": "", "articles": []}):
                 path.write_text(json.dumps([row | change]))
                 with self.assertRaisesRegex(ValueError, "publication identity"):
                     list(refli.read_official_publications(path))

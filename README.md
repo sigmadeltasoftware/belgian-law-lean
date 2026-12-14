@@ -9,7 +9,7 @@ Belgian law as Lean 4 data:
   Flemish law, with their typed relations, as they were on 2026-12-09.
 - **[Gallilex](https://gallilex.cfwb.be)**, the legislation of the French Community:
   27,765 normative texts, with their typed relations.
-- **[Lex Iterata](https://refli.be/fr/lex)**: 222,990 publication identifiers
+- **[Lex Iterata](https://refli.be/fr/lex)**: 222,995 publication identifiers
   beyond the Justel primary-legislation copy. The catalog includes federal, regional and community
   orders and decrees.
 
@@ -276,7 +276,7 @@ and with the number that the source states.
 0 archive records lack a confirmed publication identifier.
 The [category counts](results/refli/counts.json) include federal, regional and community orders.
 
-The catalog has 126,423 verified dossiers and 108,621
+The catalog has 126,423 verified dossiers and 108,622
 publications with article headings. Confirmed ELI records use the ELI act date. Gazette records
 with an unknown act date leave that field empty. The `inForce` flag remains false because the
 import establishes publication and article structure. For alphanumeric identifiers,

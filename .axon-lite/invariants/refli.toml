@@ -382,6 +382,41 @@ timeout_secs = 30
 mutation = "Allow the Gazette scan to belong to another Council of State record."
 patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'or Path(url.path).stem != chrono[1]', replace = 'or False' }
 
+[[declarations.proofs]]
+id = "proof:refli:chrono-original-numac"
+test = "tests.test_refli.Coverage.test_chrono_scan_preserves_a_verified_numac_and_unnumbered_text"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow the official Gazette link to name a different edition from the Council of State scan."
+patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'or (not chrono and params.get("pd") != [edition])', replace = 'or False' }
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "main"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "Entry.document"
+
+[[declarations.proofs]]
+id = "proof:refli:chrono-original-supplement-module"
+test = "tests.test_refli.Coverage.test_chrono_scan_preserves_a_verified_numac_and_unnumbered_text"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Put a newly verified Chrono publication into the frozen archive modules."
+patch = { file = "tools/sources/refli.py", symbol = "main", find = 'replace(document, source="reflex-chrono")', replace = 'document' }
+
+[[declarations.proofs]]
+id = "proof:refli:chrono-original-federal-authority"
+test = "tests.test_refli.Coverage.test_chrono_scan_preserves_a_verified_numac_and_unnumbered_text"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore the verified federal issuing authority on orders outside the royal or ministerial decree classes."
+patch = { file = "tools/sources/refli.py", symbol = "Entry.document", find = 'or self.authority == "Autorité fédérale"', replace = 'or False' }
+
 [[declarations]]
 id = "inv:refli:article-coverage-report"
 rule = "A README generated from earlier counts derives the remaining article citations from the restored and matched totals."
