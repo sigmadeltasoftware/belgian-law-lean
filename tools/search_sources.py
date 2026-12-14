@@ -74,8 +74,10 @@ def wallex_documents(manifest, directory, archive=None):
         path = url.removeprefix(wallex.BASE)
         eli = wallex.ELI.fullmatch(path)
         legacy = wallex.LEGACY.fullmatch(path) or wallex.LOCAL_ELI.fullmatch(path)
+        part = row.get("part")
         if (not url.startswith(wallex.BASE) or not re.fullmatch(refli.IDENTIFIER, numac)
                 or (eli and (eli[4], "-".join(eli.groups()[:3])) != (numac, day))
+                or part != (eli["part"] if eli else None)
                 or not (eli or legacy)):
             raise ValueError(f"{manifest}: inconsistent Wallex order link for {numac}")
         if legacy and archive_orders is None:
@@ -83,7 +85,8 @@ def wallex_documents(manifest, directory, archive=None):
                 raise ValueError(f"{manifest}: legacy Wallex orders require the Lex Iterata archive")
             wanted = {(item["date"], wallex_legacy.order_title(item["title"])) for item in rows}
             archive_orders = wallex_legacy.archive_orders(archive, wanted)
-        path = directory / f"{numac}.html"
+        identifier = f"{numac}-{part}" if part else numac
+        path = directory / f"{identifier}.html"
         raw = path.read_bytes()
         if hashlib.sha256(raw).hexdigest() != row["sha256"]:
             raise ValueError(f"{path}: Wallex document checksum differs from the manifest")
@@ -97,8 +100,9 @@ def wallex_documents(manifest, directory, archive=None):
         paragraphs = [text for value in WALLEX_PARAGRAPH.findall(html) if (text := refli.plain(value))]
         if not paragraphs:
             raise ValueError(f"{path}: Wallex order has no searchable provisions")
-        yield SearchDocument("wallex", numac, numac, "", day, "Legislation", "fr", row["title"], url,
-                             "\n".join(paragraphs), "Walloon government order")
+        document_type = "Walloon government order extract" if row.get("extract") else "Walloon government order"
+        yield SearchDocument("wallex", identifier, numac, "", day, "Legislation", "fr", row["title"], url,
+                             "\n".join(paragraphs), document_type)
 
 
 CURIA_CARD = re.compile(r'<li class="curia-itemlist-item"\s*>(.*?)</li>\s*<!--curia-itemlist-item -->', re.S)

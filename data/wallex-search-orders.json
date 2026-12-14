@@ -2322,5 +2322,50 @@
     "title": "Arrêté du Gouvernement wallon fixant les conditions de nourrissage du grand gibier",
     "url": "https://wallex.wallonie.be/eli/arrete/1995/05/11/0000027127/1995/07/01",
     "sha256": "97a9e338d8339a852088c2c6d35b1089bf382621f1aa94517f27ed149634c8ff"
+  },
+  {
+    "numac": "1997027676",
+    "part": "1",
+    "date": "1997-11-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/11/20/1997027676/1997/12/23-1",
+    "title": "Arrêté du Gouvernement wallon décidant la mise en révision partielle et arrêtant provisoirement la modification partielle de la planche 65/3 du plan de secteur de Bastogne",
+    "extract": true,
+    "sha256": "cd12bbf7ed3ca5cb39f795ac648c5738ae7f3daadfa14543a62cbb7c2e6e3958"
+  },
+  {
+    "numac": "1997027676",
+    "part": "2",
+    "date": "1997-11-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/11/20/1997027676/1997/12/23-2",
+    "title": "Arrêté du Gouvernement wallon décidant la mise en révision partielle et arrêtant provisoirement la modification partielle de la planche 59/6 du plan de secteur de Bertrix-Libramont-Neufchâteau",
+    "extract": true,
+    "sha256": "36b77bab086a11cbe5d1d7a23e6bd3123bb75239e9bf70df20d5668ca3c4e4c4"
+  },
+  {
+    "numac": "1997027676",
+    "part": "3",
+    "date": "1997-11-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/11/20/1997027676/1997/12/23-3",
+    "title": "Arrêté du Gouvernement wallon décidant la mise en révision partielle et arrêtant provisoirement la modification partielle de la planche 43/2 du plan de secteur de Verviers-Eupen",
+    "extract": true,
+    "sha256": "f48498d2acf1cc0b456adca0314c785afe572a6899f9c7e37ecd4586a04ee777"
+  },
+  {
+    "numac": "1998027055",
+    "part": "1",
+    "date": "1997-12-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/12/11/1998027055/1998/02/16-1",
+    "title": "Arrêté du Gouvernement wallon décidant la mise en révision partielle et arrêtant provisoirement la modification partielle des planches 57/8, 62/4 et 63/1 du plan de secteur de Philippeville-Couvin",
+    "extract": true,
+    "sha256": "a9cdda17c8e9b3b5223cef0142d71dadcc0637252223091cb8dd4ffa528a210f"
+  },
+  {
+    "numac": "1998027055",
+    "part": "2",
+    "date": "1997-12-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/12/11/1998027055/1998/02/16-2",
+    "title": "Arrêté du Gouvernement wallon décidant la mise en révision partielle et arrêtant provisoirement la modification partielle des planches 64/1 et 64/5 du plan secteur de Beauraing-Gedinne",
+    "extract": true,
+    "sha256": "5826a64309e8d6854971ce9d073c9087e3d986ce3e96c79716ecf41b2730a4d3"
   }
 ]

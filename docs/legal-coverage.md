@@ -261,6 +261,17 @@ alongside the repeal notice.
 [Wallex game-feeding order](https://wallex.wallonie.be/eli/arrete/1995/05/11/0000027127/1995/07/01) ·
 [Chrono game-feeding record](http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=2398&lang=fr)
 
+Wallex publishes three planning-order extracts from Gazette number `1997027676`,
+page 33321 of the 13 December 1997 edition, and two from `1998027055`, page 3438
+of the 6 February 1998 edition. The frozen catalogue lacked both numbers. Search
+returns every extract for its shared Gazette number and links each result to its
+own Wallex record.
+[Bastogne](https://wallex.wallonie.be/eli/arrete/1997/11/20/1997027676/1997/12/23-1) ·
+[Bertrix, Libramont and Neufchâteau](https://wallex.wallonie.be/eli/arrete/1997/11/20/1997027676/1997/12/23-2) ·
+[Verviers and Eupen](https://wallex.wallonie.be/eli/arrete/1997/11/20/1997027676/1997/12/23-3) ·
+[Philippeville and Couvin](https://wallex.wallonie.be/eli/arrete/1997/12/11/1998027055/1998/02/16-1) ·
+[Beauraing and Gedinne](https://wallex.wallonie.be/eli/arrete/1997/12/11/1998027055/1998/02/16-2)
+
 ## Local ruling search
 
 | Source | Distinct ruling records | Search rows |
@@ -273,7 +284,7 @@ alongside the repeal notice.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 367,925 rows, including 41,365 ruling records. The
+The local index has 367,930 rows, including 41,365 ruling records. The
 Constitutional Court's annual catalogs match by judgment number, date and ECLI
 across both languages. The index searches descriptions, keywords and available
 dispositions and links to the official decisions. Of the 11,606 language records,

@@ -274,10 +274,10 @@ identifier against the pinned archive.
 
 ```sh
 mkdir -p cache/evidence/wallex-search
-python3 -c 'import json, sys; [print(row["numac"], row["url"]) for row in json.load(open(sys.argv[1]))]' \
+python3 -c 'import json, sys; [print("-".join(filter(None, (row["numac"], row.get("part")))), row["url"]) for row in json.load(open(sys.argv[1]))]' \
   data/wallex-search-orders.json |
-  while read -r numac url; do
-    curl -fsSL "$url" -o "cache/evidence/wallex-search/$numac.html" || exit 1
+  while read -r identifier url; do
+    curl -fsSL "$url" -o "cache/evidence/wallex-search/$identifier.html" || exit 1
     sleep 2
   done
 ```

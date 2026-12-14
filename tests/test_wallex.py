@@ -107,6 +107,42 @@ class Catalog(unittest.TestCase):
         self.assertEqual(wallex.catalog_status(act, "2026009166", {}), "absent")
         self.assertEqual(wallex.catalog_status(act, "", {}), "without-numac")
 
+    def test_search_keeps_numbered_extracts_under_one_gazette_number(self):
+        from contextlib import closing
+        import hashlib
+        import json
+        from pathlib import Path
+        import sqlite3
+        from tempfile import TemporaryDirectory
+
+        from tools.search import build_index, search
+        from tools.search_sources import wallex_documents
+
+        numac = "1997027676"
+        with TemporaryDirectory() as work:
+            root = Path(work)
+            manifest = root / "orders.json"
+            rows = []
+            for part, place in (("1", "Bastogne"), ("2", "Libramont")):
+                url = f"{wallex.BASE}/eli/arrete/1997/11/20/{numac}/1997/12/23-{part}"
+                html = (f'<meta property="og:url" content="{url}"/>'
+                        f'<p class="article-paragraph">Révision du plan de secteur de {place}.</p>')
+                (root / f"{numac}-{part}.html").write_text(html, encoding="utf-8")
+                rows.append({"numac": numac, "part": part, "date": "1997-11-20", "url": url, "title": place,
+                             "extract": True, "sha256": hashlib.sha256(html.encode()).hexdigest()})
+            manifest.write_text(json.dumps(rows), encoding="utf-8")
+            docs = list(wallex_documents(manifest, root))
+            self.assertEqual([doc.identifier for doc in docs], [f"{numac}-1", f"{numac}-2"])
+            self.assertEqual({doc.document_type for doc in docs}, {"Walloon government order extract"})
+            index = root / "search.sqlite"
+            self.assertEqual(build_index(index, docs), {"wallex": 2})
+            with closing(sqlite3.connect(index)) as db:
+                self.assertEqual([hit["title"] for hit in search(db, numac)], ["Bastogne", "Libramont"])
+            rows[1]["part"] = "1"
+            manifest.write_text(json.dumps(rows), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "inconsistent Wallex order link"):
+                list(wallex_documents(manifest, root))
+
     def test_unavailable_listing_has_its_own_status(self):
         from contextlib import redirect_stderr
         from io import StringIO
