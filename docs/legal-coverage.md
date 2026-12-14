@@ -415,11 +415,13 @@ Searchable provisions were present for 1,398. Of the 622 remaining cards,
 611 had no exact archive match, eight had no unique printed locator and
 three matched multiple archive entries. [Full legacy audit](../results/coverage/wallex-legacy-1980-2026.csv.gz)
 
-All 622 remaining cards are indexed with the Wallex listing ID and version
-link. Lean includes 4,438 article headings from these records. Search has
-provisions for 619 of the cards and resolves their `WALLEX…` keys exactly.
+All 622 remaining legacy cards and 109 cards with disputed numbers are
+indexed with the Wallex listing ID and version link. Lean includes 4,874
+article headings from these records. Search has provisions for 728 of the
+731 cards and resolves their `WALLEX…` keys exactly.
 The search records have an empty Gazette number until independent evidence
 confirms one. [Local Wallex records](../data/wallex-local-orders.json) ·
+[Disputed-number audit](../results/coverage/wallex-disputed-numbers.csv.gz) ·
 [Lean Wallex counts](../results/wallex/counts.json)
 
 The Refli namespace now includes 16,995 historical article headings across

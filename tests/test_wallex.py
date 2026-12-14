@@ -7,6 +7,42 @@ from tools.sources import wallex
 
 
 class Catalog(unittest.TestCase):
+    def test_disputed_gazette_number_stays_local(self):
+        from hashlib import sha256
+        import json
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+
+        from tools.sources import wallex_local
+
+        uuid = UUID(int=42)
+        identifier = wallex_local.identifier_for(uuid)
+        listing = wallex.BASE + "/fr/sites/wallex/contents/acts/10/10240/1.listing.html.ajax"
+        path = "/eli/arrete/1997/11/20/1997027671/1997/12/05"
+        url = wallex.BASE + path
+        title = "Arrêté du Gouvernement wallon modifiant le plan de secteur de Huy"
+        card = f'<div class="legal-text-status"><a href="{path}">{title}</a></div>'
+        page = (f'<meta property="og:url" content="{url}">'
+                f'<div id="title">20 novembre 1997 - {title}</div>'
+                '<div class="metadatas-container">M.B. du 05/12/1997, p. 123</div>'
+                '<div class="data-container"><p class="article-title">Art. 1er.</p>'
+                '<p class="article-paragraph">Plan de secteur.</p></div>')
+        record = dict(wallex_id=str(uuid), date="1997-11-20", listing=listing, url=url, title=title,
+                      listing_sha256=sha256(card.encode()).hexdigest(), sha256=sha256(page.encode()).hexdigest(),
+                      articles=["1"], archived=False, gazette_date="1997-12-05", gazette_page="123")
+        with TemporaryDirectory() as work:
+            root = Path(work)
+            manifest = root / "orders.json"
+            manifest.write_text(json.dumps([record]), encoding="utf-8")
+            (root / f"{identifier}.listing.html").write_text(card, encoding="utf-8")
+            (root / f"{identifier}.html").write_text(page, encoding="utf-8")
+            try:
+                result, = wallex_local.search_documents(manifest, root)
+            except ValueError as error:
+                self.fail(str(error))
+            self.assertEqual((result.identifier, result.numac, result.title, result.body),
+                             (identifier, "", title, "Art. 1er.\nPlan de secteur."))
+
     def test_local_publication_has_no_unverified_gazette_number(self):
         from contextlib import closing
         import hashlib

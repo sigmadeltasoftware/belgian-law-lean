@@ -4,13 +4,26 @@ enforced = true
 
 [[declarations]]
 id = "inv:wallex:local-publication-identity"
-rule = "A verified Wallex card without a confirmed Gazette number keeps its local identity, title and date in Lean and search."
+rule = "A verified Wallex card without a confirmed Gazette number keeps its local identity, title and date in Lean and search, even if its URL contains a disputed number."
 why = "Historical Walloon provisions need to remain discoverable without assigning another publication's number."
 category = "behavioral"
 
 [[declarations.targets]]
 file = "tools/sources/wallex_local.py"
 symbol = "search_documents"
+
+[[declarations.targets]]
+file = "tools/sources/wallex_local.py"
+symbol = "verify_pages"
+
+[[declarations.proofs]]
+id = "proof:wallex:disputed-number"
+test = "tests.test_wallex.Catalog.test_disputed_gazette_number_stays_local"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Reject a verified local Wallex record solely because its URL contains a Gazette number."
+patch = { file = "tools/sources/wallex_local.py", symbol = "verify_pages", find = 'wallex.listing_identity(act, card)[1:] != (title, url)', replace = 'wallex.listing_identity(act, card) != ("", title, url)' }
 
 [[declarations.targets]]
 file = "tools/sources/wallex_local.py"
