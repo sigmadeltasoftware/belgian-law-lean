@@ -96,3 +96,22 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Apply a reviewed correction to every citation of its dossier regardless of the cited kind."
 patch = { file = "tools/sources/refli.py", symbol = "attach_evidence", find = "corrections.get((relation.target, relation.rtype_name))", replace = "next((sid for (dossier, _), sid in corrections.items() if dossier == relation.target), None)" }
+
+[[declarations]]
+id = "inv:refli:official-supplement"
+rule = "A browser-verified publication must cite the official Justel URL for the exact dossier recorded in its correction."
+why = "Article headings from a different official dossier cannot support the correction."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_corrections"
+
+[[declarations.proofs]]
+id = "proof:refli:official-supplement"
+test = "tests.test_refli.Coverage.test_browser_verified_record_must_link_the_cited_dossier"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept an official link belonging to another dossier."
+patch = { file = "tools/sources/refli.py", symbol = "read_corrections", find = "official_link not in row[\"evidence\"]", replace = "False" }

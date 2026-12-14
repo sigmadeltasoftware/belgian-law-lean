@@ -206,7 +206,7 @@ def d1970060308 : Doc := ⟨1970060308, 1970060308, "Order", "1970-06-03", false
 def d1971102528 : Doc := ⟨1971102528, 1971102528, "Order", "1971-10-25", false, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "4", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "5", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "11", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d1973041032 : Doc := ⟨1973041032, 1973041032, "Law", "1973-04-10", false, false, false,
+def d1973040301 : Doc := ⟨1973040301, 1973040301, "Law", "1973-04-03", false, false, false,
   .leaf⟩
 
 end BeLaw.Justel.D

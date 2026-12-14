@@ -1,5 +1,55 @@
 [
   {
+    "dossier": "1973-04-03/01",
+    "kind": "L",
+    "identifier": "1973040301",
+    "evidence": [
+      "https://refli.be/fr/lex/1973040301",
+      "https://refli.be/fr/lex/1836043001"
+    ],
+    "reason": "This is the law on provincial clerks published on 16 May 1973, the date given in the note to the provincial law. The archive has the ELI and Gazette page with an incomplete dossier."
+  },
+  {
+    "dossier": "1981-07-22/01",
+    "kind": "L",
+    "identifier": "1981001414",
+    "evidence": [
+      "https://refli.be/fr/lex/1981001414",
+      "https://refli.be/fr/lex/1971041001"
+    ],
+    "reason": "The Gazette metadata for the law of 22 July explicitly identifies Article 8, paragraph 2, of the workplace accidents law, the provision amended in both citations."
+  },
+  {
+    "dossier": "1994-11-23/31",
+    "kind": "DCFL",
+    "identifier": "1995036624",
+    "evidence": [
+      "https://refli.be/fr/lex/1995036624",
+      "https://refli.be/fr/lex/1991035092"
+    ],
+    "reason": "Articles 3 through 5 of the decree of 23 November amend the same provisions of the environment decree and supply the 1 January 1994 commencement in the notes."
+  },
+  {
+    "dossier": "1997-03-25/34",
+    "kind": "L",
+    "identifier": "1997000511",
+    "evidence": [
+      "https://refli.be/fr/lex/1997000511",
+      "https://refli.be/fr/lex/1836043001"
+    ],
+    "reason": "Article 71 of the 25 June law inserts Article 140-6, matching the quoted article and its commencement date."
+  },
+  {
+    "dossier": "1999-04-19/20",
+    "kind": "L",
+    "identifier": "1999021177",
+    "evidence": [
+      "https://refli.be/fr/lex/1999021177",
+      "https://refli.be/fr/lex/1836043001"
+    ],
+    "reason": "Article 17 of the 19 April law changes the opening words of provincial-law Article 135 to the precise words in the cited provision."
+  },
+  {
     "dossier": "2001-02-14/08",
     "kind": "DCG",
     "identifier": "2011201349",
@@ -8,6 +58,16 @@
       "https://refli.be/fr/lex/1986029403"
     ],
     "reason": "The consolidated BRF decree gives the 2011 dossier and matching article for the same amendment; the primary mirror transcribes the year as 2001."
+  },
+  {
+    "dossier": "2001-04-07/41",
+    "kind": "L",
+    "identifier": "2001009644",
+    "evidence": [
+      "https://refli.be/fr/lex/2001009644",
+      "https://refli.be/fr/lex/1973031350"
+    ],
+    "reason": "Article 17 of the 4 July law replaces Article 28, paragraph 4, second subparagraph of the cited detention compensation statute."
   },
   {
     "dossier": "2001-10-30/30",
@@ -31,6 +91,16 @@
     "reason": "The original notes cite article 16 and its 1 October 2009 effective date. Article 16 of the 29 April ordinance amends the cited 8 April 1965 youth protection law, and the commencement order confirms the date."
   },
   {
+    "dossier": "2004-06-14/04",
+    "kind": "L",
+    "identifier": "2004009448",
+    "evidence": [
+      "https://refli.be/fr/lex/2004009448",
+      "https://refli.be/fr/lex/1967101056"
+    ],
+    "reason": "Article 2 inserts Article 1412ter on immunity for temporarily exhibited cultural property and the publication and commencement date are 29 June 2004."
+  },
+  {
     "dossier": "2004-12-10/30",
     "kind": "DIVERS",
     "identifier": "2004012347",
@@ -40,6 +110,16 @@
       "https://refli.be/fr/lex/1978070303"
     ],
     "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €26,912 on 1 January 2005, matching the cited note."
+  },
+  {
+    "dossier": "2005-05-07/50",
+    "kind": "DCFL",
+    "identifier": "2004035801",
+    "evidence": [
+      "https://refli.be/fr/lex/2004035801",
+      "https://refli.be/fr/lex/1989029592"
+    ],
+    "reason": "Article 12 of the 7 May 2004 decree expressly repeals the cited 31 May 1989 decree creating the Flemish sports fund."
   },
   {
     "dossier": "2005-12-02/30",
@@ -53,6 +133,16 @@
     "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €27,597 on 1 January 2006, matching the cited note."
   },
   {
+    "dossier": "2005-12-22/32",
+    "kind": "AM",
+    "identifier": "2006200204",
+    "evidence": [
+      "https://refli.be/fr/lex/2006200204",
+      "https://refli.be/fr/lex/2005027002"
+    ],
+    "reason": "The Walloon budget note names the Gazette issue of 30 January 2006 and pages 5007 to 5009. The publication on page 5007 is the ministerial order of 22 August that transfers credits in the cited 2005 budget."
+  },
+  {
     "dossier": "2006-02-02/67",
     "kind": "DCFR",
     "identifier": "2006029095",
@@ -61,6 +151,38 @@
       "https://refli.be/fr/lex/1999029643"
     ],
     "reason": "The 2 June decree amends the cited arts-education decree and its article 66 sets the date stated in the notes. The notes to annexes I and II name the June dossier correctly."
+  },
+  {
+    "dossier": "2006-10-23/38",
+    "kind": "CN",
+    "identifier": "2007A00177",
+    "justel_record": {
+      "type": "Cooperation agreement",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    "evidence": [
+      "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2006102338",
+      "https://etaamb.openjustice.be/fr/decret-du-22-mars-2007_n2008031206.html"
+    ],
+    "reason": "The official Justel dossier displays NUMAC 2007A00177 and articles 1 through 7 for the tourism agreement. The separately numbered assent decree reproduces the agreement in its annex."
+  },
+  {
+    "dossier": "2007-07-25/56",
+    "kind": "DCFL",
+    "identifier": "2007036173",
+    "evidence": [
+      "https://refli.be/fr/lex/2007036173",
+      "https://refli.be/fr/lex/1999035652"
+    ],
+    "reason": "Article 35 of the 25 May decree supplies the exact insertion into Article 2 of the 18 May 1999 spatial-planning decree that the cited note describes."
   },
   {
     "dossier": "2007-11-30/31",
@@ -83,6 +205,16 @@
       "https://refli.be/fr/lex/1978070303"
     ],
     "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €29,729 on 1 January 2009, matching the cited note."
+  },
+  {
+    "dossier": "2008-12-12/09",
+    "kind": "DCFL",
+    "identifier": "2009035086",
+    "evidence": [
+      "https://refli.be/fr/lex/2009035086",
+      "https://refli.be/fr/lex/1995035716"
+    ],
+    "reason": "Article 155 of the 12 December decree inserts the exact Dutch text into Article 15.1.1 of the cited environment decree."
   },
   {
     "dossier": "2009-10-27/01",
@@ -129,6 +261,26 @@
     "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €32,254 on 1 January 2013, matching the cited note."
   },
   {
+    "dossier": "2013-11-18/24",
+    "kind": "DCG",
+    "identifier": "2013206806",
+    "evidence": [
+      "https://refli.be/fr/lex/2013206806",
+      "https://refli.be/fr/lex/2002033050"
+    ],
+    "reason": "Article 93 of the German-speaking Community culture decree of 18 November amends Article 35 of the infrastructure decree."
+  },
+  {
+    "dossier": "2014-04-24/M4",
+    "kind": "DCFL",
+    "identifier": "2014036510",
+    "evidence": [
+      "https://refli.be/fr/lex/2014036510",
+      "https://refli.be/fr/lex/2016035143"
+    ],
+    "reason": "Article 6 of the Flemish 25 April environment-permit decree is the provision implemented by the government order named in the notes."
+  },
+  {
     "dossier": "2014-04-25/A3",
     "kind": "DIVERS",
     "identifier": "1999031155",
@@ -137,6 +289,26 @@
       "https://refli.be/fr/lex/1882022801"
     ],
     "reason": "This citation names the twelve repeal clauses of article 59, formerly article 43, in the Brussels environmental inspection code. The numbered clauses identify the host statutes and the renumbering note records the 1 January 2015 date."
+  },
+  {
+    "dossier": "2015-09-01/19",
+    "kind": "DCG",
+    "identifier": "2015204120",
+    "evidence": [
+      "https://refli.be/fr/lex/2015204120",
+      "https://refli.be/fr/lex/1999033025"
+    ],
+    "reason": "Article 36 of the 29 June education decree amends the cited 14 December 1998 staff decree, with the 1 September 2015 commencement stated in the notes."
+  },
+  {
+    "dossier": "2016-06-17/13",
+    "kind": "CN",
+    "identifier": "2016203664",
+    "evidence": [
+      "https://refli.be/fr/lex/2016203664",
+      "https://refli.be/fr/lex/1971072007"
+    ],
+    "reason": "The cooperation agreement of 17 June on family benefit eligibility supplies the amendments by Articles 2 and 3. Its assent decree confirms the Gazette NUMAC."
   },
   {
     "dossier": "2016-07-14/21",
@@ -159,6 +331,26 @@
     "reason": "Article 3 of this 30 May cooperation agreement supplements Article 1 of the 20 July 1971 law, matching the host notes and the assent instrument's title."
   },
   {
+    "dossier": "2018-12-12/72",
+    "kind": "DCFL",
+    "identifier": "2009035086",
+    "evidence": [
+      "https://refli.be/fr/lex/2009035086",
+      "https://refli.be/fr/lex/2006037062"
+    ],
+    "reason": "Article 127 of the 12 December 2008 decree makes the Dutch-language amendment to Article 128 and its commencement agrees with 14 February 2009."
+  },
+  {
+    "dossier": "2019-03-15/38",
+    "kind": "DCFL",
+    "identifier": "2019011450",
+    "evidence": [
+      "https://refli.be/fr/lex/2019011450",
+      "https://refli.be/fr/lex/2013035791"
+    ],
+    "reason": "Article 21 of the 15 March decree inserts the child-abuse notification wording in Article 42 of the cited Flemish assistance decree."
+  },
+  {
     "dossier": "2021-12-09/40",
     "kind": "ACC",
     "identifier": "2021205921",
@@ -167,6 +359,16 @@
       "https://refli.be/fr/lex/2021205921"
     ],
     "reason": "The statute note names judgment 177/2021, published on 14 March 2022 at page 19697. The Gazette extract matches all three."
+  },
+  {
+    "dossier": "2021-12-23/49",
+    "kind": "ACC",
+    "identifier": "2021206151",
+    "evidence": [
+      "https://fr.const-court.be/187/2021.pdf",
+      "https://refli.be/fr/lex/2021206151"
+    ],
+    "reason": "The original statute's annulment note matches the subject and date of Constitutional Court judgment 187/2021. Its separately numbered Gazette extract carries this NUMAC."
   },
   {
     "dossier": "2023-02-16/16",
@@ -207,6 +409,16 @@
       "https://refli.be/fr/lex/2025001607"
     ],
     "reason": "The statute notes identify judgment 8/2025 of 30 January 2025 and Gazette page 32571. All agree with the publication."
+  },
+  {
+    "dossier": "2025-03-13/09",
+    "kind": "ACC",
+    "identifier": "2025002691",
+    "evidence": [
+      "https://www.const-court.be/public/f/2025/2025-045f.pdf",
+      "https://refli.be/fr/lex/2025002691"
+    ],
+    "reason": "Judgment 45/2025 of 13 March annuls the cited provisions of the 11 December 2023 pension statute. The Gazette extract confirms its publication identity."
   },
   {
     "dossier": "2025-04-24/04",

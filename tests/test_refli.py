@@ -63,3 +63,27 @@ class Coverage(unittest.TestCase):
         corrected = refli.attach_evidence(base, (), {(cited, "L"): original.sid})
         self.assertEqual([r.target for r in corrected.art_rels], [original.sid, cited])
         self.assertEqual(corrected.documents, (original,))
+
+    def test_browser_verified_record_must_link_the_cited_dossier(self):
+        import json
+        from pathlib import Path
+        import tempfile
+
+        row = {
+            "dossier": "2006-10-23/38", "kind": "CN", "identifier": "2007A00177",
+            "justel_record": {"type": "Cooperation agreement", "articles": ["1", "2"]},
+            "evidence": ["https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2006102338"],
+            "reason": "The published dossier, number and article headings were checked together.",
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "corrections.json"
+            path.write_text(json.dumps([row]))
+            corrections, documents = refli.read_corrections(path)
+            self.assertEqual(len(documents), 1)
+            doc = documents[0]
+            self.assertEqual(doc.articles, ("1", "2"))
+            self.assertEqual(corrections[(legalize.dossier_code(row["dossier"]), "CN")], doc.sid)
+            row["evidence"][0] = row["evidence"][0].replace("2006102338", "2006102339")
+            path.write_text(json.dumps([row]))
+            with self.assertRaisesRegex(ValueError, "official dossier"):
+                refli.read_corrections(path)

@@ -112,6 +112,8 @@ and the [Lex Iterata Markdown archive](https://github.com/hypered/iterata-md). T
 preserves the publication identifier, act date, category, dossier when verified and article
 headings when supplied. Archive records must agree with their official ELI or Gazette publication
 link. Reviewed dossier corrections are in `data/justel-dossier-corrections.json`.
+This file also holds identifiers and article headings verified in individual Justel browser lookups
+for publications outside the archive.
 The Justel generator writes a report of unresolved dossier-and-kind pairs.
 
 To regenerate the two affected Lean namespaces using the committed primary copy and supplement:

@@ -4,7 +4,7 @@
 Belgian law as Lean 4 data:
 
 - **Justel**, the consolidated legislation of all Belgian legislators:
-  19,822 acts from a primary-legislation copy and verified supplements.
+  19,829 acts from a primary-legislation copy and verified supplements.
 - **The [Vlaamse Codex](https://codex.vlaanderen.be)**: 40,010 documents of
   Flemish law, with their typed relations, as they were on 2026-12-09.
 - **[Gallilex](https://gallilex.cfwb.be)**, the legislation of the French Community:
@@ -167,21 +167,21 @@ states the licence "Licence ouverte / open data fédéral belge (CC0 par défaut
 The adapter is `tools/sources/legalize.py`.
 
 The copy contributes **17,744** acts. Verified dossier numbers from
-Lex Iterata add **2,078** citation targets with
-**14,836** relations, including **11,163**
+Lex Iterata add **2,085** citation targets with
+**14,873** relations, including **11,194**
 for which the imported text supplies the referenced article label. Reviewed corrections account
-for 382 restored relations and preserve the original citation
+for 419 restored relations and preserve the original citation
 kind. Each correction records its source in [the dossier corrections](data/justel-dossier-corrections.json).
 
-- The combined Justel namespace holds 378,304 article nodes.
+- The combined Justel namespace holds 378,319 article nodes.
   3,263 article headings repeat a label of the same act. The first one counts.
 - A Justel act has one machine-readable reference: the amendment note, for example
   `<L 2003-01-23/42, art. 62, …>`. It cites an act by its dossier number and one article of that
   act. Each note gives one relation.
-- **149,679** relations have a target document. The kernel checked them in
+- **149,716** relations have a target document. The kernel checked them in
   2,250 theorems.
-- 148 relations still lack target data across
-  72 cited dossiers. The
+- 111 relations still lack target data across
+  52 cited dossiers. The
   [unresolved dossier report](results/justel/unresolved_dossiers.csv.gz) gives the counts by dossier
   and citation kind.
 - 1,257 references name an act and no article, for example
@@ -190,8 +190,8 @@ kind. Each correction records its source in [the dossier corrections](data/juste
 | Class | Relations |
 |---|---:|
 | Target act is not in the index | **0** |
-| Target act has no imported article structure | 4,216 |
-| No such article in the target act | **1,656** |
+| Target act has no imported article structure | 4,221 |
+| No such article in the target act | **1,657** |
 
 **Most entries of "no such article" are not errors in the law.** Justel shows an amending act
 without its amending articles: those articles are in the text of the act that they changed. A
