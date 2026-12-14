@@ -657,7 +657,7 @@ def d2011003032 : Doc := ⟨2011003032, 2011003032, "Royal decree", "2011-01-21"
 def d2011003033 : Doc := ⟨2011003033, 2011003033, "Gazette publication", "2010-12-29", false, false, false,
   .leaf⟩
 
-def d2011003037 : Doc := ⟨2011003037, 2011003037, "Gazette publication", "2010-12-29", false, false, false,
+def d2011003037 : Doc := ⟨2011003037, 2011003037, "Royal decree", "2010-12-29", true, false, false,
   .leaf⟩
 
 def d2011003038 : Doc := ⟨2011003038, 2011003038, "Royal decree", "2011-02-07", true, true, false,

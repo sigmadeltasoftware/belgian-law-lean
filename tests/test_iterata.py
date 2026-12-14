@@ -71,6 +71,46 @@ title-fr: "Avis"
         self.assertIsNone(iterata.parse_markdown("2024000042", text.replace(
             "numac_search=2024000042", "numac_search=2024000043")))
 
+    def test_gazette_federal_order_requires_its_own_publication_evidence(self):
+        identifier = "2024000042"
+        royal = """---
+url: https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&sum_date=2024-01-08&numac_search=2024000042
+number: 2024000042
+date: 2024-01-05
+publication: 2024-01-08
+source: Service public fédéral Finances
+title-fr: "Arrêté royal allouant une subvention (1)"
+type: Arrêté royal
+section: Lois, décrets, ordonnances et règlements
+---
+"""
+        ministerial = royal.replace("Arrêté royal", "Arrêté ministériel")
+        self.assertEqual(iterata.parse_markdown(identifier, royal).kind, "Royal decree")
+        self.assertEqual(iterata.parse_markdown(identifier, ministerial).kind, "Federal ministerial decree")
+        unverified = (
+            royal.replace("subvention (1)", "subvention. – Errata (1)"),
+            royal.replace("subvention (1)", "subvention (Traduction allemande)"),
+            royal.replace("subvention (1)", "subvention - Addendum"),
+            royal.replace("sum_date=2024-01-08", "sum_date=2024-01-09"),
+            royal.replace("date: 2024-01-05", "date: 2024-01-10"),
+            royal.replace("type: Arrêté royal", "type: Décision"),
+            royal.replace("section: Lois, décrets, ordonnances et règlements", "section: Avis officiels"),
+            royal.replace("Arrêté royal allouant", "Décision citant un arrêté royal allouant"),
+            ministerial.replace("Service public fédéral Finances", "Administration inconnue"),
+        )
+        actual = [iterata.parse_markdown(identifier, text).kind for text in unverified]
+        self.assertEqual(actual, ["Gazette publication"] * len(unverified))
+        with tempfile.TemporaryDirectory() as work:
+            archive = Path(work) / "archive.tar.gz"
+            archive.write_bytes(b"fixture")
+            previous = Catalog("2024-01-05", (), (Entry(identifier, "2024-01-05", "Gazette publication", ""),))
+            with patch.object(iterata, "archive_markdown", return_value=[(identifier, ministerial)]):
+                catalog = iterata.merge_archive(previous, archive, "archive", "2024-01-05")
+                self.assertEqual(catalog.entries[0].kind, "Federal ministerial decree")
+                found, = archive_documents(archive, catalog)
+                self.assertEqual((found.numac, found.kind, found.document_type),
+                                 (identifier, "Legislation", "Federal ministerial decree"))
+
     def test_signed_regional_order_keeps_verified_type_in_lean_and_search(self):
         identifier = "2022015360"
         text = """---

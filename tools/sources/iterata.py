@@ -14,16 +14,39 @@ FRONT_FIELD = re.compile(r"^([a-z][a-z-]*):[ \t]*(.*)$", re.M)
 ARTICLE = re.compile(r"^\*\*Art(?:icle|\.)[ \t]+([^*\n]+)\*\*[ \t]*([^\n]*)", re.M)
 CATEGORIES_BY_ELI = {kind: category for category, kind in CATEGORIES.items()}
 ORDER_REFINEMENTS = {
-    "Royal decree": ("Order",),
-    "Federal ministerial decree": ("Order", "Ministerial order, issuer unclassified"),
+    "Royal decree": ("Order", "Gazette publication"),
+    "Federal ministerial decree": ("Order", "Gazette publication", "Ministerial order, issuer unclassified"),
     "Ministerial order, issuer unclassified": ("Order",),
 }
+FEDERAL_GAZETTE_TYPES = {"arrete royal": "Royal decree", "arrete ministeriel": "Federal ministerial decree"}
+GAZETTE_SUPPLEMENT = re.compile(
+    r"\b(?:erratum|errata|addendum|rectificatif)\b|[.(–—-]\s*(?:traduction|extrait)\b"
+)
 REGIONAL_ORDER = re.compile(r"(.+) (?:government|ministerial) order")
 GOVERNMENT_PREAMBLE = re.compile(
     r"le gouvernement (wallon|flamand|de la (?:region de bruxelles-capitale|"
     r"communaute (?:germanophone|francaise|flamande))),"
 )
 JOINT_ORDER = re.compile(r"arrete (?:d['’]execution )?conjoint\b")
+
+
+def federal_gazette_order(fields, query, act_date, title, authority):
+    gazette_type = folded(fields.get("type", ""))
+    heading = folded(title)
+    published = fields.get("publication", "")
+    expected = FEDERAL_GAZETTE_TYPES.get(gazette_type)
+    if not (expected and heading.startswith(gazette_type + " ")
+            and not GAZETTE_SUPPLEMENT.search(heading)
+            and fields.get("section", "").startswith("Lois,")
+            and act_date and act_date <= published
+            and query.get("sum_date") == [published]):
+        return None
+    try:
+        if date.fromisoformat(published).isoformat() != published:
+            return None
+    except ValueError:
+        return None
+    return expected if classify_entry("order", title, authority) == expected else None
 
 
 def parse_markdown(identifier: str, text: str) -> Entry | None:
@@ -44,10 +67,11 @@ def parse_markdown(identifier: str, text: str) -> Entry | None:
             return None
     else:
         original = urlsplit(url)
+        query = parse_qs(original.query)
         if (original.scheme not in ("http", "https")
                 or original.netloc != "www.ejustice.just.fgov.be"
                 or original.path != "/cgi/article.pl"
-                or parse_qs(original.query).get("numac_search") != [identifier]):
+                or query.get("numac_search") != [identifier]):
             return None
         category = "gazette publication"
         act_date = fields.get("date", "")
@@ -72,6 +96,8 @@ def parse_markdown(identifier: str, text: str) -> Entry | None:
                                   if (label := norm_label(raw))
                                   and not re.match(r"\s*\(?abrogé\b", following, re.I)))
     kind = classify_entry(category, title, authority)
+    if not eli and kind == "Gazette publication":
+        kind = federal_gazette_order(fields, query, act_date, title, authority) or kind
     if kind.endswith(" gazette publication") and fields.get("type") == "Arrêté" and articles:
         preamble = folded(body.lstrip().partition("\n")[0]).replace("- ", "-")
         if (government := GOVERNMENT_PREAMBLE.fullmatch(preamble)) and not JOINT_ORDER.match(folded(title)):

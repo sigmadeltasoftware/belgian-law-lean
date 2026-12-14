@@ -390,8 +390,8 @@ publication, since citations to distinct acts may share a publication.
 
 | Scope | Public observation | Frozen Lex Iterata catalog |
 |---|---|---:|
-| Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 100,496 classified as royal decrees |
-| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 12,330 federal and 18,381 with issuer unclassified |
+| Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 119,971 classified as royal decrees |
+| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 15,010 federal and 18,381 with issuer unclassified |
 | Walloon orders | Justel displayed 8,026 alongside `Besluit Waalse Gewest` | 8,660 classified as Walloon government orders |
 | Brussels orders | Justel displayed 5,453 alongside `Besluit (Brussel)` | 4,087 classified as Brussels government orders |
 | German-speaking Community | DGLex listed 966 records under `DG - Erlasse` and 626 under `DG - Dekrete`. The corresponding Justel lists ended at pages 59 and 37. | 1,931 classified as government orders and 1,094 as decrees |
@@ -408,6 +408,19 @@ ministerial decrees. The new assignments use the issuer field for the same
 Gazette number and adoption date. The orders without a verified issuer remain
 searchable under their published titles. [Issuer audit](../results/coverage/refli-federal-ministerial-issuers.csv.gz) ·
 [Federal department and agency directory](https://www.federalombudsman.be/fr/services-publics-federaux)
+
+The original Gazette metadata identifies another 19,475 royal decrees and
+2,680 federal ministerial decrees that the archive had grouped under a generic
+publication type. Their dated Gazette links, legislative section and headings
+identify the specific order. Ministerial orders also require an identified
+federal issuer. Separate corrections, addenda and translations retain their
+publication classification. The audit cross-checks 21,896 records with the
+Gazette listings or signed text. The archive supplies the evidence for the other
+259. The signature of `2018200484` confirms 15 April 2018, correcting the year
+2108 printed in the heading. Lean and search use the verified types under the
+existing Gazette numbers.
+[Federal Gazette classification audit](../results/coverage/refli-federal-gazette-orders.csv.gz) ·
+[Signed text of `2018200484`](https://etaamb.openjustice.be/fr/arrete-royal-du-15-avril-2108_n2018200484.html)
 
 The four Justel figures appeared on result forms that also displayed the
 10,000-result cap. The Justel ministerial category spans authorities.

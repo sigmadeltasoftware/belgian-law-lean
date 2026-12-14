@@ -115,6 +115,34 @@ mutation = "Replace a specific classification with an archive classification fro
 patch = { file = "tools/sources/iterata.py", symbol = "merge_archive", find = "kind=record.kind if previous.kind in refinements else previous.kind", replace = "kind=record.kind" }
 
 [[declarations]]
+id = "inv:refli:archive-federal-gazette-order"
+rule = "A generic Gazette publication is a federal order only when the dated Gazette link, legislative section, type, title and issuer support the classification. A correction, addendum or translation retains its publication classification."
+why = "The archive has original Gazette orders as well as later publications that repeat the order's title or cite it."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/iterata.py"
+symbol = "federal_gazette_order"
+
+[[declarations.proofs]]
+id = "proof:refli:archive-federal-gazette-correction"
+test = "tests.test_iterata.Archive.test_gazette_federal_order_requires_its_own_publication_evidence"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow a correction or translation to inherit the decree type from its parent heading."
+patch = { file = "tools/sources/iterata.py", symbol = "federal_gazette_order", find = 'and not GAZETTE_SUPPLEMENT.search(heading)', replace = "and True" }
+
+[[declarations.proofs]]
+id = "proof:refli:archive-federal-gazette-edition"
+test = "tests.test_iterata.Archive.test_gazette_federal_order_requires_its_own_publication_evidence"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow an official Gazette link to refer to a different edition day."
+patch = { file = "tools/sources/iterata.py", symbol = "federal_gazette_order", find = 'and query.get("sum_date") == [published]', replace = "and True" }
+
+[[declarations]]
 id = "inv:refli:federal-ministerial-issuer"
 rule = "A ministerial decree with a verified federal issuer name is classified as federal. Unknown names retain an unclassified issuer."
 why = "Historical archive headings record departmental names without the modern federal public service prefix."

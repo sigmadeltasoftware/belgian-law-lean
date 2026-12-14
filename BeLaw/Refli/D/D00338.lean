@@ -285,7 +285,7 @@ def d2015000120 : Doc := ⟨2015000120, 2015000120, "Federal ministerial decree"
 def d2015000121 : Doc := ⟨2015000121, 2015000121, "Law", "2014-04-19", false, false, false,
   .leaf⟩
 
-def d2015000122 : Doc := ⟨2015000122, 2015000122, "Gazette publication", "2015-02-26", false, true, false,
+def d2015000122 : Doc := ⟨2015000122, 2015000122, "Royal decree", "2015-02-26", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d2015000127 : Doc := ⟨2015000127, 2015000127, "Gazette publication", "2013-12-01", false, false, false,
@@ -624,7 +624,7 @@ def d2015000308 : Doc := ⟨2015000308, 2015000308, "Royal decree", "2007-04-27"
 def d2015000309 : Doc := ⟨2015000309, 2015000309, "Royal decree", "2005-05-22", true, false, false,
   .leaf⟩
 
-def d2015000312 : Doc := ⟨2015000312, 2015000312, "Gazette publication", "2015-05-04", false, true, false,
+def d2015000312 : Doc := ⟨2015000312, 2015000312, "Royal decree", "2015-05-04", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
 def d2015000319 : Doc := ⟨2015000319, 2015000319, "Royal decree", "2011-11-26", true, false, false,
@@ -636,7 +636,7 @@ def d2015000320 : Doc := ⟨2015000320, 2015000320, "Federal ministerial decree"
 def d2015000321 : Doc := ⟨2015000321, 2015000321, "Federal ministerial decree", "2015-06-10", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2015000322 : Doc := ⟨2015000322, 2015000322, "Gazette publication", "2015-06-08", false, true, false,
+def d2015000322 : Doc := ⟨2015000322, 2015000322, "Royal decree", "2015-06-08", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
 def d2015000324 : Doc := ⟨2015000324, 2015000324, "Law", "2014-06-10", false, false, false,
@@ -675,7 +675,7 @@ def d2015000340 : Doc := ⟨2015000340, 2015000340, "Royal decree", "2015-05-07"
 def d2015000342 : Doc := ⟨2015000342, 2015000342, "Law", "2015-05-21", false, false, false,
   .leaf⟩
 
-def d2015000343 : Doc := ⟨2015000343, 2015000343, "Gazette publication", "2015-05-12", false, true, false,
+def d2015000343 : Doc := ⟨2015000343, 2015000343, "Royal decree", "2015-05-12", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
 def d2015000345 : Doc := ⟨2015000345, 2015000345, "Royal decree", "2015-06-19", true, true, false,
@@ -1297,7 +1297,7 @@ def d2015003006 : Doc := ⟨2015003006, 2015003006, "Gazette publication", "2014
 def d2015003012 : Doc := ⟨2015003012, 2015003012, "Royal decree", "2015-01-20", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2015003014 : Doc := ⟨2015003014, 2015003014, "Gazette publication", "2015-01-13", false, true, false,
+def d2015003014 : Doc := ⟨2015003014, 2015003014, "Royal decree", "2015-01-13", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d2015003016 : Doc := ⟨2015003016, 2015003016, "Gazette publication", "2014-12-23", false, true, false,
