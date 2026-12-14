@@ -85,6 +85,12 @@ class LegacyWallex(unittest.TestCase):
         annotated = title + ". (NOTE : Consultation des versions antérieures à partir du 20-08-1982)"
         self.assertEqual(wallex_legacy.order_title(title), wallex_legacy.order_title(short))
         self.assertEqual(wallex_legacy.order_title(title), wallex_legacy.order_title(annotated))
+        notes = annotated + "(NOTE : abrogé à partir du 23-01-1983)."
+        annulled = title + " <Annulé partiellement par l’arrêt n° 12 du Conseil d’Etat>"
+        self.assertEqual(wallex_legacy.order_title(title), wallex_legacy.order_title(notes))
+        self.assertEqual(wallex_legacy.order_title(title), wallex_legacy.order_title(annulled))
+        self.assertNotEqual(wallex_legacy.order_title(title),
+                            wallex_legacy.order_title(title + " portant abrogation du décret"))
         self.assertNotEqual(wallex_legacy.order_title(title),
                             wallex_legacy.order_title("Arrêté ministériel portant règlement du fonctionnement"))
         self.assertNotEqual(wallex_legacy.order_title(title),

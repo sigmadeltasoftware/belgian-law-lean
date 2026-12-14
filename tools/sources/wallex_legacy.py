@@ -20,7 +20,9 @@ CANONICAL = re.compile(r'<meta property="og:url" content="([^"]+)"')
 PAGE_TITLE = re.compile(r'<div id="title"[^>]*>(.*?)</div>', re.S)
 METADATA = re.compile(r'<div class="metadatas-container">(.*?)<div class="data-container">', re.S)
 LOCATOR = re.compile(r"M\.B\. du (\d{2})/(\d{2})/(\d{4}), p\. (\d+)\b")
-ARCHIVE_NOTE = re.compile(r"\s*\(note\s*:\s*consultation des versions antérieures[^()]*\)\s*$", re.I)
+ARCHIVE_NOTE = re.compile(
+    r"(?:\s*(?:\(note\s*:\s*(?:consultation des versions antérieur(?:es?)?|(?:cet arrêté est )?abrogé)"
+    r"\b[^()]*\)\.?|<annul[eé](?: partiellement)? par l['’]arrêt\b[^<>]*>))+\s*$", re.I)
 EXECUTIVE_NAME = re.compile(r"^arrete de l executif(?: regional wallon| wallon)?(?= |$)")
 FRENCH_MONTHS = ("janvier", "fevrier", "mars", "avril", "mai", "juin", "juillet",
                  "aout", "septembre", "octobre", "novembre", "decembre")

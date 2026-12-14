@@ -156,7 +156,7 @@ patch = { file = "tools/search_sources.py", symbol = "wallex_documents", find = 
 
 [[declarations]]
 id = "inv:wallex:legacy-title"
-rule = "Legacy Wallex title comparisons disregard the Walloon executive abbreviation and archive version notes while retaining the legal subject and distinct issuing authorities."
+rule = "Legacy Wallex title comparisons disregard the Walloon executive abbreviation and trailing archive annotations while retaining the legal subject and distinct issuing authorities."
 why = "The source catalogs vary in issuer wording, while a changed legal subject can identify another order."
 category = "behavioral"
 
@@ -172,3 +172,12 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Treat the short and long forms of the Walloon Executive's title as different legal subjects."
 patch = { file = "tools/sources/wallex_legacy.py", symbol = "order_title", find = 'EXECUTIVE_NAME.sub("arrete", normalized, count=1)', replace = "normalized" }
+
+[[declarations.proofs]]
+id = "proof:wallex:legacy-title-annotations"
+test = "tests.test_wallex_legacy.LegacyWallex.test_title_matching_ignores_only_archive_notes_and_walloon_executive_wording"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Treat trailing archive version and disposition notes as part of the title."
+patch = { file = "tools/sources/wallex_legacy.py", symbol = "order_title", find = "ARCHIVE_NOTE.sub(\"\", title.strip('\"'))", replace = "title.strip('\"')" }

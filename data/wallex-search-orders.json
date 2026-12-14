@@ -2014,5 +2014,26 @@
     "url": "https://wallex.wallonie.be/contents/acts/6/6336/6.html",
     "title": "Arrêté de l'Exécutif régional wallon relatif aux subventions octroyées par la Région wallonne à certains investissements d'intérêt public",
     "sha256": "4fdfb64f672c023c9f8e3e49732feb4954551de7fe00ef41ddace806e75ff929"
+  },
+  {
+    "numac": "1987027675",
+    "date": "1987-07-02",
+    "url": "https://wallex.wallonie.be/contents/acts/0/848/1.html",
+    "title": "Arrêté de l'Exécutif régional wallon réglant l'approvisionnement des éleveurs d'oiseaux et des pinsonniers pour 1987 dans la région wallonne",
+    "sha256": "dd9cc36eaded68b73fd132f7a0ef0f465d886d64a56e90dc616c71f60f16a7ac"
+  },
+  {
+    "numac": "1987027855",
+    "date": "1987-09-17",
+    "url": "https://wallex.wallonie.be/contents/acts/3/3847/1.html",
+    "title": "Arrêté de l'Exécutif modifiant l'arrêté de l'Exécutif du 28 juillet 1982 réglant pour la Région wallonne, la détention et l'échange d'oiseaux et permettant un approvisionnement temporaire d'oiseaux, par application des dispositions de l'arrêté royal du 20 juillet 1972 relatif à la protection des oiseaux",
+    "sha256": "6d6f52e1602ec03a63ecbb22f6f7ae967cb444714c159814da0c8a152c87d790"
+  },
+  {
+    "numac": "1987027854",
+    "date": "1987-09-17",
+    "url": "https://wallex.wallonie.be/contents/acts/1/1372/1.html",
+    "title": "Arrêté de l'Exécutif modifiant l'arrêté royal du 20 juillet 1972 relatif à la protection des oiseaux",
+    "sha256": "8652e175f36f0ec4454abbdfa7f57bffd50b2fc66a9cdbb9dd3878db29f86ef4"
   }
 ]

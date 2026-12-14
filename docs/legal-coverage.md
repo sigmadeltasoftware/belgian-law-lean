@@ -224,11 +224,11 @@ Justel cap limits inspection of broad categories, and its robots file disallows
 the search and Gazette PDF paths for automated clients.
 [Justel robots file](https://www.ejustice.just.fgov.be/robots.txt)
 
-The first 450 historical cards with local Wallex identifiers yielded 342
-verified Gazette matches. Of those, 53 already had searchable text,
-281 gained searchable provisions from Wallex, and eight Wallex pages had no
-provisions to index. The other 108 cards include 107 without an exact archive
-match and one without a unique Gazette locator. The 281 historical orders
+The first 450 historical cards with local Wallex identifiers yielded 351
+verified Gazette matches. Of those, 59 already had searchable text,
+284 gained searchable provisions from Wallex, and eight Wallex pages had no
+provisions to index. The other 99 cards include 98 without an exact archive
+match and one without a unique Gazette locator. The 284 historical orders
 join the seven 2026 orders whose searchable provisions also came from Wallex.
 [Historical comparison](../results/coverage/wallex-legacy-first-450.csv) ·
 [Wallex search manifest](../data/wallex-search-orders.json)
@@ -245,7 +245,7 @@ join the seven 2026 orders whose searchable provisions also came from Wallex.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 367,881 rows, including 41,365 ruling records. The
+The local index has 367,884 rows, including 41,365 ruling records. The
 Constitutional Court's annual catalogs match by judgment number, date and ECLI
 across both languages. The index searches descriptions, keywords and available
 dispositions and links to the official decisions. Of the 11,606 language records,
