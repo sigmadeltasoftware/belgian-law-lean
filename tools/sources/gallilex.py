@@ -62,10 +62,14 @@ def parse_act(page: str, sid: int):
         fields[label] = body
         if label in RELATIONS:
             rows += len(ROW.findall(body))
+            before = len(rels)
             for row in ROW.split(body)[1:]:
                 link = LINK.search(row)
                 if link:
                     rels.append((label, int(link.group(2))))
+            if len(LINK.findall(body)) != len(rels) - before:   # a second count, apart from the row pattern
+                raise GallilexError(f"{sid}: the field {label!r} has {len(LINK.findall(body))} links "
+                                    f"and {len(rels) - before} relations")
     doc = Document(source=SOURCE, sid=sid, numac=0, type=_plain(fields.get("Nature juridique", "")),
                    title="", date=header.group(1), federal=_plain(fields.get("Niveau de pouvoir", "")) == "Fédéral",
                    has_content=False, in_force=not ROW.search(fields.get("Est abrogé par", "")), nodes=())

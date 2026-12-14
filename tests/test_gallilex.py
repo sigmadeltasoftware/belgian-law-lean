@@ -136,6 +136,19 @@ EMPTY_ROW = ('<div class="views-row"><div class="paragraph paragraph--type--modi
              'paragraph--view-mode--default"> </div></div>')
 
 
+class LinkGuard(unittest.TestCase):
+    def test_links_outside_the_row_pattern_raise(self):
+        """If the site renames the row class, the rows and the relations both fall to zero.
+        A second count of the links in the relation fields must catch that."""
+        p = tiny(5, [("Modifie", [("textes-normatifs", 8)])]).replace('class="views-row"', 'class="views-row odd"')
+        with self.assertRaises(gallilex.GallilexError) as e:
+            gallilex.parse_act(p, 5)
+        self.assertIn("Modifie", str(e.exception))
+
+    def test_real_page_passes(self):
+        gallilex.parse_act(page(), 22251)
+
+
 class EmptyRows(unittest.TestCase):
     def test_empty_row_is_counted_apart(self):
         sm = {"textes-normatifs": [5, 8]}
