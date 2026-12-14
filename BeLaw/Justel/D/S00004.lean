@@ -138,8 +138,8 @@ def d1989029562 : Doc := ⟨1989029562, 1989029562, "Flanders decree", "1989-07-
 def d1989029870 : Doc := ⟨1989029870, 1989029870, "German-speaking Community decree", "1987-06-09", false, false, false,
   .leaf⟩
 
-def d1989922378 : Doc := ⟨1989922378, 1989922378, "Order", "1989-10-23", false, false, false,
-  .leaf⟩
+def d1989922378 : Doc := ⟨1989922378, 1989922378, "Order", "1989-10-23", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "4", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 5, 0, true, [], 0⟩ .leaf)⟩
 
 def d1990000342 : Doc := ⟨1990000342, 1990000342, "Law", "1990-07-06", false, true, false,
   .node (.node .leaf ⟨"article", "51", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "52", 2, 0, true, [], 0⟩ .leaf⟩

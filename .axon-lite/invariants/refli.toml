@@ -286,6 +286,25 @@ mutation = "Accept articles from a mirror link naming a different publication."
 patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'not re.fullmatch(rf"/fr/[^/]+_n{identifier}(?:\.html)?", article_source.path)', replace = "False" }
 
 [[declarations]]
+id = "inv:refli:chrono-scan-evidence"
+rule = "Article evidence can cite the Council of State's dated Gazette PDF route over HTTP. Other article sources require HTTPS."
+why = "The Court's archive provides original scans for older acts on its HTTP service."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_article_evidence"
+
+[[declarations.proofs]]
+id = "proof:refli:chrono-scan-evidence"
+test = "tests.test_refli.Coverage.test_chrono_scan_can_verify_an_article"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept HTTP article evidence from an unverified host."
+patch = { file = "tools/sources/refli.py", symbol = "read_article_evidence", find = 'not re.fullmatch(CHRONO_SCAN, url)', replace = 'not url.startswith("http://")' }
+
+[[declarations]]
 id = "inv:refli:chrono-catalog-entry"
 rule = "A Chrono-only supplement has an official Gazette number and a checksummed Council of State record. It carries no article headings."
 why = "A verified catalogue record can precede the publication text in the local archive."

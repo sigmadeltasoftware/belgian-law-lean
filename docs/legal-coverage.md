@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,292 resolve to an article, 59 to a Constitutional Court disposition, and
+14,324 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
-The article total includes 34 links to provisions explicitly marked as repealed.
-The remaining 579 relations across 292 publications retain their publication
+The article total includes 41 links to provisions marked as historical because they were repealed or annulled.
+The remaining 547 relations across 287 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -114,7 +114,18 @@ These sources verified 18 further links.
 The German coordination of the Judicial Code attributes the insertion of
 Article 1016bis to Article 3 of the 20 May 1987 adultery law. This verified
 six more citations to that law.
-[Judicial Code coordination](https://etaamb.openjustice.be/fr/2017012141.html#document_text)
+[Judicial Code coordination](https://etaamb.openjustice.be/fr/2017012141.html#document_text) ·
+[Official Gazette scan](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/06/12/21394.pdf#page=1)
+
+Five original Gazette scans from the Council of State verified 32 further
+article links across the social-security, maritime employment and immigration
+amendments. Seven links point to numbered provisions of the 29 May 1991
+decree, which the Council of State annulled in 1994.
+[1986 health-insurance amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1986/05/06/22647.pdf#page=7) ·
+[1989 family-allowance amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/11/23/17887.pdf#page=2) ·
+[1990 maritime employment amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/10/10/10952.pdf#page=1) ·
+[1991 decree and annulment note](https://refli.be/fr/lex/1991022306) ·
+[1992 immigration amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/07/15/6155.pdf#page=2)
 
 ## Official catalog comparison
 

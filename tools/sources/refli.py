@@ -25,6 +25,8 @@ DOSSIER_CORRECTIONS = Path("data/justel-dossier-corrections.json")
 ARTICLE_EVIDENCE = Path("data/justel-article-evidence.json")
 OFFICIAL_PUBLICATIONS = Path("data/official-publications.json")
 CHRONO_RECORD = r"http://reflex\.raadvst-consetat\.be/reflex/index\.reflex\?docid=[1-9][0-9]*&lang=fr"
+CHRONO_SCAN = (r"http://reflex\.raadvst-consetat\.be/reflex/pdf/Mbbs/"
+               r"[0-9]{4}/[0-9]{2}/[0-9]{2}/[1-9][0-9]*\.pdf(?:#page=[1-9][0-9]*)?")
 CATEGORIES = {"constitution": "constitution", "order": "arrete", "decree": "decret", "law": "loi", "ordinance": "ordonnance"}
 IDENTIFIER = r"[0-9]{4}[0-9A-Z]{6}"
 CODED_ID = 10**17
@@ -269,7 +271,8 @@ def read_article_evidence(path: Path) -> dict[str, ArticleEvidence]:
         groups = [row.get(key, []) for key in ("articles", "historical_articles", "dispositions", "notices")]
         aliases = row.get("aliases", {})
         if (not re.fullmatch(IDENTIFIER, identifier) or (identifier, url) in sources
-                or not re.fullmatch(r"https://[^\s]+", url) or not re.fullmatch(r"[a-f0-9]{64}", row["sha256"])
+                or (not re.fullmatch(r"https://[^\s]+", url) and not re.fullmatch(CHRONO_SCAN, url))
+                or not re.fullmatch(r"[a-f0-9]{64}", row["sha256"])
                 or not any(groups) or any(not isinstance(g, list) or not all(map(valid_label, g)) for g in groups)
                 or not isinstance(aliases, dict)
                 or any(not valid_label(label) or not valid_label(target)

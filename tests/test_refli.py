@@ -96,6 +96,23 @@ class Coverage(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "publication identity"):
                 list(refli.read_official_publications(path))
 
+    def test_chrono_scan_can_verify_an_article(self):
+        import json
+        from pathlib import Path
+        import tempfile
+
+        row = {"identifier": "1989922378", "articles": ["1", "3"], "sha256": "a" * 64,
+               "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/11/23/17887.pdf#page=2"}
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "evidence.json"
+            path.write_text(json.dumps([row]))
+            record = refli.read_article_evidence(path)["1989922378"]
+            self.assertEqual(record.articles, ("1", "3"))
+            row["url"] = row["url"].replace("reflex.raadvst-consetat.be", "example.test")
+            path.write_text(json.dumps([row]))
+            with self.assertRaisesRegex(ValueError, "invalid article evidence"):
+                refli.read_article_evidence(path)
+
     def test_chrono_supplement_carries_only_verified_catalog_metadata(self):
         import json
         from pathlib import Path
