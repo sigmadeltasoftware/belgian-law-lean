@@ -81,7 +81,8 @@ def empty_rows(page: str) -> int:
 
 def _row_text(segment: str) -> str:
     """The text of one row segment. It starts after the row attribute and can end in an open tag."""
-    return _plain(re.sub(r"<[^>]*$", "", segment.split(">", 1)[-1]))
+    html = re.sub(r"<[^>]*$", "", segment.split(">", 1)[-1])
+    return _plain(re.sub(r"<b>[^<]*</b>\s*:", " ", html))   # a bold label without its value is no text
 
 
 def load(f, ids: dict, snapshot_date: str) -> Snapshot:

@@ -145,6 +145,21 @@ class EmptyRows(unittest.TestCase):
         self.assertEqual([r.target for r in snap.doc_rels], [8])
         self.assertEqual((snap.source_doc_rels, snap.empty_rows), (2, 1))
 
+    def test_row_with_only_an_empty_label_is_empty(self):
+        """The real form on text 53373: a label "Type" without a value, and no link."""
+        sm = {"textes-normatifs": [5]}
+        row = '<div class="views-row"><div></div> <div> <b>Type</b> : </div> </div>'
+        p5 = tiny(5, [("Abroge", [])]).replace("<p>-</p>", row, 1)
+        snap = gallilex.load(FakeText({gallilex.act_url(5): p5}), sm, "2026-12-11")
+        self.assertEqual((snap.source_doc_rels, snap.empty_rows), (1, 1))
+
+    def test_row_with_a_label_and_a_value_is_not_empty(self):
+        sm = {"textes-normatifs": [5]}
+        row = '<div class="views-row"><div> <b>Type</b> : Abrogation </div> </div>'
+        p5 = tiny(5, [("Abroge", [])]).replace("<p>-</p>", row, 1)
+        snap = gallilex.load(FakeText({gallilex.act_url(5): p5}), sm, "2026-12-11")
+        self.assertEqual((snap.source_doc_rels, snap.empty_rows), (1, 0))
+
     def test_row_with_text_and_no_link_is_not_empty(self):
         sm = {"textes-normatifs": [5]}
         p5 = tiny(5, [("Modifie", [])]).replace(
