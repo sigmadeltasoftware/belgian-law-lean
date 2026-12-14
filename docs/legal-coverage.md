@@ -5,14 +5,22 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,605 resolve to an article, 59 to a Constitutional Court disposition, and
-54 to the passage announcing adjusted amounts in one of ten Gazette notices.
+14,605 resolve to an article, nine to complete article ranges, 59 to a
+Constitutional Court disposition, and 54 to the passage announcing adjusted
+amounts in one of ten Gazette notices.
 The article total includes 48 links to provisions marked as historical because they were repealed or annulled.
-The remaining 266 relations across 201 publications retain their publication
+The remaining 257 relations across 192 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
 [Justel counts](../results/justel/counts.json)
+
+[The verified article ranges](../results/justel/article_ranges.csv.gz) record
+each numbered article in order. Lean checks the heading at every recorded
+position. The Dutch text supplies Articles 334 and 335 for the citation to
+the law of 22 July 2026.
+[Lean range declarations](../BeLaw/Justel/ArticleRanges.lean) ·
+[Dutch text of the law of 22 July 2026](https://refli.be/nl/lex/2026005882)
 
 The Gazette excerpt of Constitutional Court judgment 3/2025 has 42 citations
 to `1`, which resolve to the operative clause annulling the Brussels ordinance.

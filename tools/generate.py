@@ -177,7 +177,36 @@ def _chunks(items: list, size: int) -> list:
     return [items[i:i + size] for i in range(0, len(items), size)]
 
 
-def write_lean(snap, out: Path, block: int = 400, docs_per_module: int = 50) -> dict:
+def write_article_range_module(lib, ns, ranges, module_of, node_pos):
+    path = lib / "ArticleRanges.lean"
+    if not ranges:
+        path.unlink(missing_ok=True)
+        return
+    imports, rows = set(), []
+    for relation, members in ranges:
+        imports.add(f"{ns}.D.{module_of[relation.target]}")
+        positions = ", ".join(str(node_pos[relation.target][node.sid]) for node in members)
+        rows.append(f"  ⟨{relation.rid}, {relation.host}, D.d{relation.target}, "
+                    f"{members[0].label}, {members[-1].label}, [{positions}]⟩")
+    path.write_text(
+        HEADER + "".join(f"import {module}\n" for module in sorted(imports)) + f"namespace {ns}\nopen BeLaw\n\n"
+        "/-- One citation covering consecutive, uniquely identified articles of the same publication. -/\n"
+        "structure ArticleRange where\n"
+        "  rid : Nat\n  host : Nat\n  doc : Doc\n  first : Nat\n  last : Nat\n  positions : List Nat\n\n"
+        "def ArticleRange.valid (r : ArticleRange) : Bool :=\n"
+        "  r.first < r.last && r.positions.length == r.last - r.first + 1 &&\n"
+        "  (r.positions.zip (List.range r.positions.length)).all (fun (pos, offset) =>\n"
+        "    match r.doc.nodes.at pos with\n"
+        "    | some node => node.kind == \"article\" && node.label == toString (r.first + offset)\n"
+        "    | none => false)\n\n"
+        "def articleRanges : List ArticleRange := [\n" + ",\n".join(rows) + "]\n\n"
+        "theorem articleRanges_resolve : articleRanges.all ArticleRange.valid = true := by\n"
+        "  decide +kernel\n" + f"\nend {ns}\n",
+        encoding="utf-8",
+    )
+
+
+def write_lean(snap, out: Path, block: int = 400, docs_per_module: int = 50, *, article_ranges=None) -> dict:
     """Write `BeLaw/<Source>/Index.lean`, `D/`, `C/`, and `BeLaw.lean`. Return counts and theorem rows.
 
     Each source has its own directory and namespace, so two sources do not overwrite each other."""
@@ -251,6 +280,8 @@ def write_lean(snap, out: Path, block: int = 400, docs_per_module: int = 50) -> 
             HEADER + "".join(f"import {m}\n" for m in sorted(imports))
             + f"namespace {ns}.C.{name}\nopen BeLaw {ns}\n\n" + "\n".join(body) + f"\nend {ns}.C.{name}\n")
 
+    if article_ranges is not None:
+        write_article_range_module(lib, ns, article_ranges, module_of, node_pos)
     write_root(Path(out))
 
     # A type id has a meaning only together with the kind of the host and the kind of the target.
@@ -300,6 +331,10 @@ def write_unmatched_articles(results: Path, rows: list):
     _gz_csv(results / "unmatched_articles.csv.gz", ["rid", "host", "dossier", "kind", "target", "article"], rows)
 
 
+def write_article_range_results(results: Path, rows: list):
+    _gz_csv(results / "article_ranges.csv.gz", ["rid", "host", "dossier", "kind", "target", "range", "articles"], rows)
+
+
 def write_results(written: dict, results: Path):
     results = Path(results)
     results.mkdir(parents=True, exist_ok=True)
@@ -312,9 +347,9 @@ def write_results(written: dict, results: Path):
 
 
 def write_all(snap, out: Path, results: Path, block: int = 400, docs_per_module: int = 50,
-              extra: dict = None) -> dict:
+              extra: dict = None, *, article_ranges=None) -> dict:
     """`extra` adds values of the adapter to `counts.json`, for example the commit of a copy."""
-    written = write_lean(snap, out, block, docs_per_module)
+    written = write_lean(snap, out, block, docs_per_module, article_ranges=article_ranges)
     written["counts"].update(extra or {})
     write_results(written, results)
     return written["counts"]

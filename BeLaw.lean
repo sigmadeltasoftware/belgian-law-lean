@@ -1807,6 +1807,7 @@ import BeLaw.Gallilex.D.D00553
 import BeLaw.Gallilex.D.D00554
 import BeLaw.Gallilex.D.D00555
 import BeLaw.Gallilex.Index
+import BeLaw.Justel.ArticleRanges
 import BeLaw.Justel.C.C00000
 import BeLaw.Justel.C.C00001
 import BeLaw.Justel.C.C00002

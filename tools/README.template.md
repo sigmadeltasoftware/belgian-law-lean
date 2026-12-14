@@ -141,13 +141,16 @@ The adapter is `tools/sources/legalize.py`.
 The copy contributes **{{justel_source_copy_documents|,}}** acts. Verified dossiers from
 Lex Iterata and reviewed official sources add **{{justel_refli_documents|,}}** citation targets with
 **{{justel_refli_restored_relations|,}}** relations. Verified locators resolve
-**{{justel_refli_restored_article_matches|,}}** to an article and
+**{{justel_refli_restored_article_matches|,}}** to an article,
+**{{justel_refli_restored_article_ranges|,}}** to an article range,
 **{{justel_refli_restored_disposition_matches|,}}** to a judgment disposition and
 **{{justel_refli_restored_notice_matches|,}}** to a Gazette notice passage. Reviewed corrections account
 for {{justel_reviewed_correction_relations|,}} restored relations and preserve the original citation
 kind. Each correction records its source in [the dossier corrections](data/justel-dossier-corrections.json).
 Additional headings are recorded with their source and checksum in the
 [article evidence](data/justel-article-evidence.json).
+The [article range report](results/justel/article_ranges.csv.gz) lists each
+verified member of a range.
 The [unmatched citations](results/justel/unmatched_articles.csv.gz) list the
 {{justel_refli_unmatched_article_relations|,}} restored relations still awaiting a verified provision.
 

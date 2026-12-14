@@ -3,6 +3,29 @@ id = "refli"
 enforced = true
 
 [[declarations]]
+id = "inv:refli:article-range"
+rule = "A citation to a numeric article range records every distinct numbered article in order and requires an unambiguous heading for each member."
+why = "A range can span multiple operative provisions and cannot be verified from its first article alone."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/legalize.py"
+symbol = "verified_article_ranges"
+
+[[declarations.targets]]
+file = "tools/generate.py"
+symbol = "write_article_range_module"
+
+[[declarations.proofs]]
+id = "proof:refli:article-range"
+test = "tests.test_legalize.Labels.test_numeric_ranges_require_every_distinct_member"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Silently choose one of two article headings carrying the same number."
+patch = { file = "tools/sources/legalize.py", symbol = "verified_article_ranges", find = " or node.label in members", replace = "" }
+
+[[declarations]]
 id = "inv:refli:identity"
 rule = "Supplemental citation targets require a verified dossier or a reviewed correction, and primary documents keep precedence."
 why = "A shared date or similar title does not identify a legal act."

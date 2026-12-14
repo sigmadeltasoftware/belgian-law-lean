@@ -204,6 +204,32 @@ def copy_commit(copy: Path):
     return git("rev-parse", "HEAD"), git("log", "-1", "--format=%cs")
 
 
+def verified_article_ranges(relations, documents):
+    candidates = [(relation, match) for relation in relations if not relation.art
+                  and (match := re.fullmatch(r"([1-9][0-9]*)-([1-9][0-9]*)", relation.nr))]
+    targets = {relation.target for relation, _ in candidates}
+    by_id = {document.sid: document.nodes for document in documents if document.sid in targets}
+    ranges = []
+    for relation, match in candidates:
+        nodes = by_id.get(relation.target, ())
+        first, last = map(int, match.groups())
+        if first >= last or last - first >= len(nodes):
+            continue
+        labels = [str(number) for number in range(first, last + 1)]
+        members = {}
+        for node in nodes:
+            if node.kind != "article" or not (prefix := re.match(r"[0-9]+", node.label)):
+                continue
+            if first <= int(prefix[0]) <= last:
+                if node.label not in labels or node.label in members:
+                    break
+                members[node.label] = node
+        else:
+            if set(members) == set(labels):
+                ranges.append((relation, tuple(members[label] for label in labels)))
+    return ranges
+
+
 def main(argv=None) -> int:
     from tools import generate
     from tools.sources import refli
@@ -231,6 +257,7 @@ def main(argv=None) -> int:
         return 1
     base = snap
     corrections = {}
+    ranges = []
     if a.refli:
         catalog = refli.read_catalog(a.refli)
         notices = ()
@@ -252,6 +279,8 @@ def main(argv=None) -> int:
         provision_kinds = {(doc.sid, node.sid): node.kind for doc in snap.documents for node in doc.nodes
                            if node.kind in ("disposition", "notice")}
         matches = Counter(provision_kinds.get((r.target, r.art), "article") for _, r in recovered if r.art)
+        ranges = verified_article_ranges((after for _, after in recovered), snap.documents)
+        resolved_ranges = {relation.rid: members for relation, members in ranges}
         coverage.update({
             "refli_snapshot_date": catalog.date,
             "reviewed_correction_relations": sum(
@@ -260,10 +289,11 @@ def main(argv=None) -> int:
             "refli_restored_article_matches": matches["article"],
             "refli_restored_disposition_matches": matches["disposition"],
             "refli_restored_notice_matches": matches["notice"],
-            "refli_unmatched_article_relations": sum(not r.art for _, r in recovered),
+            "refli_restored_article_ranges": len(ranges),
+            "refli_unmatched_article_relations": sum(not r.art and r.rid not in resolved_ranges for _, r in recovered),
             "refli_restored_relations_by_cited_kind": dict(sorted(Counter(r.rtype_name for _, r in recovered).items())),
         })
-    counts = generate.write_all(snap, Path(a.out), Path(a.results),
+    counts = generate.write_all(snap, Path(a.out), Path(a.results), article_ranges=ranges,
                                 extra={"source_copy": "legalize-be", "source_commit": commit,
                                        "repeated_labels": repeated_labels(snap),
                                        "cited_plain_lines": cited_plain_lines(snap, Path(a.dir)),
@@ -275,7 +305,12 @@ def main(argv=None) -> int:
     if a.refli:
         generate.write_unmatched_articles(Path(a.results), [
             (after.rid, after.host, dossier_label(before.target), after.rtype_name, after.target, after.nr)
-            for before, after in recovered if not after.art
+            for before, after in recovered if not after.art and after.rid not in resolved_ranges
+        ])
+        generate.write_article_range_results(Path(a.results), [
+            (after.rid, after.host, dossier_label(before.target), after.rtype_name, after.target, after.nr,
+             " ".join(node.label for node in resolved_ranges[after.rid]))
+            for before, after in recovered if after.rid in resolved_ranges
         ])
     print({k: v for k, v in counts.items() if k != "relation_types"}, file=sys.stderr)
     return 0

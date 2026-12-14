@@ -15,6 +15,26 @@ def text(numac):
 
 
 class Labels(unittest.TestCase):
+    def test_numeric_ranges_require_every_distinct_member(self):
+        from dataclasses import replace
+
+        from tools.records import ArtRelation, Node
+        from tools.sources.legalize import verified_article_ranges
+        from tools.sources.refli import Entry
+
+        citation = ArtRelation(1, 42, 0, 7, "L", 2024000001, 0, 0, "1-3")
+        document = Entry("2024000001", "2024-01-01", "Law", "", articles=("1", "2", "3")).document()
+        found, = verified_article_ranges([citation], [document])
+        self.assertEqual(found[0], citation)
+        self.assertEqual([node.label for node in found[1]], ["1", "2", "3"])
+        self.assertEqual(verified_article_ranges([citation], [replace(document, nodes=document.nodes[::2])]), [])
+        self.assertEqual(verified_article_ranges([citation], [
+            replace(document, nodes=document.nodes + (Node(4, "article", "2bis", 0, True, (), 0),))
+        ]), [])
+        self.assertEqual(verified_article_ranges([citation], [
+            replace(document, nodes=document.nodes + (Node(4, "article", "2", 0, True, (), 0),))
+        ]), [])
+
     def test_one_form_for_headings_and_citations(self):
         cases = {"1er.": "1", "1er": "1", "33bis.": "33bis", "120/1..": "120/1", "5.1.2.": "5.1.2",
                  "L1122-30.": "L1122-30", "1:1.": "1:1", "2 et 6": "2", "6, 1°": "6", "25 1°": "25",
