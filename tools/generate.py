@@ -289,6 +289,10 @@ def _gz_csv(path: Path, header: list, rows: list):
         z.write(text.getvalue().encode("utf-8"))
 
 
+def write_unresolved_dossiers(results: Path, rows: list):
+    _gz_csv(results / "unresolved_dossiers.csv.gz", ["dossier", "kind", "relations"], rows)
+
+
 def write_results(written: dict, results: Path):
     results = Path(results)
     results.mkdir(parents=True, exist_ok=True)

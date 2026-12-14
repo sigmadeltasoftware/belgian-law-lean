@@ -3,1504 +3,1504 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
-def d1990013043 : Doc := ⟨1990013043, 1990013043, "Order", "1990-01-10", false, false, false,
+def d1988004124 : Doc := ⟨1988004124, 1988004124, "Order", "1988-09-22", false, false, false,
   .leaf⟩
 
-def d1990013044 : Doc := ⟨1990013044, 1990013044, "Order", "1990-01-10", false, false, false,
+def d1988004135 : Doc := ⟨1988004135, 1988004135, "Order", "1988-10-10", false, false, false,
   .leaf⟩
 
-def d1990013045 : Doc := ⟨1990013045, 1990013045, "Order", "1990-01-10", false, false, false,
+def d1988004152 : Doc := ⟨1988004152, 1988004152, "Order", "1988-10-03", false, false, false,
   .leaf⟩
 
-def d1990013046 : Doc := ⟨1990013046, 1990013046, "Order", "1990-01-10", false, false, false,
+def d1988004200 : Doc := ⟨1988004200, 1988004200, "Law", "1988-11-09", false, false, false,
   .leaf⟩
 
-def d1990013048 : Doc := ⟨1990013048, 1990013048, "Order", "1990-01-10", false, false, false,
+def d1988004273 : Doc := ⟨1988004273, 1988004273, "Order", "1988-11-10", false, false, false,
   .leaf⟩
 
-def d1990013050 : Doc := ⟨1990013050, 1990013050, "Order", "1990-01-10", false, false, false,
+def d1988004281 : Doc := ⟨1988004281, 1988004281, "Order", "1988-10-26", false, false, false,
   .leaf⟩
 
-def d1990013051 : Doc := ⟨1990013051, 1990013051, "Order", "1990-01-10", false, false, false,
-  .leaf⟩
+def d1988004282 : Doc := ⟨1988004282, 1988004282, "Order", "1988-10-26", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d1990013052 : Doc := ⟨1990013052, 1990013052, "Order", "1990-01-10", false, false, false,
+def d1988004283 : Doc := ⟨1988004283, 1988004283, "Order", "1988-11-08", false, false, false,
   .leaf⟩
 
-def d1990013054 : Doc := ⟨1990013054, 1990013054, "Order", "1990-01-10", false, false, false,
+def d1988004284 : Doc := ⟨1988004284, 1988004284, "Order", "1988-11-16", false, false, false,
   .leaf⟩
 
-def d1990013058 : Doc := ⟨1990013058, 1990013058, "Order", "1990-01-10", false, false, false,
+def d1988004324 : Doc := ⟨1988004324, 1988004324, "Order", "1988-11-17", false, false, false,
   .leaf⟩
 
-def d1990013059 : Doc := ⟨1990013059, 1990013059, "Order", "1990-01-10", false, false, false,
+def d1988004390 : Doc := ⟨1988004390, 1988004390, "Order", "1988-12-14", false, false, false,
   .leaf⟩
 
-def d1990013060 : Doc := ⟨1990013060, 1990013060, "Order", "1990-01-10", false, false, false,
+def d1988004396 : Doc := ⟨1988004396, 1988004396, "Law", "1988-12-07", false, false, false,
   .leaf⟩
 
-def d1990013061 : Doc := ⟨1990013061, 1990013061, "Order", "1990-01-10", false, false, false,
+def d1988004413 : Doc := ⟨1988004413, 1988004413, "Order", "1988-12-22", false, false, false,
   .leaf⟩
 
-def d1990013062 : Doc := ⟨1990013062, 1990013062, "Order", "1990-01-23", false, false, false,
+def d1988004423 : Doc := ⟨1988004423, 1988004423, "Order", "1988-12-08", false, false, false,
   .leaf⟩
 
-def d1990013063 : Doc := ⟨1990013063, 1990013063, "Order", "1990-01-23", false, false, false,
+def d1988004424 : Doc := ⟨1988004424, 1988004424, "Order", "1988-12-07", false, false, false,
   .leaf⟩
 
-def d1990013064 : Doc := ⟨1990013064, 1990013064, "Order", "1990-01-23", false, false, false,
+def d1988004453 : Doc := ⟨1988004453, 1988004453, "Order", "1988-12-23", false, false, false,
   .leaf⟩
 
-def d1990013065 : Doc := ⟨1990013065, 1990013065, "Order", "1990-01-17", false, false, false,
+def d1988004455 : Doc := ⟨1988004455, 1988004455, "Order", "1988-12-13", false, false, false,
   .leaf⟩
 
-def d1990013066 : Doc := ⟨1990013066, 1990013066, "Order", "1990-01-23", false, false, false,
+def d1988004456 : Doc := ⟨1988004456, 1988004456, "Order", "1988-12-15", false, false, false,
   .leaf⟩
 
-def d1990013067 : Doc := ⟨1990013067, 1990013067, "Order", "1990-01-23", false, false, false,
+def d1988004457 : Doc := ⟨1988004457, 1988004457, "Order", "1988-12-15", false, false, false,
   .leaf⟩
 
-def d1990013072 : Doc := ⟨1990013072, 1990013072, "Order", "1990-01-23", false, false, false,
+def d1988004458 : Doc := ⟨1988004458, 1988004458, "Order", "1988-12-20", false, false, false,
   .leaf⟩
 
-def d1990013073 : Doc := ⟨1990013073, 1990013073, "Order", "1990-01-23", false, false, false,
+def d1988004459 : Doc := ⟨1988004459, 1988004459, "Order", "1988-12-20", false, false, false,
   .leaf⟩
 
-def d1990013078 : Doc := ⟨1990013078, 1990013078, "Order", "1990-01-19", false, false, false,
+def d1988004460 : Doc := ⟨1988004460, 1988004460, "Order", "1988-12-20", false, false, false,
   .leaf⟩
 
-def d1990013081 : Doc := ⟨1990013081, 1990013081, "Order", "1990-02-15", false, false, false,
+def d1988004472 : Doc := ⟨1988004472, 1988004472, "Order", "1988-12-15", false, false, false,
   .leaf⟩
 
-def d1990013082 : Doc := ⟨1990013082, 1990013082, "Order", "1990-01-29", false, false, false,
+def d1988004478 : Doc := ⟨1988004478, 1988004478, "Order", "1987-12-23", false, false, false,
   .leaf⟩
 
-def d1990013083 : Doc := ⟨1990013083, 1990013083, "Order", "1990-01-29", false, false, false,
+def d1988004480 : Doc := ⟨1988004480, 1988004480, "Order", "1988-12-23", false, false, false,
   .leaf⟩
 
-def d1990013084 : Doc := ⟨1990013084, 1990013084, "Order", "1990-01-23", false, false, false,
+def d1988004487 : Doc := ⟨1988004487, 1988004487, "Order", "1988-12-30", false, false, false,
   .leaf⟩
 
-def d1990013085 : Doc := ⟨1990013085, 1990013085, "Order", "1990-01-23", false, false, false,
+def d1988004569 : Doc := ⟨1988004569, 1988004569, "Order", "1987-12-11", false, false, false,
   .leaf⟩
 
-def d1990013086 : Doc := ⟨1990013086, 1990013086, "Order", "1990-01-29", false, false, false,
+def d1988004582 : Doc := ⟨1988004582, 1988004582, "Order", "1987-12-31", false, false, false,
   .leaf⟩
 
-def d1990013087 : Doc := ⟨1990013087, 1990013087, "Order", "1990-02-15", false, false, false,
+def d1988005000 : Doc := ⟨1988005000, 1988005000, "Order", "1987-12-17", false, false, false,
   .leaf⟩
 
-def d1990013088 : Doc := ⟨1990013088, 1990013088, "Order", "1990-02-15", false, false, false,
+def d1988005003 : Doc := ⟨1988005003, 1988005003, "Order", "1987-12-17", false, false, false,
   .leaf⟩
 
-def d1990013089 : Doc := ⟨1990013089, 1990013089, "Order", "1990-02-15", false, false, false,
+def d1988005016 : Doc := ⟨1988005016, 1988005016, "Order", "1987-11-30", false, false, false,
   .leaf⟩
 
-def d1990014000 : Doc := ⟨1990014000, 1990014000, "Order", "1989-12-22", false, false, false,
+def d1988005024 : Doc := ⟨1988005024, 1988005024, "Order", "1987-11-16", false, false, false,
   .leaf⟩
 
-def d1990014001 : Doc := ⟨1990014001, 1990014001, "Order", "1989-12-22", false, false, false,
+def d1988005035 : Doc := ⟨1988005035, 1988005035, "Order", "1988-01-27", false, false, false,
   .leaf⟩
 
-def d1990014004 : Doc := ⟨1990014004, 1990014004, "Order", "1989-12-27", false, false, false,
+def d1988005039 : Doc := ⟨1988005039, 1988005039, "Order", "1987-07-27", false, false, false,
   .leaf⟩
 
-def d1990014005 : Doc := ⟨1990014005, 1990014005, "Order", "1989-12-27", false, false, false,
+def d1988005053 : Doc := ⟨1988005053, 1988005053, "Order", "1988-02-12", false, false, false,
   .leaf⟩
 
-def d1990014006 : Doc := ⟨1990014006, 1990014006, "Order", "1989-12-27", false, false, false,
+def d1988005060 : Doc := ⟨1988005060, 1988005060, "Order", "1988-02-22", false, false, false,
   .leaf⟩
 
-def d1990014007 : Doc := ⟨1990014007, 1990014007, "Order", "1989-12-27", false, false, false,
+def d1988005062 : Doc := ⟨1988005062, 1988005062, "Order", "1988-02-04", false, false, false,
   .leaf⟩
 
-def d1990014018 : Doc := ⟨1990014018, 1990014018, "Order", "1990-01-12", false, false, false,
+def d1988005064 : Doc := ⟨1988005064, 1988005064, "Order", "1988-02-12", false, false, false,
   .leaf⟩
 
-def d1990014019 : Doc := ⟨1990014019, 1990014019, "Order", "1990-01-12", false, false, false,
+def d1988005077 : Doc := ⟨1988005077, 1988005077, "Order", "1988-02-22", false, false, false,
   .leaf⟩
 
-def d1990014020 : Doc := ⟨1990014020, 1990014020, "Order", "1989-06-22", false, false, false,
+def d1988005084 : Doc := ⟨1988005084, 1988005084, "Order", "1988-02-04", false, false, false,
   .leaf⟩
 
-def d1990014021 : Doc := ⟨1990014021, 1990014021, "Order", "1989-06-22", false, false, false,
+def d1988005092 : Doc := ⟨1988005092, 1988005092, "Order", "1987-11-25", false, false, false,
   .leaf⟩
 
-def d1990014022 : Doc := ⟨1990014022, 1990014022, "Order", "1989-12-20", false, false, false,
+def d1988005094 : Doc := ⟨1988005094, 1988005094, "Order", "1988-03-09", false, false, false,
   .leaf⟩
 
-def d1990014023 : Doc := ⟨1990014023, 1990014023, "Order", "1989-06-22", false, false, false,
+def d1988005095 : Doc := ⟨1988005095, 1988005095, "Order", "1988-03-03", false, false, false,
   .leaf⟩
 
-def d1990014026 : Doc := ⟨1990014026, 1990014026, "Order", "1989-12-22", false, false, false,
+def d1988005098 : Doc := ⟨1988005098, 1988005098, "Order", "1988-03-03", false, false, false,
   .leaf⟩
 
-def d1990014028 : Doc := ⟨1990014028, 1990014028, "Order", "1990-01-18", false, false, false,
+def d1988005101 : Doc := ⟨1988005101, 1988005101, "Order", "1988-03-18", false, false, false,
   .leaf⟩
 
-def d1990014033 : Doc := ⟨1990014033, 1990014033, "Order", "1990-01-31", false, false, false,
+def d1988005109 : Doc := ⟨1988005109, 1988005109, "Order", "1988-03-28", false, false, false,
   .leaf⟩
 
-def d1990014034 : Doc := ⟨1990014034, 1990014034, "Order", "1990-01-10", false, false, false,
+def d1988005113 : Doc := ⟨1988005113, 1988005113, "Order", "1988-03-28", false, false, false,
   .leaf⟩
 
-def d1990014036 : Doc := ⟨1990014036, 1990014036, "Order", "1990-01-25", false, false, false,
+def d1988005115 : Doc := ⟨1988005115, 1988005115, "Order", "1988-03-28", false, false, false,
   .leaf⟩
 
-def d1990014037 : Doc := ⟨1990014037, 1990014037, "Order", "1978-06-19", false, false, false,
+def d1988005127 : Doc := ⟨1988005127, 1988005127, "Order", "1988-03-31", false, false, false,
   .leaf⟩
 
-def d1990014038 : Doc := ⟨1990014038, 1990014038, "Order", "1972-02-14", false, false, false,
+def d1988005128 : Doc := ⟨1988005128, 1988005128, "Order", "1988-03-31", false, false, false,
   .leaf⟩
 
-def d1990014039 : Doc := ⟨1990014039, 1990014039, "Order", "1990-01-17", false, false, false,
+def d1988005129 : Doc := ⟨1988005129, 1988005129, "Order", "1988-03-31", false, false, false,
   .leaf⟩
 
-def d1990014040 : Doc := ⟨1990014040, 1990014040, "Order", "1975-04-24", false, false, false,
+def d1988005135 : Doc := ⟨1988005135, 1988005135, "Order", "1988-04-20", false, false, false,
   .leaf⟩
 
-def d1990014050 : Doc := ⟨1990014050, 1990014050, "Order", "1990-02-12", false, false, false,
+def d1988005136 : Doc := ⟨1988005136, 1988005136, "Order", "1988-04-19", false, false, false,
   .leaf⟩
 
-def d1990014053 : Doc := ⟨1990014053, 1990014053, "Order", "1990-02-05", false, false, false,
+def d1988005144 : Doc := ⟨1988005144, 1988005144, "Order", "1988-04-07", false, false, false,
   .leaf⟩
 
-def d1990014055 : Doc := ⟨1990014055, 1990014055, "Order", "1990-02-16", false, false, false,
+def d1988005159 : Doc := ⟨1988005159, 1988005159, "Order", "1988-04-07", false, false, false,
   .leaf⟩
 
-def d1990014056 : Doc := ⟨1990014056, 1990014056, "Order", "1990-02-19", false, false, false,
+def d1988005164 : Doc := ⟨1988005164, 1988005164, "Order", "1988-04-29", false, false, false,
   .leaf⟩
 
-def d1990014057 : Doc := ⟨1990014057, 1990014057, "Order", "1990-02-19", false, false, false,
+def d1988005177 : Doc := ⟨1988005177, 1988005177, "Order", "1988-04-26", false, false, false,
   .leaf⟩
 
-def d1990014058 : Doc := ⟨1990014058, 1990014058, "Order", "1990-02-19", false, false, false,
+def d1988005178 : Doc := ⟨1988005178, 1988005178, "Order", "1988-04-26", false, false, false,
   .leaf⟩
 
-def d1990014059 : Doc := ⟨1990014059, 1990014059, "Order", "1990-02-19", false, false, false,
+def d1988005179 : Doc := ⟨1988005179, 1988005179, "Order", "1988-04-26", false, false, false,
   .leaf⟩
 
-def d1990014060 : Doc := ⟨1990014060, 1990014060, "Order", "1990-02-19", false, false, false,
-  .leaf⟩
+def d1988005199 : Doc := ⟨1988005199, 1988005199, "Order", "1988-01-25", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d1990014061 : Doc := ⟨1990014061, 1990014061, "Order", "1990-02-19", false, false, false,
+def d1988005207 : Doc := ⟨1988005207, 1988005207, "Order", "1988-06-17", false, false, false,
   .leaf⟩
 
-def d1990014062 : Doc := ⟨1990014062, 1990014062, "Order", "1990-02-19", false, false, false,
+def d1988005217 : Doc := ⟨1988005217, 1988005217, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990014064 : Doc := ⟨1990014064, 1990014064, "Order", "1967-04-04", false, false, false,
+def d1988005219 : Doc := ⟨1988005219, 1988005219, "Order", "1988-06-06", false, false, false,
   .leaf⟩
 
-def d1990014065 : Doc := ⟨1990014065, 1990014065, "Order", "1990-02-19", false, false, false,
+def d1988005223 : Doc := ⟨1988005223, 1988005223, "Order", "1988-07-20", false, false, false,
   .leaf⟩
 
-def d1990014075 : Doc := ⟨1990014075, 1990014075, "Order", "1990-03-01", false, false, false,
+def d1988005224 : Doc := ⟨1988005224, 1988005224, "Order", "1988-07-20", false, false, false,
   .leaf⟩
 
-def d1990014076 : Doc := ⟨1990014076, 1990014076, "Order", "1990-02-15", false, false, false,
+def d1988005225 : Doc := ⟨1988005225, 1988005225, "Order", "1988-07-20", false, false, false,
   .leaf⟩
 
-def d1990014077 : Doc := ⟨1990014077, 1990014077, "Order", "1990-03-01", false, false, false,
+def d1988005235 : Doc := ⟨1988005235, 1988005235, "Order", "1988-07-27", false, false, false,
   .leaf⟩
 
-def d1990014079 : Doc := ⟨1990014079, 1990014079, "Order", "1990-03-07", false, false, false,
+def d1988005236 : Doc := ⟨1988005236, 1988005236, "Order", "1988-07-27", false, false, false,
   .leaf⟩
 
-def d1990014082 : Doc := ⟨1990014082, 1990014082, "Order", "1990-03-15", false, false, false,
+def d1988005240 : Doc := ⟨1988005240, 1988005240, "Order", "1988-07-29", false, false, false,
   .leaf⟩
 
-def d1990014088 : Doc := ⟨1990014088, 1990014088, "Order", "1990-03-15", false, false, false,
+def d1988005241 : Doc := ⟨1988005241, 1988005241, "Order", "1988-07-27", false, false, false,
   .leaf⟩
 
-def d1990014089 : Doc := ⟨1990014089, 1990014089, "Order", "1990-03-15", false, false, false,
+def d1988005245 : Doc := ⟨1988005245, 1988005245, "Order", "1988-06-23", false, false, false,
   .leaf⟩
 
-def d1990014090 : Doc := ⟨1990014090, 1990014090, "Order", "1990-03-05", false, false, false,
+def d1988005257 : Doc := ⟨1988005257, 1988005257, "Order", "1988-09-09", false, false, false,
   .leaf⟩
 
-def d1990014093 : Doc := ⟨1990014093, 1990014093, "Order", "1990-03-14", false, false, false,
+def d1988005283 : Doc := ⟨1988005283, 1988005283, "Order", "1988-10-10", false, false, false,
   .leaf⟩
 
-def d1990014096 : Doc := ⟨1990014096, 1990014096, "Order", "1990-04-09", false, false, false,
+def d1988005290 : Doc := ⟨1988005290, 1988005290, "Order", "1988-10-03", false, false, false,
   .leaf⟩
 
-def d1990014097 : Doc := ⟨1990014097, 1990014097, "Order", "1990-03-21", false, false, false,
+def d1988005291 : Doc := ⟨1988005291, 1988005291, "Order", "1988-10-12", false, false, false,
   .leaf⟩
 
-def d1990014101 : Doc := ⟨1990014101, 1990014101, "Order", "1990-03-20", false, false, false,
+def d1988007000 : Doc := ⟨1988007000, 1988007000, "Order", "1987-12-28", false, false, false,
   .leaf⟩
 
-def d1990014102 : Doc := ⟨1990014102, 1990014102, "Order", "1990-03-26", false, false, false,
+def d1988007001 : Doc := ⟨1988007001, 1988007001, "Order", "1988-01-04", false, false, false,
   .leaf⟩
 
-def d1990014103 : Doc := ⟨1990014103, 1990014103, "Order", "1990-03-26", false, false, false,
+def d1988007006 : Doc := ⟨1988007006, 1988007006, "Order", "1988-01-13", false, false, false,
   .leaf⟩
 
-def d1990014104 : Doc := ⟨1990014104, 1990014104, "Order", "1990-03-08", false, false, false,
+def d1988007007 : Doc := ⟨1988007007, 1988007007, "Order", "1988-01-13", false, false, false,
   .leaf⟩
 
-def d1990014108 : Doc := ⟨1990014108, 1990014108, "Order", "1990-03-30", false, false, false,
+def d1988007008 : Doc := ⟨1988007008, 1988007008, "Order", "1988-01-13", false, false, false,
   .leaf⟩
 
-def d1990014110 : Doc := ⟨1990014110, 1990014110, "Order", "1990-04-04", false, false, false,
+def d1988007022 : Doc := ⟨1988007022, 1988007022, "Order", "1988-01-20", false, false, false,
   .leaf⟩
 
-def d1990014113 : Doc := ⟨1990014113, 1990014113, "Order", "1990-04-06", false, false, false,
+def d1988007056 : Doc := ⟨1988007056, 1988007056, "Order", "1988-02-09", false, false, false,
   .leaf⟩
 
-def d1990014114 : Doc := ⟨1990014114, 1990014114, "Order", "1990-03-29", false, false, false,
+def d1988007061 : Doc := ⟨1988007061, 1988007061, "Order", "1988-02-16", false, false, false,
   .leaf⟩
 
-def d1990014115 : Doc := ⟨1990014115, 1990014115, "Order", "1990-03-15", false, false, false,
+def d1988007062 : Doc := ⟨1988007062, 1988007062, "Order", "1988-02-16", false, false, false,
   .leaf⟩
 
-def d1990014116 : Doc := ⟨1990014116, 1990014116, "Order", "1990-03-07", false, false, false,
+def d1988007096 : Doc := ⟨1988007096, 1988007096, "Order", "1988-03-04", false, false, false,
   .leaf⟩
 
-def d1990014117 : Doc := ⟨1990014117, 1990014117, "Order", "1990-03-15", false, false, false,
+def d1988007103 : Doc := ⟨1988007103, 1988007103, "Order", "1988-03-15", false, false, false,
   .leaf⟩
 
-def d1990014118 : Doc := ⟨1990014118, 1990014118, "Order", "1990-04-06", false, false, false,
+def d1988007104 : Doc := ⟨1988007104, 1988007104, "Order", "1988-03-15", false, false, false,
   .leaf⟩
 
-def d1990014119 : Doc := ⟨1990014119, 1990014119, "Order", "1990-04-06", false, false, false,
+def d1988007110 : Doc := ⟨1988007110, 1988007110, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990014120 : Doc := ⟨1990014120, 1990014120, "Order", "1990-03-12", false, false, false,
+def d1988007112 : Doc := ⟨1988007112, 1988007112, "Order", "1988-03-22", false, false, false,
   .leaf⟩
 
-def d1990014124 : Doc := ⟨1990014124, 1990014124, "Order", "1990-04-10", false, false, false,
+def d1988007122 : Doc := ⟨1988007122, 1988007122, "Order", "1988-03-29", false, false, false,
   .leaf⟩
 
-def d1990014125 : Doc := ⟨1990014125, 1990014125, "Order", "1990-04-24", false, false, false,
+def d1988007131 : Doc := ⟨1988007131, 1988007131, "Order", "1988-04-18", false, false, false,
   .leaf⟩
 
-def d1990014126 : Doc := ⟨1990014126, 1990014126, "Order", "1990-04-24", false, false, false,
+def d1988007132 : Doc := ⟨1988007132, 1988007132, "Order", "1988-04-18", false, false, false,
   .leaf⟩
 
-def d1990014139 : Doc := ⟨1990014139, 1990014139, "Order", "1990-05-15", false, false, false,
+def d1988007133 : Doc := ⟨1988007133, 1988007133, "Order", "1988-04-18", false, false, false,
   .leaf⟩
 
-def d1990014143 : Doc := ⟨1990014143, 1990014143, "Order", "1990-04-27", false, false, false,
+def d1988007134 : Doc := ⟨1988007134, 1988007134, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990014146 : Doc := ⟨1990014146, 1990014146, "Order", "1990-06-01", false, false, false,
+def d1988007135 : Doc := ⟨1988007135, 1988007135, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990014147 : Doc := ⟨1990014147, 1990014147, "Order", "1990-05-11", false, false, false,
+def d1988007136 : Doc := ⟨1988007136, 1988007136, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990014148 : Doc := ⟨1990014148, 1990014148, "Order", "1990-05-11", false, false, false,
+def d1988007155 : Doc := ⟨1988007155, 1988007155, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990014149 : Doc := ⟨1990014149, 1990014149, "Order", "1990-10-29", false, false, false,
+def d1988007225 : Doc := ⟨1988007225, 1988007225, "Order", "1988-07-05", false, false, false,
   .leaf⟩
 
-def d1990014150 : Doc := ⟨1990014150, 1990014150, "Order", "1990-10-30", false, false, false,
+def d1988007226 : Doc := ⟨1988007226, 1988007226, "Order", "1988-07-05", false, false, false,
   .leaf⟩
 
-def d1990014152 : Doc := ⟨1990014152, 1990014152, "Order", "1990-05-23", false, false, false,
+def d1988007235 : Doc := ⟨1988007235, 1988007235, "Order", "1988-07-12", false, false, false,
   .leaf⟩
 
-def d1990014160 : Doc := ⟨1990014160, 1990014160, "Order", "1990-06-06", false, false, false,
+def d1988007236 : Doc := ⟨1988007236, 1988007236, "Order", "1988-07-12", false, false, false,
   .leaf⟩
 
-def d1990014164 : Doc := ⟨1990014164, 1990014164, "Order", "1981-03-09", false, false, false,
+def d1988007237 : Doc := ⟨1988007237, 1988007237, "Order", "1988-06-22", false, false, false,
   .leaf⟩
 
-def d1990014165 : Doc := ⟨1990014165, 1990014165, "Order", "1990-06-05", false, false, false,
+def d1988007238 : Doc := ⟨1988007238, 1988007238, "Order", "1988-06-22", false, false, false,
   .leaf⟩
 
-def d1990014171 : Doc := ⟨1990014171, 1990014171, "Order", "1990-06-11", false, false, false,
+def d1988007251 : Doc := ⟨1988007251, 1988007251, "Order", "1988-07-29", false, false, false,
   .leaf⟩
 
-def d1990014179 : Doc := ⟨1990014179, 1990014179, "Order", "1990-06-13", false, false, false,
-  .leaf⟩
+def d1988007307 : Doc := ⟨1988007307, 1988007307, "Order", "1988-09-21", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf)) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf))) ⟨"article", "15", 15, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "16", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "17", 17, 0, true, [], 0⟩ (.node .leaf ⟨"article", "18", 18, 0, true, [], 0⟩ .leaf)) ⟨"article", "19", 19, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "20", 20, 0, true, [], 0⟩ .leaf) ⟨"article", "21", 21, 0, true, [], 0⟩ .leaf)) ⟨"article", "22", 22, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "23", 23, 0, true, [], 0⟩ .leaf) ⟨"article", "24", 24, 0, true, [], 0⟩ (.node .leaf ⟨"article", "25", 25, 0, true, [], 0⟩ .leaf)) ⟨"article", "26", 26, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "27", 27, 0, true, [], 0⟩ .leaf) ⟨"article", "28", 28, 0, true, [], 0⟩ .leaf)))⟩
 
-def d1990014182 : Doc := ⟨1990014182, 1990014182, "Order", "1990-06-26", false, false, false,
+def d1988007308 : Doc := ⟨1988007308, 1988007308, "Order", "1988-09-21", false, false, false,
   .leaf⟩
 
-def d1990014186 : Doc := ⟨1990014186, 1990014186, "Order", "1990-06-11", false, false, false,
+def d1988007309 : Doc := ⟨1988007309, 1988007309, "Order", "1988-09-21", false, false, false,
   .leaf⟩
 
-def d1990014196 : Doc := ⟨1990014196, 1990014196, "Order", "1977-05-27", false, false, false,
-  .leaf⟩
+def d1988007328 : Doc := ⟨1988007328, 1988007328, "Order", "1988-10-05", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d1990014197 : Doc := ⟨1990014197, 1990014197, "Order", "1990-06-05", false, false, false,
+def d1988007369 : Doc := ⟨1988007369, 1988007369, "Order", "1988-11-30", false, false, false,
   .leaf⟩
 
-def d1990014198 : Doc := ⟨1990014198, 1990014198, "Order", "1978-05-26", false, false, false,
+def d1988007370 : Doc := ⟨1988007370, 1988007370, "Order", "1988-11-30", false, false, false,
   .leaf⟩
 
-def d1990014199 : Doc := ⟨1990014199, 1990014199, "Order", "1990-06-05", false, false, false,
+def d1988007382 : Doc := ⟨1988007382, 1988007382, "Order", "1988-11-30", false, false, false,
   .leaf⟩
 
-def d1990014200 : Doc := ⟨1990014200, 1990014200, "Order", "1990-06-05", false, false, false,
+def d1988007383 : Doc := ⟨1988007383, 1988007383, "Order", "1988-12-06", false, false, false,
   .leaf⟩
 
-def d1990014203 : Doc := ⟨1990014203, 1990014203, "Order", "1981-09-16", false, false, false,
+def d1988007384 : Doc := ⟨1988007384, 1988007384, "Order", "1988-12-06", false, false, false,
   .leaf⟩
 
-def d1990014204 : Doc := ⟨1990014204, 1990014204, "Order", "1978-12-14", false, false, false,
+def d1988007385 : Doc := ⟨1988007385, 1988007385, "Order", "1988-12-06", false, false, false,
   .leaf⟩
 
-def d1990014206 : Doc := ⟨1990014206, 1990014206, "Order", "1990-07-25", false, false, false,
+def d1988007394 : Doc := ⟨1988007394, 1988007394, "Order", "1988-12-13", false, false, false,
   .leaf⟩
 
-def d1990014207 : Doc := ⟨1990014207, 1990014207, "Order", "1990-02-16", false, false, false,
+def d1988007522 : Doc := ⟨1988007522, 1988007522, "Order", "1987-12-18", false, false, false,
   .leaf⟩
 
-def d1990014213 : Doc := ⟨1990014213, 1990014213, "Order", "1990-07-17", false, false, false,
+def d1988007523 : Doc := ⟨1988007523, 1988007523, "Order", "1987-12-18", false, false, false,
   .leaf⟩
 
-def d1990014214 : Doc := ⟨1990014214, 1990014214, "Order", "1990-07-05", false, false, false,
+def d1988007524 : Doc := ⟨1988007524, 1988007524, "Order", "1987-12-18", false, false, false,
   .leaf⟩
 
-def d1990014215 : Doc := ⟨1990014215, 1990014215, "Order", "1990-06-27", false, false, false,
+def d1988007525 : Doc := ⟨1988007525, 1988007525, "Order", "1987-12-24", false, false, false,
   .leaf⟩
 
-def d1990014216 : Doc := ⟨1990014216, 1990014216, "Order", "1990-07-09", false, false, false,
+def d1988009003 : Doc := ⟨1988009003, 1988009003, "Order", "1988-01-04", false, false, false,
   .leaf⟩
 
-def d1990014217 : Doc := ⟨1990014217, 1990014217, "Order", "1990-07-20", false, false, false,
+def d1988009016 : Doc := ⟨1988009016, 1988009016, "Order", "1987-12-18", false, false, false,
   .leaf⟩
 
-def d1990014218 : Doc := ⟨1990014218, 1990014218, "Order", "1990-07-20", false, false, false,
+def d1988009040 : Doc := ⟨1988009040, 1988009040, "Order", "1988-01-18", false, false, false,
   .leaf⟩
 
-def d1990014223 : Doc := ⟨1990014223, 1990014223, "Order", "1990-07-09", false, false, false,
+def d1988009107 : Doc := ⟨1988009107, 1988009107, "Order", "1988-01-28", false, false, false,
   .leaf⟩
 
-def d1990014224 : Doc := ⟨1990014224, 1990014224, "Order", "1990-07-12", false, false, false,
+def d1988009116 : Doc := ⟨1988009116, 1988009116, "Order", "1988-01-26", false, false, false,
   .leaf⟩
 
-def d1990014235 : Doc := ⟨1990014235, 1990014235, "Order", "1990-08-06", false, false, false,
+def d1988009124 : Doc := ⟨1988009124, 1988009124, "Order", "1988-03-10", false, false, false,
   .leaf⟩
 
-def d1990014237 : Doc := ⟨1990014237, 1990014237, "Order", "1990-08-06", false, false, false,
+def d1988009144 : Doc := ⟨1988009144, 1988009144, "Order", "1987-12-24", false, false, false,
   .leaf⟩
 
-def d1990014238 : Doc := ⟨1990014238, 1990014238, "Order", "1990-08-06", false, false, false,
-  .leaf⟩
+def d1988009227 : Doc := ⟨1988009227, 1988009227, "Order", "1988-02-11", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d1990014248 : Doc := ⟨1990014248, 1990014248, "Order", "1990-08-13", false, false, false,
-  .leaf⟩
+def d1988009370 : Doc := ⟨1988009370, 1988009370, "Order", "1988-03-15", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf))) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf) ⟨"article", "16", 16, 0, true, [], 0⟩ (.node .leaf ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf)) ⟨"article", "18", 18, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "19", 19, 0, true, [], 0⟩ .leaf) ⟨"article", "20", 20, 0, true, [], 0⟩ .leaf)) ⟨"article", "21", 21, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "22", 22, 0, true, [], 0⟩ .leaf) ⟨"article", "23", 23, 0, true, [], 0⟩ .leaf) ⟨"article", "24", 24, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "25", 25, 0, true, [], 0⟩ .leaf) ⟨"article", "26", 26, 0, true, [], 0⟩ .leaf)))⟩
 
-def d1990014250 : Doc := ⟨1990014250, 1990014250, "Order", "1990-08-02", false, false, false,
+def d1988009449 : Doc := ⟨1988009449, 1988009449, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990014251 : Doc := ⟨1990014251, 1990014251, "Order", "1990-06-12", false, false, false,
+def d1988009484 : Doc := ⟨1988009484, 1988009484, "Order", "1988-04-20", false, false, false,
   .leaf⟩
 
-def d1990014252 : Doc := ⟨1990014252, 1990014252, "Order", "1990-09-03", false, false, false,
+def d1988009485 : Doc := ⟨1988009485, 1988009485, "Order", "1988-04-20", false, false, false,
   .leaf⟩
 
-def d1990014253 : Doc := ⟨1990014253, 1990014253, "Order", "1990-09-13", false, false, false,
+def d1988009533 : Doc := ⟨1988009533, 1988009533, "Order", "1988-05-04", false, false, false,
   .leaf⟩
 
-def d1990014254 : Doc := ⟨1990014254, 1990014254, "Order", "1990-09-21", false, false, false,
+def d1988009637 : Doc := ⟨1988009637, 1988009637, "Order", "1988-06-03", false, false, false,
   .leaf⟩
 
-def d1990014262 : Doc := ⟨1990014262, 1990014262, "Order", "1990-09-21", false, false, false,
+def d1988009687 : Doc := ⟨1988009687, 1988009687, "Order", "1988-07-01", false, false, false,
   .leaf⟩
 
-def d1990014274 : Doc := ⟨1990014274, 1990014274, "Order", "1990-10-11", false, false, false,
+def d1988009748 : Doc := ⟨1988009748, 1988009748, "Order", "1988-06-23", false, false, false,
   .leaf⟩
 
-def d1990014277 : Doc := ⟨1990014277, 1990014277, "Order", "1990-09-06", false, false, false,
+def d1988009870 : Doc := ⟨1988009870, 1988009870, "Order", "1988-07-19", false, false, false,
   .leaf⟩
 
-def d1990014279 : Doc := ⟨1990014279, 1990014279, "Order", "1990-10-15", false, false, false,
+def d1988009871 : Doc := ⟨1988009871, 1988009871, "Order", "1988-07-19", false, false, false,
   .leaf⟩
 
-def d1990014289 : Doc := ⟨1990014289, 1990014289, "Order", "1990-10-29", false, false, false,
+def d1988009872 : Doc := ⟨1988009872, 1988009872, "Order", "1988-08-24", false, false, false,
   .leaf⟩
 
-def d1990014290 : Doc := ⟨1990014290, 1990014290, "Order", "1990-11-05", false, false, false,
+def d1988009873 : Doc := ⟨1988009873, 1988009873, "Law", "1988-08-03", false, false, false,
   .leaf⟩
 
-def d1990014291 : Doc := ⟨1990014291, 1990014291, "Order", "1990-10-31", false, false, false,
+def d1988009877 : Doc := ⟨1988009877, 1988009877, "Order", "1988-07-13", false, false, false,
   .leaf⟩
 
-def d1990014292 : Doc := ⟨1990014292, 1990014292, "Order", "1990-10-18", false, false, false,
-  .leaf⟩
+def d1988009889 : Doc := ⟨1988009889, 1988009889, "Order", "1988-08-12", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d1990014293 : Doc := ⟨1990014293, 1990014293, "Order", "1990-08-13", false, false, false,
+def d1988009894 : Doc := ⟨1988009894, 1988009894, "Order", "1988-08-03", false, false, false,
   .leaf⟩
 
-def d1990014296 : Doc := ⟨1990014296, 1990014296, "Order", "1990-11-07", false, false, false,
+def d1988009906 : Doc := ⟨1988009906, 1988009906, "Order", "1988-08-03", false, false, false,
   .leaf⟩
 
-def d1990014297 : Doc := ⟨1990014297, 1990014297, "Order", "1990-10-30", false, false, false,
+def d1988009909 : Doc := ⟨1988009909, 1988009909, "Order", "1988-08-03", false, false, false,
   .leaf⟩
 
-def d1990014299 : Doc := ⟨1990014299, 1990014299, "Order", "1990-11-16", false, false, false,
+def d1988009911 : Doc := ⟨1988009911, 1988009911, "Order", "1988-08-11", false, false, false,
   .leaf⟩
 
-def d1990014300 : Doc := ⟨1990014300, 1990014300, "Order", "1990-11-16", false, false, false,
+def d1988009923 : Doc := ⟨1988009923, 1988009923, "Order", "1988-08-08", false, false, false,
   .leaf⟩
 
-def d1990014301 : Doc := ⟨1990014301, 1990014301, "Order", "1990-10-05", false, false, false,
+def d1988009924 : Doc := ⟨1988009924, 1988009924, "Order", "1988-08-04", false, false, false,
   .leaf⟩
 
-def d1990014304 : Doc := ⟨1990014304, 1990014304, "Order", "1990-11-16", false, false, false,
+def d1988009929 : Doc := ⟨1988009929, 1988009929, "Order", "1988-07-29", false, false, false,
   .leaf⟩
 
-def d1990014305 : Doc := ⟨1990014305, 1990014305, "Order", "1990-01-11", false, false, false,
+def d1988009938 : Doc := ⟨1988009938, 1988009938, "Order", "1988-08-17", false, false, false,
   .leaf⟩
 
-def d1990014306 : Doc := ⟨1990014306, 1990014306, "Order", "1990-01-15", false, false, false,
+def d1988009958 : Doc := ⟨1988009958, 1988009958, "Order", "1988-07-15", false, false, false,
   .leaf⟩
 
-def d1990014312 : Doc := ⟨1990014312, 1990014312, "Order", "1990-11-19", false, false, false,
+def d1988010114 : Doc := ⟨1988010114, 1988010114, "Law", "1988-08-16", false, false, false,
   .leaf⟩
 
-def d1990014313 : Doc := ⟨1990014313, 1990014313, "Order", "1990-11-19", false, false, false,
+def d1988010197 : Doc := ⟨1988010197, 1988010197, "Order", "1988-08-03", false, false, false,
   .leaf⟩
 
-def d1990014314 : Doc := ⟨1990014314, 1990014314, "Order", "1989-12-22", false, false, false,
+def d1988010198 : Doc := ⟨1988010198, 1988010198, "Order", "1988-08-04", false, false, false,
   .leaf⟩
 
-def d1990014315 : Doc := ⟨1990014315, 1990014315, "Order", "1990-11-19", false, false, false,
+def d1988010290 : Doc := ⟨1988010290, 1988010290, "Order", "1988-11-09", false, false, false,
   .leaf⟩
 
-def d1990014316 : Doc := ⟨1990014316, 1990014316, "Order", "1990-11-19", false, false, false,
+def d1988010297 : Doc := ⟨1988010297, 1988010297, "Order", "1988-11-07", false, false, false,
   .leaf⟩
 
-def d1990014319 : Doc := ⟨1990014319, 1990014319, "Order", "1990-11-28", false, false, false,
+def d1988010298 : Doc := ⟨1988010298, 1988010298, "Order", "1988-11-14", false, false, false,
   .leaf⟩
 
-def d1990014321 : Doc := ⟨1990014321, 1990014321, "Order", "1990-12-10", false, false, false,
+def d1988010336 : Doc := ⟨1988010336, 1988010336, "Order", "1988-11-21", false, false, false,
   .leaf⟩
 
-def d1990014322 : Doc := ⟨1990014322, 1990014322, "Order", "1990-12-10", false, false, false,
+def d1988010347 : Doc := ⟨1988010347, 1988010347, "Order", "1987-12-31", false, false, false,
   .leaf⟩
 
-def d1990014323 : Doc := ⟨1990014323, 1990014323, "Order", "1989-12-12", false, false, false,
+def d1988010382 : Doc := ⟨1988010382, 1988010382, "Law", "1987-11-12", false, false, false,
   .leaf⟩
 
-def d1990014325 : Doc := ⟨1990014325, 1990014325, "Order", "1989-12-13", false, false, false,
+def d1988010420 : Doc := ⟨1988010420, 1988010420, "Law", "1988-11-07", false, false, false,
   .leaf⟩
 
-def d1990014326 : Doc := ⟨1990014326, 1990014326, "Order", "1989-12-19", false, false, false,
+def d1988010469 : Doc := ⟨1988010469, 1988010469, "Order", "1987-12-30", false, false, false,
   .leaf⟩
 
-def d1990014335 : Doc := ⟨1990014335, 1990014335, "Order", "1990-12-11", false, false, false,
+def d1988011001 : Doc := ⟨1988011001, 1988011001, "Order", "1988-01-08", false, false, false,
   .leaf⟩
 
-def d1990014342 : Doc := ⟨1990014342, 1990014342, "Order", "1990-12-06", false, false, false,
+def d1988011003 : Doc := ⟨1988011003, 1988011003, "Order", "1988-01-05", false, false, false,
   .leaf⟩
 
-def d1990014343 : Doc := ⟨1990014343, 1990014343, "Order", "1990-12-14", false, false, false,
+def d1988011020 : Doc := ⟨1988011020, 1988011020, "Order", "1988-01-11", false, false, false,
   .leaf⟩
 
-def d1990014834 : Doc := ⟨1990014834, 1990014834, "Order", "1990-07-30", false, false, false,
+def d1988011032 : Doc := ⟨1988011032, 1988011032, "Order", "1988-01-25", false, false, false,
   .leaf⟩
 
-def d1990015017 : Doc := ⟨1990015017, 1990015017, "Order", "1990-01-02", false, false, false,
+def d1988011033 : Doc := ⟨1988011033, 1988011033, "Order", "1988-01-25", false, false, false,
   .leaf⟩
 
-def d1990015018 : Doc := ⟨1990015018, 1990015018, "Order", "1990-01-02", false, false, false,
+def d1988011035 : Doc := ⟨1988011035, 1988011035, "Order", "1988-02-01", false, false, false,
   .leaf⟩
 
-def d1990015019 : Doc := ⟨1990015019, 1990015019, "Order", "1990-01-02", false, false, false,
+def d1988011036 : Doc := ⟨1988011036, 1988011036, "Order", "1988-01-19", false, false, false,
   .leaf⟩
 
-def d1990015020 : Doc := ⟨1990015020, 1990015020, "Order", "1990-01-02", false, false, false,
+def d1988011038 : Doc := ⟨1988011038, 1988011038, "Order", "1988-01-27", false, false, false,
   .leaf⟩
 
-def d1990015021 : Doc := ⟨1990015021, 1990015021, "Order", "1990-01-11", false, false, false,
+def d1988011044 : Doc := ⟨1988011044, 1988011044, "Order", "1988-01-29", false, false, false,
   .leaf⟩
 
-def d1990015022 : Doc := ⟨1990015022, 1990015022, "Order", "1990-01-11", false, false, false,
+def d1988011050 : Doc := ⟨1988011050, 1988011050, "Order", "1987-10-12", false, false, false,
   .leaf⟩
 
-def d1990015023 : Doc := ⟨1990015023, 1990015023, "Order", "1990-01-11", false, false, false,
+def d1988011052 : Doc := ⟨1988011052, 1988011052, "Order", "1988-01-21", false, false, false,
   .leaf⟩
 
-def d1990015024 : Doc := ⟨1990015024, 1990015024, "Order", "1990-01-22", false, false, false,
+def d1988011053 : Doc := ⟨1988011053, 1988011053, "Order", "1988-02-01", false, false, false,
   .leaf⟩
 
-def d1990015025 : Doc := ⟨1990015025, 1990015025, "Order", "1990-01-22", false, false, false,
+def d1988011059 : Doc := ⟨1988011059, 1988011059, "Order", "1988-02-05", false, false, false,
   .leaf⟩
 
-def d1990015032 : Doc := ⟨1990015032, 1990015032, "Order", "1990-01-10", false, false, false,
+def d1988011060 : Doc := ⟨1988011060, 1988011060, "Order", "1988-03-28", false, false, false,
   .leaf⟩
 
-def d1990015033 : Doc := ⟨1990015033, 1990015033, "Order", "1990-01-10", false, false, false,
-  .leaf⟩
+def d1988011063 : Doc := ⟨1988011063, 1988011063, "Order", "1988-02-01", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf))) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf) ⟨"article", "16", 16, 0, true, [], 0⟩ (.node .leaf ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf)) ⟨"article", "18", 18, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "19", 19, 0, true, [], 0⟩ .leaf) ⟨"article", "20", 20, 0, true, [], 0⟩ .leaf)) ⟨"article", "21", 21, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "22", 22, 0, true, [], 0⟩ .leaf) ⟨"article", "23", 23, 0, true, [], 0⟩ (.node .leaf ⟨"article", "24", 24, 0, true, [], 0⟩ .leaf)) ⟨"article", "25", 25, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "26", 26, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 27, 0, true, [], 0⟩ .leaf)))⟩
 
-def d1990015034 : Doc := ⟨1990015034, 1990015034, "Order", "1990-01-10", false, false, false,
+def d1988011064 : Doc := ⟨1988011064, 1988011064, "Order", "1987-10-22", false, false, false,
   .leaf⟩
 
-def d1990015035 : Doc := ⟨1990015035, 1990015035, "Order", "1990-01-10", false, false, false,
+def d1988011066 : Doc := ⟨1988011066, 1988011066, "Order", "1988-02-03", false, false, false,
   .leaf⟩
 
-def d1990015036 : Doc := ⟨1990015036, 1990015036, "Order", "1989-11-14", false, false, false,
+def d1988011067 : Doc := ⟨1988011067, 1988011067, "Order", "1988-02-08", false, false, false,
   .leaf⟩
 
-def d1990015037 : Doc := ⟨1990015037, 1990015037, "Order", "1990-01-15", false, false, false,
+def d1988011068 : Doc := ⟨1988011068, 1988011068, "Order", "1988-02-08", false, false, false,
   .leaf⟩
 
-def d1990015038 : Doc := ⟨1990015038, 1990015038, "Order", "1990-01-15", false, false, false,
+def d1988011070 : Doc := ⟨1988011070, 1988011070, "Order", "1987-10-22", false, false, false,
   .leaf⟩
 
-def d1990015039 : Doc := ⟨1990015039, 1990015039, "Order", "1989-11-14", false, false, false,
+def d1988011071 : Doc := ⟨1988011071, 1988011071, "Order", "1988-01-18", false, false, false,
   .leaf⟩
 
-def d1990015040 : Doc := ⟨1990015040, 1990015040, "Order", "1990-01-24", false, false, false,
+def d1988011075 : Doc := ⟨1988011075, 1988011075, "Order", "1988-04-07", false, false, false,
   .leaf⟩
 
-def d1990015041 : Doc := ⟨1990015041, 1990015041, "Order", "1990-01-10", false, false, false,
+def d1988011076 : Doc := ⟨1988011076, 1988011076, "Order", "1988-04-07", false, false, false,
   .leaf⟩
 
-def d1990015042 : Doc := ⟨1990015042, 1990015042, "Order", "1990-01-18", false, false, false,
+def d1988011077 : Doc := ⟨1988011077, 1988011077, "Order", "1988-04-07", false, false, false,
   .leaf⟩
 
-def d1990015043 : Doc := ⟨1990015043, 1990015043, "Order", "1990-01-10", false, false, false,
+def d1988011078 : Doc := ⟨1988011078, 1988011078, "Order", "1988-04-07", false, false, false,
   .leaf⟩
 
-def d1990015044 : Doc := ⟨1990015044, 1990015044, "Order", "1990-01-24", false, false, false,
+def d1988011095 : Doc := ⟨1988011095, 1988011095, "Order", "1988-03-01", false, false, false,
   .leaf⟩
 
-def d1990015045 : Doc := ⟨1990015045, 1990015045, "Order", "1990-01-24", false, false, false,
+def d1988011096 : Doc := ⟨1988011096, 1988011096, "Order", "1988-03-25", false, false, false,
   .leaf⟩
 
-def d1990015046 : Doc := ⟨1990015046, 1990015046, "Order", "1990-01-24", false, false, false,
+def d1988011097 : Doc := ⟨1988011097, 1988011097, "Order", "1988-03-02", false, false, false,
   .leaf⟩
 
-def d1990015051 : Doc := ⟨1990015051, 1990015051, "Order", "1989-05-25", false, false, false,
-  .leaf⟩
+def d1988011100 : Doc := ⟨1988011100, 1988011100, "Order", "1988-03-14", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d1990015066 : Doc := ⟨1990015066, 1990015066, "Order", "1990-04-24", false, false, false,
-  .leaf⟩
+def d1988011101 : Doc := ⟨1988011101, 1988011101, "Order", "1988-03-11", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf))⟩
 
-def d1990015089 : Doc := ⟨1990015089, 1990015089, "Order", "1990-05-14", false, false, false,
+def d1988011104 : Doc := ⟨1988011104, 1988011104, "Order", "1988-03-10", false, false, false,
   .leaf⟩
 
-def d1990015090 : Doc := ⟨1990015090, 1990015090, "Order", "1990-05-14", false, false, false,
+def d1988011107 : Doc := ⟨1988011107, 1988011107, "Order", "1988-03-14", false, false, false,
   .leaf⟩
 
-def d1990015091 : Doc := ⟨1990015091, 1990015091, "Order", "1990-05-14", false, false, false,
+def d1988011108 : Doc := ⟨1988011108, 1988011108, "Order", "1988-03-14", false, false, false,
   .leaf⟩
 
-def d1990015092 : Doc := ⟨1990015092, 1990015092, "Order", "1990-05-14", false, false, false,
-  .leaf⟩
+def d1988011111 : Doc := ⟨1988011111, 1988011111, "Order", "1988-04-15", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d1990015130 : Doc := ⟨1990015130, 1990015130, "Order", "1990-08-13", false, false, false,
+def d1988011118 : Doc := ⟨1988011118, 1988011118, "Order", "1988-03-31", false, false, false,
   .leaf⟩
 
-def d1990015133 : Doc := ⟨1990015133, 1990015133, "Law", "1988-08-23", false, false, false,
+def d1988011126 : Doc := ⟨1988011126, 1988011126, "Order", "1988-04-05", false, false, false,
   .leaf⟩
 
-def d1990015144 : Doc := ⟨1990015144, 1990015144, "Order", "1990-07-19", false, false, false,
+def d1988011130 : Doc := ⟨1988011130, 1988011130, "Order", "1988-03-31", false, false, false,
   .leaf⟩
 
-def d1990015145 : Doc := ⟨1990015145, 1990015145, "Order", "1990-07-19", false, false, false,
+def d1988011139 : Doc := ⟨1988011139, 1988011139, "Order", "1988-04-20", false, false, false,
   .leaf⟩
 
-def d1990015146 : Doc := ⟨1990015146, 1990015146, "Order", "1990-06-05", false, false, false,
+def d1988011142 : Doc := ⟨1988011142, 1988011142, "Order", "1988-04-20", false, false, false,
   .leaf⟩
 
-def d1990015149 : Doc := ⟨1990015149, 1990015149, "Order", "1990-08-27", false, false, false,
+def d1988011143 : Doc := ⟨1988011143, 1988011143, "Order", "1988-04-20", false, false, false,
   .leaf⟩
 
-def d1990015150 : Doc := ⟨1990015150, 1990015150, "Order", "1990-09-18", false, false, false,
+def d1988011149 : Doc := ⟨1988011149, 1988011149, "Order", "1988-04-28", false, false, false,
   .leaf⟩
 
-def d1990015164 : Doc := ⟨1990015164, 1990015164, "Order", "1990-08-01", false, false, false,
+def d1988011150 : Doc := ⟨1988011150, 1988011150, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990015174 : Doc := ⟨1990015174, 1990015174, "Order", "1990-11-12", false, false, false,
-  .leaf⟩
+def d1988011152 : Doc := ⟨1988011152, 1988011152, "Order", "1988-04-26", false, true, false,
+  .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d1990015190 : Doc := ⟨1990015190, 1990015190, "Order", "1990-12-21", false, false, false,
+def d1988011156 : Doc := ⟨1988011156, 1988011156, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990015204 : Doc := ⟨1990015204, 1990015204, "Order", "1989-10-23", false, false, false,
+def d1988011170 : Doc := ⟨1988011170, 1988011170, "Order", "1988-07-26", false, false, false,
   .leaf⟩
 
-def d1990015205 : Doc := ⟨1990015205, 1990015205, "Order", "1989-10-23", false, false, false,
+def d1988011172 : Doc := ⟨1988011172, 1988011172, "Order", "1988-06-01", false, false, false,
   .leaf⟩
 
-def d1990015206 : Doc := ⟨1990015206, 1990015206, "Order", "1989-10-11", false, false, false,
+def d1988011178 : Doc := ⟨1988011178, 1988011178, "Order", "1988-07-27", false, false, false,
   .leaf⟩
 
-def d1990015207 : Doc := ⟨1990015207, 1990015207, "Order", "1989-10-11", false, false, false,
+def d1988011187 : Doc := ⟨1988011187, 1988011187, "Order", "1988-06-15", false, false, false,
   .leaf⟩
 
-def d1990015208 : Doc := ⟨1990015208, 1990015208, "Order", "1989-10-11", false, false, false,
+def d1988011197 : Doc := ⟨1988011197, 1988011197, "Order", "1988-06-24", false, false, false,
   .leaf⟩
 
-def d1990016000 : Doc := ⟨1990016000, 1990016000, "Order", "1989-12-22", false, false, false,
+def d1988011198 : Doc := ⟨1988011198, 1988011198, "Order", "1988-07-11", false, false, false,
   .leaf⟩
 
-def d1990016001 : Doc := ⟨1990016001, 1990016001, "Order", "1990-01-02", false, false, false,
-  .leaf⟩
+def d1988011199 : Doc := ⟨1988011199, 1988011199, "Order", "1988-06-27", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d1990016002 : Doc := ⟨1990016002, 1990016002, "Order", "1990-01-02", false, false, false,
+def d1988011200 : Doc := ⟨1988011200, 1988011200, "Order", "1988-07-15", false, false, false,
   .leaf⟩
 
-def d1990016003 : Doc := ⟨1990016003, 1990016003, "Order", "1990-01-02", false, false, false,
+def d1988011208 : Doc := ⟨1988011208, 1988011208, "Order", "1988-07-25", false, false, false,
   .leaf⟩
 
-def d1990016004 : Doc := ⟨1990016004, 1990016004, "Order", "1990-01-02", false, false, false,
+def d1988011210 : Doc := ⟨1988011210, 1988011210, "Order", "1988-07-25", false, false, false,
   .leaf⟩
 
-def d1990016005 : Doc := ⟨1990016005, 1990016005, "Order", "1990-01-02", false, false, false,
+def d1988011216 : Doc := ⟨1988011216, 1988011216, "Order", "1988-07-12", false, false, false,
   .leaf⟩
 
-def d1990016009 : Doc := ⟨1990016009, 1990016009, "Order", "1990-01-11", false, false, false,
+def d1988011221 : Doc := ⟨1988011221, 1988011221, "Order", "1988-07-29", false, false, false,
   .leaf⟩
 
-def d1990016010 : Doc := ⟨1990016010, 1990016010, "Order", "1990-01-10", false, false, false,
+def d1988011222 : Doc := ⟨1988011222, 1988011222, "Order", "1988-08-11", false, false, false,
   .leaf⟩
 
-def d1990016011 : Doc := ⟨1990016011, 1990016011, "Order", "1990-01-11", false, false, false,
+def d1988011230 : Doc := ⟨1988011230, 1988011230, "Order", "1988-09-06", false, false, false,
   .leaf⟩
 
-def d1990016015 : Doc := ⟨1990016015, 1990016015, "Order", "1990-01-10", false, false, false,
+def d1988011234 : Doc := ⟨1988011234, 1988011234, "Order", "1988-07-29", false, false, false,
   .leaf⟩
 
-def d1990016016 : Doc := ⟨1990016016, 1990016016, "Order", "1990-01-12", false, false, false,
+def d1988011236 : Doc := ⟨1988011236, 1988011236, "Order", "1988-08-11", false, false, false,
   .leaf⟩
 
-def d1990016017 : Doc := ⟨1990016017, 1990016017, "Order", "1989-11-08", false, false, false,
+def d1988011237 : Doc := ⟨1988011237, 1988011237, "Order", "1988-09-19", false, false, false,
   .leaf⟩
 
-def d1990016018 : Doc := ⟨1990016018, 1990016018, "Order", "1990-01-16", false, false, false,
+def d1988011238 : Doc := ⟨1988011238, 1988011238, "Order", "1988-09-19", false, false, false,
   .leaf⟩
 
-def d1990016021 : Doc := ⟨1990016021, 1990016021, "Order", "1990-01-29", false, false, false,
+def d1988011243 : Doc := ⟨1988011243, 1988011243, "Order", "1988-08-16", false, false, false,
   .leaf⟩
 
-def d1990016027 : Doc := ⟨1990016027, 1990016027, "Order", "1990-02-02", false, false, false,
+def d1988011256 : Doc := ⟨1988011256, 1988011256, "Order", "1988-09-15", false, false, false,
   .leaf⟩
 
-def d1990016028 : Doc := ⟨1990016028, 1990016028, "Order", "1990-01-31", false, false, false,
-  .leaf⟩
+def d1988011271 : Doc := ⟨1988011271, 1988011271, "Order", "1988-09-21", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "5/1", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6/1", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "6/2", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "6/3", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "6/4", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "7", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 13, 0, true, [], 0⟩ .leaf))⟩
 
-def d1990016029 : Doc := ⟨1990016029, 1990016029, "Order", "1990-02-01", false, false, false,
+def d1988011272 : Doc := ⟨1988011272, 1988011272, "Order", "1988-09-20", false, false, false,
   .leaf⟩
 
-def d1990016033 : Doc := ⟨1990016033, 1990016033, "Order", "1989-12-22", false, false, false,
+def d1988011275 : Doc := ⟨1988011275, 1988011275, "Order", "1988-09-09", false, false, false,
   .leaf⟩
 
-def d1990016034 : Doc := ⟨1990016034, 1990016034, "Order", "1990-02-06", false, false, false,
+def d1988011276 : Doc := ⟨1988011276, 1988011276, "Order", "1988-09-09", false, false, false,
   .leaf⟩
 
-def d1990016035 : Doc := ⟨1990016035, 1990016035, "Order", "1990-02-09", false, false, false,
-  .leaf⟩
+def d1988011281 : Doc := ⟨1988011281, 1988011281, "Order", "1988-09-21", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "N1", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "N2", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "N3", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N4", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d1990016038 : Doc := ⟨1990016038, 1990016038, "Order", "1990-02-27", false, false, false,
+def d1988011290 : Doc := ⟨1988011290, 1988011290, "Order", "1988-10-21", false, false, false,
   .leaf⟩
 
-def d1990016039 : Doc := ⟨1990016039, 1990016039, "Order", "1990-03-01", false, false, false,
-  .leaf⟩
+def d1988011298 : Doc := ⟨1988011298, 1988011298, "Order", "1988-10-06", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d1990016040 : Doc := ⟨1990016040, 1990016040, "Order", "1990-03-01", false, false, false,
+def d1988011299 : Doc := ⟨1988011299, 1988011299, "Order", "1988-10-11", false, false, false,
   .leaf⟩
 
-def d1990016042 : Doc := ⟨1990016042, 1990016042, "Order", "1990-03-09", false, false, false,
+def d1988011300 : Doc := ⟨1988011300, 1988011300, "Order", "1988-10-11", false, false, false,
   .leaf⟩
 
-def d1990016043 : Doc := ⟨1990016043, 1990016043, "Order", "1990-03-07", false, false, false,
-  .leaf⟩
+def d1988011305 : Doc := ⟨1988011305, 1988011305, "Order", "1988-10-17", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf))⟩
 
-def d1990016044 : Doc := ⟨1990016044, 1990016044, "Order", "1990-03-07", false, false, false,
+def d1988011309 : Doc := ⟨1988011309, 1988011309, "Order", "1988-10-24", false, false, false,
   .leaf⟩
 
-def d1990016049 : Doc := ⟨1990016049, 1990016049, "Order", "1990-03-16", false, false, false,
+def d1988011352 : Doc := ⟨1988011352, 1988011352, "Law", "1988-12-12", false, false, false,
   .leaf⟩
 
-def d1990016051 : Doc := ⟨1990016051, 1990016051, "Order", "1990-01-02", false, false, false,
+def d1988011353 : Doc := ⟨1988011353, 1988011353, "Order", "1988-11-18", false, false, false,
   .leaf⟩
 
-def d1990016055 : Doc := ⟨1990016055, 1990016055, "Order", "1990-03-21", false, false, false,
+def d1988011354 : Doc := ⟨1988011354, 1988011354, "Order", "1988-11-30", false, false, false,
   .leaf⟩
 
-def d1990016056 : Doc := ⟨1990016056, 1990016056, "Order", "1990-01-02", false, false, false,
+def d1988011383 : Doc := ⟨1988011383, 1988011383, "Order", "1988-12-21", false, false, false,
   .leaf⟩
 
-def d1990016057 : Doc := ⟨1990016057, 1990016057, "Order", "1990-03-24", false, false, false,
-  .leaf⟩
+def d1988011426 : Doc := ⟨1988011426, 1988011426, "Order", "1988-01-14", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d1990016059 : Doc := ⟨1990016059, 1990016059, "Order", "1990-03-21", false, false, false,
+def d1988011429 : Doc := ⟨1988011429, 1988011429, "Order", "1988-02-19", false, false, false,
   .leaf⟩
 
-def d1990016061 : Doc := ⟨1990016061, 1990016061, "Order", "1990-03-22", false, false, false,
+def d1988011438 : Doc := ⟨1988011438, 1988011438, "Order", "1987-12-11", false, false, false,
   .leaf⟩
 
-def d1990016064 : Doc := ⟨1990016064, 1990016064, "Order", "1990-03-30", false, false, false,
+def d1988012001 : Doc := ⟨1988012001, 1988012001, "Order", "1988-01-19", false, false, false,
   .leaf⟩
 
-def d1990016065 : Doc := ⟨1990016065, 1990016065, "Order", "1990-03-23", false, false, false,
+def d1988012002 : Doc := ⟨1988012002, 1988012002, "Order", "1988-01-19", false, false, false,
   .leaf⟩
 
-def d1990016067 : Doc := ⟨1990016067, 1990016067, "Order", "1990-04-06", false, false, false,
+def d1988012003 : Doc := ⟨1988012003, 1988012003, "Order", "1988-01-19", false, false, false,
   .leaf⟩
 
-def d1990016070 : Doc := ⟨1990016070, 1990016070, "Order", "1990-03-28", false, false, false,
+def d1988012008 : Doc := ⟨1988012008, 1988012008, "Order", "1988-01-19", false, false, false,
   .leaf⟩
 
-def d1990016071 : Doc := ⟨1990016071, 1990016071, "Order", "1990-04-04", false, false, false,
+def d1988012009 : Doc := ⟨1988012009, 1988012009, "Order", "1988-01-08", false, false, false,
   .leaf⟩
 
-def d1990016073 : Doc := ⟨1990016073, 1990016073, "Order", "1990-04-13", false, false, false,
+def d1988012039 : Doc := ⟨1988012039, 1988012039, "Order", "1988-01-19", false, false, false,
   .leaf⟩
 
-def d1990016075 : Doc := ⟨1990016075, 1990016075, "Order", "1990-04-18", false, false, false,
+def d1988012040 : Doc := ⟨1988012040, 1988012040, "Order", "1988-02-02", false, false, false,
   .leaf⟩
 
-def d1990016077 : Doc := ⟨1990016077, 1990016077, "Order", "1990-04-20", false, false, false,
+def d1988012041 : Doc := ⟨1988012041, 1988012041, "Order", "1988-02-08", false, false, false,
   .leaf⟩
 
-def d1990016078 : Doc := ⟨1990016078, 1990016078, "Order", "1990-04-03", false, false, false,
+def d1988012047 : Doc := ⟨1988012047, 1988012047, "Order", "1988-01-21", false, false, false,
   .leaf⟩
 
-def d1990016079 : Doc := ⟨1990016079, 1990016079, "Order", "1990-04-18", false, false, false,
+def d1988012048 : Doc := ⟨1988012048, 1988012048, "Order", "1988-01-26", false, false, false,
   .leaf⟩
 
-def d1990016080 : Doc := ⟨1990016080, 1990016080, "Order", "1990-04-17", false, false, false,
+def d1988012050 : Doc := ⟨1988012050, 1988012050, "Order", "1988-02-02", false, false, false,
   .leaf⟩
 
-def d1990016081 : Doc := ⟨1990016081, 1990016081, "Order", "1990-04-20", false, false, false,
+def d1988012051 : Doc := ⟨1988012051, 1988012051, "Order", "1988-02-02", false, false, false,
   .leaf⟩
 
-def d1990016082 : Doc := ⟨1990016082, 1990016082, "Order", "1990-04-04", false, false, false,
-  .leaf⟩
+def d1988012053 : Doc := ⟨1988012053, 1988012053, "Order", "1988-01-22", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d1990016083 : Doc := ⟨1990016083, 1990016083, "Order", "1990-04-26", false, false, false,
+def d1988012054 : Doc := ⟨1988012054, 1988012054, "Order", "1988-02-02", false, false, false,
   .leaf⟩
 
-def d1990016084 : Doc := ⟨1990016084, 1990016084, "Order", "1990-04-26", false, false, false,
+def d1988012056 : Doc := ⟨1988012056, 1988012056, "Order", "1988-02-02", false, false, false,
   .leaf⟩
 
-def d1990016087 : Doc := ⟨1990016087, 1990016087, "Order", "1990-04-30", false, false, false,
+def d1988012077 : Doc := ⟨1988012077, 1988012077, "Order", "1988-02-09", false, false, false,
   .leaf⟩
 
-def d1990016089 : Doc := ⟨1990016089, 1990016089, "Order", "1990-04-26", false, false, false,
+def d1988012089 : Doc := ⟨1988012089, 1988012089, "Order", "1988-02-15", false, false, false,
   .leaf⟩
 
-def d1990016090 : Doc := ⟨1990016090, 1990016090, "Order", "1990-04-26", false, false, false,
-  .leaf⟩
+def d1988012093 : Doc := ⟨1988012093, 1988012093, "Order", "1988-02-16", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d1990016094 : Doc := ⟨1990016094, 1990016094, "Order", "1990-05-17", false, false, false,
+def d1988012094 : Doc := ⟨1988012094, 1988012094, "Order", "1988-02-16", false, false, false,
   .leaf⟩
 
-def d1990016096 : Doc := ⟨1990016096, 1990016096, "Order", "1990-05-08", false, false, false,
+def d1988012095 : Doc := ⟨1988012095, 1988012095, "Order", "1988-02-15", false, false, false,
   .leaf⟩
 
-def d1990016099 : Doc := ⟨1990016099, 1990016099, "Order", "1990-05-22", false, false, false,
+def d1988012107 : Doc := ⟨1988012107, 1988012107, "Order", "1988-02-24", false, false, false,
   .leaf⟩
 
-def d1990016100 : Doc := ⟨1990016100, 1990016100, "Order", "1990-05-28", false, false, false,
+def d1988012116 : Doc := ⟨1988012116, 1988012116, "Order", "1988-02-24", false, false, false,
   .leaf⟩
 
-def d1990016102 : Doc := ⟨1990016102, 1990016102, "Order", "1990-05-28", false, false, false,
+def d1988012122 : Doc := ⟨1988012122, 1988012122, "Order", "1988-02-25", false, false, false,
   .leaf⟩
 
-def d1990016103 : Doc := ⟨1990016103, 1990016103, "Order", "1990-05-22", false, false, false,
+def d1988012152 : Doc := ⟨1988012152, 1988012152, "Order", "1988-03-10", false, false, false,
   .leaf⟩
 
-def d1990016104 : Doc := ⟨1990016104, 1990016104, "Order", "1990-05-22", false, false, false,
+def d1988012153 : Doc := ⟨1988012153, 1988012153, "Order", "1988-03-09", false, false, false,
   .leaf⟩
 
-def d1990016105 : Doc := ⟨1990016105, 1990016105, "Order", "1990-05-23", false, false, false,
+def d1988012154 : Doc := ⟨1988012154, 1988012154, "Order", "1988-03-10", false, false, false,
   .leaf⟩
 
-def d1990016109 : Doc := ⟨1990016109, 1990016109, "Order", "1990-06-05", false, false, false,
+def d1988012155 : Doc := ⟨1988012155, 1988012155, "Order", "1988-03-10", false, false, false,
   .leaf⟩
 
-def d1990016110 : Doc := ⟨1990016110, 1990016110, "Order", "1990-06-05", false, false, false,
+def d1988012156 : Doc := ⟨1988012156, 1988012156, "Order", "1988-03-15", false, false, false,
   .leaf⟩
 
-def d1990016111 : Doc := ⟨1990016111, 1990016111, "Order", "1990-06-12", false, false, false,
+def d1988012157 : Doc := ⟨1988012157, 1988012157, "Order", "1988-03-15", false, false, false,
   .leaf⟩
 
-def d1990016113 : Doc := ⟨1990016113, 1990016113, "Order", "1990-06-22", false, false, false,
+def d1988012158 : Doc := ⟨1988012158, 1988012158, "Order", "1988-03-09", false, false, false,
   .leaf⟩
 
-def d1990016118 : Doc := ⟨1990016118, 1990016118, "Order", "1990-06-18", false, false, false,
-  .leaf⟩
+def d1988012160 : Doc := ⟨1988012160, 1988012160, "Order", "1988-02-11", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d1990016119 : Doc := ⟨1990016119, 1990016119, "Order", "1990-06-28", false, false, false,
+def d1988012161 : Doc := ⟨1988012161, 1988012161, "Order", "1988-03-09", false, false, false,
   .leaf⟩
 
-def d1990016122 : Doc := ⟨1990016122, 1990016122, "Order", "1990-07-04", false, false, false,
+def d1988012162 : Doc := ⟨1988012162, 1988012162, "Order", "1988-03-09", false, false, false,
   .leaf⟩
 
-def d1990016123 : Doc := ⟨1990016123, 1990016123, "Order", "1990-07-03", false, false, false,
+def d1988012163 : Doc := ⟨1988012163, 1988012163, "Order", "1988-03-09", false, false, false,
   .leaf⟩
 
-def d1990016124 : Doc := ⟨1990016124, 1990016124, "Order", "1990-07-03", false, false, false,
+def d1988012164 : Doc := ⟨1988012164, 1988012164, "Order", "1988-03-10", false, false, false,
   .leaf⟩
 
-def d1990016125 : Doc := ⟨1990016125, 1990016125, "Order", "1990-07-04", false, false, false,
+def d1988012165 : Doc := ⟨1988012165, 1988012165, "Order", "1988-03-09", false, false, false,
   .leaf⟩
 
-def d1990016128 : Doc := ⟨1990016128, 1990016128, "Order", "1990-05-31", false, false, false,
+def d1988012166 : Doc := ⟨1988012166, 1988012166, "Order", "1988-03-09", false, false, false,
   .leaf⟩
 
-def d1990016129 : Doc := ⟨1990016129, 1990016129, "Order", "1990-07-12", false, false, false,
+def d1988012167 : Doc := ⟨1988012167, 1988012167, "Order", "1988-03-10", false, false, false,
   .leaf⟩
 
-def d1990016130 : Doc := ⟨1990016130, 1990016130, "Order", "1990-06-25", false, false, false,
+def d1988012168 : Doc := ⟨1988012168, 1988012168, "Order", "1988-03-09", false, false, false,
   .leaf⟩
 
-def d1990016131 : Doc := ⟨1990016131, 1990016131, "Order", "1990-07-13", false, false, false,
+def d1988012169 : Doc := ⟨1988012169, 1988012169, "Order", "1988-03-10", false, false, false,
   .leaf⟩
 
-def d1990016137 : Doc := ⟨1990016137, 1990016137, "Order", "1990-07-23", false, false, false,
+def d1988012170 : Doc := ⟨1988012170, 1988012170, "Order", "1988-03-10", false, false, false,
   .leaf⟩
 
-def d1990016141 : Doc := ⟨1990016141, 1990016141, "Order", "1990-07-28", false, false, false,
+def d1988012196 : Doc := ⟨1988012196, 1988012196, "Order", "1988-02-16", false, false, false,
   .leaf⟩
 
-def d1990016142 : Doc := ⟨1990016142, 1990016142, "Order", "1990-07-31", false, false, false,
+def d1988012198 : Doc := ⟨1988012198, 1988012198, "Order", "1988-03-10", false, false, false,
   .leaf⟩
 
-def d1990016144 : Doc := ⟨1990016144, 1990016144, "Order", "1990-05-03", false, false, false,
+def d1988012199 : Doc := ⟨1988012199, 1988012199, "Order", "1988-03-10", false, false, false,
   .leaf⟩
 
-def d1990016145 : Doc := ⟨1990016145, 1990016145, "Order", "1990-08-08", false, false, false,
+def d1988012204 : Doc := ⟨1988012204, 1988012204, "Order", "1988-03-10", false, false, false,
   .leaf⟩
 
-def d1990016146 : Doc := ⟨1990016146, 1990016146, "Order", "1990-08-13", false, false, false,
+def d1988012205 : Doc := ⟨1988012205, 1988012205, "Order", "1988-03-10", false, false, false,
   .leaf⟩
 
-def d1990016148 : Doc := ⟨1990016148, 1990016148, "Order", "1990-08-13", false, false, false,
+def d1988012206 : Doc := ⟨1988012206, 1988012206, "Order", "1988-03-10", false, false, false,
   .leaf⟩
 
-def d1990016150 : Doc := ⟨1990016150, 1990016150, "Order", "1990-08-20", false, false, false,
+def d1988012209 : Doc := ⟨1988012209, 1988012209, "Order", "1988-03-09", false, false, false,
   .leaf⟩
 
-def d1990016151 : Doc := ⟨1990016151, 1990016151, "Order", "1990-08-20", false, false, false,
+def d1988012210 : Doc := ⟨1988012210, 1988012210, "Order", "1988-03-09", false, false, false,
   .leaf⟩
 
-def d1990016156 : Doc := ⟨1990016156, 1990016156, "Order", "1990-09-06", false, false, false,
+def d1988012214 : Doc := ⟨1988012214, 1988012214, "Order", "1988-03-18", false, false, false,
   .leaf⟩
 
-def d1990016158 : Doc := ⟨1990016158, 1990016158, "Order", "1990-09-04", false, false, false,
+def d1988012218 : Doc := ⟨1988012218, 1988012218, "Order", "1988-03-15", false, false, false,
   .leaf⟩
 
-def d1990016164 : Doc := ⟨1990016164, 1990016164, "Order", "1990-06-11", false, false, false,
+def d1988012220 : Doc := ⟨1988012220, 1988012220, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990016165 : Doc := ⟨1990016165, 1990016165, "Order", "1990-09-07", false, false, false,
+def d1988012221 : Doc := ⟨1988012221, 1988012221, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016166 : Doc := ⟨1990016166, 1990016166, "Order", "1990-09-17", false, false, false,
+def d1988012222 : Doc := ⟨1988012222, 1988012222, "Order", "1988-03-18", false, false, false,
   .leaf⟩
 
-def d1990016167 : Doc := ⟨1990016167, 1990016167, "Order", "1990-09-21", false, false, false,
+def d1988012223 : Doc := ⟨1988012223, 1988012223, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016168 : Doc := ⟨1990016168, 1990016168, "Order", "1990-09-24", false, false, false,
+def d1988012224 : Doc := ⟨1988012224, 1988012224, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016170 : Doc := ⟨1990016170, 1990016170, "Order", "1990-09-18", false, false, false,
+def d1988012225 : Doc := ⟨1988012225, 1988012225, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016178 : Doc := ⟨1990016178, 1990016178, "Order", "1990-10-12", false, false, false,
+def d1988012226 : Doc := ⟨1988012226, 1988012226, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016181 : Doc := ⟨1990016181, 1990016181, "Order", "1990-10-12", false, false, false,
+def d1988012227 : Doc := ⟨1988012227, 1988012227, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016183 : Doc := ⟨1990016183, 1990016183, "Order", "1990-10-18", false, false, false,
+def d1988012228 : Doc := ⟨1988012228, 1988012228, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016184 : Doc := ⟨1990016184, 1990016184, "Order", "1990-10-18", false, false, false,
+def d1988012229 : Doc := ⟨1988012229, 1988012229, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016187 : Doc := ⟨1990016187, 1990016187, "Order", "1990-10-25", false, false, false,
-  .leaf⟩
+def d1988012251 : Doc := ⟨1988012251, 1988012251, "Order", "1988-04-07", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d1990016189 : Doc := ⟨1990016189, 1990016189, "Order", "1990-10-25", false, false, false,
+def d1988012252 : Doc := ⟨1988012252, 1988012252, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016190 : Doc := ⟨1990016190, 1990016190, "Order", "1990-10-25", false, false, false,
+def d1988012253 : Doc := ⟨1988012253, 1988012253, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016191 : Doc := ⟨1990016191, 1990016191, "Order", "1990-10-25", false, false, false,
+def d1988012257 : Doc := ⟨1988012257, 1988012257, "Order", "1988-03-03", false, false, false,
   .leaf⟩
 
-def d1990016192 : Doc := ⟨1990016192, 1990016192, "Order", "1989-12-08", false, false, false,
+def d1988012258 : Doc := ⟨1988012258, 1988012258, "Order", "1988-03-14", false, false, false,
   .leaf⟩
 
-def d1990016193 : Doc := ⟨1990016193, 1990016193, "Order", "1990-10-25", false, false, false,
+def d1988012259 : Doc := ⟨1988012259, 1988012259, "Order", "1988-03-14", false, false, false,
   .leaf⟩
 
-def d1990016194 : Doc := ⟨1990016194, 1990016194, "Order", "1990-10-25", false, false, false,
+def d1988012260 : Doc := ⟨1988012260, 1988012260, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016195 : Doc := ⟨1990016195, 1990016195, "Order", "1989-12-19", false, false, false,
+def d1988012261 : Doc := ⟨1988012261, 1988012261, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016196 : Doc := ⟨1990016196, 1990016196, "Order", "1989-12-19", false, false, false,
+def d1988012262 : Doc := ⟨1988012262, 1988012262, "Order", "1988-03-14", false, false, false,
   .leaf⟩
 
-def d1990016197 : Doc := ⟨1990016197, 1990016197, "Order", "1989-12-19", false, false, false,
+def d1988012263 : Doc := ⟨1988012263, 1988012263, "Order", "1988-03-14", false, false, false,
   .leaf⟩
 
-def d1990016198 : Doc := ⟨1990016198, 1990016198, "Order", "1989-12-19", false, false, false,
+def d1988012264 : Doc := ⟨1988012264, 1988012264, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016199 : Doc := ⟨1990016199, 1990016199, "Order", "1989-12-18", false, false, false,
+def d1988012265 : Doc := ⟨1988012265, 1988012265, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990016201 : Doc := ⟨1990016201, 1990016201, "Order", "1990-11-16", false, false, false,
+def d1988012266 : Doc := ⟨1988012266, 1988012266, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990016203 : Doc := ⟨1990016203, 1990016203, "Order", "1990-11-16", false, false, false,
+def d1988012267 : Doc := ⟨1988012267, 1988012267, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990016204 : Doc := ⟨1990016204, 1990016204, "Order", "1990-11-23", false, false, false,
+def d1988012271 : Doc := ⟨1988012271, 1988012271, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990016207 : Doc := ⟨1990016207, 1990016207, "Order", "1990-11-29", false, false, false,
+def d1988012272 : Doc := ⟨1988012272, 1988012272, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990016212 : Doc := ⟨1990016212, 1990016212, "Order", "1990-12-06", false, false, false,
+def d1988012275 : Doc := ⟨1988012275, 1988012275, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990016216 : Doc := ⟨1990016216, 1990016216, "Order", "1990-12-04", false, false, false,
+def d1988012276 : Doc := ⟨1988012276, 1988012276, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990016219 : Doc := ⟨1990016219, 1990016219, "Order", "1990-12-12", false, false, false,
+def d1988012277 : Doc := ⟨1988012277, 1988012277, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016220 : Doc := ⟨1990016220, 1990016220, "Order", "1990-12-19", false, false, false,
+def d1988012278 : Doc := ⟨1988012278, 1988012278, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990016224 : Doc := ⟨1990016224, 1990016224, "Order", "1990-12-19", false, false, false,
+def d1988012303 : Doc := ⟨1988012303, 1988012303, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990016230 : Doc := ⟨1990016230, 1990016230, "Order", "1990-12-24", false, false, false,
+def d1988012304 : Doc := ⟨1988012304, 1988012304, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990018000 : Doc := ⟨1990018000, 1990018000, "Order", "1990-01-02", false, false, false,
-  .leaf⟩
+def d1988012305 : Doc := ⟨1988012305, 1988012305, "Order", "1988-04-12", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d1990018011 : Doc := ⟨1990018011, 1990018011, "Order", "1990-01-25", false, false, false,
+def d1988012306 : Doc := ⟨1988012306, 1988012306, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990018013 : Doc := ⟨1990018013, 1990018013, "Order", "1990-01-24", false, false, false,
+def d1988012307 : Doc := ⟨1988012307, 1988012307, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990018014 : Doc := ⟨1990018014, 1990018014, "Order", "1990-01-25", false, false, false,
+def d1988012308 : Doc := ⟨1988012308, 1988012308, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990018015 : Doc := ⟨1990018015, 1990018015, "Order", "1990-01-24", false, false, false,
+def d1988012309 : Doc := ⟨1988012309, 1988012309, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990018016 : Doc := ⟨1990018016, 1990018016, "Order", "1990-01-26", false, false, false,
+def d1988012310 : Doc := ⟨1988012310, 1988012310, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990018024 : Doc := ⟨1990018024, 1990018024, "Order", "1990-02-19", false, false, false,
+def d1988012317 : Doc := ⟨1988012317, 1988012317, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018026 : Doc := ⟨1990018026, 1990018026, "Order", "1990-02-27", false, false, false,
+def d1988012318 : Doc := ⟨1988012318, 1988012318, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018028 : Doc := ⟨1990018028, 1990018028, "Order", "1990-03-05", false, false, false,
+def d1988012319 : Doc := ⟨1988012319, 1988012319, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018034 : Doc := ⟨1990018034, 1990018034, "Order", "1990-03-16", false, false, false,
+def d1988012320 : Doc := ⟨1988012320, 1988012320, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018041 : Doc := ⟨1990018041, 1990018041, "Order", "1990-03-08", false, false, false,
+def d1988012321 : Doc := ⟨1988012321, 1988012321, "Order", "1988-03-09", false, false, false,
   .leaf⟩
 
-def d1990018047 : Doc := ⟨1990018047, 1990018047, "Order", "1990-05-10", false, false, false,
+def d1988012323 : Doc := ⟨1988012323, 1988012323, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018049 : Doc := ⟨1990018049, 1990018049, "Order", "1990-05-23", false, false, false,
+def d1988012324 : Doc := ⟨1988012324, 1988012324, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018050 : Doc := ⟨1990018050, 1990018050, "Order", "1990-06-14", false, false, false,
+def d1988012325 : Doc := ⟨1988012325, 1988012325, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018052 : Doc := ⟨1990018052, 1990018052, "Order", "1990-06-06", false, false, false,
+def d1988012326 : Doc := ⟨1988012326, 1988012326, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018054 : Doc := ⟨1990018054, 1990018054, "Order", "1990-06-18", false, false, false,
+def d1988012327 : Doc := ⟨1988012327, 1988012327, "Order", "1988-03-23", false, false, false,
   .leaf⟩
 
-def d1990018057 : Doc := ⟨1990018057, 1990018057, "Order", "1990-07-06", false, false, false,
+def d1988012334 : Doc := ⟨1988012334, 1988012334, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018065 : Doc := ⟨1990018065, 1990018065, "Order", "1990-08-06", false, false, false,
+def d1988012335 : Doc := ⟨1988012335, 1988012335, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018077 : Doc := ⟨1990018077, 1990018077, "Order", "1990-11-22", false, false, false,
+def d1988012336 : Doc := ⟨1988012336, 1988012336, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018081 : Doc := ⟨1990018081, 1990018081, "Order", "1990-09-12", false, false, false,
+def d1988012339 : Doc := ⟨1988012339, 1988012339, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018084 : Doc := ⟨1990018084, 1990018084, "Order", "1990-10-03", false, false, false,
+def d1988012340 : Doc := ⟨1988012340, 1988012340, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018089 : Doc := ⟨1990018089, 1990018089, "Order", "1990-10-19", false, false, false,
+def d1988012341 : Doc := ⟨1988012341, 1988012341, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018092 : Doc := ⟨1990018092, 1990018092, "Order", "1990-11-08", false, false, false,
+def d1988012342 : Doc := ⟨1988012342, 1988012342, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018093 : Doc := ⟨1990018093, 1990018093, "Order", "1990-10-25", false, false, false,
+def d1988012344 : Doc := ⟨1988012344, 1988012344, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018111 : Doc := ⟨1990018111, 1990018111, "Order", "1990-12-19", false, false, false,
+def d1988012345 : Doc := ⟨1988012345, 1988012345, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018112 : Doc := ⟨1990018112, 1990018112, "Order", "1990-12-12", false, false, false,
+def d1988012346 : Doc := ⟨1988012346, 1988012346, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018117 : Doc := ⟨1990018117, 1990018117, "Order", "1989-06-12", false, false, false,
+def d1988012347 : Doc := ⟨1988012347, 1988012347, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990018145 : Doc := ⟨1990018145, 1990018145, "Order", "1989-12-05", false, false, false,
+def d1988012349 : Doc := ⟨1988012349, 1988012349, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990020750 : Doc := ⟨1990020750, 1990020750, "Flanders order", "1990-02-07", false, false, false,
+def d1988012350 : Doc := ⟨1988012350, 1988012350, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990021001 : Doc := ⟨1990021001, 1990021001, "Order", "1989-12-22", false, false, false,
+def d1988012351 : Doc := ⟨1988012351, 1988012351, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990021003 : Doc := ⟨1990021003, 1990021003, "Order", "1990-01-09", false, false, false,
+def d1988012379 : Doc := ⟨1988012379, 1988012379, "Order", "1988-04-18", false, false, false,
   .leaf⟩
 
-def d1990021004 : Doc := ⟨1990021004, 1990021004, "Order", "1990-01-09", false, false, false,
+def d1988012380 : Doc := ⟨1988012380, 1988012380, "Order", "1988-04-18", false, false, false,
   .leaf⟩
 
-def d1990021009 : Doc := ⟨1990021009, 1990021009, "Order", "1990-01-03", false, false, false,
+def d1988012381 : Doc := ⟨1988012381, 1988012381, "Order", "1988-04-18", false, false, false,
   .leaf⟩
 
-def d1990021012 : Doc := ⟨1990021012, 1990021012, "Order", "1990-01-11", false, false, false,
+def d1988012382 : Doc := ⟨1988012382, 1988012382, "Order", "1988-04-12", false, false, false,
   .leaf⟩
 
-def d1990021013 : Doc := ⟨1990021013, 1990021013, "Order", "1990-01-11", false, false, false,
+def d1988012384 : Doc := ⟨1988012384, 1988012384, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021015 : Doc := ⟨1990021015, 1990021015, "Order", "1990-01-18", false, false, false,
+def d1988012385 : Doc := ⟨1988012385, 1988012385, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021018 : Doc := ⟨1990021018, 1990021018, "Order", "1990-01-19", false, false, false,
+def d1988012386 : Doc := ⟨1988012386, 1988012386, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021026 : Doc := ⟨1990021026, 1990021026, "Order", "1990-01-23", false, false, false,
+def d1988012387 : Doc := ⟨1988012387, 1988012387, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021027 : Doc := ⟨1990021027, 1990021027, "Order", "1990-01-24", false, false, false,
+def d1988012388 : Doc := ⟨1988012388, 1988012388, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021028 : Doc := ⟨1990021028, 1990021028, "Order", "1990-01-24", false, false, false,
+def d1988012390 : Doc := ⟨1988012390, 1988012390, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021030 : Doc := ⟨1990021030, 1990021030, "Order", "1990-01-30", false, false, false,
+def d1988012397 : Doc := ⟨1988012397, 1988012397, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021038 : Doc := ⟨1990021038, 1990021038, "Order", "1990-01-22", false, false, false,
+def d1988012398 : Doc := ⟨1988012398, 1988012398, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021061 : Doc := ⟨1990021061, 1990021061, "Order", "1990-10-03", false, false, false,
+def d1988012399 : Doc := ⟨1988012399, 1988012399, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021084 : Doc := ⟨1990021084, 1990021084, "Order", "1990-04-09", false, false, false,
+def d1988012400 : Doc := ⟨1988012400, 1988012400, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990021090 : Doc := ⟨1990021090, 1990021090, "Law", "1990-04-03", false, false, false,
+def d1988012401 : Doc := ⟨1988012401, 1988012401, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990021097 : Doc := ⟨1990021097, 1990021097, "Order", "1990-04-09", false, false, false,
+def d1988012402 : Doc := ⟨1988012402, 1988012402, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990021116 : Doc := ⟨1990021116, 1990021116, "Order", "1990-05-02", false, false, false,
+def d1988012403 : Doc := ⟨1988012403, 1988012403, "Order", "1988-03-30", false, false, false,
   .leaf⟩
 
-def d1990021124 : Doc := ⟨1990021124, 1990021124, "Order", "1990-05-17", false, false, false,
+def d1988012404 : Doc := ⟨1988012404, 1988012404, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021126 : Doc := ⟨1990021126, 1990021126, "Order", "1990-05-10", false, false, false,
+def d1988012405 : Doc := ⟨1988012405, 1988012405, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021127 : Doc := ⟨1990021127, 1990021127, "Order", "1990-05-10", false, false, false,
+def d1988012406 : Doc := ⟨1988012406, 1988012406, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021131 : Doc := ⟨1990021131, 1990021131, "Order", "1990-06-11", false, false, false,
+def d1988012407 : Doc := ⟨1988012407, 1988012407, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021138 : Doc := ⟨1990021138, 1990021138, "Order", "1990-08-01", false, false, false,
+def d1988012408 : Doc := ⟨1988012408, 1988012408, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021139 : Doc := ⟨1990021139, 1990021139, "Order", "1990-08-03", false, false, false,
-  .leaf⟩
+def d1988012409 : Doc := ⟨1988012409, 1988012409, "Order", "1988-04-08", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d1990021140 : Doc := ⟨1990021140, 1990021140, "Order", "1990-08-02", false, false, false,
+def d1988012410 : Doc := ⟨1988012410, 1988012410, "Order", "1988-04-14", false, false, false,
   .leaf⟩
 
-def d1990021164 : Doc := ⟨1990021164, 1990021164, "Order", "1990-07-18", false, false, false,
+def d1988012411 : Doc := ⟨1988012411, 1988012411, "Order", "1988-04-19", false, false, false,
   .leaf⟩
 
-def d1990021168 : Doc := ⟨1990021168, 1990021168, "Order", "1990-07-27", false, false, false,
+def d1988012412 : Doc := ⟨1988012412, 1988012412, "Order", "1988-03-28", false, false, false,
   .leaf⟩
 
-def d1990021169 : Doc := ⟨1990021169, 1990021169, "Order", "1990-07-27", false, false, false,
+def d1988012413 : Doc := ⟨1988012413, 1988012413, "Order", "1988-03-28", false, false, false,
   .leaf⟩
 
-def d1990021180 : Doc := ⟨1990021180, 1990021180, "Order", "1990-07-27", false, false, false,
+def d1988012414 : Doc := ⟨1988012414, 1988012414, "Order", "1988-04-18", false, false, false,
   .leaf⟩
 
-def d1990021181 : Doc := ⟨1990021181, 1990021181, "Order", "1990-07-27", false, false, false,
+def d1988012415 : Doc := ⟨1988012415, 1988012415, "Order", "1988-04-18", false, false, false,
   .leaf⟩
 
-def d1990021184 : Doc := ⟨1990021184, 1990021184, "Order", "1990-07-27", false, false, false,
+def d1988012416 : Doc := ⟨1988012416, 1988012416, "Order", "1988-04-18", false, false, false,
   .leaf⟩
 
-def d1990021188 : Doc := ⟨1990021188, 1990021188, "Order", "1990-08-03", false, false, false,
-  .leaf⟩
+def d1988012420 : Doc := ⟨1988012420, 1988012420, "Order", "1988-04-14", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d1990021197 : Doc := ⟨1990021197, 1990021197, "Order", "1990-07-27", false, false, false,
+def d1988012430 : Doc := ⟨1988012430, 1988012430, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021211 : Doc := ⟨1990021211, 1990021211, "Order", "1990-09-24", false, false, false,
+def d1988012432 : Doc := ⟨1988012432, 1988012432, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021212 : Doc := ⟨1990021212, 1990021212, "Order", "1990-09-25", false, false, false,
+def d1988012444 : Doc := ⟨1988012444, 1988012444, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021214 : Doc := ⟨1990021214, 1990021214, "Order", "1990-09-28", false, false, false,
+def d1988012445 : Doc := ⟨1988012445, 1988012445, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021215 : Doc := ⟨1990021215, 1990021215, "Order", "1990-09-20", false, false, false,
+def d1988012446 : Doc := ⟨1988012446, 1988012446, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021219 : Doc := ⟨1990021219, 1990021219, "Order", "1990-10-01", false, false, false,
+def d1988012447 : Doc := ⟨1988012447, 1988012447, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021223 : Doc := ⟨1990021223, 1990021223, "Order", "1990-10-31", false, false, false,
+def d1988012448 : Doc := ⟨1988012448, 1988012448, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021225 : Doc := ⟨1990021225, 1990021225, "Order", "1990-10-10", false, false, false,
+def d1988012449 : Doc := ⟨1988012449, 1988012449, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021234 : Doc := ⟨1990021234, 1990021234, "Order", "1990-10-22", false, false, false,
+def d1988012450 : Doc := ⟨1988012450, 1988012450, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021235 : Doc := ⟨1990021235, 1990021235, "Order", "1989-08-14", false, false, false,
+def d1988012451 : Doc := ⟨1988012451, 1988012451, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021236 : Doc := ⟨1990021236, 1990021236, "Order", "1990-11-09", false, false, false,
-  .leaf⟩
+def d1988012453 : Doc := ⟨1988012453, 1988012453, "Order", "1988-04-19", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d1990021237 : Doc := ⟨1990021237, 1990021237, "Order", "1989-12-22", false, false, false,
+def d1988012454 : Doc := ⟨1988012454, 1988012454, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021238 : Doc := ⟨1990021238, 1990021238, "Order", "1989-12-22", false, false, false,
+def d1988012455 : Doc := ⟨1988012455, 1988012455, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021239 : Doc := ⟨1990021239, 1990021239, "Order", "1989-12-22", false, false, false,
+def d1988012456 : Doc := ⟨1988012456, 1988012456, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021240 : Doc := ⟨1990021240, 1990021240, "Order", "1989-12-28", false, false, false,
+def d1988012457 : Doc := ⟨1988012457, 1988012457, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021241 : Doc := ⟨1990021241, 1990021241, "Order", "1989-12-28", false, false, false,
+def d1988012491 : Doc := ⟨1988012491, 1988012491, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021246 : Doc := ⟨1990021246, 1990021246, "Order", "1990-10-31", false, false, false,
+def d1988012492 : Doc := ⟨1988012492, 1988012492, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021247 : Doc := ⟨1990021247, 1990021247, "Order", "1990-10-24", false, false, false,
+def d1988012495 : Doc := ⟨1988012495, 1988012495, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021248 : Doc := ⟨1990021248, 1990021248, "Order", "1990-10-31", false, false, false,
+def d1988012496 : Doc := ⟨1988012496, 1988012496, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021250 : Doc := ⟨1990021250, 1990021250, "Order", "1990-11-08", false, false, false,
+def d1988012497 : Doc := ⟨1988012497, 1988012497, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021253 : Doc := ⟨1990021253, 1990021253, "Order", "1990-11-14", false, false, false,
+def d1988012498 : Doc := ⟨1988012498, 1988012498, "Order", "1988-04-25", false, false, false,
   .leaf⟩
 
-def d1990021255 : Doc := ⟨1990021255, 1990021255, "Order", "1990-11-08", false, false, false,
+def d1988012502 : Doc := ⟨1988012502, 1988012502, "Order", "1988-04-13", false, false, false,
   .leaf⟩
 
-def d1990021256 : Doc := ⟨1990021256, 1990021256, "Order", "1990-11-14", false, false, false,
-  .leaf⟩
+def d1988012504 : Doc := ⟨1988012504, 1988012504, "Order", "1988-04-27", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf))) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf) ⟨"article", "15", 15, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "16", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf)) ⟨"article", "18", 18, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "19", 19, 0, true, [], 0⟩ .leaf) ⟨"article", "N1", 20, 0, true, [], 0⟩ .leaf) ⟨"article", "N2", 21, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N3", 22, 0, true, [], 0⟩ .leaf)))⟩
 
-def d1990021259 : Doc := ⟨1990021259, 1990021259, "Order", "1990-01-25", false, false, false,
+def d1988012505 : Doc := ⟨1988012505, 1988012505, "Order", "1988-05-03", false, false, false,
   .leaf⟩
 
-def d1990021265 : Doc := ⟨1990021265, 1990021265, "Order", "1990-11-26", false, false, false,
+def d1988012523 : Doc := ⟨1988012523, 1988012523, "Order", "1988-04-19", false, false, false,
   .leaf⟩
 
-def d1990021266 : Doc := ⟨1990021266, 1990021266, "Order", "1990-11-26", false, false, false,
+def d1988012524 : Doc := ⟨1988012524, 1988012524, "Order", "1988-05-03", false, false, false,
   .leaf⟩
 
-def d1990022000 : Doc := ⟨1990022000, 1990022000, "Order", "1990-01-10", false, false, false,
+def d1988012526 : Doc := ⟨1988012526, 1988012526, "Order", "1988-04-21", false, false, false,
   .leaf⟩
 
-def d1990022001 : Doc := ⟨1990022001, 1990022001, "Order", "1990-01-02", false, false, false,
+def d1988012527 : Doc := ⟨1988012527, 1988012527, "Order", "1988-05-04", false, false, false,
   .leaf⟩
 
-def d1990022002 : Doc := ⟨1990022002, 1990022002, "Order", "1990-01-02", false, false, false,
+def d1988012528 : Doc := ⟨1988012528, 1988012528, "Order", "1988-05-04", false, false, false,
   .leaf⟩
 
-def d1990022005 : Doc := ⟨1990022005, 1990022005, "Order", "1989-12-22", false, false, false,
+def d1988012534 : Doc := ⟨1988012534, 1988012534, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022006 : Doc := ⟨1990022006, 1990022006, "Order", "1989-12-22", false, false, false,
+def d1988012535 : Doc := ⟨1988012535, 1988012535, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022009 : Doc := ⟨1990022009, 1990022009, "Order", "1990-02-06", false, false, false,
+def d1988012536 : Doc := ⟨1988012536, 1988012536, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022010 : Doc := ⟨1990022010, 1990022010, "Order", "1990-02-06", false, false, false,
+def d1988012537 : Doc := ⟨1988012537, 1988012537, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022011 : Doc := ⟨1990022011, 1990022011, "Order", "1990-02-06", false, false, false,
+def d1988012539 : Doc := ⟨1988012539, 1988012539, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022016 : Doc := ⟨1990022016, 1990022016, "Order", "1990-01-02", false, false, false,
+def d1988012540 : Doc := ⟨1988012540, 1988012540, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022019 : Doc := ⟨1990022019, 1990022019, "Order", "1990-01-22", false, false, false,
+def d1988012541 : Doc := ⟨1988012541, 1988012541, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022021 : Doc := ⟨1990022021, 1990022021, "Order", "1990-01-10", false, false, false,
+def d1988012542 : Doc := ⟨1988012542, 1988012542, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022031 : Doc := ⟨1990022031, 1990022031, "Order", "1990-01-16", false, false, false,
+def d1988012543 : Doc := ⟨1988012543, 1988012543, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022032 : Doc := ⟨1990022032, 1990022032, "Order", "1990-01-16", false, false, false,
+def d1988012544 : Doc := ⟨1988012544, 1988012544, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022033 : Doc := ⟨1990022033, 1990022033, "Order", "1990-01-16", false, false, false,
+def d1988012545 : Doc := ⟨1988012545, 1988012545, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022036 : Doc := ⟨1990022036, 1990022036, "Order", "1990-01-19", false, false, false,
+def d1988012546 : Doc := ⟨1988012546, 1988012546, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022040 : Doc := ⟨1990022040, 1990022040, "Order", "1990-02-06", false, false, false,
+def d1988012547 : Doc := ⟨1988012547, 1988012547, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022046 : Doc := ⟨1990022046, 1990022046, "Order", "1990-02-02", false, false, false,
+def d1988012548 : Doc := ⟨1988012548, 1988012548, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022047 : Doc := ⟨1990022047, 1990022047, "Order", "1990-01-24", false, false, false,
+def d1988012549 : Doc := ⟨1988012549, 1988012549, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022048 : Doc := ⟨1990022048, 1990022048, "Order", "1990-02-02", false, false, false,
+def d1988012550 : Doc := ⟨1988012550, 1988012550, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022056 : Doc := ⟨1990022056, 1990022056, "Order", "1990-01-24", false, false, false,
+def d1988012551 : Doc := ⟨1988012551, 1988012551, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022059 : Doc := ⟨1990022059, 1990022059, "Order", "1990-01-24", false, false, false,
+def d1988012552 : Doc := ⟨1988012552, 1988012552, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022060 : Doc := ⟨1990022060, 1990022060, "Order", "1990-01-31", false, false, false,
+def d1988012553 : Doc := ⟨1988012553, 1988012553, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022061 : Doc := ⟨1990022061, 1990022061, "Order", "1990-02-15", false, false, false,
+def d1988012554 : Doc := ⟨1988012554, 1988012554, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022062 : Doc := ⟨1990022062, 1990022062, "Order", "1990-01-24", false, false, false,
+def d1988012555 : Doc := ⟨1988012555, 1988012555, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022063 : Doc := ⟨1990022063, 1990022063, "Order", "1990-02-06", false, false, false,
+def d1988012557 : Doc := ⟨1988012557, 1988012557, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022064 : Doc := ⟨1990022064, 1990022064, "Order", "1990-01-15", false, false, false,
+def d1988012558 : Doc := ⟨1988012558, 1988012558, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022071 : Doc := ⟨1990022071, 1990022071, "Order", "1989-12-07", false, false, false,
+def d1988012559 : Doc := ⟨1988012559, 1988012559, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022073 : Doc := ⟨1990022073, 1990022073, "Order", "1990-02-08", false, false, false,
+def d1988012560 : Doc := ⟨1988012560, 1988012560, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022074 : Doc := ⟨1990022074, 1990022074, "Order", "1990-02-06", false, false, false,
+def d1988012561 : Doc := ⟨1988012561, 1988012561, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022079 : Doc := ⟨1990022079, 1990022079, "Order", "1990-02-14", false, false, false,
+def d1988012562 : Doc := ⟨1988012562, 1988012562, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022085 : Doc := ⟨1990022085, 1990022085, "Order", "1990-02-14", false, false, false,
+def d1988012563 : Doc := ⟨1988012563, 1988012563, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022086 : Doc := ⟨1990022086, 1990022086, "Order", "1990-02-09", false, false, false,
+def d1988012564 : Doc := ⟨1988012564, 1988012564, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022087 : Doc := ⟨1990022087, 1990022087, "Order", "1990-02-09", false, false, false,
+def d1988012565 : Doc := ⟨1988012565, 1988012565, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022088 : Doc := ⟨1990022088, 1990022088, "Order", "1990-02-09", false, false, false,
+def d1988012566 : Doc := ⟨1988012566, 1988012566, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022089 : Doc := ⟨1990022089, 1990022089, "Order", "1990-02-16", false, false, false,
+def d1988012567 : Doc := ⟨1988012567, 1988012567, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022090 : Doc := ⟨1990022090, 1990022090, "Order", "1990-02-21", false, false, false,
+def d1988012568 : Doc := ⟨1988012568, 1988012568, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022092 : Doc := ⟨1990022092, 1990022092, "Order", "1990-02-14", false, false, false,
+def d1988012569 : Doc := ⟨1988012569, 1988012569, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022093 : Doc := ⟨1990022093, 1990022093, "Order", "1990-02-14", false, false, false,
+def d1988012570 : Doc := ⟨1988012570, 1988012570, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022101 : Doc := ⟨1990022101, 1990022101, "Order", "1990-02-15", false, false, false,
+def d1988012571 : Doc := ⟨1988012571, 1988012571, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022102 : Doc := ⟨1990022102, 1990022102, "Order", "1990-02-15", false, false, false,
+def d1988012572 : Doc := ⟨1988012572, 1988012572, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022105 : Doc := ⟨1990022105, 1990022105, "Order", "1990-02-16", false, false, false,
+def d1988012573 : Doc := ⟨1988012573, 1988012573, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022106 : Doc := ⟨1990022106, 1990022106, "Order", "1990-02-16", false, false, false,
+def d1988012574 : Doc := ⟨1988012574, 1988012574, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022108 : Doc := ⟨1990022108, 1990022108, "Order", "1990-02-16", false, false, false,
+def d1988012575 : Doc := ⟨1988012575, 1988012575, "Order", "1988-05-06", false, false, false,
   .leaf⟩
 
-def d1990022109 : Doc := ⟨1990022109, 1990022109, "Order", "1990-02-16", false, false, false,
+def d1988012577 : Doc := ⟨1988012577, 1988012577, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022110 : Doc := ⟨1990022110, 1990022110, "Order", "1990-02-09", false, false, false,
+def d1988012578 : Doc := ⟨1988012578, 1988012578, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022113 : Doc := ⟨1990022113, 1990022113, "Order", "1990-04-02", false, false, false,
+def d1988012579 : Doc := ⟨1988012579, 1988012579, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022114 : Doc := ⟨1990022114, 1990022114, "Order", "1990-04-02", false, false, false,
+def d1988012580 : Doc := ⟨1988012580, 1988012580, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022117 : Doc := ⟨1990022117, 1990022117, "Order", "1990-02-21", false, false, false,
+def d1988012581 : Doc := ⟨1988012581, 1988012581, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022118 : Doc := ⟨1990022118, 1990022118, "Order", "1990-02-21", false, false, false,
+def d1988012582 : Doc := ⟨1988012582, 1988012582, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022124 : Doc := ⟨1990022124, 1990022124, "Order", "1990-03-12", false, false, false,
+def d1988012584 : Doc := ⟨1988012584, 1988012584, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022125 : Doc := ⟨1990022125, 1990022125, "Order", "1990-03-12", false, false, false,
+def d1988012585 : Doc := ⟨1988012585, 1988012585, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022126 : Doc := ⟨1990022126, 1990022126, "Order", "1990-03-12", false, false, false,
+def d1988012586 : Doc := ⟨1988012586, 1988012586, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022127 : Doc := ⟨1990022127, 1990022127, "Order", "1990-03-12", false, false, false,
+def d1988012587 : Doc := ⟨1988012587, 1988012587, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022128 : Doc := ⟨1990022128, 1990022128, "Order", "1990-03-19", false, false, false,
+def d1988012588 : Doc := ⟨1988012588, 1988012588, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022129 : Doc := ⟨1990022129, 1990022129, "Order", "1990-03-12", false, false, false,
+def d1988012589 : Doc := ⟨1988012589, 1988012589, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022130 : Doc := ⟨1990022130, 1990022130, "Order", "1990-02-27", false, false, false,
+def d1988012590 : Doc := ⟨1988012590, 1988012590, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022131 : Doc := ⟨1990022131, 1990022131, "Order", "1990-03-12", false, false, false,
+def d1988012591 : Doc := ⟨1988012591, 1988012591, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022132 : Doc := ⟨1990022132, 1990022132, "Order", "1990-03-19", false, false, false,
+def d1988012592 : Doc := ⟨1988012592, 1988012592, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022135 : Doc := ⟨1990022135, 1990022135, "Order", "1990-03-01", false, false, false,
+def d1988012593 : Doc := ⟨1988012593, 1988012593, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022136 : Doc := ⟨1990022136, 1990022136, "Order", "1990-03-01", false, false, false,
+def d1988012594 : Doc := ⟨1988012594, 1988012594, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022142 : Doc := ⟨1990022142, 1990022142, "Order", "1990-03-01", false, false, false,
+def d1988012595 : Doc := ⟨1988012595, 1988012595, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022146 : Doc := ⟨1990022146, 1990022146, "Order", "1990-02-21", false, false, false,
+def d1988012596 : Doc := ⟨1988012596, 1988012596, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022155 : Doc := ⟨1990022155, 1990022155, "Order", "1990-03-19", false, false, false,
+def d1988012597 : Doc := ⟨1988012597, 1988012597, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022156 : Doc := ⟨1990022156, 1990022156, "Order", "1990-03-19", false, false, false,
+def d1988012598 : Doc := ⟨1988012598, 1988012598, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022157 : Doc := ⟨1990022157, 1990022157, "Order", "1990-03-14", false, false, false,
+def d1988012599 : Doc := ⟨1988012599, 1988012599, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022159 : Doc := ⟨1990022159, 1990022159, "Order", "1990-03-12", false, false, false,
+def d1988012600 : Doc := ⟨1988012600, 1988012600, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022160 : Doc := ⟨1990022160, 1990022160, "Order", "1990-03-12", false, false, false,
+def d1988012601 : Doc := ⟨1988012601, 1988012601, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022161 : Doc := ⟨1990022161, 1990022161, "Order", "1990-03-05", false, false, false,
+def d1988012602 : Doc := ⟨1988012602, 1988012602, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022162 : Doc := ⟨1990022162, 1990022162, "Order", "1990-03-05", false, false, false,
+def d1988012603 : Doc := ⟨1988012603, 1988012603, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022163 : Doc := ⟨1990022163, 1990022163, "Order", "1990-03-05", false, false, false,
+def d1988012604 : Doc := ⟨1988012604, 1988012604, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022164 : Doc := ⟨1990022164, 1990022164, "Order", "1990-03-05", false, false, false,
+def d1988012605 : Doc := ⟨1988012605, 1988012605, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022166 : Doc := ⟨1990022166, 1990022166, "Order", "1990-03-12", false, false, false,
+def d1988012606 : Doc := ⟨1988012606, 1988012606, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022167 : Doc := ⟨1990022167, 1990022167, "Order", "1990-03-14", false, false, false,
+def d1988012607 : Doc := ⟨1988012607, 1988012607, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022172 : Doc := ⟨1990022172, 1990022172, "Order", "1990-03-19", false, false, false,
+def d1988012608 : Doc := ⟨1988012608, 1988012608, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022174 : Doc := ⟨1990022174, 1990022174, "Order", "1990-03-19", false, false, false,
+def d1988012609 : Doc := ⟨1988012609, 1988012609, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022175 : Doc := ⟨1990022175, 1990022175, "Order", "1990-03-19", false, false, false,
+def d1988012610 : Doc := ⟨1988012610, 1988012610, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022176 : Doc := ⟨1990022176, 1990022176, "Order", "1990-03-19", false, false, false,
+def d1988012611 : Doc := ⟨1988012611, 1988012611, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022177 : Doc := ⟨1990022177, 1990022177, "Order", "1990-03-19", false, false, false,
+def d1988012612 : Doc := ⟨1988012612, 1988012612, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022178 : Doc := ⟨1990022178, 1990022178, "Order", "1990-03-20", false, false, false,
+def d1988012613 : Doc := ⟨1988012613, 1988012613, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022179 : Doc := ⟨1990022179, 1990022179, "Order", "1990-03-23", false, false, false,
+def d1988012614 : Doc := ⟨1988012614, 1988012614, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022180 : Doc := ⟨1990022180, 1990022180, "Order", "1990-02-06", false, false, false,
+def d1988012615 : Doc := ⟨1988012615, 1988012615, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022181 : Doc := ⟨1990022181, 1990022181, "Order", "1990-03-27", false, false, false,
+def d1988012616 : Doc := ⟨1988012616, 1988012616, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022182 : Doc := ⟨1990022182, 1990022182, "Order", "1990-03-21", false, false, false,
+def d1988012617 : Doc := ⟨1988012617, 1988012617, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022184 : Doc := ⟨1990022184, 1990022184, "Order", "1990-03-21", false, false, false,
+def d1988012618 : Doc := ⟨1988012618, 1988012618, "Order", "1988-05-09", false, false, false,
   .leaf⟩
 
-def d1990022186 : Doc := ⟨1990022186, 1990022186, "Order", "1990-03-21", false, false, false,
+def d1988012636 : Doc := ⟨1988012636, 1988012636, "Order", "1988-06-08", false, false, false,
   .leaf⟩
 
-def d1990022187 : Doc := ⟨1990022187, 1990022187, "Order", "1990-03-21", false, false, false,
+def d1988012640 : Doc := ⟨1988012640, 1988012640, "Order", "1988-06-15", false, false, false,
   .leaf⟩
 
-def d1990022188 : Doc := ⟨1990022188, 1990022188, "Order", "1990-03-19", false, false, false,
+def d1988012641 : Doc := ⟨1988012641, 1988012641, "Order", "1988-06-22", false, false, false,
   .leaf⟩
 
 end BeLaw.Refli.D

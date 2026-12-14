@@ -82,6 +82,18 @@ def dossier_code(dossier: str) -> int:
     return int("".join(m.groups()[:3])) * 10000 + (int(seq) if seq.isdigit() else 1000 + int(seq, 36))
 
 
+def dossier_label(code: int) -> str:
+    day, seq = divmod(code, 10000)
+    ymd = f"{day:08d}"
+    if seq >= 1000:
+        q, r = divmod(seq - 1000, 36)
+        digits = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+        suffix = digits[q] + digits[r]
+    else:
+        suffix = f"{seq:02d}"
+    return f"{ymd[:4]}-{ymd[4:6]}-{ymd[6:]}/{suffix}"
+
+
 def parse_file(text: str):
     """The document of one file, its dossier number, its citations as (act kind, dossier number,
     article label), and the number of dossier numbers inside amendment notes. That number comes
@@ -198,6 +210,8 @@ def main(argv=None) -> int:
     ap.add_argument("--date", help="the snapshot date, YYYY-MM-DD; default: the date of the commit of the copy")
     ap.add_argument("--out", default=".")
     ap.add_argument("--refli", type=Path, help="frozen Refli catalog with verified dossier evidence")
+    ap.add_argument("--dossier-corrections", type=Path, default=refli.DOSSIER_CORRECTIONS,
+                    help="reviewed citation corrections to use with the catalog")
     ap.add_argument("--results", default="results/justel")
     a = ap.parse_args(argv)
     found = copy_commit(Path(a.dir).parent)
@@ -212,21 +226,29 @@ def main(argv=None) -> int:
         print(f"error: {e}", file=sys.stderr)
         return 1
     base = snap
+    corrections = {}
     if a.refli:
-        evidence_date, _, entries = refli.read_snapshot(a.refli)
-        snap = refli.attach_evidence(base, entries)
+        catalog = refli.read_catalog(a.refli)
+        notices = ()
+        if a.dossier_corrections.is_file():
+            corrections, notices = refli.read_corrections(a.dossier_corrections)
+        snap = refli.attach_evidence(base, catalog.entries + notices, corrections)
+    data_ids = {doc.sid for doc in snap.documents}
+    missing = Counter((r.target, r.rtype_name) for r in snap.art_rels if r.target not in data_ids)
     coverage = {
         "source_copy_documents": len(base.documents),
         "refli_documents": len(snap.documents) - len(base.documents),
         "refli_restored_relations": base.not_fetched - snap.not_fetched,
-        "unresolved_cited_dossiers": len({r.target for r in snap.art_rels if r.target >= 10**10}
-                                       - {doc.sid for doc in snap.documents}),
+        "unresolved_cited_dossiers": len({dossier for dossier, _ in missing}),
     }
     if a.refli:
         recovered = [after for before, after in zip(base.art_rels, snap.art_rels)
                      if before.target != after.target]
         coverage.update({
-            "refli_snapshot_date": evidence_date,
+            "refli_snapshot_date": catalog.date,
+            "reviewed_correction_relations": sum(
+                corrections.get((before.target, before.rtype_name)) == after.target
+                for before, after in zip(base.art_rels, snap.art_rels) if before.target != after.target),
             "refli_restored_article_matches": sum(bool(r.art) for r in recovered),
             "refli_restored_relations_by_cited_kind": dict(sorted(Counter(r.rtype_name for r in recovered).items())),
         })
@@ -235,6 +257,10 @@ def main(argv=None) -> int:
                                        "repeated_labels": repeated_labels(snap),
                                        "cited_plain_lines": cited_plain_lines(snap, Path(a.dir)),
                                        **coverage})
+    generate.write_unresolved_dossiers(Path(a.results), [
+        (dossier_label(dossier), kind, total) for (dossier, kind), total in
+        sorted(missing.items(), key=lambda item: (-item[1], item[0]))
+    ])
     print({k: v for k, v in counts.items() if k != "relation_types"}, file=sys.stderr)
     return 0
 

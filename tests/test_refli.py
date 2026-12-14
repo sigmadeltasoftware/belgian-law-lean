@@ -42,3 +42,24 @@ class Coverage(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "does not confirm"):
             refli.read_evidence(entry, detail.replace("2024000042", "2024000043"))
         self.assertFalse(refli.read_evidence(entry, detail.replace("Consolidé,", "Original,")).articles)
+
+    def test_shared_dossier_uses_cited_kind(self):
+        cited = legalize.dossier_code("2024-01-05/03")
+        rel = ArtRelation(1, 2024000001, 0, 1, "L", cited, 0, 0, "1")
+        base = Snapshot("justel", "2024-01-06", (cited,), (), (), (rel,), 1)
+        entries = (
+            refli.Entry("2024000002", "2024-01-05", "Royal decree", "", "2024-01-05/03", ("1",)),
+            refli.Entry("2024000003", "2024-01-05", "Law", "", "2024-01-05/03", ("1",)),
+        )
+        self.assertEqual(refli.attach_evidence(base, entries).art_rels[0].target, 2024000003)
+
+    def test_reviewed_correction_uses_exact_citation_kind(self):
+        cited = legalize.dossier_code("2024-01-05/03")
+        original = Document("justel", 2024000042, 2024000042, "loi", "", "2024-01-06",
+                            True, False, True, ())
+        rels = (ArtRelation(1, original.sid, 0, 1, "L", cited, 0, 0, "1"),
+                ArtRelation(2, original.sid, 0, 2, "AR", cited, 0, 0, "1"))
+        base = Snapshot("justel", "2024-01-06", (original.sid, cited), (original,), (), rels, 2)
+        corrected = refli.attach_evidence(base, (), {(cited, "L"): original.sid})
+        self.assertEqual([r.target for r in corrected.art_rels], [original.sid, cited])
+        self.assertEqual(corrected.documents, (original,))

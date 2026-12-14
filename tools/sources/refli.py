@@ -11,6 +11,7 @@ import io
 import json
 from pathlib import Path
 import re
+import tempfile
 import unicodedata
 
 from tools.generate import DOC_DECLARATION, write_all
@@ -19,7 +20,8 @@ from tools.sources.legalize import DOSSIER, dossier_code, norm_label
 
 BASE = "https://refli.be/fr/lex"
 SNAPSHOT = Path("data/refli.json.gz")
-CATEGORIES = {"order": "arrete", "decree": "decret", "law": "loi", "ordinance": "ordonnance"}
+DOSSIER_CORRECTIONS = Path("data/justel-dossier-corrections.json")
+CATEGORIES = {"constitution": "constitution", "order": "arrete", "decree": "decret", "law": "loi", "ordinance": "ordonnance"}
 IDENTIFIER = r"[0-9]{4}[0-9A-Z]{6}"
 CODED_ID = 10**17
 INDEX_ROW = re.compile(
@@ -144,29 +146,79 @@ def entry_from_detail(identifier: str, page: str) -> Entry | None:
     return read_evidence(entry, page)
 
 
-def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...]) -> Snapshot:
+def choose_evidence(matches: list[Entry], cited_kind: str) -> Entry | None:
+    if len(matches) == 1:
+        return matches[0]
+    suffixes = {
+        "L": ("law",), "ORD": ("ordinance",), "AR": ("royal decree",),
+        "AM": ("ministerial decree", "ministerial order"),
+        "DCG": ("german-speaking community decree",), "DCFL": ("flanders decree",),
+        "DCFR": ("french community decree",), "DRW": ("wallonia decree",),
+        "ARW": ("wallonia government order",), "ARR": ("brussels government order",),
+        "ACG": ("german-speaking community government order",),
+        "AGF": ("flanders government order",), "ACF": ("french community government order",),
+    }.get(cited_kind, ())
+    verified = [entry for entry in matches if entry.kind.lower().endswith(suffixes)]
+    return verified[0] if len(verified) == 1 else None
+
+
+def read_corrections(path: Path) -> tuple[dict[tuple[int, str], int], tuple[Entry, ...]]:
+    corrections, notices = {}, {}
+    for row in json.loads(path.read_text(encoding="utf-8")):
+        dossier, kind, identifier = row["dossier"], row["kind"], row["identifier"]
+        if (not DOSSIER.fullmatch(dossier) or not re.fullmatch(r"[A-Z][A-Za-z0-9]{0,8}", kind)
+                or not re.fullmatch(IDENTIFIER, identifier) or not row["evidence"] or not row["reason"]):
+            raise ValueError(f"{path}: incomplete correction for {dossier}")
+        key = (dossier_code(dossier), kind)
+        if key in corrections:
+            raise ValueError(f"{path}: duplicate correction for {dossier} ({kind})")
+        corrections[key] = Entry(identifier, "", "", "").sid
+        if row.get("gazette_notice"):
+            url = rf"https://etaamb\.openjustice\.be/fr/[^/]+_n{identifier}(?:\.html)?"
+            if not any(re.fullmatch(url, source) for source in row["evidence"]):
+                raise ValueError(f"{path}: Gazette notice has no source URL confirming {identifier}")
+            notices[identifier] = Entry(identifier, "", "Gazette notice", "")
+    return corrections, tuple(notices.values())
+
+
+def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...], corrections=None) -> Snapshot:
     """Resolve existing citation targets, leaving unverified dossier codes untouched."""
-    primary = {doc.sid for doc in snapshot.documents}
+    corrections = corrections or {}
+    primary = {doc.sid: doc for doc in snapshot.documents}
     missing = {relation.target for relation in snapshot.art_rels if relation.target not in primary}
-    evidence = {}
+    evidence, supplemental = {}, {}
+    correction_targets = set(corrections.values()) - primary.keys()
     for entry in entries:
-        if not entry.dossier or entry.sid in primary:
+        if entry.sid in primary:
             continue
-        key = dossier_code(entry.dossier)
-        if key in missing:
-            evidence.setdefault(key, []).append(entry)
+        if entry.sid in correction_targets:
+            supplemental.setdefault(entry.sid, entry)
+        if entry.dossier:
+            key = dossier_code(entry.dossier)
+            if key in missing:
+                evidence.setdefault(key, []).append(entry)
+    if correction_targets - supplemental.keys():
+        raise ValueError("reviewed dossier correction names a publication outside both sources")
 
     documents, labels, relations = {}, {}, []
     for relation in snapshot.art_rels:
         matches = evidence.get(relation.target)
-        if matches and len(matches) == 1:
-            entry = matches[0]
-            if entry.sid not in documents:
-                documents[entry.sid] = entry.document()
-                labels[entry.sid] = {node.label: node.sid for node in documents[entry.sid].nodes}
-            relation = replace(relation, target=entry.sid, art=labels[entry.sid].get(relation.nr, 0))
+        entry = choose_evidence(matches, relation.rtype_name) if matches else None
+        corrected = corrections.get((relation.target, relation.rtype_name))
+        sid = entry.sid if entry else corrected
+        if sid is not None:
+            if sid not in labels:
+                doc = primary.get(sid)
+                if doc is None:
+                    doc = (entry or supplemental[sid]).document()
+                    documents[sid] = doc
+                by_label = {}
+                for node in doc.nodes:
+                    by_label.setdefault(node.label, node.sid)
+                labels[sid] = by_label
+            relation = replace(relation, target=sid, art=labels[sid].get(relation.nr, 0))
         relations.append(relation)
-    all_docs = primary | documents.keys()
+    all_docs = primary.keys() | documents.keys()
     replaced = {before.target for before, after in zip(snapshot.art_rels, relations)
                 if before.target != after.target}
     index = tuple(sorted((set(snapshot.index) - replaced) | all_docs | {r.target for r in relations}))
@@ -174,21 +226,57 @@ def attach_evidence(snapshot: Snapshot, entries: tuple[Entry, ...]) -> Snapshot:
                    art_rels=tuple(relations), not_fetched=sum(r.target not in all_docs for r in relations))
 
 
-def read_snapshot(path: Path):
+@dataclass(frozen=True)
+class Catalog:
+    date: str
+    indexes: tuple
+    entries: tuple[Entry, ...]
+    archive: dict = None
+
+
+def read_catalog(path: Path) -> Catalog:
     with gzip.open(path, "rt", encoding="utf-8") as file:
         data = json.load(file)
     entries = tuple(Entry(**{**row, "articles": tuple(row.get("articles", ()))}) for row in data["entries"])
     for entry in entries:
-        if not re.fullmatch(IDENTIFIER, entry.identifier) or entry.date != date.fromisoformat(entry.date).isoformat():
+        if not re.fullmatch(IDENTIFIER, entry.identifier) or (entry.date and
+                entry.date != date.fromisoformat(entry.date).isoformat()):
             raise ValueError(f"{path}: invalid identity for {entry.identifier}")
         if entry.dossier and (not DOSSIER.fullmatch(entry.dossier) or entry.dossier.split("/")[0] != entry.date):
             raise ValueError(f"{path}: invalid dossier for {entry.identifier}")
     if not entries or len(entries) != len({entry.sid for entry in entries}):
         raise ValueError(f"{path}: empty catalog or duplicate identifier")
-    return data["date"], data["indexes"], entries
+    return Catalog(data["date"], tuple(data["indexes"]), entries, data.get("archive"))
 
 
-def freeze(cache: Path, output: Path, snapshot_date: str):
+def read_snapshot(path: Path):
+    catalog = read_catalog(path)
+    return catalog.date, catalog.indexes, catalog.entries
+
+
+def write_catalog(catalog: Catalog, output: Path):
+    rows = []
+    for entry in sorted(catalog.entries, key=lambda entry: entry.identifier):
+        row = {key: value for key, value in asdict(entry).items() if value}
+        row.setdefault("authority", "")
+        row.setdefault("date", "")
+        rows.append(row)
+    data = {"date": catalog.date, "indexes": catalog.indexes, "entries": rows}
+    if catalog.archive:
+        data["archive"] = catalog.archive
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=output.parent, delete=False) as file:
+        temporary = Path(file.name)
+        try:
+            with gzip.GzipFile(filename="", fileobj=file, mode="wb", mtime=0) as zipped:
+                zipped.write((json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n").encode())
+            file.close()
+            temporary.replace(output)
+        finally:
+            temporary.unlink(missing_ok=True)
+
+
+def freeze(cache: Path, snapshot_date: str) -> Catalog:
     indexes, entries = [], {}
     for path in sorted((cache / "index").glob("*.html")):
         category, year = path.stem.split("-")
@@ -206,16 +294,7 @@ def freeze(cache: Path, output: Path, snapshot_date: str):
             entries[path.stem] = entry
     if not entries:
         raise ValueError(f"{cache}: no indexed publications")
-    rows = []
-    for entry in sorted(entries.values(), key=lambda entry: entry.identifier):
-        row = {key: value for key, value in asdict(entry).items() if value}
-        row.setdefault("authority", "")
-        rows.append(row)
-    data = {"date": snapshot_date, "indexes": indexes, "entries": rows}
-    output.parent.mkdir(parents=True, exist_ok=True)
-    with output.open("wb") as file:
-        with gzip.GzipFile(filename="", fileobj=file, mode="wb", mtime=0) as zipped:
-            zipped.write((json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n").encode())
+    return Catalog(snapshot_date, tuple(indexes), tuple(entries.values()))
 
 
 def numac_ids(directory: Path) -> dict[int, list[int]]:
@@ -250,24 +329,38 @@ def main(argv=None):
     parser.add_argument("--snapshot", type=Path, default=SNAPSHOT)
     parser.add_argument("--freeze", type=Path, help="directory with saved index/ and detail/ HTML")
     parser.add_argument("--date", type=date.fromisoformat)
+    parser.add_argument("--archive", type=Path, help="Lex Iterata GitHub tar.gz to merge into the catalog")
+    parser.add_argument("--archive-commit", help="40-character Git revision of the archive")
     args = parser.parse_args(argv)
-    if args.freeze:
+    if args.freeze or args.archive:
         if not args.date:
-            parser.error("--freeze requires --date")
-        freeze(args.freeze, args.snapshot, args.date.isoformat())
+            parser.error("--freeze and --archive require --date")
+        catalog = freeze(args.freeze, args.date.isoformat()) if args.freeze else read_catalog(args.snapshot)
+        if args.archive:
+            if not args.archive_commit or not re.fullmatch(r"[a-f0-9]{40}", args.archive_commit):
+                parser.error("--archive requires a 40-character --archive-commit")
+            from tools.sources.iterata import merge_archive
+
+            catalog = merge_archive(catalog, args.archive, args.archive_commit, args.date.isoformat())
+        write_catalog(catalog, args.snapshot)
         return
-    snapshot_date, indexes, entries = read_snapshot(args.snapshot)
+    catalog = read_catalog(args.snapshot)
+    entries = catalog.entries
     primary_ids = numac_ids(args.out / "BeLaw/Justel/D")
     additional = tuple(entry for entry in entries if entry.sid not in primary_ids)
     documents = tuple(entry.document() for entry in additional)
-    snapshot = Snapshot("refli", snapshot_date, tuple(sorted(doc.sid for doc in documents)),
+    snapshot = Snapshot("refli", catalog.date, tuple(sorted(doc.sid for doc in documents)),
                         documents, (), (), 0)
     results = args.out / "results/refli"
     results.mkdir(parents=True, exist_ok=True)
     codex_matches = write_codex_links(args.out, additional)
     counts = write_all(snapshot, args.out, results, docs_per_module=500,
-                       extra={"mirror_index_pages": len(indexes),
-                              "mirror_index_rows": sum(count for _, count in indexes),
+                       extra={"archive_records": (catalog.archive or {}).get("records", 0),
+                              "archive_unidentified": (catalog.archive or {}).get("unidentified", 0),
+                              "archive_revision": (catalog.archive or {}).get("revision", ""),
+                              "archive_sha256": (catalog.archive or {}).get("sha256", ""),
+                              "mirror_index_pages": len(catalog.indexes),
+                              "mirror_index_rows": sum(count for _, count in catalog.indexes),
                               "matched_primary_numacs": len(entries) - len(additional),
                               "matched_codex_numacs": codex_matches,
                               "verified_dossiers": sum(bool(entry.dossier) for entry in additional),

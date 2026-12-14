@@ -3,1504 +3,1508 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
-def d2005009991 : Doc := ⟨2005009991, 2005009991, "Royal decree", "2006-01-26", true, false, false,
+def d2003035665 : Doc := ⟨2003035665, 2003035665, "Flanders government order", "2003-04-04", false, false, false,
   .leaf⟩
 
-def d2005009992 : Doc := ⟨2005009992, 2005009992, "Royal decree", "2006-01-26", true, false, false,
-  .leaf⟩
+def d2003035687 : Doc := ⟨2003035687, 2003035687, "Flanders government order", "2003-05-16", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005009994 : Doc := ⟨2005009994, 2005009994, "Royal decree", "2005-12-12", true, false, false,
-  .leaf⟩
+def d2003035696 : Doc := ⟨2003035696, 2003035696, "Flanders ministerial order", "2003-06-24", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005010008 : Doc := ⟨2005010008, 2005010008, "Royal decree", "2005-12-06", true, false, false,
-  .leaf⟩
+def d2003035697 : Doc := ⟨2003035697, 2003035697, "Flanders ministerial order", "2003-06-23", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011009 : Doc := ⟨2005011009, 2005011009, "Royal decree", "2005-01-09", true, false, false,
-  .leaf⟩
+def d2003035698 : Doc := ⟨2003035698, 2003035698, "Flanders ministerial order", "2003-06-05", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011010 : Doc := ⟨2005011010, 2005011010, "Royal decree", "2005-01-09", true, false, false,
-  .leaf⟩
+def d2003035699 : Doc := ⟨2003035699, 2003035699, "Flanders government order", "2003-03-14", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011011 : Doc := ⟨2005011011, 2005011011, "Federal ministerial decree", "2005-01-10", true, false, false,
-  .leaf⟩
+def d2003035700 : Doc := ⟨2003035700, 2003035700, "Flanders government order", "2003-03-14", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011014 : Doc := ⟨2005011014, 2005011014, "Federal ministerial decree", "2005-01-04", true, false, false,
-  .leaf⟩
+def d2003035701 : Doc := ⟨2003035701, 2003035701, "Flanders government order", "2003-03-14", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011018 : Doc := ⟨2005011018, 2005011018, "Federal ministerial decree", "2005-01-10", true, false, false,
-  .leaf⟩
+def d2003035702 : Doc := ⟨2003035702, 2003035702, "Flanders government order", "2003-03-14", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "5bis", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "7bis", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7ter", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "7quater", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "7quinquies", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 13, 0, true, [], 0⟩ .leaf))) ⟨"article", "9", 14, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "10", 15, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 16, 0, true, [], 0⟩ (.node .leaf ⟨"article", "12", 17, 0, true, [], 0⟩ .leaf)) ⟨"article", "13", 18, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "14", 19, 0, true, [], 0⟩ .leaf) ⟨"article", "15", 20, 0, true, [], 0⟩ .leaf)) ⟨"article", "16", 21, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "17", 22, 0, true, [], 0⟩ .leaf) ⟨"article", "18", 23, 0, true, [], 0⟩ .leaf) ⟨"article", "18bis", 24, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "19", 25, 0, true, [], 0⟩ .leaf) ⟨"article", "20", 26, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005011019 : Doc := ⟨2005011019, 2005011019, "Federal ministerial decree", "2005-01-10", true, false, false,
-  .leaf⟩
+def d2003035703 : Doc := ⟨2003035703, 2003035703, "Flanders government order", "2003-03-14", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011020 : Doc := ⟨2005011020, 2005011020, "Federal ministerial decree", "2005-01-10", true, false, false,
-  .leaf⟩
+def d2003035704 : Doc := ⟨2003035704, 2003035704, "Flanders government order", "2003-03-28", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011021 : Doc := ⟨2005011021, 2005011021, "Federal ministerial decree", "2005-01-10", true, false, false,
-  .leaf⟩
+def d2003035705 : Doc := ⟨2003035705, 2003035705, "Flanders government order", "2003-03-28", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011022 : Doc := ⟨2005011022, 2005011022, "Federal ministerial decree", "2004-12-22", true, false, false,
-  .leaf⟩
+def d2003035711 : Doc := ⟨2003035711, 2003035711, "Flanders ministerial order", "2003-06-16", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011023 : Doc := ⟨2005011023, 2005011023, "Federal ministerial decree", "2004-12-22", true, false, false,
-  .leaf⟩
+def d2003035714 : Doc := ⟨2003035714, 2003035714, "Flanders ministerial order", "2003-06-18", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011024 : Doc := ⟨2005011024, 2005011024, "Federal ministerial decree", "2004-12-22", true, false, false,
+def d2003035729 : Doc := ⟨2003035729, 2003035729, "Flanders government order", "2003-02-21", false, false, false,
   .leaf⟩
 
-def d2005011026 : Doc := ⟨2005011026, 2005011026, "Federal ministerial decree", "2005-01-13", true, false, false,
-  .leaf⟩
+def d2003035746 : Doc := ⟨2003035746, 2003035746, "Flanders government order", "2003-06-13", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "1/1", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "2", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "3", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6/1", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 10, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "9", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 12, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011027 : Doc := ⟨2005011027, 2005011027, "Royal decree", "2005-01-11", true, false, false,
-  .leaf⟩
+def d2003035749 : Doc := ⟨2003035749, 2003035749, "Flanders ministerial order", "2003-06-30", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011033 : Doc := ⟨2005011033, 2005011033, "Royal decree", "2005-01-18", true, false, false,
-  .leaf⟩
+def d2003035750 : Doc := ⟨2003035750, 2003035750, "Flanders ministerial order", "2003-06-13", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011034 : Doc := ⟨2005011034, 2005011034, "Federal ministerial decree", "2005-01-14", true, false, false,
-  .leaf⟩
+def d2003035751 : Doc := ⟨2003035751, 2003035751, "Flanders government order", "2003-06-13", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011035 : Doc := ⟨2005011035, 2005011035, "Federal ministerial decree", "2005-01-14", true, false, false,
-  .leaf⟩
+def d2003035754 : Doc := ⟨2003035754, 2003035754, "Flanders government order", "2003-07-04", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011037 : Doc := ⟨2005011037, 2005011037, "Royal decree", "2005-01-20", true, false, false,
-  .leaf⟩
+def d2003035762 : Doc := ⟨2003035762, 2003035762, "Flanders government order", "2003-05-23", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "1/1", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011041 : Doc := ⟨2005011041, 2005011041, "Royal decree", "2005-01-20", true, false, false,
+def d2003035763 : Doc := ⟨2003035763, 2003035763, "Flanders government order", "2003-07-18", false, false, false,
   .leaf⟩
 
-def d2005011051 : Doc := ⟨2005011051, 2005011051, "Royal decree", "2005-01-27", true, false, false,
-  .leaf⟩
+def d2003035764 : Doc := ⟨2003035764, 2003035764, "Flanders government order", "2003-06-13", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011057 : Doc := ⟨2005011057, 2005011057, "Royal decree", "2005-01-14", true, false, false,
-  .leaf⟩
+def d2003035765 : Doc := ⟨2003035765, 2003035765, "Flanders government order", "2003-06-20", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011075 : Doc := ⟨2005011075, 2005011075, "Royal decree", "2005-02-13", true, false, false,
+def d2003035767 : Doc := ⟨2003035767, 2003035767, "Flanders government order", "2003-06-13", false, false, false,
   .leaf⟩
 
-def d2005011077 : Doc := ⟨2005011077, 2005011077, "Royal decree", "2005-02-02", true, false, false,
-  .leaf⟩
+def d2003035774 : Doc := ⟨2003035774, 2003035774, "Flanders government order", "2003-06-20", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011078 : Doc := ⟨2005011078, 2005011078, "Royal decree", "2005-02-13", true, false, false,
+def d2003035802 : Doc := ⟨2003035802, 2003035802, "Flanders ministerial order", "2003-07-07", false, false, false,
   .leaf⟩
 
-def d2005011086 : Doc := ⟨2005011086, 2005011086, "Federal ministerial decree", "2005-02-15", true, false, false,
+def d2003035812 : Doc := ⟨2003035812, 2003035812, "Flanders government order", "2003-02-21", false, false, false,
   .leaf⟩
 
-def d2005011107 : Doc := ⟨2005011107, 2005011107, "Royal decree", "2005-02-22", true, false, false,
-  .leaf⟩
+def d2003035813 : Doc := ⟨2003035813, 2003035813, "Flanders ministerial order", "2003-06-27", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011108 : Doc := ⟨2005011108, 2005011108, "Royal decree", "2005-02-22", true, false, false,
-  .leaf⟩
+def d2003035815 : Doc := ⟨2003035815, 2003035815, "Flanders ministerial order", "2003-07-02", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011109 : Doc := ⟨2005011109, 2005011109, "Royal decree", "2005-02-23", true, false, false,
+def d2003035816 : Doc := ⟨2003035816, 2003035816, "Flanders ministerial order", "2003-07-01", false, false, false,
   .leaf⟩
 
-def d2005011111 : Doc := ⟨2005011111, 2005011111, "Royal decree", "2005-02-21", true, false, false,
-  .leaf⟩
+def d2003035817 : Doc := ⟨2003035817, 2003035817, "Flanders ministerial order", "2003-06-24", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011112 : Doc := ⟨2005011112, 2005011112, "Royal decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003035818 : Doc := ⟨2003035818, 2003035818, "Flanders ministerial order", "2003-06-24", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011115 : Doc := ⟨2005011115, 2005011115, "Royal decree", "2005-02-22", true, false, false,
-  .leaf⟩
+def d2003035819 : Doc := ⟨2003035819, 2003035819, "Flanders ministerial order", "2003-02-19", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011116 : Doc := ⟨2005011116, 2005011116, "Royal decree", "2005-02-22", true, false, false,
-  .leaf⟩
+def d2003035820 : Doc := ⟨2003035820, 2003035820, "Flanders government order", "2003-03-21", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011117 : Doc := ⟨2005011117, 2005011117, "Royal decree", "2005-02-02", true, false, false,
+def d2003035837 : Doc := ⟨2003035837, 2003035837, "Flanders government order", "2003-07-18", false, false, false,
   .leaf⟩
 
-def d2005011118 : Doc := ⟨2005011118, 2005011118, "Royal decree", "2005-02-02", true, false, false,
+def d2003035838 : Doc := ⟨2003035838, 2003035838, "Flanders government order", "2003-07-18", false, false, false,
   .leaf⟩
 
-def d2005011119 : Doc := ⟨2005011119, 2005011119, "Royal decree", "2005-03-01", true, false, false,
-  .leaf⟩
+def d2003035845 : Doc := ⟨2003035845, 2003035845, "Flanders government order", "2003-06-20", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011120 : Doc := ⟨2005011120, 2005011120, "Royal decree", "2005-03-01", true, false, false,
-  .leaf⟩
+def d2003035848 : Doc := ⟨2003035848, 2003035848, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf))) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf) ⟨"article", "15", 15, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "16", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf)) ⟨"article", "17bis", 18, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "18", 19, 0, true, [], 0⟩ .leaf) ⟨"article", "19", 20, 0, true, [], 0⟩ .leaf) ⟨"article", "N1", 21, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "N2", 22, 0, true, [], 0⟩ .leaf) ⟨"article", "N3", 23, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005011136 : Doc := ⟨2005011136, 2005011136, "Federal ministerial decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003035849 : Doc := ⟨2003035849, 2003035849, "Flanders government order", "2003-06-27", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011139 : Doc := ⟨2005011139, 2005011139, "Royal decree", "2005-02-15", true, false, false,
-  .leaf⟩
+def d2003035850 : Doc := ⟨2003035850, 2003035850, "Flanders government order", "2003-06-13", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011141 : Doc := ⟨2005011141, 2005011141, "Royal decree", "2005-03-08", true, false, false,
-  .leaf⟩
+def d2003035851 : Doc := ⟨2003035851, 2003035851, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011152 : Doc := ⟨2005011152, 2005011152, "Royal decree", "2005-03-08", true, false, false,
-  .leaf⟩
+def d2003035860 : Doc := ⟨2003035860, 2003035860, "Flanders government order", "2003-06-20", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011153 : Doc := ⟨2005011153, 2005011153, "Royal decree", "2005-03-14", true, false, false,
-  .leaf⟩
+def d2003035862 : Doc := ⟨2003035862, 2003035862, "Flanders government order", "2003-06-13", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011154 : Doc := ⟨2005011154, 2005011154, "Royal decree", "2005-03-15", true, false, false,
+def d2003035871 : Doc := ⟨2003035871, 2003035871, "Flanders government order", "2003-06-20", false, false, false,
   .leaf⟩
 
-def d2005011155 : Doc := ⟨2005011155, 2005011155, "Federal ministerial decree", "2005-03-17", true, false, false,
-  .leaf⟩
+def d2003035872 : Doc := ⟨2003035872, 2003035872, "Flanders government order", "2003-06-20", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011156 : Doc := ⟨2005011156, 2005011156, "Royal decree", "2005-03-17", true, false, false,
-  .leaf⟩
+def d2003035873 : Doc := ⟨2003035873, 2003035873, "Flanders government order", "2003-06-13", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011166 : Doc := ⟨2005011166, 2005011166, "Federal ministerial decree", "2005-03-30", true, false, false,
-  .leaf⟩
+def d2003035874 : Doc := ⟨2003035874, 2003035874, "Flanders government order", "2003-07-04", false, true, false,
+  .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011182 : Doc := ⟨2005011182, 2005011182, "Royal decree", "2005-04-07", true, false, false,
-  .leaf⟩
+def d2003035875 : Doc := ⟨2003035875, 2003035875, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011194 : Doc := ⟨2005011194, 2005011194, "Royal decree", "2005-04-12", true, false, false,
+def d2003035876 : Doc := ⟨2003035876, 2003035876, "Flanders government order", "2003-06-27", false, false, false,
   .leaf⟩
 
-def d2005011207 : Doc := ⟨2005011207, 2005011207, "Federal ministerial decree", "2005-04-15", true, false, false,
-  .leaf⟩
+def d2003035877 : Doc := ⟨2003035877, 2003035877, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011208 : Doc := ⟨2005011208, 2005011208, "Royal decree", "2005-04-13", true, false, false,
-  .leaf⟩
+def d2003035878 : Doc := ⟨2003035878, 2003035878, "Flanders government order", "2003-07-04", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011211 : Doc := ⟨2005011211, 2005011211, "Royal decree", "2005-04-20", true, false, false,
-  .leaf⟩
+def d2003035887 : Doc := ⟨2003035887, 2003035887, "Flanders government order", "2003-06-13", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011217 : Doc := ⟨2005011217, 2005011217, "Royal decree", "2005-04-18", true, false, false,
-  .leaf⟩
+def d2003035891 : Doc := ⟨2003035891, 2003035891, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011226 : Doc := ⟨2005011226, 2005011226, "Royal decree", "2005-04-26", true, false, false,
-  .leaf⟩
+def d2003035905 : Doc := ⟨2003035905, 2003035905, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf)) ⟨"article", "13", 13, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "12/1", 14, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 15, 0, true, [], 0⟩ (.node .leaf ⟨"article", "15", 16, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005011228 : Doc := ⟨2005011228, 2005011228, "Federal ministerial decree", "2005-04-29", true, false, false,
+def d2003035933 : Doc := ⟨2003035933, 2003035933, "Flanders ministerial order", "2003-08-04", false, false, false,
   .leaf⟩
 
-def d2005011229 : Doc := ⟨2005011229, 2005011229, "Federal ministerial decree", "2005-05-10", true, false, false,
-  .leaf⟩
+def d2003035936 : Doc := ⟨2003035936, 2003035936, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011230 : Doc := ⟨2005011230, 2005011230, "Federal ministerial decree", "2005-05-13", true, false, false,
-  .leaf⟩
+def d2003035946 : Doc := ⟨2003035946, 2003035946, "Flanders government order", "2003-07-04", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf)) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005011240 : Doc := ⟨2005011240, 2005011240, "Royal decree", "2005-05-25", true, false, false,
-  .leaf⟩
+def d2003035948 : Doc := ⟨2003035948, 2003035948, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011243 : Doc := ⟨2005011243, 2005011243, "Royal decree", "2005-05-22", true, false, false,
+def d2003035949 : Doc := ⟨2003035949, 2003035949, "Flanders government order", "2003-07-18", false, false, false,
   .leaf⟩
 
-def d2005011259 : Doc := ⟨2005011259, 2005011259, "Royal decree", "2005-06-13", true, false, false,
-  .leaf⟩
+def d2003035950 : Doc := ⟨2003035950, 2003035950, "Flanders government order", "2003-07-04", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011260 : Doc := ⟨2005011260, 2005011260, "Federal ministerial decree", "2005-06-14", true, false, false,
-  .leaf⟩
+def d2003035951 : Doc := ⟨2003035951, 2003035951, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011264 : Doc := ⟨2005011264, 2005011264, "Federal ministerial decree", "2005-06-03", true, false, false,
-  .leaf⟩
+def d2003035952 : Doc := ⟨2003035952, 2003035952, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011265 : Doc := ⟨2005011265, 2005011265, "Federal ministerial decree", "2005-06-13", true, false, false,
-  .leaf⟩
+def d2003035953 : Doc := ⟨2003035953, 2003035953, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011280 : Doc := ⟨2005011280, 2005011280, "Federal ministerial decree", "2005-06-15", true, false, false,
+def d2003035955 : Doc := ⟨2003035955, 2003035955, "Flanders ministerial order", "2003-08-05", false, false, false,
   .leaf⟩
 
-def d2005011284 : Doc := ⟨2005011284, 2005011284, "Federal ministerial decree", "2005-06-20", true, false, false,
-  .leaf⟩
+def d2003035958 : Doc := ⟨2003035958, 2003035958, "Flanders ministerial order", "2003-08-19", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011287 : Doc := ⟨2005011287, 2005011287, "Royal decree", "2005-06-22", true, false, false,
-  .leaf⟩
+def d2003035969 : Doc := ⟨2003035969, 2003035969, "Flanders government order", "2003-03-21", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011290 : Doc := ⟨2005011290, 2005011290, "Federal ministerial decree", "2005-06-03", true, false, false,
-  .leaf⟩
+def d2003035970 : Doc := ⟨2003035970, 2003035970, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011302 : Doc := ⟨2005011302, 2005011302, "Royal decree", "2005-07-03", true, false, false,
-  .leaf⟩
+def d2003035986 : Doc := ⟨2003035986, 2003035986, "Flanders ministerial order", "2003-08-28", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011304 : Doc := ⟨2005011304, 2005011304, "Federal ministerial decree", "2005-06-28", true, false, false,
+def d2003035991 : Doc := ⟨2003035991, 2003035991, "Flanders government order", "2003-06-27", false, false, false,
   .leaf⟩
 
-def d2005011306 : Doc := ⟨2005011306, 2005011306, "Royal decree", "2005-07-03", true, false, false,
+def d2003035992 : Doc := ⟨2003035992, 2003035992, "Flanders government order", "2003-06-27", false, false, false,
   .leaf⟩
 
-def d2005011308 : Doc := ⟨2005011308, 2005011308, "Federal ministerial decree", "2005-07-01", true, false, false,
+def d2003035993 : Doc := ⟨2003035993, 2003035993, "Flanders government order", "2003-07-10", false, false, false,
   .leaf⟩
 
-def d2005011310 : Doc := ⟨2005011310, 2005011310, "Royal decree", "2005-07-12", true, false, false,
+def d2003035994 : Doc := ⟨2003035994, 2003035994, "Flanders government order", "2003-06-27", false, false, false,
   .leaf⟩
 
-def d2005011314 : Doc := ⟨2005011314, 2005011314, "Federal ministerial decree", "2005-07-14", true, false, false,
-  .leaf⟩
+def d2003035995 : Doc := ⟨2003035995, 2003035995, "Flanders government order", "2003-08-29", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011334 : Doc := ⟨2005011334, 2005011334, "Royal decree", "2005-08-10", true, false, false,
+def d2003035996 : Doc := ⟨2003035996, 2003035996, "Flanders government order", "2003-06-27", false, false, false,
   .leaf⟩
 
-def d2005011335 : Doc := ⟨2005011335, 2005011335, "Royal decree", "2005-08-10", true, false, false,
-  .leaf⟩
+def d2003035998 : Doc := ⟨2003035998, 2003035998, "Flanders ministerial order", "2003-08-29", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011348 : Doc := ⟨2005011348, 2005011348, "Federal ministerial decree", "2005-08-12", true, false, false,
-  .leaf⟩
+def d2003036004 : Doc := ⟨2003036004, 2003036004, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011349 : Doc := ⟨2005011349, 2005011349, "Federal ministerial decree", "2005-08-12", true, false, false,
-  .leaf⟩
+def d2003036005 : Doc := ⟨2003036005, 2003036005, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011350 : Doc := ⟨2005011350, 2005011350, "Royal decree", "2005-08-10", true, false, false,
-  .leaf⟩
+def d2003036007 : Doc := ⟨2003036007, 2003036007, "Flanders government order", "2003-05-09", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011352 : Doc := ⟨2005011352, 2005011352, "Federal ministerial decree", "2005-08-12", true, false, false,
+def d2003036008 : Doc := ⟨2003036008, 2003036008, "Flanders government order", "2003-06-27", false, false, false,
   .leaf⟩
 
-def d2005011356 : Doc := ⟨2005011356, 2005011356, "Royal decree", "2005-08-10", true, false, false,
-  .leaf⟩
+def d2003036009 : Doc := ⟨2003036009, 2003036009, "Flanders ministerial order", "2003-09-05", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011364 : Doc := ⟨2005011364, 2005011364, "Federal ministerial decree", "2005-09-01", true, false, false,
+def d2003036011 : Doc := ⟨2003036011, 2003036011, "Flanders ministerial order", "2003-09-10", false, false, false,
   .leaf⟩
 
-def d2005011365 : Doc := ⟨2005011365, 2005011365, "Royal decree", "2005-09-17", true, false, false,
-  .leaf⟩
+def d2003036021 : Doc := ⟨2003036021, 2003036021, "Flanders ministerial order", "2003-09-25", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011366 : Doc := ⟨2005011366, 2005011366, "Federal ministerial decree", "2005-07-01", true, false, false,
-  .leaf⟩
+def d2003036063 : Doc := ⟨2003036063, 2003036063, "Flanders ministerial order", "2003-10-16", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011370 : Doc := ⟨2005011370, 2005011370, "Federal ministerial decree", "2005-09-01", true, false, false,
-  .leaf⟩
+def d2003036064 : Doc := ⟨2003036064, 2003036064, "Flanders government order", "2003-10-17", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011378 : Doc := ⟨2005011378, 2005011378, "Federal ministerial decree", "2005-09-16", true, false, false,
-  .leaf⟩
+def d2003036065 : Doc := ⟨2003036065, 2003036065, "Flanders government order", "2003-10-10", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf)) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011381 : Doc := ⟨2005011381, 2005011381, "Royal decree", "2005-09-17", true, false, false,
-  .leaf⟩
+def d2003036074 : Doc := ⟨2003036074, 2003036074, "Flanders ministerial order", "2003-10-02", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011382 : Doc := ⟨2005011382, 2005011382, "Federal ministerial decree", "2005-09-19", true, false, false,
+def d2003036081 : Doc := ⟨2003036081, 2003036081, "Flanders government order", "2003-10-03", false, false, false,
   .leaf⟩
 
-def d2005011389 : Doc := ⟨2005011389, 2005011389, "Federal ministerial decree", "2005-09-14", true, false, false,
-  .leaf⟩
+def d2003036082 : Doc := ⟨2003036082, 2003036082, "Flanders government order", "2003-10-17", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011390 : Doc := ⟨2005011390, 2005011390, "Federal ministerial decree", "2005-09-14", true, false, false,
+def d2003036083 : Doc := ⟨2003036083, 2003036083, "Flanders government order", "2003-09-12", false, false, false,
   .leaf⟩
 
-def d2005011395 : Doc := ⟨2005011395, 2005011395, "Royal decree", "2005-09-22", true, false, false,
-  .leaf⟩
+def d2003036085 : Doc := ⟨2003036085, 2003036085, "Flanders government order", "2003-09-19", false, true, false,
+  .node (.node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf))) ⟨"article", "13", 13, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf) ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf) ⟨"article", "16", 16, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf) ⟨"article", "18", 18, 0, true, [], 0⟩ .leaf)) ⟨"article", "19", 19, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "20", 20, 0, true, [], 0⟩ .leaf) ⟨"article", "21", 21, 0, true, [], 0⟩ .leaf) ⟨"article", "22", 22, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "23", 23, 0, true, [], 0⟩ .leaf) ⟨"article", "24", 24, 0, true, [], 0⟩ .leaf)))) ⟨"article", "25", 25, 0, true, [], 0⟩ (.node (.node (.node (.node (.node .leaf ⟨"article", "26", 26, 0, true, [], 0⟩ .leaf) ⟨"article", "27", 27, 0, true, [], 0⟩ .leaf) ⟨"article", "28", 28, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "29", 29, 0, true, [], 0⟩ .leaf) ⟨"article", "30", 30, 0, true, [], 0⟩ .leaf)) ⟨"article", "31", 31, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "32", 32, 0, true, [], 0⟩ .leaf) ⟨"article", "33", 33, 0, true, [], 0⟩ .leaf) ⟨"article", "34", 34, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "35", 35, 0, true, [], 0⟩ .leaf) ⟨"article", "36", 36, 0, true, [], 0⟩ .leaf))) ⟨"article", "37", 37, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "38", 38, 0, true, [], 0⟩ .leaf) ⟨"article", "39", 39, 0, true, [], 0⟩ .leaf) ⟨"article", "40", 40, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "41", 41, 0, true, [], 0⟩ .leaf) ⟨"article", "42", 42, 0, true, [], 0⟩ .leaf)) ⟨"article", "43", 43, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "44", 44, 0, true, [], 0⟩ .leaf) ⟨"article", "45", 45, 0, true, [], 0⟩ .leaf) ⟨"article", "N1", 46, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "N2", 47, 0, true, [], 0⟩ .leaf) ⟨"article", "N3", 48, 0, true, [], 0⟩ .leaf))))⟩
 
-def d2005011400 : Doc := ⟨2005011400, 2005011400, "Order", "2005-09-27", false, false, false,
-  .leaf⟩
+def d2003036089 : Doc := ⟨2003036089, 2003036089, "Flanders government order", "2003-09-12", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011403 : Doc := ⟨2005011403, 2005011403, "Federal ministerial decree", "2005-10-03", true, false, false,
-  .leaf⟩
+def d2003036094 : Doc := ⟨2003036094, 2003036094, "Flanders government order", "2003-10-10", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011415 : Doc := ⟨2005011415, 2005011415, "Royal decree", "2005-10-20", true, false, false,
+def d2003036095 : Doc := ⟨2003036095, 2003036095, "Flanders government order", "2003-10-17", false, false, false,
   .leaf⟩
 
-def d2005011416 : Doc := ⟨2005011416, 2005011416, "Royal decree", "2005-10-05", true, false, false,
-  .leaf⟩
+def d2003036096 : Doc := ⟨2003036096, 2003036096, "Flanders government order", "2003-10-03", false, true, false,
+  .node (.node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "1/1", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "2", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "3", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 10, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 12, 0, true, [], 0⟩ .leaf))) ⟨"article", "12", 13, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "13", 14, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 15, 0, true, [], 0⟩ .leaf) ⟨"article", "15", 16, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "16", 17, 0, true, [], 0⟩ .leaf) ⟨"article", "17", 18, 0, true, [], 0⟩ .leaf)) ⟨"article", "18", 19, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "19", 20, 0, true, [], 0⟩ .leaf) ⟨"article", "20", 21, 0, true, [], 0⟩ .leaf) ⟨"article", "21", 22, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "22", 23, 0, true, [], 0⟩ .leaf) ⟨"article", "23", 24, 0, true, [], 0⟩ .leaf)))) ⟨"article", "24", 25, 0, true, [], 0⟩ (.node (.node (.node (.node (.node .leaf ⟨"article", "25", 26, 0, true, [], 0⟩ .leaf) ⟨"article", "26", 27, 0, true, [], 0⟩ .leaf) ⟨"article", "27", 28, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "28", 29, 0, true, [], 0⟩ .leaf) ⟨"article", "29", 30, 0, true, [], 0⟩ .leaf)) ⟨"article", "30", 31, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "31", 32, 0, true, [], 0⟩ .leaf) ⟨"article", "32", 33, 0, true, [], 0⟩ .leaf) ⟨"article", "33", 34, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "34", 35, 0, true, [], 0⟩ .leaf) ⟨"article", "35", 36, 0, true, [], 0⟩ .leaf))) ⟨"article", "36", 37, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "37", 38, 0, true, [], 0⟩ .leaf) ⟨"article", "38", 39, 0, true, [], 0⟩ .leaf) ⟨"article", "39", 40, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "N1", 41, 0, true, [], 0⟩ .leaf) ⟨"article", "N2", 42, 0, true, [], 0⟩ .leaf)) ⟨"article", "N3", 43, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "N4", 44, 0, true, [], 0⟩ .leaf) ⟨"article", "N5", 45, 0, true, [], 0⟩ .leaf) ⟨"article", "N6", 46, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "N7", 47, 0, true, [], 0⟩ .leaf) ⟨"article", "N8", 48, 0, true, [], 0⟩ .leaf))))⟩
 
-def d2005011443 : Doc := ⟨2005011443, 2005011443, "Royal decree", "2005-10-24", true, false, false,
-  .leaf⟩
+def d2003036100 : Doc := ⟨2003036100, 2003036100, "Flanders ministerial order", "2003-11-05", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005011445 : Doc := ⟨2005011445, 2005011445, "Royal decree", "2005-10-26", true, false, false,
-  .leaf⟩
+def d2003036103 : Doc := ⟨2003036103, 2003036103, "Flanders government order", "2003-10-03", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011449 : Doc := ⟨2005011449, 2005011449, "Royal decree", "2005-10-12", true, false, false,
-  .leaf⟩
+def d2003036109 : Doc := ⟨2003036109, 2003036109, "Flanders ministerial order", "2003-11-17", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011460 : Doc := ⟨2005011460, 2005011460, "Federal ministerial decree", "2005-11-08", true, false, false,
-  .leaf⟩
+def d2003036110 : Doc := ⟨2003036110, 2003036110, "Flanders ministerial order", "2003-11-19", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011461 : Doc := ⟨2005011461, 2005011461, "Royal decree", "2005-11-10", true, false, false,
-  .leaf⟩
+def d2003036115 : Doc := ⟨2003036115, 2003036115, "Brussels order", "2003-07-17", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011463 : Doc := ⟨2005011463, 2005011463, "Royal decree", "2005-11-10", true, false, false,
-  .leaf⟩
+def d2003036116 : Doc := ⟨2003036116, 2003036116, "Brussels order", "2003-09-18", false, true, false,
+  .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011465 : Doc := ⟨2005011465, 2005011465, "Federal ministerial decree", "2005-11-14", true, false, false,
-  .leaf⟩
+def d2003036122 : Doc := ⟨2003036122, 2003036122, "Flanders government order", "2003-11-14", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011468 : Doc := ⟨2005011468, 2005011468, "Royal decree", "2005-11-18", true, false, false,
-  .leaf⟩
+def d2003036141 : Doc := ⟨2003036141, 2003036141, "Flanders government order", "2003-10-10", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf))) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf) ⟨"article", "16", 16, 0, true, [], 0⟩ (.node .leaf ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf)) ⟨"article", "18", 18, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "19", 19, 0, true, [], 0⟩ .leaf) ⟨"article", "20", 20, 0, true, [], 0⟩ .leaf)) ⟨"article", "21", 21, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "22", 22, 0, true, [], 0⟩ .leaf) ⟨"article", "23", 23, 0, true, [], 0⟩ (.node .leaf ⟨"article", "24", 24, 0, true, [], 0⟩ .leaf)) ⟨"article", "25", 25, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "26", 26, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 27, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005011472 : Doc := ⟨2005011472, 2005011472, "Royal decree", "2005-11-10", true, false, false,
+def d2003036143 : Doc := ⟨2003036143, 2003036143, "Flanders government order", "2003-10-10", false, false, false,
   .leaf⟩
 
-def d2005011495 : Doc := ⟨2005011495, 2005011495, "Royal decree", "2005-12-06", true, false, false,
+def d2003036145 : Doc := ⟨2003036145, 2003036145, "Flanders government order", "2003-10-24", false, false, false,
   .leaf⟩
 
-def d2005011496 : Doc := ⟨2005011496, 2005011496, "Royal decree", "2005-12-06", true, false, false,
+def d2003036146 : Doc := ⟨2003036146, 2003036146, "Flanders government order", "2003-10-03", false, false, false,
   .leaf⟩
 
-def d2005011498 : Doc := ⟨2005011498, 2005011498, "Federal ministerial decree", "2005-12-06", true, false, false,
-  .leaf⟩
+def d2003036158 : Doc := ⟨2003036158, 2003036158, "Flanders government order", "2003-10-17", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011504 : Doc := ⟨2005011504, 2005011504, "Federal ministerial decree", "2005-11-30", true, false, false,
+def d2003036161 : Doc := ⟨2003036161, 2003036161, "Flanders decree", "2003-11-21", false, false, false,
   .leaf⟩
 
-def d2005011506 : Doc := ⟨2005011506, 2005011506, "Federal ministerial decree", "2005-12-12", true, false, false,
-  .leaf⟩
+def d2003036162 : Doc := ⟨2003036162, 2003036162, "Flanders ministerial order", "2003-11-21", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011507 : Doc := ⟨2005011507, 2005011507, "Royal decree", "2003-09-07", true, false, false,
-  .leaf⟩
+def d2003036163 : Doc := ⟨2003036163, 2003036163, "Flanders ministerial order", "2003-11-03", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011509 : Doc := ⟨2005011509, 2005011509, "Royal decree", "2005-12-21", true, false, false,
-  .leaf⟩
+def d2003036164 : Doc := ⟨2003036164, 2003036164, "Flanders ministerial order", "2003-11-21", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011510 : Doc := ⟨2005011510, 2005011510, "Royal decree", "2005-12-08", true, false, false,
-  .leaf⟩
+def d2003036165 : Doc := ⟨2003036165, 2003036165, "Flanders ministerial order", "2003-12-01", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011516 : Doc := ⟨2005011516, 2005011516, "Royal decree", "2005-12-13", true, false, false,
-  .leaf⟩
+def d2003036166 : Doc := ⟨2003036166, 2003036166, "Flanders ministerial order", "2003-12-01", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011517 : Doc := ⟨2005011517, 2005011517, "Royal decree", "2005-12-13", true, false, false,
-  .leaf⟩
+def d2003036177 : Doc := ⟨2003036177, 2003036177, "Flanders government order", "2003-10-24", false, true, false,
+  .node (.node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "2/1", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 8, 0, true, [], 0⟩ .leaf))) ⟨"article", "8", 9, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "9", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 12, 0, true, [], 0⟩ (.node .leaf ⟨"article", "12", 13, 0, true, [], 0⟩ .leaf)) ⟨"article", "13", 14, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "14", 15, 0, true, [], 0⟩ .leaf) ⟨"article", "15", 16, 0, true, [], 0⟩ (.node .leaf ⟨"article", "16", 17, 0, true, [], 0⟩ .leaf)))) ⟨"article", "17", 18, 0, true, [], 0⟩ (.node (.node (.node (.node (.node .leaf ⟨"article", "18", 19, 0, true, [], 0⟩ .leaf) ⟨"article", "19", 20, 0, true, [], 0⟩ .leaf) ⟨"article", "20", 21, 0, true, [], 0⟩ (.node .leaf ⟨"article", "21", 22, 0, true, [], 0⟩ .leaf)) ⟨"article", "22", 23, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "23", 24, 0, true, [], 0⟩ .leaf) ⟨"article", "24", 25, 0, true, [], 0⟩ (.node .leaf ⟨"article", "25", 26, 0, true, [], 0⟩ .leaf))) ⟨"article", "26", 27, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "27", 28, 0, true, [], 0⟩ .leaf) ⟨"article", "28", 29, 0, true, [], 0⟩ (.node .leaf ⟨"article", "29", 30, 0, true, [], 0⟩ .leaf)) ⟨"article", "N1", 31, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "N2", 32, 0, true, [], 0⟩ .leaf) ⟨"article", "N3", 33, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N4", 34, 0, true, [], 0⟩ .leaf))))⟩
 
-def d2005011521 : Doc := ⟨2005011521, 2005011521, "Royal decree", "2005-12-15", true, false, false,
+def d2003036189 : Doc := ⟨2003036189, 2003036189, "Flanders ministerial order", "2003-12-04", false, false, false,
   .leaf⟩
 
-def d2005011523 : Doc := ⟨2005011523, 2005011523, "Royal decree", "2005-12-21", true, false, false,
-  .leaf⟩
+def d2003036193 : Doc := ⟨2003036193, 2003036193, "Flanders ministerial order", "2003-12-03", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005011524 : Doc := ⟨2005011524, 2005011524, "Federal ministerial decree", "2005-12-20", true, false, false,
-  .leaf⟩
+def d2003036198 : Doc := ⟨2003036198, 2003036198, "Flanders government order", "2003-10-17", false, true, false,
+  .node (.node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ (.node .leaf ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf)) ⟨"article", "15", 15, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "16", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "17", 17, 0, true, [], 0⟩ (.node .leaf ⟨"article", "18", 18, 0, true, [], 0⟩ .leaf)))) ⟨"article", "19", 19, 0, true, [], 0⟩ (.node (.node (.node (.node (.node .leaf ⟨"article", "20", 20, 0, true, [], 0⟩ .leaf) ⟨"article", "21", 21, 0, true, [], 0⟩ .leaf) ⟨"article", "22", 22, 0, true, [], 0⟩ (.node .leaf ⟨"article", "23", 23, 0, true, [], 0⟩ .leaf)) ⟨"article", "24", 24, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "25", 25, 0, true, [], 0⟩ .leaf) ⟨"article", "26", 26, 0, true, [], 0⟩ (.node .leaf ⟨"article", "27", 27, 0, true, [], 0⟩ .leaf))) ⟨"article", "28", 28, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "29", 29, 0, true, [], 0⟩ .leaf) ⟨"article", "30", 30, 0, true, [], 0⟩ .leaf) ⟨"article", "31", 31, 0, true, [], 0⟩ (.node .leaf ⟨"article", "32", 32, 0, true, [], 0⟩ .leaf)) ⟨"article", "33", 33, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "34", 34, 0, true, [], 0⟩ .leaf) ⟨"article", "35", 35, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 36, 0, true, [], 0⟩ .leaf))))⟩
 
-def d2005011526 : Doc := ⟨2005011526, 2005011526, "Royal decree", "2005-12-06", true, false, false,
-  .leaf⟩
+def d2003036201 : Doc := ⟨2003036201, 2003036201, "Flanders government order", "2003-01-24", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011527 : Doc := ⟨2005011527, 2005011527, "Royal decree", "2005-12-22", true, false, false,
-  .leaf⟩
+def d2003036202 : Doc := ⟨2003036202, 2003036202, "Flanders government order", "2003-11-28", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005011528 : Doc := ⟨2005011528, 2005011528, "Royal decree", "2005-12-22", true, false, false,
-  .leaf⟩
+def d2003036203 : Doc := ⟨2003036203, 2003036203, "Flanders government order", "2003-11-14", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf)) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf) ⟨"article", "16", 16, 0, true, [], 0⟩ (.node .leaf ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005012003 : Doc := ⟨2005012003, 2005012003, "Federal ministerial decree", "2005-01-04", true, false, false,
-  .leaf⟩
+def d2003036204 : Doc := ⟨2003036204, 2003036204, "Flanders government order", "2003-11-28", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012015 : Doc := ⟨2005012015, 2005012015, "Royal decree", "2005-04-07", true, false, false,
-  .leaf⟩
+def d2003036208 : Doc := ⟨2003036208, 2003036208, "Flanders ministerial order", "2003-11-28", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "5bis", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 10, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 12, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012021 : Doc := ⟨2005012021, 2005012021, "Royal decree", "2005-04-07", true, false, false,
-  .leaf⟩
+def d2003036209 : Doc := ⟨2003036209, 2003036209, "Flanders ministerial order", "2003-11-28", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf)) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf) ⟨"article", "16", 16, 0, true, [], 0⟩ (.node .leaf ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005012022 : Doc := ⟨2005012022, 2005012022, "Federal ministerial decree", "2005-02-03", true, false, false,
-  .leaf⟩
+def d2003036210 : Doc := ⟨2003036210, 2003036210, "Flanders ministerial order", "2003-11-28", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "2bis", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012027 : Doc := ⟨2005012027, 2005012027, "Royal decree", "2005-02-13", true, false, false,
-  .leaf⟩
+def d2003036220 : Doc := ⟨2003036220, 2003036220, "Flanders government order", "2003-11-28", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012113 : Doc := ⟨2005012113, 2005012113, "Royal decree", "2005-05-22", true, false, false,
-  .leaf⟩
+def d2003036221 : Doc := ⟨2003036221, 2003036221, "Flanders government order", "2003-11-28", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012125 : Doc := ⟨2005012125, 2005012125, "Royal decree", "2005-06-21", true, false, false,
+def d2003036222 : Doc := ⟨2003036222, 2003036222, "Flanders ministerial order", "2003-11-25", false, false, false,
   .leaf⟩
 
-def d2005012127 : Doc := ⟨2005012127, 2005012127, "Royal decree", "2005-07-03", true, false, false,
+def d2003036223 : Doc := ⟨2003036223, 2003036223, "Flanders ministerial order", "2003-11-25", false, false, false,
   .leaf⟩
 
-def d2005012129 : Doc := ⟨2005012129, 2005012129, "Federal ministerial decree", "2005-06-23", true, false, false,
-  .leaf⟩
+def d2003036224 : Doc := ⟨2003036224, 2003036224, "Flanders ministerial order", "2003-11-28", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012150 : Doc := ⟨2005012150, 2005012150, "Royal decree", "2005-06-13", true, false, false,
-  .leaf⟩
+def d2003036225 : Doc := ⟨2003036225, 2003036225, "Flanders ministerial order", "2003-11-28", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012153 : Doc := ⟨2005012153, 2005012153, "Royal decree", "2005-07-04", true, false, false,
-  .leaf⟩
+def d2003036226 : Doc := ⟨2003036226, 2003036226, "Flanders ministerial order", "2003-11-28", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "N1", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N2", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012161 : Doc := ⟨2005012161, 2005012161, "Royal decree", "2005-07-15", true, false, false,
-  .leaf⟩
+def d2003036230 : Doc := ⟨2003036230, 2003036230, "Flanders government order", "2003-10-24", false, true, false,
+  .node (.node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf)) ⟨"article", "13", 13, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf) ⟨"article", "15", 15, 0, true, [], 0⟩ (.node .leaf ⟨"article", "16", 16, 0, true, [], 0⟩ .leaf)))) ⟨"article", "17", 17, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "18", 18, 0, true, [], 0⟩ .leaf) ⟨"article", "19", 19, 0, true, [], 0⟩ (.node .leaf ⟨"article", "20", 20, 0, true, [], 0⟩ .leaf)) ⟨"article", "21", 21, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "22", 22, 0, true, [], 0⟩ .leaf) ⟨"article", "23", 23, 0, true, [], 0⟩ (.node .leaf ⟨"article", "24", 24, 0, true, [], 0⟩ .leaf))) ⟨"article", "25", 25, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "26", 26, 0, true, [], 0⟩ .leaf) ⟨"article", "27", 27, 0, true, [], 0⟩ (.node .leaf ⟨"article", "28", 28, 0, true, [], 0⟩ .leaf)) ⟨"article", "29", 29, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "30", 30, 0, true, [], 0⟩ .leaf) ⟨"article", "31", 31, 0, true, [], 0⟩ (.node .leaf ⟨"article", "32", 32, 0, true, [], 0⟩ .leaf))))⟩
 
-def d2005012162 : Doc := ⟨2005012162, 2005012162, "Royal decree", "2005-07-15", true, false, false,
+def d2003036231 : Doc := ⟨2003036231, 2003036231, "Ministerial order, issuer unclassified", "2003-12-11", false, false, false,
   .leaf⟩
 
-def d2005012195 : Doc := ⟨2005012195, 2005012195, "Royal decree", "2005-07-15", true, false, false,
+def d2003036237 : Doc := ⟨2003036237, 2003036237, "Flanders government order", "2003-11-14", false, false, false,
   .leaf⟩
 
-def d2005012196 : Doc := ⟨2005012196, 2005012196, "Royal decree", "2005-07-15", true, false, false,
+def d2003036238 : Doc := ⟨2003036238, 2003036238, "Flanders government order", "2003-11-14", false, false, false,
   .leaf⟩
 
-def d2005012197 : Doc := ⟨2005012197, 2005012197, "Royal decree", "2005-08-24", true, false, false,
-  .leaf⟩
+def d2003036241 : Doc := ⟨2003036241, 2003036241, "Flanders government order", "2003-12-05", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012198 : Doc := ⟨2005012198, 2005012198, "Royal decree", "2005-08-24", true, false, false,
+def d2003036247 : Doc := ⟨2003036247, 2003036247, "Flanders ministerial order", "2003-12-17", false, false, false,
   .leaf⟩
 
-def d2005012199 : Doc := ⟨2005012199, 2005012199, "Royal decree", "2005-08-10", true, false, false,
-  .leaf⟩
+def d2003036255 : Doc := ⟨2003036255, 2003036255, "Flanders order", "2003-12-08", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012200 : Doc := ⟨2005012200, 2005012200, "Royal decree", "2005-08-10", true, false, false,
+def d2003036257 : Doc := ⟨2003036257, 2003036257, "Flanders ministerial order", "2003-12-17", false, false, false,
   .leaf⟩
 
-def d2005012201 : Doc := ⟨2005012201, 2005012201, "Royal decree", "2005-08-10", true, false, false,
-  .leaf⟩
+def d2003036261 : Doc := ⟨2003036261, 2003036261, "Flanders government order", "2003-09-26", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf)) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012202 : Doc := ⟨2005012202, 2005012202, "Royal decree", "2005-08-10", true, false, false,
-  .leaf⟩
+def d2003036269 : Doc := ⟨2003036269, 2003036269, "Flanders ministerial order", "2003-12-16", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005012203 : Doc := ⟨2005012203, 2005012203, "Royal decree", "2005-08-10", true, false, false,
-  .leaf⟩
+def d2003036270 : Doc := ⟨2003036270, 2003036270, "Flanders government order", "2003-11-28", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf)) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005012204 : Doc := ⟨2005012204, 2005012204, "Royal decree", "2005-08-10", true, false, false,
-  .leaf⟩
+def d2003036272 : Doc := ⟨2003036272, 2003036272, "Flanders government order", "2003-11-21", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012205 : Doc := ⟨2005012205, 2005012205, "Royal decree", "2005-08-10", true, false, false,
-  .leaf⟩
+def d2003036276 : Doc := ⟨2003036276, 2003036276, "Flanders government order", "2003-11-14", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012206 : Doc := ⟨2005012206, 2005012206, "Royal decree", "2005-08-10", true, false, false,
+def d2003036277 : Doc := ⟨2003036277, 2003036277, "Flanders government order", "2003-11-14", false, false, false,
   .leaf⟩
 
-def d2005012207 : Doc := ⟨2005012207, 2005012207, "Royal decree", "2005-08-10", true, false, false,
-  .leaf⟩
+def d2003036278 : Doc := ⟨2003036278, 2003036278, "Flanders government order", "2003-10-17", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012305 : Doc := ⟨2005012305, 2005012305, "Royal decree", "2005-08-31", true, false, false,
-  .leaf⟩
+def d2003036629 : Doc := ⟨2003036629, 2003036629, "Flanders government order", "2002-12-13", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012350 : Doc := ⟨2005012350, 2005012350, "Royal decree", "2005-07-18", true, false, false,
-  .leaf⟩
+def d2003092950 : Doc := ⟨2003092950, 2003092950, "Ministerial order, issuer unclassified", "2003-09-29", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005012367 : Doc := ⟨2005012367, 2005012367, "Royal decree", "2005-07-20", true, false, false,
-  .leaf⟩
+def d2003110750 : Doc := ⟨2003110750, 2003110750, "Flanders government order", "2003-11-07", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012368 : Doc := ⟨2005012368, 2005012368, "Royal decree", "2005-07-20", true, false, false,
-  .leaf⟩
+def d2003111450 : Doc := ⟨2003111450, 2003111450, "Flanders government order", "2003-11-14", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012369 : Doc := ⟨2005012369, 2005012369, "Royal decree", "2005-07-20", true, false, false,
-  .leaf⟩
+def d2003111451 : Doc := ⟨2003111451, 2003111451, "Flanders government order", "2003-11-14", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012370 : Doc := ⟨2005012370, 2005012370, "Royal decree", "2005-07-20", true, false, false,
-  .leaf⟩
+def d2003112650 : Doc := ⟨2003112650, 2003112650, "French Community government order", "2003-11-26", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012371 : Doc := ⟨2005012371, 2005012371, "Royal decree", "2005-07-20", true, false, false,
-  .leaf⟩
+def d2003112850 : Doc := ⟨2003112850, 2003112850, "Flanders government order", "2003-11-28", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012403 : Doc := ⟨2005012403, 2005012403, "Royal decree", "2005-07-08", true, false, false,
-  .leaf⟩
+def d2003112851 : Doc := ⟨2003112851, 2003112851, "Flanders government order", "2003-11-28", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012404 : Doc := ⟨2005012404, 2005012404, "Royal decree", "2005-07-08", true, false, false,
-  .leaf⟩
+def d2003120450 : Doc := ⟨2003120450, 2003120450, "French Community government order", "2003-12-04", false, true, false,
+  .node (.node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005012413 : Doc := ⟨2005012413, 2005012413, "Royal decree", "2005-09-01", true, false, false,
-  .leaf⟩
+def d2003121250 : Doc := ⟨2003121250, 2003121250, "Flanders government order", "2003-12-12", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012415 : Doc := ⟨2005012415, 2005012415, "Royal decree", "2005-08-31", true, false, false,
-  .leaf⟩
+def d2003121550 : Doc := ⟨2003121550, 2003121550, "Royal decree", "2003-12-15", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012417 : Doc := ⟨2005012417, 2005012417, "Royal decree", "2005-09-17", true, false, false,
-  .leaf⟩
+def d2003121551 : Doc := ⟨2003121551, 2003121551, "Ministerial order, issuer unclassified", "2003-12-15", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005012420 : Doc := ⟨2005012420, 2005012420, "Royal decree", "2005-08-31", true, false, false,
-  .leaf⟩
+def d2003121650 : Doc := ⟨2003121650, 2003121650, "Royal decree", "2003-12-16", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012421 : Doc := ⟨2005012421, 2005012421, "Royal decree", "2005-08-31", true, false, false,
-  .leaf⟩
+def d2003121651 : Doc := ⟨2003121651, 2003121651, "Royal decree", "2003-12-16", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012426 : Doc := ⟨2005012426, 2005012426, "Royal decree", "2005-09-17", true, false, false,
-  .leaf⟩
+def d2003121850 : Doc := ⟨2003121850, 2003121850, "Brussels government order", "2003-12-18", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012446 : Doc := ⟨2005012446, 2005012446, "Royal decree", "2005-08-10", true, false, false,
+def d2003121950 : Doc := ⟨2003121950, 2003121950, "Ministerial order, issuer unclassified", "2003-12-19", false, false, false,
   .leaf⟩
 
-def d2005012449 : Doc := ⟨2005012449, 2005012449, "Royal decree", "2005-09-17", true, false, false,
-  .leaf⟩
+def d2003122350 : Doc := ⟨2003122350, 2003122350, "Royal decree", "2003-12-23", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012459 : Doc := ⟨2005012459, 2005012459, "Royal decree", "2005-08-24", true, false, false,
+def d2003200026 : Doc := ⟨2003200026, 2003200026, "Wallonia ministerial order", "2002-07-10", false, false, false,
   .leaf⟩
 
-def d2005012460 : Doc := ⟨2005012460, 2005012460, "Royal decree", "2005-09-23", true, false, false,
-  .leaf⟩
+def d2003200027 : Doc := ⟨2003200027, 2003200027, "Wallonia government order", "2002-12-19", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012464 : Doc := ⟨2005012464, 2005012464, "Royal decree", "2005-09-23", true, false, false,
+def d2003200039 : Doc := ⟨2003200039, 2003200039, "Wallonia government order", "2002-12-19", false, false, false,
   .leaf⟩
 
-def d2005012465 : Doc := ⟨2005012465, 2005012465, "Royal decree", "2005-09-23", true, false, false,
+def d2003200043 : Doc := ⟨2003200043, 2003200043, "Wallonia ministerial order", "2002-12-23", false, false, false,
   .leaf⟩
 
-def d2005012472 : Doc := ⟨2005012472, 2005012472, "Royal decree", "2005-10-10", true, false, false,
-  .leaf⟩
+def d2003200065 : Doc := ⟨2003200065, 2003200065, "Royal decree", "2003-02-28", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012474 : Doc := ⟨2005012474, 2005012474, "Federal ministerial decree", "2005-09-08", true, false, false,
-  .leaf⟩
+def d2003200066 : Doc := ⟨2003200066, 2003200066, "Royal decree", "2003-02-28", true, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012477 : Doc := ⟨2005012477, 2005012477, "Royal decree", "2005-09-30", true, false, false,
-  .leaf⟩
+def d2003200068 : Doc := ⟨2003200068, 2003200068, "Royal decree", "2003-02-28", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012494 : Doc := ⟨2005012494, 2005012494, "Royal decree", "2005-11-10", true, false, false,
-  .leaf⟩
+def d2003200069 : Doc := ⟨2003200069, 2003200069, "Royal decree", "2003-02-10", true, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012500 : Doc := ⟨2005012500, 2005012500, "Royal decree", "2005-10-14", true, false, false,
-  .leaf⟩
+def d2003200070 : Doc := ⟨2003200070, 2003200070, "Federal ministerial decree", "2003-02-06", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012527 : Doc := ⟨2005012527, 2005012527, "Royal decree", "2005-12-09", true, false, false,
-  .leaf⟩
+def d2003200071 : Doc := ⟨2003200071, 2003200071, "Royal decree", "2003-02-06", true, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012533 : Doc := ⟨2005012533, 2005012533, "Royal decree", "2005-12-06", true, false, false,
-  .leaf⟩
+def d2003200072 : Doc := ⟨2003200072, 2003200072, "Royal decree", "2003-02-06", true, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012652 : Doc := ⟨2005012652, 2005012652, "Royal decree", "2005-12-19", true, false, false,
-  .leaf⟩
+def d2003200078 : Doc := ⟨2003200078, 2003200078, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012655 : Doc := ⟨2005012655, 2005012655, "Royal decree", "2006-01-16", true, false, false,
-  .leaf⟩
+def d2003200079 : Doc := ⟨2003200079, 2003200079, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012678 : Doc := ⟨2005012678, 2005012678, "Federal ministerial decree", "2005-07-20", true, false, false,
-  .leaf⟩
+def d2003200085 : Doc := ⟨2003200085, 2003200085, "Royal decree", "2003-02-10", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012679 : Doc := ⟨2005012679, 2005012679, "Royal decree", "2005-12-16", true, false, false,
-  .leaf⟩
+def d2003200088 : Doc := ⟨2003200088, 2003200088, "Royal decree", "2003-02-25", true, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005012718 : Doc := ⟨2005012718, 2005012718, "Royal decree", "2006-01-18", true, false, false,
+def d2003200089 : Doc := ⟨2003200089, 2003200089, "Wallonia government order", "2003-01-09", false, false, false,
   .leaf⟩
 
-def d2005012719 : Doc := ⟨2005012719, 2005012719, "Royal decree", "2006-01-23", true, false, false,
-  .leaf⟩
+def d2003200112 : Doc := ⟨2003200112, 2003200112, "Royal decree", "2003-02-19", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012753 : Doc := ⟨2005012753, 2005012753, "Royal decree", "2006-01-16", true, false, false,
+def d2003200117 : Doc := ⟨2003200117, 2003200117, "Wallonia ministerial order", "2003-01-21", false, false, false,
   .leaf⟩
 
-def d2005012754 : Doc := ⟨2005012754, 2005012754, "Royal decree", "2006-01-16", true, false, false,
-  .leaf⟩
+def d2003200132 : Doc := ⟨2003200132, 2003200132, "Royal decree", "2003-02-11", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012756 : Doc := ⟨2005012756, 2005012756, "Federal ministerial decree", "2005-12-22", true, false, false,
-  .leaf⟩
+def d2003200134 : Doc := ⟨2003200134, 2003200134, "Royal decree", "2003-02-24", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012757 : Doc := ⟨2005012757, 2005012757, "Royal decree", "2005-12-22", true, false, false,
-  .leaf⟩
+def d2003200144 : Doc := ⟨2003200144, 2003200144, "Flanders government order", "2002-12-06", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005012760 : Doc := ⟨2005012760, 2005012760, "Federal ministerial decree", "2006-01-11", true, false, false,
+def d2003200167 : Doc := ⟨2003200167, 2003200167, "Royal decree", "2003-02-25", true, false, false,
   .leaf⟩
 
-def d2005012770 : Doc := ⟨2005012770, 2005012770, "Royal decree", "2006-01-16", true, false, false,
+def d2003200168 : Doc := ⟨2003200168, 2003200168, "Royal decree", "2003-02-25", true, false, false,
   .leaf⟩
 
-def d2005012794 : Doc := ⟨2005012794, 2005012794, "Federal ministerial decree", "2006-01-13", true, false, false,
+def d2003200169 : Doc := ⟨2003200169, 2003200169, "Royal decree", "2003-02-25", true, false, false,
   .leaf⟩
 
-def d2005012817 : Doc := ⟨2005012817, 2005012817, "Royal decree", "2006-03-05", true, false, false,
+def d2003200170 : Doc := ⟨2003200170, 2003200170, "Royal decree", "2003-02-28", true, false, false,
   .leaf⟩
 
-def d2005014000 : Doc := ⟨2005014000, 2005014000, "Royal decree", "2005-12-03", true, false, false,
+def d2003200171 : Doc := ⟨2003200171, 2003200171, "Royal decree", "2003-02-28", true, false, false,
   .leaf⟩
 
-def d2005014001 : Doc := ⟨2005014001, 2005014001, "Royal decree", "2005-01-11", true, false, false,
+def d2003200172 : Doc := ⟨2003200172, 2003200172, "Royal decree", "2003-02-28", true, false, false,
   .leaf⟩
 
-def d2005014004 : Doc := ⟨2005014004, 2005014004, "Royal decree", "2005-01-12", true, false, false,
+def d2003200173 : Doc := ⟨2003200173, 2003200173, "Royal decree", "2003-02-28", true, false, false,
   .leaf⟩
 
-def d2005014008 : Doc := ⟨2005014008, 2005014008, "Royal decree", "2005-02-22", true, false, false,
+def d2003200174 : Doc := ⟨2003200174, 2003200174, "Royal decree", "2003-02-28", true, false, false,
   .leaf⟩
 
-def d2005014009 : Doc := ⟨2005014009, 2005014009, "Royal decree", "2005-01-09", true, false, false,
+def d2003200175 : Doc := ⟨2003200175, 2003200175, "Royal decree", "2003-02-28", true, false, false,
   .leaf⟩
 
-def d2005014016 : Doc := ⟨2005014016, 2005014016, "Federal ministerial decree", "2005-01-17", true, false, false,
+def d2003200176 : Doc := ⟨2003200176, 2003200176, "Royal decree", "2003-02-25", true, false, false,
   .leaf⟩
 
-def d2005014018 : Doc := ⟨2005014018, 2005014018, "Royal decree", "2005-02-23", true, false, false,
+def d2003200178 : Doc := ⟨2003200178, 2003200178, "Royal decree", "2003-02-25", true, false, false,
   .leaf⟩
 
-def d2005014021 : Doc := ⟨2005014021, 2005014021, "Royal decree", "2005-01-28", true, false, false,
+def d2003200179 : Doc := ⟨2003200179, 2003200179, "Royal decree", "2003-02-25", true, false, false,
   .leaf⟩
 
-def d2005014022 : Doc := ⟨2005014022, 2005014022, "Federal ministerial decree", "2005-01-28", true, false, false,
-  .leaf⟩
+def d2003200185 : Doc := ⟨2003200185, 2003200185, "Wallonia government order", "2003-01-23", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014024 : Doc := ⟨2005014024, 2005014024, "Royal decree", "2005-01-19", true, false, false,
-  .leaf⟩
+def d2003200186 : Doc := ⟨2003200186, 2003200186, "Wallonia government order", "2003-01-23", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014028 : Doc := ⟨2005014028, 2005014028, "Royal decree", "2005-01-21", true, false, false,
-  .leaf⟩
+def d2003200189 : Doc := ⟨2003200189, 2003200189, "Flanders government order", "2002-12-13", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014036 : Doc := ⟨2005014036, 2005014036, "Federal ministerial decree", "2005-02-14", true, false, false,
-  .leaf⟩
+def d2003200198 : Doc := ⟨2003200198, 2003200198, "Flanders government order", "2003-01-31", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014037 : Doc := ⟨2005014037, 2005014037, "Royal decree", "2005-02-13", true, false, false,
-  .leaf⟩
+def d2003200199 : Doc := ⟨2003200199, 2003200199, "Flanders ministerial order", "2003-02-10", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005014040 : Doc := ⟨2005014040, 2005014040, "Federal ministerial decree", "2005-02-14", true, false, false,
-  .leaf⟩
+def d2003200204 : Doc := ⟨2003200204, 2003200204, "Royal decree", "2003-02-28", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014041 : Doc := ⟨2005014041, 2005014041, "Federal ministerial decree", "2005-02-14", true, false, false,
+def d2003200212 : Doc := ⟨2003200212, 2003200212, "Royal decree", "2003-02-27", true, false, false,
   .leaf⟩
 
-def d2005014042 : Doc := ⟨2005014042, 2005014042, "Royal decree", "2005-02-13", true, false, false,
+def d2003200213 : Doc := ⟨2003200213, 2003200213, "Royal decree", "2003-02-27", true, false, false,
   .leaf⟩
 
-def d2005014045 : Doc := ⟨2005014045, 2005014045, "Royal decree", "2005-01-21", true, false, false,
+def d2003200216 : Doc := ⟨2003200216, 2003200216, "Royal decree", "2003-02-28", true, false, false,
   .leaf⟩
 
-def d2005014046 : Doc := ⟨2005014046, 2005014046, "Order", "2005-02-13", false, false, false,
+def d2003200217 : Doc := ⟨2003200217, 2003200217, "Royal decree", "2003-02-28", true, false, false,
   .leaf⟩
 
-def d2005014047 : Doc := ⟨2005014047, 2005014047, "Federal ministerial decree", "2004-12-28", true, false, false,
+def d2003200218 : Doc := ⟨2003200218, 2003200218, "Royal decree", "2003-02-28", true, false, false,
   .leaf⟩
 
-def d2005014048 : Doc := ⟨2005014048, 2005014048, "Royal decree", "2005-02-23", true, false, false,
+def d2003200219 : Doc := ⟨2003200219, 2003200219, "Royal decree", "2003-02-27", true, false, false,
   .leaf⟩
 
-def d2005014050 : Doc := ⟨2005014050, 2005014050, "Order", "2005-02-24", false, false, false,
+def d2003200220 : Doc := ⟨2003200220, 2003200220, "Royal decree", "2003-02-28", true, false, false,
   .leaf⟩
 
-def d2005014054 : Doc := ⟨2005014054, 2005014054, "Royal decree", "2005-02-15", true, false, false,
+def d2003200221 : Doc := ⟨2003200221, 2003200221, "Royal decree", "2003-02-27", true, false, false,
   .leaf⟩
 
-def d2005014055 : Doc := ⟨2005014055, 2005014055, "Royal decree", "2005-02-15", true, false, false,
+def d2003200222 : Doc := ⟨2003200222, 2003200222, "Royal decree", "2003-02-27", true, false, false,
   .leaf⟩
 
-def d2005014057 : Doc := ⟨2005014057, 2005014057, "Royal decree", "2005-02-28", true, false, false,
+def d2003200223 : Doc := ⟨2003200223, 2003200223, "Royal decree", "2003-02-28", true, false, false,
   .leaf⟩
 
-def d2005014058 : Doc := ⟨2005014058, 2005014058, "Royal decree", "2005-02-28", true, false, false,
+def d2003200224 : Doc := ⟨2003200224, 2003200224, "Royal decree", "2003-02-28", true, false, false,
   .leaf⟩
 
-def d2005014059 : Doc := ⟨2005014059, 2005014059, "Royal decree", "2005-06-17", true, false, false,
+def d2003200225 : Doc := ⟨2003200225, 2003200225, "Royal decree", "2003-02-28", true, false, false,
   .leaf⟩
 
-def d2005014062 : Doc := ⟨2005014062, 2005014062, "Royal decree", "2005-03-01", true, false, false,
+def d2003200231 : Doc := ⟨2003200231, 2003200231, "Wallonia government order", "2003-02-13", false, false, false,
   .leaf⟩
 
-def d2005014065 : Doc := ⟨2005014065, 2005014065, "Order", "2005-03-11", false, false, false,
-  .leaf⟩
+def d2003200232 : Doc := ⟨2003200232, 2003200232, "Wallonia government order", "2003-02-13", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014066 : Doc := ⟨2005014066, 2005014066, "Order", "2005-03-14", false, false, false,
-  .leaf⟩
+def d2003200238 : Doc := ⟨2003200238, 2003200238, "Wallonia government order", "2003-02-13", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014068 : Doc := ⟨2005014068, 2005014068, "Royal decree", "2005-03-10", true, false, false,
+def d2003200242 : Doc := ⟨2003200242, 2003200242, "Wallonia government order", "2002-12-19", false, false, false,
   .leaf⟩
 
-def d2005014070 : Doc := ⟨2005014070, 2005014070, "Federal ministerial decree", "2005-03-21", true, false, false,
+def d2003200244 : Doc := ⟨2003200244, 2003200244, "Wallonia government order", "2002-12-19", false, false, false,
   .leaf⟩
 
-def d2005014071 : Doc := ⟨2005014071, 2005014071, "Royal decree", "2005-04-22", true, false, false,
+def d2003200245 : Doc := ⟨2003200245, 2003200245, "Wallonia government order", "2002-12-19", false, false, false,
   .leaf⟩
 
-def d2005014072 : Doc := ⟨2005014072, 2005014072, "Federal ministerial decree", "2005-04-11", true, false, false,
+def d2003200247 : Doc := ⟨2003200247, 2003200247, "Wallonia government order", "2002-12-19", false, false, false,
   .leaf⟩
 
-def d2005014073 : Doc := ⟨2005014073, 2005014073, "Federal ministerial decree", "2005-04-11", true, false, false,
+def d2003200248 : Doc := ⟨2003200248, 2003200248, "Wallonia government order", "2002-12-19", false, false, false,
   .leaf⟩
 
-def d2005014074 : Doc := ⟨2005014074, 2005014074, "Federal ministerial decree", "2005-04-11", true, false, false,
+def d2003200249 : Doc := ⟨2003200249, 2003200249, "Wallonia government order", "2002-12-19", false, false, false,
   .leaf⟩
 
-def d2005014075 : Doc := ⟨2005014075, 2005014075, "Federal ministerial decree", "2005-04-11", true, false, false,
+def d2003200250 : Doc := ⟨2003200250, 2003200250, "Wallonia government order", "2002-12-19", false, false, false,
   .leaf⟩
 
-def d2005014076 : Doc := ⟨2005014076, 2005014076, "Federal ministerial decree", "2005-04-11", true, false, false,
+def d2003200251 : Doc := ⟨2003200251, 2003200251, "Wallonia government order", "2002-12-19", false, false, false,
   .leaf⟩
 
-def d2005014077 : Doc := ⟨2005014077, 2005014077, "Royal decree", "2005-03-17", true, false, false,
+def d2003200252 : Doc := ⟨2003200252, 2003200252, "Wallonia government order", "2002-12-19", false, false, false,
   .leaf⟩
 
-def d2005014080 : Doc := ⟨2005014080, 2005014080, "Royal decree", "2005-04-07", true, false, false,
+def d2003200253 : Doc := ⟨2003200253, 2003200253, "Wallonia government order", "2002-12-19", false, false, false,
   .leaf⟩
 
-def d2005014081 : Doc := ⟨2005014081, 2005014081, "Royal decree", "2005-04-07", true, false, false,
-  .leaf⟩
+def d2003200254 : Doc := ⟨2003200254, 2003200254, "Wallonia government order", "2003-02-13", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf))) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf) ⟨"article", "16", 16, 0, true, [], 0⟩ (.node .leaf ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf)) ⟨"article", "18", 18, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "19", 19, 0, true, [], 0⟩ .leaf) ⟨"article", "20", 20, 0, true, [], 0⟩ .leaf)) ⟨"article", "21", 21, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "22", 22, 0, true, [], 0⟩ .leaf) ⟨"article", "23", 23, 0, true, [], 0⟩ .leaf) ⟨"article", "24", 24, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "25", 25, 0, true, [], 0⟩ .leaf) ⟨"article", "26", 26, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005014083 : Doc := ⟨2005014083, 2005014083, "Federal ministerial decree", "2005-03-30", true, false, false,
+def d2003200270 : Doc := ⟨2003200270, 2003200270, "Flanders ministerial order", "2003-02-19", false, false, false,
   .leaf⟩
 
-def d2005014084 : Doc := ⟨2005014084, 2005014084, "Federal ministerial decree", "2005-04-19", true, false, false,
-  .leaf⟩
+def d2003200271 : Doc := ⟨2003200271, 2003200271, "Flanders government order", "2002-12-13", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014087 : Doc := ⟨2005014087, 2005014087, "Royal decree", "2005-04-18", true, false, false,
+def d2003200272 : Doc := ⟨2003200272, 2003200272, "Flanders ministerial order", "2003-02-13", false, false, false,
   .leaf⟩
 
-def d2005014088 : Doc := ⟨2005014088, 2005014088, "Royal decree", "2005-04-22", true, false, false,
-  .leaf⟩
+def d2003200273 : Doc := ⟨2003200273, 2003200273, "Flanders government order", "2002-12-13", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014089 : Doc := ⟨2005014089, 2005014089, "Royal decree", "2005-04-22", true, false, false,
-  .leaf⟩
+def d2003200277 : Doc := ⟨2003200277, 2003200277, "Royal decree", "2003-03-09", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005014093 : Doc := ⟨2005014093, 2005014093, "Royal decree", "2005-05-03", true, false, false,
-  .leaf⟩
+def d2003200278 : Doc := ⟨2003200278, 2003200278, "Royal decree", "2003-03-09", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014096 : Doc := ⟨2005014096, 2005014096, "Royal decree", "2005-05-13", true, false, false,
-  .leaf⟩
+def d2003200279 : Doc := ⟨2003200279, 2003200279, "Royal decree", "2003-03-11", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014097 : Doc := ⟨2005014097, 2005014097, "Royal decree", "2005-05-13", true, false, false,
-  .leaf⟩
+def d2003200284 : Doc := ⟨2003200284, 2003200284, "Royal decree", "2003-03-09", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014104 : Doc := ⟨2005014104, 2005014104, "Royal decree", "2005-06-13", true, false, false,
-  .leaf⟩
+def d2003200285 : Doc := ⟨2003200285, 2003200285, "Royal decree", "2003-03-09", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014106 : Doc := ⟨2005014106, 2005014106, "Federal ministerial decree", "2005-05-23", true, false, false,
+def d2003200287 : Doc := ⟨2003200287, 2003200287, "Flanders ministerial order", "2003-02-19", false, false, false,
   .leaf⟩
 
-def d2005014110 : Doc := ⟨2005014110, 2005014110, "Federal ministerial decree", "2005-06-07", true, false, false,
+def d2003200288 : Doc := ⟨2003200288, 2003200288, "Flanders government order", "2003-01-31", false, false, false,
   .leaf⟩
 
-def d2005014111 : Doc := ⟨2005014111, 2005014111, "Royal decree", "2005-06-21", true, false, false,
-  .leaf⟩
+def d2003200289 : Doc := ⟨2003200289, 2003200289, "Wallonia government order", "2003-02-06", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014112 : Doc := ⟨2005014112, 2005014112, "Royal decree", "2005-07-03", true, false, false,
-  .leaf⟩
+def d2003200290 : Doc := ⟨2003200290, 2003200290, "Wallonia ministerial order", "2003-01-29", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005014114 : Doc := ⟨2005014114, 2005014114, "Federal ministerial decree", "2005-07-08", true, false, false,
-  .leaf⟩
+def d2003200292 : Doc := ⟨2003200292, 2003200292, "Wallonia government order", "2003-02-13", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014115 : Doc := ⟨2005014115, 2005014115, "Royal decree", "2005-07-14", true, false, false,
-  .leaf⟩
+def d2003200293 : Doc := ⟨2003200293, 2003200293, "Wallonia government order", "2003-02-06", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005014117 : Doc := ⟨2005014117, 2005014117, "Royal decree", "2005-07-03", true, false, false,
-  .leaf⟩
+def d2003200295 : Doc := ⟨2003200295, 2003200295, "Wallonia government order", "2003-01-23", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014118 : Doc := ⟨2005014118, 2005014118, "Royal decree", "2005-07-05", true, false, false,
-  .leaf⟩
+def d2003200296 : Doc := ⟨2003200296, 2003200296, "Wallonia government order", "2002-12-19", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014119 : Doc := ⟨2005014119, 2005014119, "Royal decree", "2005-07-05", true, false, false,
-  .leaf⟩
+def d2003200297 : Doc := ⟨2003200297, 2003200297, "Wallonia government order", "2002-12-19", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014120 : Doc := ⟨2005014120, 2005014120, "Royal decree", "2005-07-05", true, false, false,
-  .leaf⟩
+def d2003200298 : Doc := ⟨2003200298, 2003200298, "Wallonia government order", "2002-12-19", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014122 : Doc := ⟨2005014122, 2005014122, "Federal ministerial decree", "2005-07-20", true, false, false,
-  .leaf⟩
+def d2003200299 : Doc := ⟨2003200299, 2003200299, "Wallonia government order", "2002-12-19", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014125 : Doc := ⟨2005014125, 2005014125, "Royal decree", "2005-07-20", true, false, false,
-  .leaf⟩
+def d2003200300 : Doc := ⟨2003200300, 2003200300, "Wallonia government order", "2002-12-19", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014126 : Doc := ⟨2005014126, 2005014126, "Federal ministerial decree", "2005-07-20", true, false, false,
-  .leaf⟩
+def d2003200302 : Doc := ⟨2003200302, 2003200302, "Flanders government order", "2002-12-06", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014129 : Doc := ⟨2005014129, 2005014129, "Federal ministerial decree", "2005-07-20", true, false, false,
+def d2003200303 : Doc := ⟨2003200303, 2003200303, "Flanders government order", "2002-12-13", false, false, false,
   .leaf⟩
 
-def d2005014130 : Doc := ⟨2005014130, 2005014130, "Federal ministerial decree", "2005-07-28", true, false, false,
-  .leaf⟩
+def d2003200305 : Doc := ⟨2003200305, 2003200305, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014141 : Doc := ⟨2005014141, 2005014141, "Federal ministerial decree", "2005-07-12", true, false, false,
-  .leaf⟩
+def d2003200306 : Doc := ⟨2003200306, 2003200306, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014147 : Doc := ⟨2005014147, 2005014147, "Royal decree", "2005-08-10", true, false, false,
-  .leaf⟩
+def d2003200307 : Doc := ⟨2003200307, 2003200307, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014153 : Doc := ⟨2005014153, 2005014153, "Royal decree", "2005-08-24", true, false, false,
-  .leaf⟩
+def d2003200308 : Doc := ⟨2003200308, 2003200308, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014154 : Doc := ⟨2005014154, 2005014154, "Royal decree", "2005-08-31", true, false, false,
-  .leaf⟩
+def d2003200309 : Doc := ⟨2003200309, 2003200309, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014155 : Doc := ⟨2005014155, 2005014155, "Royal decree", "2005-08-31", true, false, false,
-  .leaf⟩
+def d2003200310 : Doc := ⟨2003200310, 2003200310, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014156 : Doc := ⟨2005014156, 2005014156, "Royal decree", "2005-09-01", true, false, false,
-  .leaf⟩
+def d2003200311 : Doc := ⟨2003200311, 2003200311, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf)) ⟨"article", "16", 16, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf) ⟨"article", "18", 18, 0, true, [], 0⟩ .leaf) ⟨"article", "19", 19, 0, true, [], 0⟩ (.node .leaf ⟨"article", "20", 20, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005014157 : Doc := ⟨2005014157, 2005014157, "Royal decree", "2005-09-30", true, false, false,
-  .leaf⟩
+def d2003200312 : Doc := ⟨2003200312, 2003200312, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014158 : Doc := ⟨2005014158, 2005014158, "Royal decree", "2005-08-31", true, false, false,
-  .leaf⟩
+def d2003200313 : Doc := ⟨2003200313, 2003200313, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014159 : Doc := ⟨2005014159, 2005014159, "Royal decree", "2005-08-31", true, false, false,
-  .leaf⟩
+def d2003200314 : Doc := ⟨2003200314, 2003200314, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014162 : Doc := ⟨2005014162, 2005014162, "Royal decree", "2005-09-01", true, false, false,
-  .leaf⟩
+def d2003200315 : Doc := ⟨2003200315, 2003200315, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014163 : Doc := ⟨2005014163, 2005014163, "Royal decree", "2005-09-01", true, false, false,
-  .leaf⟩
+def d2003200316 : Doc := ⟨2003200316, 2003200316, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014164 : Doc := ⟨2005014164, 2005014164, "Royal decree", "2005-09-01", true, false, false,
-  .leaf⟩
+def d2003200317 : Doc := ⟨2003200317, 2003200317, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf)) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf)))) ⟨"article", "16", 16, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf) ⟨"article", "18", 18, 0, true, [], 0⟩ (.node .leaf ⟨"article", "19", 19, 0, true, [], 0⟩ .leaf)) ⟨"article", "20", 20, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "21", 21, 0, true, [], 0⟩ .leaf) ⟨"article", "22", 22, 0, true, [], 0⟩ (.node .leaf ⟨"article", "23", 23, 0, true, [], 0⟩ .leaf))) ⟨"article", "24", 24, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "25", 25, 0, true, [], 0⟩ .leaf) ⟨"article", "26", 26, 0, true, [], 0⟩ (.node .leaf ⟨"article", "27", 27, 0, true, [], 0⟩ .leaf)) ⟨"article", "28", 28, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "29", 29, 0, true, [], 0⟩ .leaf) ⟨"article", "30", 30, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005014165 : Doc := ⟨2005014165, 2005014165, "Royal decree", "2005-09-17", true, false, false,
-  .leaf⟩
+def d2003200319 : Doc := ⟨2003200319, 2003200319, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014166 : Doc := ⟨2005014166, 2005014166, "Royal decree", "2005-09-17", true, false, false,
-  .leaf⟩
+def d2003200320 : Doc := ⟨2003200320, 2003200320, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014179 : Doc := ⟨2005014179, 2005014179, "Royal decree", "2005-10-12", true, false, false,
-  .leaf⟩
+def d2003200321 : Doc := ⟨2003200321, 2003200321, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014180 : Doc := ⟨2005014180, 2005014180, "Royal decree", "2005-10-12", true, false, false,
-  .leaf⟩
+def d2003200322 : Doc := ⟨2003200322, 2003200322, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014181 : Doc := ⟨2005014181, 2005014181, "Royal decree", "2005-09-30", true, false, false,
-  .leaf⟩
+def d2003200323 : Doc := ⟨2003200323, 2003200323, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014182 : Doc := ⟨2005014182, 2005014182, "Royal decree", "2005-09-30", true, false, false,
-  .leaf⟩
+def d2003200324 : Doc := ⟨2003200324, 2003200324, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014185 : Doc := ⟨2005014185, 2005014185, "Federal ministerial decree", "2005-10-25", true, false, false,
-  .leaf⟩
+def d2003200325 : Doc := ⟨2003200325, 2003200325, "Wallonia government order", "2003-01-16", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf)) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf) ⟨"article", "16", 16, 0, true, [], 0⟩ (.node .leaf ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005014187 : Doc := ⟨2005014187, 2005014187, "Royal decree", "2005-11-10", true, false, false,
+def d2003200327 : Doc := ⟨2003200327, 2003200327, "Royal decree", "2003-03-12", true, false, false,
   .leaf⟩
 
-def d2005014191 : Doc := ⟨2005014191, 2005014191, "Royal decree", "2005-11-16", true, false, false,
+def d2003200328 : Doc := ⟨2003200328, 2003200328, "Royal decree", "2003-03-12", true, false, false,
   .leaf⟩
 
-def d2005014192 : Doc := ⟨2005014192, 2005014192, "Royal decree", "2005-11-21", true, false, false,
+def d2003200329 : Doc := ⟨2003200329, 2003200329, "Royal decree", "2003-03-12", true, false, false,
   .leaf⟩
 
-def d2005014193 : Doc := ⟨2005014193, 2005014193, "Royal decree", "2005-11-21", true, false, false,
+def d2003200330 : Doc := ⟨2003200330, 2003200330, "Royal decree", "2003-03-11", true, false, false,
   .leaf⟩
 
-def d2005014194 : Doc := ⟨2005014194, 2005014194, "Royal decree", "2005-11-21", true, false, false,
+def d2003200331 : Doc := ⟨2003200331, 2003200331, "Royal decree", "2003-03-11", true, false, false,
   .leaf⟩
 
-def d2005014195 : Doc := ⟨2005014195, 2005014195, "Royal decree", "2005-11-10", true, false, false,
+def d2003200332 : Doc := ⟨2003200332, 2003200332, "Royal decree", "2003-03-12", true, false, false,
   .leaf⟩
 
-def d2005014197 : Doc := ⟨2005014197, 2005014197, "Royal decree", "2005-11-18", true, false, false,
+def d2003200333 : Doc := ⟨2003200333, 2003200333, "Royal decree", "2003-03-12", true, false, false,
   .leaf⟩
 
-def d2005014198 : Doc := ⟨2005014198, 2005014198, "Royal decree", "2005-11-25", true, false, false,
+def d2003200334 : Doc := ⟨2003200334, 2003200334, "Royal decree", "2003-03-11", true, false, false,
   .leaf⟩
 
-def d2005014199 : Doc := ⟨2005014199, 2005014199, "Royal decree", "2005-11-10", true, false, false,
+def d2003200335 : Doc := ⟨2003200335, 2003200335, "Royal decree", "2003-03-11", true, false, false,
   .leaf⟩
 
-def d2005014200 : Doc := ⟨2005014200, 2005014200, "Royal decree", "2005-11-10", true, false, false,
+def d2003200336 : Doc := ⟨2003200336, 2003200336, "Royal decree", "2003-03-11", true, false, false,
   .leaf⟩
 
-def d2005014202 : Doc := ⟨2005014202, 2005014202, "Royal decree", "2006-01-25", true, false, false,
+def d2003200337 : Doc := ⟨2003200337, 2003200337, "Royal decree", "2003-03-12", true, false, false,
   .leaf⟩
 
-def d2005014203 : Doc := ⟨2005014203, 2005014203, "Federal ministerial decree", "2005-11-29", true, false, false,
+def d2003200338 : Doc := ⟨2003200338, 2003200338, "Royal decree", "2003-03-12", true, false, false,
   .leaf⟩
 
-def d2005014204 : Doc := ⟨2005014204, 2005014204, "Royal decree", "2005-12-19", true, false, false,
+def d2003200339 : Doc := ⟨2003200339, 2003200339, "Royal decree", "2003-03-11", true, false, false,
   .leaf⟩
 
-def d2005014205 : Doc := ⟨2005014205, 2005014205, "Federal ministerial decree", "2005-12-19", true, false, false,
+def d2003200340 : Doc := ⟨2003200340, 2003200340, "Royal decree", "2003-03-12", true, false, false,
   .leaf⟩
 
-def d2005014208 : Doc := ⟨2005014208, 2005014208, "Federal ministerial decree", "2005-12-08", true, false, false,
-  .leaf⟩
+def d2003200341 : Doc := ⟨2003200341, 2003200341, "Royal decree", "2003-03-09", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014209 : Doc := ⟨2005014209, 2005014209, "Royal decree", "2005-12-13", true, false, false,
+def d2003200342 : Doc := ⟨2003200342, 2003200342, "Royal decree", "2003-03-11", true, false, false,
   .leaf⟩
 
-def d2005014210 : Doc := ⟨2005014210, 2005014210, "Royal decree", "2005-12-13", true, false, false,
-  .leaf⟩
+def d2003200343 : Doc := ⟨2003200343, 2003200343, "Flanders ministerial order", "2003-02-27", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005014211 : Doc := ⟨2005014211, 2005014211, "Royal decree", "2005-12-13", true, false, false,
-  .leaf⟩
+def d2003200356 : Doc := ⟨2003200356, 2003200356, "Flanders ministerial order", "2003-02-12", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005014212 : Doc := ⟨2005014212, 2005014212, "Royal decree", "2005-12-13", true, false, false,
-  .leaf⟩
+def d2003200357 : Doc := ⟨2003200357, 2003200357, "Flanders government order", "2003-01-10", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014213 : Doc := ⟨2005014213, 2005014213, "Royal decree", "2005-12-13", true, false, false,
-  .leaf⟩
+def d2003200358 : Doc := ⟨2003200358, 2003200358, "Flanders government order", "2003-02-14", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf)) ⟨"article", "16", 16, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf) ⟨"article", "18", 18, 0, true, [], 0⟩ .leaf) ⟨"article", "19", 19, 0, true, [], 0⟩ (.node .leaf ⟨"article", "20", 20, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005014214 : Doc := ⟨2005014214, 2005014214, "Royal decree", "2005-12-13", true, false, false,
-  .leaf⟩
+def d2003200360 : Doc := ⟨2003200360, 2003200360, "Wallonia government order", "2003-02-13", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014215 : Doc := ⟨2005014215, 2005014215, "Royal decree", "2005-12-19", true, false, false,
-  .leaf⟩
+def d2003200361 : Doc := ⟨2003200361, 2003200361, "Wallonia government order", "2003-02-27", false, true, false,
+  .node (.node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "13", 13, 0, true, [], 0⟩ (.node .leaf ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf)) ⟨"article", "15", 15, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "16", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "17", 17, 0, true, [], 0⟩ (.node .leaf ⟨"article", "18", 18, 0, true, [], 0⟩ .leaf)))) ⟨"article", "19", 19, 0, true, [], 0⟩ (.node (.node (.node (.node (.node .leaf ⟨"article", "20", 20, 0, true, [], 0⟩ .leaf) ⟨"article", "21", 21, 0, true, [], 0⟩ .leaf) ⟨"article", "22", 22, 0, true, [], 0⟩ (.node .leaf ⟨"article", "23", 23, 0, true, [], 0⟩ .leaf)) ⟨"article", "24", 24, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "25", 25, 0, true, [], 0⟩ .leaf) ⟨"article", "26", 26, 0, true, [], 0⟩ (.node .leaf ⟨"article", "27", 27, 0, true, [], 0⟩ .leaf))) ⟨"article", "28", 28, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "29", 29, 0, true, [], 0⟩ .leaf) ⟨"article", "30", 30, 0, true, [], 0⟩ .leaf) ⟨"article", "31", 31, 0, true, [], 0⟩ (.node .leaf ⟨"article", "32", 32, 0, true, [], 0⟩ .leaf)) ⟨"article", "33", 33, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "34", 34, 0, true, [], 0⟩ .leaf) ⟨"article", "35", 35, 0, true, [], 0⟩ (.node .leaf ⟨"article", "36", 36, 0, true, [], 0⟩ .leaf))))⟩
 
-def d2005014217 : Doc := ⟨2005014217, 2005014217, "Federal ministerial decree", "2005-12-20", true, false, false,
-  .leaf⟩
+def d2003200366 : Doc := ⟨2003200366, 2003200366, "Flanders government order", "2003-01-10", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005014218 : Doc := ⟨2005014218, 2005014218, "Royal decree", "2005-12-13", true, false, false,
-  .leaf⟩
+def d2003200367 : Doc := ⟨2003200367, 2003200367, "Flanders government order", "2003-01-10", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014224 : Doc := ⟨2005014224, 2005014224, "Royal decree", "2005-12-28", true, false, false,
-  .leaf⟩
+def d2003200368 : Doc := ⟨2003200368, 2003200368, "Flanders government order", "2003-02-14", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005014225 : Doc := ⟨2005014225, 2005014225, "Royal decree", "2005-12-08", true, false, false,
+def d2003200385 : Doc := ⟨2003200385, 2003200385, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005014227 : Doc := ⟨2005014227, 2005014227, "Royal decree", "2005-12-06", true, false, false,
+def d2003200386 : Doc := ⟨2003200386, 2003200386, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005014228 : Doc := ⟨2005014228, 2005014228, "Royal decree", "2005-12-28", true, false, false,
+def d2003200387 : Doc := ⟨2003200387, 2003200387, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005014229 : Doc := ⟨2005014229, 2005014229, "Federal ministerial decree", "2005-12-20", true, false, false,
+def d2003200388 : Doc := ⟨2003200388, 2003200388, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005014230 : Doc := ⟨2005014230, 2005014230, "Federal ministerial decree", "2005-12-20", true, false, false,
+def d2003200389 : Doc := ⟨2003200389, 2003200389, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005015034 : Doc := ⟨2005015034, 2005015034, "Royal decree", "2004-12-14", true, false, false,
+def d2003200390 : Doc := ⟨2003200390, 2003200390, "Royal decree", "2003-03-31", true, false, false,
   .leaf⟩
 
-def d2005015037 : Doc := ⟨2005015037, 2005015037, "Royal decree", "2005-02-14", true, false, false,
+def d2003200391 : Doc := ⟨2003200391, 2003200391, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005015063 : Doc := ⟨2005015063, 2005015063, "Federal ministerial decree", "2005-04-18", true, false, false,
+def d2003200393 : Doc := ⟨2003200393, 2003200393, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005015092 : Doc := ⟨2005015092, 2005015092, "Royal decree", "2005-05-25", true, false, false,
+def d2003200394 : Doc := ⟨2003200394, 2003200394, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005015162 : Doc := ⟨2005015162, 2005015162, "Royal decree", "2005-10-11", true, false, false,
+def d2003200395 : Doc := ⟨2003200395, 2003200395, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005015163 : Doc := ⟨2005015163, 2005015163, "Royal decree", "2005-06-14", true, false, false,
+def d2003200396 : Doc := ⟨2003200396, 2003200396, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005015172 : Doc := ⟨2005015172, 2005015172, "Royal decree", "2005-12-14", true, false, false,
+def d2003200397 : Doc := ⟨2003200397, 2003200397, "Royal decree", "2003-03-18", true, false, false,
   .leaf⟩
 
-def d2005016706 : Doc := ⟨2005016706, 2005016706, "Brussels government order", "2005-01-27", false, false, false,
+def d2003200398 : Doc := ⟨2003200398, 2003200398, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005020064 : Doc := ⟨2005020064, 2005020064, "Royal decree", "2005-05-04", true, false, false,
+def d2003200399 : Doc := ⟨2003200399, 2003200399, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005021001 : Doc := ⟨2005021001, 2005021001, "Federal ministerial decree", "2004-12-23", true, false, false,
+def d2003200400 : Doc := ⟨2003200400, 2003200400, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005021007 : Doc := ⟨2005021007, 2005021007, "Royal decree", "2004-12-16", true, false, false,
+def d2003200401 : Doc := ⟨2003200401, 2003200401, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005021011 : Doc := ⟨2005021011, 2005021011, "Royal decree", "2005-01-18", true, false, false,
+def d2003200402 : Doc := ⟨2003200402, 2003200402, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005021012 : Doc := ⟨2005021012, 2005021012, "Royal decree", "2005-01-18", true, false, false,
-  .leaf⟩
+def d2003200417 : Doc := ⟨2003200417, 2003200417, "Flanders government order", "2003-02-07", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 11, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005021014 : Doc := ⟨2005021014, 2005021014, "Royal decree", "2005-01-20", true, false, false,
-  .leaf⟩
+def d2003200421 : Doc := ⟨2003200421, 2003200421, "Royal decree", "2003-03-14", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021016 : Doc := ⟨2005021016, 2005021016, "Federal ministerial decree", "2005-01-31", true, false, false,
+def d2003200422 : Doc := ⟨2003200422, 2003200422, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005021019 : Doc := ⟨2005021019, 2005021019, "Royal decree", "2005-01-25", true, false, false,
+def d2003200424 : Doc := ⟨2003200424, 2003200424, "Royal decree", "2003-03-14", true, false, false,
   .leaf⟩
 
-def d2005021020 : Doc := ⟨2005021020, 2005021020, "Federal ministerial decree", "2005-02-02", true, false, false,
-  .leaf⟩
+def d2003200436 : Doc := ⟨2003200436, 2003200436, "Wallonia government order", "2003-02-27", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf))) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf) ⟨"article", "15", 15, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "16", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf)) ⟨"article", "18", 18, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "19", 19, 0, true, [], 0⟩ .leaf) ⟨"article", "20", 20, 0, true, [], 0⟩ .leaf) ⟨"article", "21", 21, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "22", 22, 0, true, [], 0⟩ .leaf) ⟨"article", "23", 23, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005021024 : Doc := ⟨2005021024, 2005021024, "Royal decree", "2005-02-13", true, false, false,
-  .leaf⟩
+def d2003200437 : Doc := ⟨2003200437, 2003200437, "Wallonia government order", "2003-02-20", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005021040 : Doc := ⟨2005021040, 2005021040, "Royal decree", "2005-03-15", true, false, false,
-  .leaf⟩
+def d2003200440 : Doc := ⟨2003200440, 2003200440, "Wallonia government order", "2003-02-13", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021041 : Doc := ⟨2005021041, 2005021041, "Federal ministerial decree", "2005-03-15", true, false, false,
-  .leaf⟩
+def d2003200444 : Doc := ⟨2003200444, 2003200444, "Wallonia government order", "2003-02-20", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021043 : Doc := ⟨2005021043, 2005021043, "Royal decree", "2005-03-14", true, false, false,
-  .leaf⟩
+def d2003200445 : Doc := ⟨2003200445, 2003200445, "Wallonia government order", "2003-02-20", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005021044 : Doc := ⟨2005021044, 2005021044, "Royal decree", "2005-03-14", true, false, false,
-  .leaf⟩
+def d2003200446 : Doc := ⟨2003200446, 2003200446, "Wallonia government order", "2003-02-20", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021047 : Doc := ⟨2005021047, 2005021047, "Federal ministerial decree", "2005-03-23", true, false, false,
-  .leaf⟩
+def d2003200450 : Doc := ⟨2003200450, 2003200450, "Royal decree", "2003-03-26", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021048 : Doc := ⟨2005021048, 2005021048, "Federal ministerial decree", "2005-03-23", true, false, false,
+def d2003200451 : Doc := ⟨2003200451, 2003200451, "Flanders government order", "2003-02-28", false, false, false,
   .leaf⟩
 
-def d2005021049 : Doc := ⟨2005021049, 2005021049, "Federal ministerial decree", "2005-03-23", true, false, false,
+def d2003200475 : Doc := ⟨2003200475, 2003200475, "Royal decree", "2003-04-02", true, false, false,
   .leaf⟩
 
-def d2005021059 : Doc := ⟨2005021059, 2005021059, "Royal decree", "2005-04-07", true, false, false,
-  .leaf⟩
+def d2003200482 : Doc := ⟨2003200482, 2003200482, "Wallonia government order", "2003-02-06", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005021060 : Doc := ⟨2005021060, 2005021060, "Federal ministerial decree", "2005-04-19", true, false, false,
-  .leaf⟩
+def d2003200486 : Doc := ⟨2003200486, 2003200486, "Flanders government order", "2003-01-24", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005021062 : Doc := ⟨2005021062, 2005021062, "Royal decree", "2005-04-22", true, false, false,
-  .leaf⟩
+def d2003200488 : Doc := ⟨2003200488, 2003200488, "Flanders government order", "2003-01-31", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021063 : Doc := ⟨2005021063, 2005021063, "Federal ministerial decree", "2005-04-27", true, false, false,
-  .leaf⟩
+def d2003200489 : Doc := ⟨2003200489, 2003200489, "Flanders government order", "2003-02-28", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021068 : Doc := ⟨2005021068, 2005021068, "Federal ministerial decree", "2005-05-10", true, false, false,
-  .leaf⟩
+def d2003200491 : Doc := ⟨2003200491, 2003200491, "Federal ministerial decree", "2003-03-21", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005021069 : Doc := ⟨2005021069, 2005021069, "Royal decree", "2005-04-27", true, false, false,
-  .leaf⟩
+def d2003200492 : Doc := ⟨2003200492, 2003200492, "Royal decree", "2003-03-21", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021077 : Doc := ⟨2005021077, 2005021077, "Federal ministerial decree", "2005-05-18", true, false, false,
-  .leaf⟩
+def d2003200496 : Doc := ⟨2003200496, 2003200496, "Flanders government order", "2003-03-19", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005021079 : Doc := ⟨2005021079, 2005021079, "Royal decree", "2005-05-25", true, false, false,
-  .leaf⟩
+def d2003200503 : Doc := ⟨2003200503, 2003200503, "Flanders government order", "2003-02-21", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021083 : Doc := ⟨2005021083, 2005021083, "Federal ministerial decree", "2005-05-24", true, false, false,
+def d2003200505 : Doc := ⟨2003200505, 2003200505, "Flanders government order", "2003-02-14", false, false, false,
   .leaf⟩
 
-def d2005021094 : Doc := ⟨2005021094, 2005021094, "Royal decree", "2005-06-21", true, false, false,
-  .leaf⟩
+def d2003200506 : Doc := ⟨2003200506, 2003200506, "Flanders government order", "2003-03-14", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021095 : Doc := ⟨2005021095, 2005021095, "Royal decree", "2005-07-12", true, false, false,
-  .leaf⟩
+def d2003200509 : Doc := ⟨2003200509, 2003200509, "Royal decree", "2003-03-09", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021096 : Doc := ⟨2005021096, 2005021096, "Federal ministerial decree", "2005-07-06", true, false, false,
-  .leaf⟩
+def d2003200527 : Doc := ⟨2003200527, 2003200527, "Royal decree", "2003-03-26", true, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005021097 : Doc := ⟨2005021097, 2005021097, "Royal decree", "2005-07-20", true, false, false,
-  .leaf⟩
+def d2003200528 : Doc := ⟨2003200528, 2003200528, "Royal decree", "2003-06-26", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021102 : Doc := ⟨2005021102, 2005021102, "Royal decree", "2005-07-20", true, false, false,
-  .leaf⟩
+def d2003200532 : Doc := ⟨2003200532, 2003200532, "Royal decree", "2003-03-11", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005021103 : Doc := ⟨2005021103, 2005021103, "Royal decree", "2005-07-20", true, false, false,
+def d2003200535 : Doc := ⟨2003200535, 2003200535, "Ministerial order, issuer unclassified", "2003-02-26", false, false, false,
   .leaf⟩
 
-def d2005021105 : Doc := ⟨2005021105, 2005021105, "Federal ministerial decree", "2005-07-20", true, false, false,
-  .leaf⟩
+def d2003200536 : Doc := ⟨2003200536, 2003200536, "French Community government order", "2003-03-06", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf)) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005021114 : Doc := ⟨2005021114, 2005021114, "Federal ministerial decree", "2005-07-29", true, false, false,
+def d2003200546 : Doc := ⟨2003200546, 2003200546, "Ministerial order, issuer unclassified", "2003-03-10", false, false, false,
   .leaf⟩
 
-def d2005021124 : Doc := ⟨2005021124, 2005021124, "Royal decree", "2005-09-17", true, false, false,
-  .leaf⟩
+def d2003200549 : Doc := ⟨2003200549, 2003200549, "Royal decree", "2003-03-26", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005021125 : Doc := ⟨2005021125, 2005021125, "Federal ministerial decree", "2005-09-07", true, false, false,
-  .leaf⟩
+def d2003200550 : Doc := ⟨2003200550, 2003200550, "Royal decree", "2003-03-26", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005021131 : Doc := ⟨2005021131, 2005021131, "Royal decree", "2005-09-26", true, false, false,
+def d2003200555 : Doc := ⟨2003200555, 2003200555, "Flanders government order", "2003-02-21", false, false, false,
   .leaf⟩
 
-def d2005021136 : Doc := ⟨2005021136, 2005021136, "Federal ministerial decree", "2005-09-27", true, false, false,
-  .leaf⟩
+def d2003200556 : Doc := ⟨2003200556, 2003200556, "Flanders government order", "2003-03-14", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005021138 : Doc := ⟨2005021138, 2005021138, "Order", "2005-10-17", false, false, false,
-  .leaf⟩
+def d2003200557 : Doc := ⟨2003200557, 2003200557, "Royal decree", "2003-07-06", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021139 : Doc := ⟨2005021139, 2005021139, "Royal decree", "2005-10-17", true, false, false,
-  .leaf⟩
+def d2003200569 : Doc := ⟨2003200569, 2003200569, "Wallonia government order", "2003-03-13", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021144 : Doc := ⟨2005021144, 2005021144, "Federal ministerial decree", "2005-10-20", true, false, false,
-  .leaf⟩
+def d2003200570 : Doc := ⟨2003200570, 2003200570, "Wallonia government order", "2003-03-13", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021150 : Doc := ⟨2005021150, 2005021150, "Royal decree", "2005-11-16", true, false, false,
-  .leaf⟩
+def d2003200576 : Doc := ⟨2003200576, 2003200576, "Flanders government order", "2003-01-24", false, true, false,
+  .node (.node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "7bis", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 9, 0, true, [], 0⟩ .leaf))) ⟨"article", "9", 10, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "10", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 13, 0, true, [], 0⟩ (.node .leaf ⟨"article", "13", 14, 0, true, [], 0⟩ .leaf)) ⟨"article", "14", 15, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "15", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "16", 17, 0, true, [], 0⟩ (.node .leaf ⟨"article", "17", 18, 0, true, [], 0⟩ .leaf)))) ⟨"article", "18", 19, 0, true, [], 0⟩ (.node (.node (.node (.node (.node .leaf ⟨"article", "19", 20, 0, true, [], 0⟩ .leaf) ⟨"article", "19bis", 21, 0, true, [], 0⟩ .leaf) ⟨"article", "20", 22, 0, true, [], 0⟩ (.node .leaf ⟨"article", "20bis", 23, 0, true, [], 0⟩ .leaf)) ⟨"article", "21", 24, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "22", 25, 0, true, [], 0⟩ .leaf) ⟨"article", "23", 26, 0, true, [], 0⟩ .leaf) ⟨"article", "24", 27, 0, true, [], 0⟩ (.node .leaf ⟨"article", "25", 28, 0, true, [], 0⟩ .leaf))) ⟨"article", "26", 29, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "27", 30, 0, true, [], 0⟩ .leaf) ⟨"article", "27bis", 31, 0, true, [], 0⟩ .leaf) ⟨"article", "28", 32, 0, true, [], 0⟩ (.node .leaf ⟨"article", "29", 33, 0, true, [], 0⟩ .leaf)) ⟨"article", "30", 34, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "31", 35, 0, true, [], 0⟩ .leaf) ⟨"article", "32", 36, 0, true, [], 0⟩ (.node .leaf ⟨"article", "33", 37, 0, true, [], 0⟩ .leaf))))⟩
 
-def d2005021153 : Doc := ⟨2005021153, 2005021153, "Royal decree", "2005-11-21", true, false, false,
+def d2003200582 : Doc := ⟨2003200582, 2003200582, "Royal decree", "2003-04-02", true, false, false,
   .leaf⟩
 
-def d2005021164 : Doc := ⟨2005021164, 2005021164, "Royal decree", "2005-11-21", true, false, false,
+def d2003200583 : Doc := ⟨2003200583, 2003200583, "Royal decree", "2003-04-02", true, false, false,
   .leaf⟩
 
-def d2005021171 : Doc := ⟨2005021171, 2005021171, "Royal decree", "2005-12-27", true, false, false,
+def d2003200585 : Doc := ⟨2003200585, 2003200585, "Royal decree", "2003-04-02", true, false, false,
   .leaf⟩
 
-def d2005021178 : Doc := ⟨2005021178, 2005021178, "Federal ministerial decree", "2005-12-20", true, false, false,
-  .leaf⟩
+def d2003200600 : Doc := ⟨2003200600, 2003200600, "Wallonia ministerial order", "2003-03-13", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021179 : Doc := ⟨2005021179, 2005021179, "Federal ministerial decree", "2005-12-20", true, false, false,
+def d2003200605 : Doc := ⟨2003200605, 2003200605, "Flanders ministerial order", "2003-02-07", false, false, false,
   .leaf⟩
 
-def d2005021180 : Doc := ⟨2005021180, 2005021180, "Federal ministerial decree", "2005-12-20", true, false, false,
-  .leaf⟩
+def d2003200609 : Doc := ⟨2003200609, 2003200609, "Flanders government order", "2003-01-31", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005021181 : Doc := ⟨2005021181, 2005021181, "Royal decree", "2005-12-08", true, false, false,
-  .leaf⟩
+def d2003200610 : Doc := ⟨2003200610, 2003200610, "Flanders government order", "2003-02-14", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005022001 : Doc := ⟨2005022001, 2005022001, "Royal decree", "2004-12-09", true, false, false,
-  .leaf⟩
+def d2003200611 : Doc := ⟨2003200611, 2003200611, "Wallonia ministerial order", "2003-03-13", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022002 : Doc := ⟨2005022002, 2005022002, "Federal ministerial decree", "2004-12-24", true, false, false,
-  .leaf⟩
+def d2003200612 : Doc := ⟨2003200612, 2003200612, "Wallonia government order", "2003-02-27", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022008 : Doc := ⟨2005022008, 2005022008, "Royal decree", "2004-11-23", true, false, false,
-  .leaf⟩
+def d2003200615 : Doc := ⟨2003200615, 2003200615, "Wallonia government order", "2003-03-27", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022009 : Doc := ⟨2005022009, 2005022009, "Royal decree", "2004-11-23", true, false, false,
-  .leaf⟩
+def d2003200616 : Doc := ⟨2003200616, 2003200616, "Wallonia government order", "2003-03-27", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022010 : Doc := ⟨2005022010, 2005022010, "Royal decree", "2004-12-05", true, false, false,
+def d2003200773 : Doc := ⟨2003200773, 2003200773, "Flanders government order", "2003-06-13", false, false, false,
   .leaf⟩
 
-def d2005022011 : Doc := ⟨2005022011, 2005022011, "Royal decree", "2004-12-05", true, false, false,
-  .leaf⟩
+def d2003200776 : Doc := ⟨2003200776, 2003200776, "French Community government order", "2003-08-01", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022012 : Doc := ⟨2005022012, 2005022012, "Royal decree", "2004-11-23", true, false, false,
+def d2003200777 : Doc := ⟨2003200777, 2003200777, "French Community government order", "2003-07-22", false, false, false,
   .leaf⟩
 
-def d2005022015 : Doc := ⟨2005022015, 2005022015, "Royal decree", "2004-12-20", true, false, false,
+def d2003200778 : Doc := ⟨2003200778, 2003200778, "French Community government order", "2003-07-15", false, false, false,
   .leaf⟩
 
-def d2005022016 : Doc := ⟨2005022016, 2005022016, "Ministerial order, issuer unclassified", "2004-12-23", false, false, false,
-  .leaf⟩
+def d2003200779 : Doc := ⟨2003200779, 2003200779, "French Community government order", "2003-07-14", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022020 : Doc := ⟨2005022020, 2005022020, "Royal decree", "2004-12-21", true, false, false,
-  .leaf⟩
+def d2003200795 : Doc := ⟨2003200795, 2003200795, "Flanders government order", "2003-05-09", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022025 : Doc := ⟨2005022025, 2005022025, "Federal ministerial decree", "2004-12-24", true, false, false,
-  .leaf⟩
+def d2003200808 : Doc := ⟨2003200808, 2003200808, "Wallonia government order", "2003-09-04", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022026 : Doc := ⟨2005022026, 2005022026, "Royal decree", "2005-01-12", true, false, false,
-  .leaf⟩
+def d2003200809 : Doc := ⟨2003200809, 2003200809, "Ministerial order, issuer unclassified", "2003-08-28", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022034 : Doc := ⟨2005022034, 2005022034, "Federal ministerial decree", "2005-01-07", true, false, false,
+def d2003200810 : Doc := ⟨2003200810, 2003200810, "Wallonia ministerial order", "2003-08-01", false, false, false,
   .leaf⟩
 
-def d2005022036 : Doc := ⟨2005022036, 2005022036, "Federal ministerial decree", "2005-01-06", true, false, false,
-  .leaf⟩
+def d2003200820 : Doc := ⟨2003200820, 2003200820, "French Community government order", "2003-07-09", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022037 : Doc := ⟨2005022037, 2005022037, "Royal decree", "2004-12-27", true, false, false,
+def d2003200825 : Doc := ⟨2003200825, 2003200825, "Wallonia government order", "2003-07-24", false, false, false,
   .leaf⟩
 
-def d2005022039 : Doc := ⟨2005022039, 2005022039, "Royal decree", "2005-01-09", true, false, false,
+def d2003200829 : Doc := ⟨2003200829, 2003200829, "Ministerial order, issuer unclassified", "2003-08-28", false, false, false,
   .leaf⟩
 
-def d2005022041 : Doc := ⟨2005022041, 2005022041, "Royal decree", "2004-12-16", true, false, false,
-  .leaf⟩
+def d2003200830 : Doc := ⟨2003200830, 2003200830, "Flanders ministerial order", "2003-08-29", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022043 : Doc := ⟨2005022043, 2005022043, "Royal decree", "2004-12-27", true, false, false,
-  .leaf⟩
+def d2003200831 : Doc := ⟨2003200831, 2003200831, "Ministerial order, issuer unclassified", "2003-08-28", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022044 : Doc := ⟨2005022044, 2005022044, "Royal decree", "2004-12-09", true, false, false,
+def d2003200832 : Doc := ⟨2003200832, 2003200832, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022045 : Doc := ⟨2005022045, 2005022045, "Royal decree", "2004-12-09", true, false, false,
+def d2003200833 : Doc := ⟨2003200833, 2003200833, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022046 : Doc := ⟨2005022046, 2005022046, "Royal decree", "2004-12-05", true, false, false,
+def d2003200834 : Doc := ⟨2003200834, 2003200834, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022048 : Doc := ⟨2005022048, 2005022048, "Royal decree", "2005-01-21", true, false, false,
+def d2003200835 : Doc := ⟨2003200835, 2003200835, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022049 : Doc := ⟨2005022049, 2005022049, "Royal decree", "2005-01-21", true, false, false,
+def d2003200836 : Doc := ⟨2003200836, 2003200836, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022053 : Doc := ⟨2005022053, 2005022053, "Royal decree", "2005-01-12", true, false, false,
+def d2003200837 : Doc := ⟨2003200837, 2003200837, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022054 : Doc := ⟨2005022054, 2005022054, "Federal ministerial decree", "2005-01-10", true, false, false,
+def d2003200838 : Doc := ⟨2003200838, 2003200838, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022055 : Doc := ⟨2005022055, 2005022055, "Royal decree", "2004-12-27", true, false, false,
+def d2003200839 : Doc := ⟨2003200839, 2003200839, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022057 : Doc := ⟨2005022057, 2005022057, "Royal decree", "2005-01-12", true, false, false,
+def d2003200840 : Doc := ⟨2003200840, 2003200840, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022058 : Doc := ⟨2005022058, 2005022058, "Royal decree", "2005-01-12", true, false, false,
+def d2003200841 : Doc := ⟨2003200841, 2003200841, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022060 : Doc := ⟨2005022060, 2005022060, "Royal decree", "2005-02-04", true, false, false,
+def d2003200842 : Doc := ⟨2003200842, 2003200842, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022061 : Doc := ⟨2005022061, 2005022061, "Royal decree", "2005-02-04", true, false, false,
+def d2003200843 : Doc := ⟨2003200843, 2003200843, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022064 : Doc := ⟨2005022064, 2005022064, "Royal decree", "2005-01-12", true, false, false,
+def d2003200844 : Doc := ⟨2003200844, 2003200844, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022071 : Doc := ⟨2005022071, 2005022071, "Royal decree", "2005-01-14", true, false, false,
+def d2003200845 : Doc := ⟨2003200845, 2003200845, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022072 : Doc := ⟨2005022072, 2005022072, "Royal decree", "2005-01-19", true, false, false,
+def d2003200846 : Doc := ⟨2003200846, 2003200846, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022077 : Doc := ⟨2005022077, 2005022077, "Federal ministerial decree", "2005-01-20", true, false, false,
+def d2003200847 : Doc := ⟨2003200847, 2003200847, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022079 : Doc := ⟨2005022079, 2005022079, "Ministerial order, issuer unclassified", "2005-01-24", false, false, false,
+def d2003200848 : Doc := ⟨2003200848, 2003200848, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022080 : Doc := ⟨2005022080, 2005022080, "Federal ministerial decree", "2005-01-24", true, false, false,
+def d2003200850 : Doc := ⟨2003200850, 2003200850, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022082 : Doc := ⟨2005022082, 2005022082, "Royal decree", "2004-12-27", true, false, false,
+def d2003200851 : Doc := ⟨2003200851, 2003200851, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022086 : Doc := ⟨2005022086, 2005022086, "Royal decree", "2005-02-17", true, false, false,
+def d2003200852 : Doc := ⟨2003200852, 2003200852, "Royal decree", "2003-09-20", true, false, false,
   .leaf⟩
 
-def d2005022087 : Doc := ⟨2005022087, 2005022087, "Federal ministerial decree", "2005-01-28", true, false, false,
-  .leaf⟩
+def d2003200854 : Doc := ⟨2003200854, 2003200854, "Royal decree", "2003-09-28", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022088 : Doc := ⟨2005022088, 2005022088, "Royal decree", "2005-02-01", true, false, false,
-  .leaf⟩
+def d2003200855 : Doc := ⟨2003200855, 2003200855, "Royal decree", "2003-07-11", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022089 : Doc := ⟨2005022089, 2005022089, "Royal decree", "2005-02-01", true, false, false,
-  .leaf⟩
+def d2003200860 : Doc := ⟨2003200860, 2003200860, "Royal decree", "2003-07-11", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022092 : Doc := ⟨2005022092, 2005022092, "Royal decree", "2005-02-01", true, false, false,
-  .leaf⟩
+def d2003200872 : Doc := ⟨2003200872, 2003200872, "Flanders ministerial order", "2003-08-25", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022093 : Doc := ⟨2005022093, 2005022093, "Royal decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003200874 : Doc := ⟨2003200874, 2003200874, "Flanders government order", "2003-07-18", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf)) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005022094 : Doc := ⟨2005022094, 2005022094, "Royal decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003200877 : Doc := ⟨2003200877, 2003200877, "Flanders ministerial order", "2003-08-28", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022095 : Doc := ⟨2005022095, 2005022095, "Royal decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003200894 : Doc := ⟨2003200894, 2003200894, "Flanders ministerial order", "2003-09-04", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022096 : Doc := ⟨2005022096, 2005022096, "Royal decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003200913 : Doc := ⟨2003200913, 2003200913, "Flanders ministerial order", "2003-08-01", false, true, false,
+  .node .leaf ⟨"article", "M", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022103 : Doc := ⟨2005022103, 2005022103, "Federal ministerial decree", "2005-01-20", true, false, false,
+def d2003200915 : Doc := ⟨2003200915, 2003200915, "Flanders government order", "2003-07-18", false, false, false,
   .leaf⟩
 
-def d2005022106 : Doc := ⟨2005022106, 2005022106, "Royal decree", "2005-01-19", true, false, false,
+def d2003200919 : Doc := ⟨2003200919, 2003200919, "Royal decree", "2003-09-28", true, false, false,
   .leaf⟩
 
-def d2005022113 : Doc := ⟨2005022113, 2005022113, "Royal decree", "2005-01-19", true, false, false,
+def d2003200920 : Doc := ⟨2003200920, 2003200920, "Royal decree", "2003-09-28", true, false, false,
   .leaf⟩
 
-def d2005022114 : Doc := ⟨2005022114, 2005022114, "Royal decree", "2005-01-21", true, false, false,
+def d2003200921 : Doc := ⟨2003200921, 2003200921, "Royal decree", "2003-09-28", true, false, false,
   .leaf⟩
 
-def d2005022117 : Doc := ⟨2005022117, 2005022117, "Federal ministerial decree", "2005-01-14", true, false, false,
+def d2003200922 : Doc := ⟨2003200922, 2003200922, "Royal decree", "2003-09-28", true, false, false,
   .leaf⟩
 
-def d2005022118 : Doc := ⟨2005022118, 2005022118, "Royal decree", "2005-02-01", true, false, false,
+def d2003200923 : Doc := ⟨2003200923, 2003200923, "Royal decree", "2003-09-28", true, false, false,
   .leaf⟩
 
-def d2005022122 : Doc := ⟨2005022122, 2005022122, "Royal decree", "2005-01-21", true, false, false,
-  .leaf⟩
+def d2003200941 : Doc := ⟨2003200941, 2003200941, "Wallonia government order", "2003-07-17", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022123 : Doc := ⟨2005022123, 2005022123, "Royal decree", "2005-01-21", true, false, false,
-  .leaf⟩
+def d2003200942 : Doc := ⟨2003200942, 2003200942, "Wallonia government order", "2003-07-17", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022124 : Doc := ⟨2005022124, 2005022124, "Royal decree", "2005-02-02", true, false, false,
-  .leaf⟩
+def d2003200943 : Doc := ⟨2003200943, 2003200943, "Wallonia government order", "2003-07-17", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022125 : Doc := ⟨2005022125, 2005022125, "Federal ministerial decree", "2005-02-07", true, false, false,
-  .leaf⟩
+def d2003200944 : Doc := ⟨2003200944, 2003200944, "Wallonia government order", "2003-07-17", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005022127 : Doc := ⟨2005022127, 2005022127, "Royal decree", "2005-01-31", true, false, false,
-  .leaf⟩
+def d2003200945 : Doc := ⟨2003200945, 2003200945, "Wallonia government order", "2003-07-17", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022128 : Doc := ⟨2005022128, 2005022128, "Royal decree", "2005-01-21", true, false, false,
-  .leaf⟩
+def d2003200946 : Doc := ⟨2003200946, 2003200946, "Wallonia government order", "2003-07-17", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022132 : Doc := ⟨2005022132, 2005022132, "Royal decree", "2005-02-21", true, false, false,
-  .leaf⟩
+def d2003200947 : Doc := ⟨2003200947, 2003200947, "Wallonia government order", "2003-07-17", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022133 : Doc := ⟨2005022133, 2005022133, "Royal decree", "2005-02-02", true, false, false,
-  .leaf⟩
+def d2003200948 : Doc := ⟨2003200948, 2003200948, "Wallonia government order", "2003-07-17", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022135 : Doc := ⟨2005022135, 2005022135, "Federal ministerial decree", "2004-12-23", true, false, false,
-  .leaf⟩
+def d2003200949 : Doc := ⟨2003200949, 2003200949, "Wallonia government order", "2003-07-17", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "N1", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "N2", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N3", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005022136 : Doc := ⟨2005022136, 2005022136, "Royal decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003200950 : Doc := ⟨2003200950, 2003200950, "Wallonia government order", "2003-07-17", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022137 : Doc := ⟨2005022137, 2005022137, "Royal decree", "2005-02-18", true, false, false,
-  .leaf⟩
+def d2003200954 : Doc := ⟨2003200954, 2003200954, "Federal ministerial decree", "2003-09-29", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022138 : Doc := ⟨2005022138, 2005022138, "Ministerial order, issuer unclassified", "2005-02-08", false, false, false,
-  .leaf⟩
+def d2003200955 : Doc := ⟨2003200955, 2003200955, "Flanders government order", "2003-09-05", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005022139 : Doc := ⟨2005022139, 2005022139, "Royal decree", "2005-02-02", true, false, false,
+def d2003200959 : Doc := ⟨2003200959, 2003200959, "Flanders government order", "2003-05-09", false, false, false,
   .leaf⟩
 
-def d2005022142 : Doc := ⟨2005022142, 2005022142, "Royal decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003200961 : Doc := ⟨2003200961, 2003200961, "Wallonia government order", "2003-07-17", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022148 : Doc := ⟨2005022148, 2005022148, "Royal decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003200974 : Doc := ⟨2003200974, 2003200974, "Royal decree", "2003-10-01", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022149 : Doc := ⟨2005022149, 2005022149, "Federal ministerial decree", "2005-02-14", true, false, false,
+def d2003200975 : Doc := ⟨2003200975, 2003200975, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022150 : Doc := ⟨2005022150, 2005022150, "Federal ministerial decree", "2005-02-18", true, false, false,
+def d2003200976 : Doc := ⟨2003200976, 2003200976, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022151 : Doc := ⟨2005022151, 2005022151, "Royal decree", "2005-03-04", true, false, false,
+def d2003200977 : Doc := ⟨2003200977, 2003200977, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022155 : Doc := ⟨2005022155, 2005022155, "Royal decree", "2005-02-03", true, false, false,
+def d2003200978 : Doc := ⟨2003200978, 2003200978, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022173 : Doc := ⟨2005022173, 2005022173, "Ministerial order, issuer unclassified", "2005-02-17", false, false, false,
+def d2003200979 : Doc := ⟨2003200979, 2003200979, "Royal decree", "2003-10-30", true, false, false,
   .leaf⟩
 
-def d2005022174 : Doc := ⟨2005022174, 2005022174, "Ministerial order, issuer unclassified", "2005-02-17", false, false, false,
+def d2003200980 : Doc := ⟨2003200980, 2003200980, "Royal decree", "2003-10-30", true, false, false,
   .leaf⟩
 
-def d2005022178 : Doc := ⟨2005022178, 2005022178, "Federal ministerial decree", "2005-02-15", true, false, false,
-  .leaf⟩
+def d2003200983 : Doc := ⟨2003200983, 2003200983, "French Community government order", "2003-07-17", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005022182 : Doc := ⟨2005022182, 2005022182, "Ministerial order, issuer unclassified", "2005-02-18", false, false, false,
-  .leaf⟩
+def d2003200984 : Doc := ⟨2003200984, 2003200984, "French Community government order", "2003-07-17", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 8, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005022189 : Doc := ⟨2005022189, 2005022189, "Federal ministerial decree", "2005-02-02", true, false, false,
-  .leaf⟩
+def d2003200985 : Doc := ⟨2003200985, 2003200985, "French Community government order", "2003-07-17", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005022190 : Doc := ⟨2005022190, 2005022190, "Royal decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003200986 : Doc := ⟨2003200986, 2003200986, "French Community government order", "2003-07-17", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 10, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005022200 : Doc := ⟨2005022200, 2005022200, "Royal decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003200987 : Doc := ⟨2003200987, 2003200987, "French Community government order", "2003-07-17", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022203 : Doc := ⟨2005022203, 2005022203, "Royal decree", "2005-02-13", true, false, false,
-  .leaf⟩
+def d2003200995 : Doc := ⟨2003200995, 2003200995, "Wallonia government order", "2003-07-24", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005022208 : Doc := ⟨2005022208, 2005022208, "Royal decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003200996 : Doc := ⟨2003200996, 2003200996, "Wallonia ministerial order", "2003-07-22", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022211 : Doc := ⟨2005022211, 2005022211, "Federal ministerial decree", "2005-02-25", true, false, false,
-  .leaf⟩
+def d2003200997 : Doc := ⟨2003200997, 2003200997, "Wallonia ministerial order", "2003-08-20", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022212 : Doc := ⟨2005022212, 2005022212, "Royal decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003200998 : Doc := ⟨2003200998, 2003200998, "Wallonia ministerial order", "2003-08-04", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022214 : Doc := ⟨2005022214, 2005022214, "Royal decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003200999 : Doc := ⟨2003200999, 2003200999, "Wallonia ministerial order", "2003-07-28", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022215 : Doc := ⟨2005022215, 2005022215, "Royal decree", "2005-02-17", true, false, false,
-  .leaf⟩
+def d2003201000 : Doc := ⟨2003201000, 2003201000, "Wallonia ministerial order", "2003-07-28", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022219 : Doc := ⟨2005022219, 2005022219, "Royal decree", "2005-02-22", true, false, false,
-  .leaf⟩
+def d2003201002 : Doc := ⟨2003201002, 2003201002, "Wallonia ministerial order", "2003-06-19", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022223 : Doc := ⟨2005022223, 2005022223, "Federal ministerial decree", "2005-02-25", true, false, false,
-  .leaf⟩
+def d2003201003 : Doc := ⟨2003201003, 2003201003, "Wallonia ministerial order", "2003-08-04", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022226 : Doc := ⟨2005022226, 2005022226, "Federal ministerial decree", "2005-02-22", true, false, false,
-  .leaf⟩
+def d2003201004 : Doc := ⟨2003201004, 2003201004, "Wallonia ministerial order", "2003-07-28", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022228 : Doc := ⟨2005022228, 2005022228, "Royal decree", "2005-02-22", true, false, false,
-  .leaf⟩
+def d2003201005 : Doc := ⟨2003201005, 2003201005, "Wallonia ministerial order", "2003-08-27", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022229 : Doc := ⟨2005022229, 2005022229, "Royal decree", "2005-02-18", true, false, false,
+def d2003201017 : Doc := ⟨2003201017, 2003201017, "Wallonia ministerial order", "2003-09-03", false, false, false,
   .leaf⟩
 
-def d2005022230 : Doc := ⟨2005022230, 2005022230, "Royal decree", "2005-02-17", true, false, false,
+def d2003201018 : Doc := ⟨2003201018, 2003201018, "Royal decree", "2003-10-30", true, false, false,
   .leaf⟩
 
-def d2005022232 : Doc := ⟨2005022232, 2005022232, "Royal decree", "2005-04-07", true, false, false,
-  .leaf⟩
+def d2003201019 : Doc := ⟨2003201019, 2003201019, "Wallonia government order", "2003-07-17", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf)) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf))) ⟨"article", "15", 15, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "16", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "17", 17, 0, true, [], 0⟩ (.node .leaf ⟨"article", "18", 18, 0, true, [], 0⟩ .leaf)) ⟨"article", "19", 19, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "20", 20, 0, true, [], 0⟩ .leaf) ⟨"article", "21", 21, 0, true, [], 0⟩ (.node .leaf ⟨"article", "22", 22, 0, true, [], 0⟩ .leaf))) ⟨"article", "23", 23, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "24", 24, 0, true, [], 0⟩ .leaf) ⟨"article", "25", 25, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N1", 26, 0, true, [], 0⟩ .leaf)) ⟨"article", "N2", 27, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "N3", 28, 0, true, [], 0⟩ .leaf) ⟨"article", "N4", 29, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005022233 : Doc := ⟨2005022233, 2005022233, "Federal ministerial decree", "2005-02-28", true, false, false,
+def d2003201020 : Doc := ⟨2003201020, 2003201020, "Order", "2003-10-30", false, false, false,
   .leaf⟩
 
-def d2005022234 : Doc := ⟨2005022234, 2005022234, "Federal ministerial decree", "2005-03-01", true, false, false,
-  .leaf⟩
+def d2003201021 : Doc := ⟨2003201021, 2003201021, "Wallonia ministerial order", "2003-09-01", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022235 : Doc := ⟨2005022235, 2005022235, "Order", "2005-03-01", false, false, false,
+def d2003201024 : Doc := ⟨2003201024, 2003201024, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022236 : Doc := ⟨2005022236, 2005022236, "Federal ministerial decree", "2005-03-01", true, false, false,
+def d2003201025 : Doc := ⟨2003201025, 2003201025, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022237 : Doc := ⟨2005022237, 2005022237, "Royal decree", "2005-02-23", true, false, false,
+def d2003201026 : Doc := ⟨2003201026, 2003201026, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022240 : Doc := ⟨2005022240, 2005022240, "Ministerial order, issuer unclassified", "2005-03-10", false, false, false,
+def d2003201027 : Doc := ⟨2003201027, 2003201027, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022241 : Doc := ⟨2005022241, 2005022241, "Royal decree", "2005-03-10", true, false, false,
+def d2003201028 : Doc := ⟨2003201028, 2003201028, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022246 : Doc := ⟨2005022246, 2005022246, "Federal ministerial decree", "2005-02-28", true, false, false,
+def d2003201029 : Doc := ⟨2003201029, 2003201029, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022247 : Doc := ⟨2005022247, 2005022247, "Royal decree", "2005-02-23", true, false, false,
+def d2003201030 : Doc := ⟨2003201030, 2003201030, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022249 : Doc := ⟨2005022249, 2005022249, "Royal decree", "2005-03-02", true, false, false,
+def d2003201031 : Doc := ⟨2003201031, 2003201031, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022250 : Doc := ⟨2005022250, 2005022250, "Federal ministerial decree", "2005-03-11", true, false, false,
+def d2003201032 : Doc := ⟨2003201032, 2003201032, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022251 : Doc := ⟨2005022251, 2005022251, "Royal decree", "2005-03-14", true, false, false,
+def d2003201033 : Doc := ⟨2003201033, 2003201033, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022252 : Doc := ⟨2005022252, 2005022252, "Royal decree", "2005-03-14", true, false, false,
+def d2003201035 : Doc := ⟨2003201035, 2003201035, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022253 : Doc := ⟨2005022253, 2005022253, "Royal decree", "2005-03-14", true, false, false,
-  .leaf⟩
+def d2003201038 : Doc := ⟨2003201038, 2003201038, "Flanders government order", "2003-09-05", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022255 : Doc := ⟨2005022255, 2005022255, "Royal decree", "2005-03-10", true, false, false,
+def d2003201042 : Doc := ⟨2003201042, 2003201042, "Flanders government order", "2003-07-18", false, false, false,
   .leaf⟩
 
-def d2005022256 : Doc := ⟨2005022256, 2005022256, "Royal decree", "2005-02-28", true, false, false,
-  .leaf⟩
+def d2003201043 : Doc := ⟨2003201043, 2003201043, "Flanders government order", "2003-09-05", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022257 : Doc := ⟨2005022257, 2005022257, "Federal ministerial decree", "2005-02-28", true, false, false,
+def d2003201044 : Doc := ⟨2003201044, 2003201044, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022259 : Doc := ⟨2005022259, 2005022259, "Royal decree", "2005-03-11", true, false, false,
-  .leaf⟩
+def d2003201045 : Doc := ⟨2003201045, 2003201045, "Flanders government order", "2003-10-03", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005022260 : Doc := ⟨2005022260, 2005022260, "Federal ministerial decree", "2005-03-14", true, false, false,
+def d2003201046 : Doc := ⟨2003201046, 2003201046, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022265 : Doc := ⟨2005022265, 2005022265, "Federal ministerial decree", "2005-03-18", true, false, false,
+def d2003201061 : Doc := ⟨2003201061, 2003201061, "Royal decree", "2003-10-01", true, false, false,
   .leaf⟩
 
-def d2005022266 : Doc := ⟨2005022266, 2005022266, "Royal decree", "2005-03-14", true, false, false,
-  .leaf⟩
+def d2003201065 : Doc := ⟨2003201065, 2003201065, "French Community government order", "2003-09-03", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022268 : Doc := ⟨2005022268, 2005022268, "Royal decree", "2005-03-04", true, false, false,
-  .leaf⟩
+def d2003201066 : Doc := ⟨2003201066, 2003201066, "French Community government order", "2003-09-03", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022269 : Doc := ⟨2005022269, 2005022269, "Royal decree", "2005-04-07", true, false, false,
-  .leaf⟩
+def d2003201069 : Doc := ⟨2003201069, 2003201069, "Royal decree", "2003-05-28", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022272 : Doc := ⟨2005022272, 2005022272, "Royal decree", "2005-03-10", true, false, false,
-  .leaf⟩
+def d2003201095 : Doc := ⟨2003201095, 2003201095, "Wallonia government order", "2003-09-09", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022273 : Doc := ⟨2005022273, 2005022273, "Royal decree", "2005-03-07", true, false, false,
-  .leaf⟩
+def d2003201104_n_0_33 : T Node :=
+  .node (.node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf))) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ (.node .leaf ⟨"article", "12", 12, 0, true, [], 0⟩ .leaf)) ⟨"article", "13", 13, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf) ⟨"article", "15", 15, 0, true, [], 0⟩ (.node .leaf ⟨"article", "16", 16, 0, true, [], 0⟩ .leaf)))) ⟨"article", "17", 17, 0, true, [], 0⟩ (.node (.node (.node (.node (.node .leaf ⟨"article", "18", 18, 0, true, [], 0⟩ .leaf) ⟨"article", "19", 19, 0, true, [], 0⟩ .leaf) ⟨"article", "20", 20, 0, true, [], 0⟩ (.node .leaf ⟨"article", "21", 21, 0, true, [], 0⟩ .leaf)) ⟨"article", "22", 22, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "23", 23, 0, true, [], 0⟩ .leaf) ⟨"article", "24", 24, 0, true, [], 0⟩ (.node .leaf ⟨"article", "25", 25, 0, true, [], 0⟩ .leaf))) ⟨"article", "26", 26, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "27", 27, 0, true, [], 0⟩ .leaf) ⟨"article", "28", 28, 0, true, [], 0⟩ (.node .leaf ⟨"article", "29", 29, 0, true, [], 0⟩ .leaf)) ⟨"article", "29bis", 30, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "29ter", 31, 0, true, [], 0⟩ .leaf) ⟨"article", "29quater", 32, 0, true, [], 0⟩ (.node .leaf ⟨"article", "29quinquies", 33, 0, true, [], 0⟩ .leaf))))
+def d2003201104_n_34_66 : T Node :=
+  .node (.node (.node (.node (.node (.node .leaf ⟨"article", "29septies", 35, 0, true, [], 0⟩ .leaf) ⟨"article", "30", 36, 0, true, [], 0⟩ .leaf) ⟨"article", "31", 37, 0, true, [], 0⟩ (.node .leaf ⟨"article", "32", 38, 0, true, [], 0⟩ .leaf)) ⟨"article", "33", 39, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "34", 40, 0, true, [], 0⟩ .leaf) ⟨"article", "35", 41, 0, true, [], 0⟩ (.node .leaf ⟨"article", "36", 42, 0, true, [], 0⟩ .leaf))) ⟨"article", "37", 43, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "38", 44, 0, true, [], 0⟩ .leaf) ⟨"article", "39", 45, 0, true, [], 0⟩ (.node .leaf ⟨"article", "40", 46, 0, true, [], 0⟩ .leaf)) ⟨"article", "41", 47, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "42", 48, 0, true, [], 0⟩ .leaf) ⟨"article", "43", 49, 0, true, [], 0⟩ (.node .leaf ⟨"article", "44", 50, 0, true, [], 0⟩ .leaf)))) ⟨"article", "45", 51, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "46", 52, 0, true, [], 0⟩ .leaf) ⟨"article", "47", 53, 0, true, [], 0⟩ (.node .leaf ⟨"article", "48", 54, 0, true, [], 0⟩ .leaf)) ⟨"article", "49", 55, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "50", 56, 0, true, [], 0⟩ .leaf) ⟨"article", "51", 57, 0, true, [], 0⟩ (.node .leaf ⟨"article", "52", 58, 0, true, [], 0⟩ .leaf))) ⟨"article", "53", 59, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "54", 60, 0, true, [], 0⟩ .leaf) ⟨"article", "55", 61, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N0", 62, 0, true, [], 0⟩ .leaf)) ⟨"article", "N1", 63, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "N2", 64, 0, true, [], 0⟩ .leaf) ⟨"article", "N3", 65, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N4", 66, 0, true, [], 0⟩ .leaf))))
+def d2003201104 : Doc := ⟨2003201104, 2003201104, "Wallonia government order", "2003-07-17", false, true, false,
+  .node d2003201104_n_0_33 ⟨"article", "29sexies", 34, 0, true, [], 0⟩ d2003201104_n_34_66⟩
 
-def d2005022274 : Doc := ⟨2005022274, 2005022274, "Royal decree", "2005-03-04", true, false, false,
-  .leaf⟩
+def d2003201107 : Doc := ⟨2003201107, 2003201107, "French Community government order", "2003-09-09", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005022277 : Doc := ⟨2005022277, 2005022277, "Royal decree", "2005-03-10", true, false, false,
+def d2003201117 : Doc := ⟨2003201117, 2003201117, "Wallonia government order", "2003-09-04", false, false, false,
   .leaf⟩
 
-def d2005022278 : Doc := ⟨2005022278, 2005022278, "Royal decree", "2005-03-10", true, false, false,
+def d2003201124 : Doc := ⟨2003201124, 2003201124, "Royal decree", "2003-10-09", true, false, false,
   .leaf⟩
 
-def d2005022279 : Doc := ⟨2005022279, 2005022279, "Royal decree", "2005-03-11", true, false, false,
+def d2003201125 : Doc := ⟨2003201125, 2003201125, "Royal decree", "2003-10-09", true, false, false,
   .leaf⟩
 
-def d2005022280 : Doc := ⟨2005022280, 2005022280, "Royal decree", "2005-03-04", true, false, false,
+def d2003201126 : Doc := ⟨2003201126, 2003201126, "Royal decree", "2003-10-09", true, false, false,
   .leaf⟩
 
-def d2005022284 : Doc := ⟨2005022284, 2005022284, "Royal decree", "2005-03-14", true, false, false,
+def d2003201127 : Doc := ⟨2003201127, 2003201127, "Royal decree", "2003-10-09", true, false, false,
   .leaf⟩
 
-def d2005022288 : Doc := ⟨2005022288, 2005022288, "Royal decree", "2005-03-14", true, false, false,
+def d2003201128 : Doc := ⟨2003201128, 2003201128, "Royal decree", "2003-10-09", true, false, false,
   .leaf⟩
 
-def d2005022294 : Doc := ⟨2005022294, 2005022294, "Royal decree", "2005-03-11", true, false, false,
+def d2003201129 : Doc := ⟨2003201129, 2003201129, "Royal decree", "2003-10-09", true, false, false,
   .leaf⟩
 
-def d2005022306 : Doc := ⟨2005022306, 2005022306, "Royal decree", "2005-03-07", true, false, false,
+def d2003201130 : Doc := ⟨2003201130, 2003201130, "Royal decree", "2003-10-30", true, false, false,
   .leaf⟩
 
-def d2005022318 : Doc := ⟨2005022318, 2005022318, "Royal decree", "2005-05-04", true, false, false,
+def d2003201131 : Doc := ⟨2003201131, 2003201131, "Royal decree", "2003-10-30", true, false, false,
   .leaf⟩
 
-def d2005022319 : Doc := ⟨2005022319, 2005022319, "Federal ministerial decree", "2005-04-08", true, false, false,
+def d2003201133 : Doc := ⟨2003201133, 2003201133, "Royal decree", "2003-10-30", true, false, false,
   .leaf⟩
 
-def d2005022320 : Doc := ⟨2005022320, 2005022320, "Royal decree", "2005-04-18", true, false, false,
+def d2003201134 : Doc := ⟨2003201134, 2003201134, "Royal decree", "2003-10-09", true, false, false,
   .leaf⟩
 
-def d2005022322 : Doc := ⟨2005022322, 2005022322, "Royal decree", "2005-04-07", true, false, false,
+def d2003201135 : Doc := ⟨2003201135, 2003201135, "Royal decree", "2003-10-09", true, false, false,
   .leaf⟩
 
-def d2005022323 : Doc := ⟨2005022323, 2005022323, "Royal decree", "2005-03-26", true, false, false,
-  .leaf⟩
+def d2003201138 : Doc := ⟨2003201138, 2003201138, "Wallonia government order", "2003-07-17", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N1", 11, 0, true, [], 0⟩ .leaf)) ⟨"article", "N2", 12, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "N3", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "N4", 14, 0, true, [], 0⟩ .leaf))) ⟨"article", "N5", 15, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "N6", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "N7", 17, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N8", 18, 0, true, [], 0⟩ .leaf)) ⟨"article", "N9", 19, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "N10", 20, 0, true, [], 0⟩ .leaf) ⟨"article", "N11", 21, 0, true, [], 0⟩ .leaf)) ⟨"article", "N12", 22, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "N13", 23, 0, true, [], 0⟩ .leaf) ⟨"article", "N14", 24, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N15", 25, 0, true, [], 0⟩ .leaf)) ⟨"article", "N16", 26, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "N17", 27, 0, true, [], 0⟩ .leaf) ⟨"article", "N18", 28, 0, true, [], 0⟩ .leaf)))⟩
 
-def d2005022324 : Doc := ⟨2005022324, 2005022324, "Royal decree", "2005-04-07", true, false, false,
-  .leaf⟩
+def d2003201139 : Doc := ⟨2003201139, 2003201139, "Wallonia government order", "2003-07-17", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "N1", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "N2", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N3", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "N4", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "N5", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "N6", 13, 0, true, [], 0⟩ .leaf))⟩
 
-def d2005022325 : Doc := ⟨2005022325, 2005022325, "Royal decree", "2005-04-07", true, false, false,
-  .leaf⟩
+def d2003201140 : Doc := ⟨2003201140, 2003201140, "Wallonia ministerial order", "2003-08-20", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022327 : Doc := ⟨2005022327, 2005022327, "Federal ministerial decree", "2005-03-21", true, false, false,
-  .leaf⟩
+def d2003201141 : Doc := ⟨2003201141, 2003201141, "Wallonia ministerial order", "2003-08-25", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022328 : Doc := ⟨2005022328, 2005022328, "Royal decree", "2005-04-07", true, false, false,
-  .leaf⟩
+def d2003201142 : Doc := ⟨2003201142, 2003201142, "Wallonia ministerial order", "2003-07-22", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022329 : Doc := ⟨2005022329, 2005022329, "Royal decree", "2005-04-07", true, false, false,
-  .leaf⟩
+def d2003201143 : Doc := ⟨2003201143, 2003201143, "Wallonia ministerial order", "2003-08-26", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022331 : Doc := ⟨2005022331, 2005022331, "Royal decree", "2005-03-11", true, false, false,
-  .leaf⟩
+def d2003201144 : Doc := ⟨2003201144, 2003201144, "Wallonia ministerial order", "2003-08-29", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022332 : Doc := ⟨2005022332, 2005022332, "Royal decree", "2005-03-17", true, false, false,
-  .leaf⟩
+def d2003201146 : Doc := ⟨2003201146, 2003201146, "Flanders government order", "2003-09-05", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022336 : Doc := ⟨2005022336, 2005022336, "Ministerial order, issuer unclassified", "2005-04-14", false, false, false,
-  .leaf⟩
+def d2003201157 : Doc := ⟨2003201157, 2003201157, "Flanders government order", "2003-09-19", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022340 : Doc := ⟨2005022340, 2005022340, "Royal decree", "2005-04-11", true, false, false,
-  .leaf⟩
+def d2003201158 : Doc := ⟨2003201158, 2003201158, "Flanders government order", "2003-09-05", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
-def d2005022342 : Doc := ⟨2005022342, 2005022342, "Royal decree", "2005-04-12", true, false, false,
-  .leaf⟩
+def d2003201160 : Doc := ⟨2003201160, 2003201160, "Wallonia ministerial order", "2003-09-05", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022344 : Doc := ⟨2005022344, 2005022344, "Royal decree", "2005-04-07", true, false, false,
-  .leaf⟩
+def d2003201161 : Doc := ⟨2003201161, 2003201161, "Wallonia ministerial order", "2003-09-05", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d2005022347 : Doc := ⟨2005022347, 2005022347, "Royal decree", "2005-04-14", true, false, false,
-  .leaf⟩
+def d2003201162 : Doc := ⟨2003201162, 2003201162, "Wallonia ministerial order", "2003-09-15", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
 end BeLaw.Refli.D

@@ -141,7 +141,9 @@ The adapter is `tools/sources/legalize.py`.
 The copy contributes **{{justel_source_copy_documents|,}}** acts. Verified dossier numbers from
 Lex Iterata add **{{justel_refli_documents|,}}** citation targets with
 **{{justel_refli_restored_relations|,}}** relations, including **{{justel_refli_restored_article_matches|,}}**
-for which the displayed consolidation supplies the referenced article label.
+for which the imported text supplies the referenced article label. Reviewed corrections account
+for {{justel_reviewed_correction_relations|,}} restored relations and preserve the original citation
+kind. Each correction records its source in [the dossier corrections](data/justel-dossier-corrections.json).
 
 - The combined Justel namespace holds {{justel_articles|,}} article nodes.
   {{justel_repeated_labels|,}} article headings repeat a label of the same act. The first one counts.
@@ -151,7 +153,9 @@ for which the displayed consolidation supplies the referenced article label.
 - **{{justel_art_rels|,}}** relations have a target document. The kernel checked them in
   {{justel_theorems|,}} theorems.
 - {{justel_art_rels_target_not_fetched|,}} relations still lack target data across
-  {{justel_unresolved_cited_dossiers|,}} cited dossiers. They are counted separately from the checked relations.
+  {{justel_unresolved_cited_dossiers|,}} cited dossiers. The
+  [unresolved dossier report](results/justel/unresolved_dossiers.csv.gz) gives the counts by dossier
+  and citation kind.
 - {{justel_source_without_article|,}} references name an act and no article, for example
   `<Voir CN : 1947-08-29/30>`. They are not relations.
 
@@ -232,29 +236,29 @@ and with the number that the source states.
 
 ## Lex Iterata publication catalog
 
-`BeLaw.Refli` includes the publication identifier, act date and a category derived from the
-mirror index title and issuing authority. This snapshot covers {{refli_mirror_index_pages|,}} French
-annual index pages, dated {{refli_snapshot_date}} in the repository. Its
-[category counts](results/refli/counts.json) include federal royal and ministerial decrees and
-Walloon, Brussels and German-speaking Community orders. The catalog also includes
-{{refli_matched_codex_numacs|,}} identifiers with exact numeric NUMAC matches in
-[the Codex crosswalk](results/refli/codex_links.csv.gz). A crosswalk row includes the Justel
-dossier when the mirror confirms it.
+`BeLaw.Refli` combines {{refli_mirror_index_pages|,}} French annual index pages and the
+[Lex Iterata Markdown archive](https://github.com/hypered/iterata-md) at revision
+`{{refli_archive_revision}}`. The archive contains {{refli_archive_records|,}} publications.
+{{refli_archive_unidentified|,}} archive records lack a confirmed publication identifier.
+The [category counts](results/refli/counts.json) include federal, regional and community orders.
 
-The [frozen inputs](data/refli.json.gz) record the index pages and the original publication
-identifiers. The mirror pages provide exact dossier evidence for {{refli_verified_dossiers|,}}
-catalog records and article labels for {{refli_documents_with_articles|,}}. In this source
-`inForce = false` means the import does not assert current force. For alphanumeric identifiers,
+The catalog has {{refli_verified_dossiers|,}} verified dossiers and {{refli_documents_with_articles|,}}
+publications with article headings. Confirmed ELI records use the ELI act date. Gazette records
+with an unknown act date leave that field empty. The `inForce` flag remains false because the
+import establishes publication and article structure. For alphanumeric identifiers,
 `sid = 10^17 + base36(identifier)` and the numeric-only `numac` field is zero.
-Catalog entries count publication identifiers, including separately indexed translations or
-corrections where the mirror lists them.
+
+The [frozen inputs](data/refli.json.gz) preserve the original publication identifiers and archive
+fingerprint. The [Codex crosswalk](results/refli/codex_links.csv.gz) contains
+{{refli_matched_codex_numacs|,}} exact NUMAC matches and includes the Justel dossier where verified.
+Catalog counts include separately indexed translations or corrections where the sources list them.
 
 ## Limits
 
 {{codex_scope}}
 - **Partial Justel coverage.** The primary copy, mirror indexes and confirmed dossier evidence
-  have different scopes. The annual indexes give no official Justel total and mostly supply
-  metadata. Remaining citation gaps need a matching dossier and, for article checks, article data.
+  have different scopes. The catalog counts publications and the source provides article headings
+  for a subset. Remaining citations need a verified identity and, for article checks, article data.
 - **Languages.** The Codex data is Dutch. The Justel and Gallilex data is French.
 - **No articles for Gallilex.** Its text is a PDF; only the acts and their relations are in Lean.
 - **Regional completeness.** The mirror provides regional secondary legislation at catalog level.
@@ -272,7 +276,8 @@ corrections where the mirror lists them.
 
 - **Data:** Vlaamse Codex open data API, `https://codex.opendata.api.vlaanderen.be/api`. The
   licence of this API is not verified. Do not publish the generated data before that is clear.
-- **Lex Iterata:** public French ELI indexes and act pages at https://refli.be/fr/lex.
+- **Lex Iterata:** [public French ELI indexes and act pages](https://refli.be/fr/lex) and the
+  [bulk Markdown archive](https://github.com/hypered/iterata-md).
 - **Justel:** the `legalize-be` copy, https://github.com/legalize-dev/legalize-be. A third
   party made the copy from Justel. Justel is not an official version of the law.
 - **Gallilex:** https://gallilex.cfwb.be, downloaded at one request for each {{gallilex_interval}}.

@@ -1,0 +1,221 @@
+[
+  {
+    "dossier": "2001-02-14/08",
+    "kind": "DCG",
+    "identifier": "2011201349",
+    "evidence": [
+      "https://refli.be/fr/lex/2011201349",
+      "https://refli.be/fr/lex/1986029403"
+    ],
+    "reason": "The consolidated BRF decree gives the 2011 dossier and matching article for the same amendment; the primary mirror transcribes the year as 2001."
+  },
+  {
+    "dossier": "2001-10-30/30",
+    "kind": "DIVERS",
+    "identifier": "2001013006",
+    "gazette_notice": true,
+    "evidence": [
+      "https://etaamb.openjustice.be/fr/loi_n2001013006.html",
+      "https://refli.be/fr/lex/1978070303"
+    ],
+    "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €25,277 on 1 January 2002, matching the cited note."
+  },
+  {
+    "dossier": "2004-04-09/43",
+    "kind": "ORD",
+    "identifier": "2004031215",
+    "evidence": [
+      "https://refli.be/fr/lex/2004031215",
+      "https://etaamb.openjustice.be/fr/arrete-de-la-commission-communautaire-commune-du-15-ja_n2010031290.html"
+    ],
+    "reason": "The original notes cite article 16 and its 1 October 2009 effective date. Article 16 of the 29 April ordinance amends the cited 8 April 1965 youth protection law, and the commencement order confirms the date."
+  },
+  {
+    "dossier": "2004-12-10/30",
+    "kind": "DIVERS",
+    "identifier": "2004012347",
+    "gazette_notice": true,
+    "evidence": [
+      "https://etaamb.openjustice.be/fr/loi_n2004012347.html",
+      "https://refli.be/fr/lex/1978070303"
+    ],
+    "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €26,912 on 1 January 2005, matching the cited note."
+  },
+  {
+    "dossier": "2005-12-02/30",
+    "kind": "DIVERS",
+    "identifier": "2005203228",
+    "gazette_notice": true,
+    "evidence": [
+      "https://etaamb.openjustice.be/fr/loi_n2005203228.html",
+      "https://refli.be/fr/lex/1978070303"
+    ],
+    "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €27,597 on 1 January 2006, matching the cited note."
+  },
+  {
+    "dossier": "2006-02-02/67",
+    "kind": "DCFR",
+    "identifier": "2006029095",
+    "evidence": [
+      "https://refli.be/fr/lex/2006029095",
+      "https://refli.be/fr/lex/1999029643"
+    ],
+    "reason": "The 2 June decree amends the cited arts-education decree and its article 66 sets the date stated in the notes. The notes to annexes I and II name the June dossier correctly."
+  },
+  {
+    "dossier": "2007-11-30/31",
+    "kind": "DIVERS",
+    "identifier": "2007012754",
+    "gazette_notice": true,
+    "evidence": [
+      "https://etaamb.openjustice.be/fr/loi_n2007012754.html",
+      "https://refli.be/fr/lex/1978070303"
+    ],
+    "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €28,580 on 1 January 2008, matching the cited note."
+  },
+  {
+    "dossier": "2008-11-12/30",
+    "kind": "DIVERS",
+    "identifier": "2008013532",
+    "gazette_notice": true,
+    "evidence": [
+      "https://etaamb.openjustice.be/fr/loi_n2008013532.html",
+      "https://refli.be/fr/lex/1978070303"
+    ],
+    "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €29,729 on 1 January 2009, matching the cited note."
+  },
+  {
+    "dossier": "2009-10-27/01",
+    "kind": "DIVERS",
+    "identifier": "2009204769",
+    "gazette_notice": true,
+    "evidence": [
+      "https://etaamb.openjustice.be/fr/loi_n2009204769.html",
+      "https://refli.be/fr/lex/1978070303"
+    ],
+    "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €30,327 on 1 January 2010, matching the cited note."
+  },
+  {
+    "dossier": "2010-11-12/14",
+    "kind": "DIVERS",
+    "identifier": "2010205757",
+    "gazette_notice": true,
+    "evidence": [
+      "https://etaamb.openjustice.be/fr/loi_n2010205757.html",
+      "https://refli.be/fr/lex/1978070303"
+    ],
+    "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €30,535 on 1 January 2011, matching the cited note."
+  },
+  {
+    "dossier": "2011-11-22/01",
+    "kind": "DIVERS",
+    "identifier": "2011205551",
+    "gazette_notice": true,
+    "evidence": [
+      "https://etaamb.openjustice.be/fr/loi_n2011205551.html",
+      "https://refli.be/fr/lex/1978070303"
+    ],
+    "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €31,467 on 1 January 2012, matching the cited note."
+  },
+  {
+    "dossier": "2012-10-23/04",
+    "kind": "DIVERS",
+    "identifier": "2012205818",
+    "gazette_notice": true,
+    "evidence": [
+      "https://etaamb.openjustice.be/fr/loi_n2012205818.html",
+      "https://refli.be/fr/lex/1978070303"
+    ],
+    "reason": "The Gazette notice adapts the employment-contract threshold from €16,100 to €32,254 on 1 January 2013, matching the cited note."
+  },
+  {
+    "dossier": "2014-04-25/A3",
+    "kind": "DIVERS",
+    "identifier": "1999031155",
+    "evidence": [
+      "https://refli.be/fr/lex/1999031155",
+      "https://refli.be/fr/lex/1882022801"
+    ],
+    "reason": "This citation names the twelve repeal clauses of article 59, formerly article 43, in the Brussels environmental inspection code. The numbered clauses identify the host statutes and the renumbering note records the 1 January 2015 date."
+  },
+  {
+    "dossier": "2016-07-14/21",
+    "kind": "CN",
+    "identifier": "2016021079",
+    "evidence": [
+      "https://refli.be/fr/lex/2016021079",
+      "https://refli.be/fr/lex/1939121950"
+    ],
+    "reason": "Article 18 of this 14 July cooperation agreement amends Article 42bis of the family allowances law, matching the notes. The competing same-day agreement is about connecting factors and lacks the amendment."
+  },
+  {
+    "dossier": "2018-05-30/02",
+    "kind": "CN",
+    "identifier": "2018012677",
+    "evidence": [
+      "https://refli.be/fr/lex/2018012677",
+      "https://refli.be/fr/lex/1971072006"
+    ],
+    "reason": "Article 3 of this 30 May cooperation agreement supplements Article 1 of the 20 July 1971 law, matching the host notes and the assent instrument's title."
+  },
+  {
+    "dossier": "2021-12-09/40",
+    "kind": "ACC",
+    "identifier": "2021205921",
+    "evidence": [
+      "https://fr.const-court.be/judgments?year=2021",
+      "https://refli.be/fr/lex/2021205921"
+    ],
+    "reason": "The statute note names judgment 177/2021, published on 14 March 2022 at page 19697. The Gazette extract matches all three."
+  },
+  {
+    "dossier": "2023-02-16/16",
+    "kind": "ACC",
+    "identifier": "2023201155",
+    "evidence": [
+      "https://www.const-court.be/public/f/2023/2023-026f.pdf",
+      "https://etaamb.openjustice.be/fr/arret_n2023201155.html"
+    ],
+    "reason": "The ruling of 16 February 2023 annuls the cited provisions of the preventive health decrees; the Gazette extract is judgment 26/2023."
+  },
+  {
+    "dossier": "2024-03-27/02",
+    "kind": "L",
+    "identifier": "2024002950",
+    "evidence": [
+      "https://refli.be/fr/lex/2024002950"
+    ],
+    "reason": "The 28 March published heading and 27 March signature are in the same act. Its numbered articles amend the precise host provisions quoted in the notes and its commencement date is 8 April 2024."
+  },
+  {
+    "dossier": "2025-01-16/12",
+    "kind": "ACC",
+    "identifier": "2025001125",
+    "evidence": [
+      "https://refli.be/fr/lex/2023045934",
+      "https://fr.const-court.be/judgments?year=2025",
+      "https://refli.be/fr/lex/2025001125"
+    ],
+    "reason": "The annulled ordinance gives the Gazette publication date and page for the cited judgment. They match the Gazette extract of judgment 3/2025, which the Court identifies as annulling that ordinance."
+  },
+  {
+    "dossier": "2025-01-30/17",
+    "kind": "ACC",
+    "identifier": "2025001607",
+    "evidence": [
+      "https://fr.const-court.be/judgments?year=2025",
+      "https://refli.be/fr/lex/2025001607"
+    ],
+    "reason": "The statute notes identify judgment 8/2025 of 30 January 2025 and Gazette page 32571. All agree with the publication."
+  },
+  {
+    "dossier": "2025-04-24/04",
+    "kind": "ACC",
+    "identifier": "2025003604",
+    "evidence": [
+      "https://fr.const-court.be/judgments?year=2025",
+      "https://refli.be/fr/lex/2025003604"
+    ],
+    "reason": "The statute notes identify judgment 66/2025 of 24 April 2025 and Gazette page 50499. All agree with the publication."
+  }
+]

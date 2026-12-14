@@ -1,0 +1,108 @@
+"""Read the Lex Iterata Markdown archive without extracting its files."""
+
+from datetime import date
+import re
+import tarfile
+from urllib.parse import parse_qs, urlsplit
+
+from tools.sources.legalize import DOSSIER, LegalizeError, dossier_code, norm_label
+from tools.sources.refli import CATEGORIES, ELI_LINK, IDENTIFIER, Entry, classify_entry
+
+
+MARKDOWN = re.compile(r"(?:^|/)texts/[0-9]{4}/[0-9A-Z]{2}/(" + IDENTIFIER + r")\.md$")
+FRONT_FIELD = re.compile(r"^([a-z][a-z-]*):[ \t]*(.*)$", re.M)
+ARTICLE = re.compile(r"^\*\*Art(?:icle|\.)[ \t]+([^*\n]+)\*\*[ \t]*([^\n]*)", re.M)
+CATEGORIES_BY_ELI = {kind: category for category, kind in CATEGORIES.items()}
+
+
+def parse_markdown(identifier: str, text: str) -> Entry | None:
+    opening, sep, body = text.removeprefix("---\n").partition("\n---\n")
+    if not text.startswith("---\n") or not sep:
+        return None
+    fields = dict(FRONT_FIELD.findall(opening))
+    if fields.get("number") != identifier:
+        return None
+    url = fields.get("url", "")
+    eli = ELI_LINK.fullmatch(f'href="{url}"')
+    if eli and eli[5] != identifier:
+        return None
+    if eli:
+        category = CATEGORIES_BY_ELI.get(eli[1])
+        act_date = "-".join(eli.groups()[1:4])
+        if not category:
+            return None
+    else:
+        original = urlsplit(url)
+        if (original.scheme not in ("http", "https")
+                or original.netloc != "www.ejustice.just.fgov.be"
+                or original.path != "/cgi/article.pl"
+                or parse_qs(original.query).get("numac_search") != [identifier]):
+            return None
+        category = "gazette publication"
+        act_date = fields.get("date", "")
+    if act_date:
+        try:
+            date.fromisoformat(act_date)
+        except ValueError:
+            if eli:
+                return None
+            act_date = ""
+    dossier = fields.get("case", "")
+    if not eli or not DOSSIER.fullmatch(dossier) or dossier.split("/")[0] != act_date:
+        dossier = ""
+    if dossier:
+        try:
+            dossier_code(dossier)
+        except LegalizeError:
+            dossier = ""
+    authority = fields.get("jurisdiction") or fields.get("source", "")
+    title = fields.get("title-fr", "").strip('"')
+    articles = tuple(dict.fromkeys(label for raw, following in ARTICLE.findall(body)
+                                  if (label := norm_label(raw))
+                                  and not re.match(r"\s*\(?abrogé\b", following, re.I)))
+    return Entry(identifier, act_date, classify_entry(category, title, authority), authority, dossier, articles)
+
+
+def archive_entries(path):
+    """Yield the filename identifier and its record, or None for a quarantined record."""
+    with tarfile.open(path, "r|gz") as archive:
+        for member in archive:
+            match = MARKDOWN.search(member.name)
+            if not member.isfile() or not match:
+                continue
+            with archive.extractfile(member) as file:
+                try:
+                    record = parse_markdown(match[1], file.read().decode("utf-8"))
+                except UnicodeDecodeError:
+                    record = None
+            yield match[1], record
+
+
+def merge_archive(catalog, path, revision, snapshot_date):
+    from dataclasses import replace
+    import hashlib
+
+    entries = {entry.identifier: entry for entry in catalog.entries}
+    visited, unidentified = set(), 0
+    for identifier, record in archive_entries(path):
+        if identifier in visited:
+            raise ValueError(f"{path}: duplicate publication in archive: {identifier}")
+        visited.add(identifier)
+        if not record:
+            unidentified += 1
+            continue
+        previous = entries.get(identifier)
+        if previous:
+            if (previous.date and record.date and previous.date != record.date
+                    or previous.dossier and record.dossier and previous.dossier != record.dossier):
+                raise ValueError(f"{path}: conflicting identity for publication {identifier}")
+            record = replace(previous, date=record.date or previous.date, dossier=record.dossier or previous.dossier,
+                             articles=record.articles or previous.articles)
+        entries[identifier] = record
+    if not visited or unidentified == len(visited):
+        raise ValueError(f"{path}: no identifiable publications")
+    with path.open("rb") as file:
+        digest = hashlib.file_digest(file, "sha256").hexdigest()
+    archive = {"revision": revision, "sha256": digest,
+               "records": len(visited), "unidentified": unidentified}
+    return replace(catalog, date=snapshot_date, entries=tuple(entries.values()), archive=archive)

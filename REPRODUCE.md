@@ -108,9 +108,11 @@ The snapshot date is the first day of the download, in `cache/gallilex/snapshot-
 ## Supplemental legislation from Lex Iterata
 
 The committed input, `data/refli.json.gz`, is an offline snapshot of the French annual indexes
-and selected detail pages from [Lex Iterata](https://refli.be/fr/lex). The index records preserve
-the publication identifier, ELI date and issuing authority. Detail records add the exact dossier
-and article labels when the page confirms the identifier and supplies a consolidated view.
+and the [Lex Iterata Markdown archive](https://github.com/hypered/iterata-md). The snapshot
+preserves the publication identifier, act date, category, dossier when verified and article
+headings when supplied. Archive records must agree with their official ELI or Gazette publication
+link. Reviewed dossier corrections are in `data/justel-dossier-corrections.json`.
+The Justel generator writes a report of unresolved dossier-and-kind pairs.
 
 To regenerate the two affected Lean namespaces using the committed primary copy and supplement:
 
@@ -131,3 +133,15 @@ The source URLs are `https://refli.be/fr/lex/<category>/<year>` and
 ```sh
 python3 -m tools.sources.refli --freeze cache/refli --date YYYY-MM-DD
 ```
+
+To merge the pinned bulk archive into the catalog, download the source tarball and run:
+
+```sh
+refli_revision=8434c001db572cf1ff22a6919ce15bb868c8853c
+curl -fL "https://codeload.github.com/hypered/iterata-md/tar.gz/$refli_revision" -o cache/iterata.tar.gz
+python3 -m tools.sources.refli --archive cache/iterata.tar.gz \
+  --archive-commit "$refli_revision" --date 2026-12-14
+```
+
+The archive is read as a stream. The recorded SHA-256 appears in `results/refli/counts.json`
+and in the frozen snapshot.

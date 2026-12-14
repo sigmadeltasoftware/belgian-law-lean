@@ -4,7 +4,7 @@ enforced = true
 
 [[declarations]]
 id = "inv:refli:identity"
-rule = "A Justel citation resolves to a supplemental document only through its verified dossier, and primary documents keep precedence."
+rule = "Supplemental citation targets require a verified dossier or a reviewed correction, and primary documents keep precedence."
 why = "A shared date or similar title does not identify a legal act."
 category = "behavioral"
 
@@ -39,3 +39,60 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Accept the page even if it reports another publication identifier."
 patch = { file = "tools/sources/refli.py", symbol = "read_evidence", find = "fields.get(\"Numéro\") != entry.identifier", replace = "False" }
+
+[[declarations]]
+id = "inv:refli:archive-identity"
+rule = "A Markdown record supplies evidence only when its archive filename, declared number and federal source link identify the same publication."
+why = "A false identifier would assign another act's dossier and article labels to a citation."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/iterata.py"
+symbol = "parse_markdown"
+
+[[declarations.proofs]]
+id = "proof:refli:archive-identity"
+test = "tests.test_iterata.Archive.test_exact_identity_and_article_structure"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore a conflict between the ELI identifier and the archive filename."
+patch = { file = "tools/sources/iterata.py", symbol = "parse_markdown", find = "eli[5] != identifier", replace = "False" }
+
+[[declarations]]
+id = "inv:refli:shared-dossier"
+rule = "When distinct publications share a dossier number, resolution requires a unique match for the cited kind."
+why = "A royal decree and a law can share a dossier number."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "choose_evidence"
+
+[[declarations.proofs]]
+id = "proof:refli:shared-dossier"
+test = "tests.test_refli.Coverage.test_shared_dossier_uses_cited_kind"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Choose the first of several publications before checking its kind."
+patch = { file = "tools/sources/refli.py", symbol = "choose_evidence", find = "len(matches) == 1", replace = "len(matches) >= 1" }
+
+[[declarations]]
+id = "inv:refli:reviewed-correction"
+rule = "A reviewed correction resolves only the exact cited dossier and kind recorded in its evidence."
+why = "Different kinds of publication can use the same dossier number."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "attach_evidence"
+
+[[declarations.proofs]]
+id = "proof:refli:reviewed-correction"
+test = "tests.test_refli.Coverage.test_reviewed_correction_uses_exact_citation_kind"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Apply a reviewed correction to every citation of its dossier regardless of the cited kind."
+patch = { file = "tools/sources/refli.py", symbol = "attach_evidence", find = "corrections.get((relation.target, relation.rtype_name))", replace = "next((sid for (dossier, _), sid in corrections.items() if dossier == relation.target), None)" }

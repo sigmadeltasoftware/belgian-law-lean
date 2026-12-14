@@ -282,9 +282,11 @@ class Readme(unittest.TestCase):
             justel_counts = dict(counts, snapshot_date="2026-12-10", source_commit="8092d7344a39",
                                  repeated_labels=3, cited_plain_lines=2, source_copy_documents=2,
                                  refli_documents=1, refli_restored_relations=1,
-                                 refli_restored_article_matches=1, unresolved_cited_dossiers=1)
+                                 refli_restored_article_matches=1, unresolved_cited_dossiers=1,
+                                 reviewed_correction_relations=1)
             refli_counts = dict(counts, mirror_index_pages=1, matched_codex_numacs=1,
-                                verified_dossiers=1, documents_with_articles=1)
+                                verified_dossiers=1, documents_with_articles=1, archive_records=1,
+                                archive_unidentified=0, archive_revision="test-revision")
             out = render_readme.render((ROOT / "tools" / "README.template.md").read_text(),
                                        render_readme.values(counts, build, {"justel": justel_counts,
                                                                             "gallilex": dict(counts, texts_not_downloaded=0),
