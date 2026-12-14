@@ -2,6 +2,13 @@
 
 The public sources and the local snapshot were compared on 14 December 2026.
 
+The 14 December Lex Iterata archive added 1,725 publication identifiers.
+Nineteen already had a verified Gazette record in the local supplement, so
+Lean gained 1,706 records. The signature and publication dates verify
+15 April 2018 for Royal Decree `2018200484`. Its original heading transposes
+the year as 2108. [Archive revision](https://github.com/hypered/iterata-md/tree/3b8b810def0d8fcf1749e432af5d70b3146abb03) ·
+[Signed decree in the Gazette mirror](https://etaamb.openjustice.be/fr/arrete-royal-du-15-avril-2108_n2018200484.html#document_text)
+
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,

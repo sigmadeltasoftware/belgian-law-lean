@@ -9,7 +9,7 @@ Belgian law as Lean 4 data:
   Flemish law, with their typed relations, as they were on 2026-12-09.
 - **[Gallilex](https://gallilex.cfwb.be)**, the legislation of the French Community:
   27,765 normative texts, with their typed relations.
-- **[Lex Iterata](https://refli.be/fr/lex)**: 223,643 publication identifiers
+- **[Lex Iterata](https://refli.be/fr/lex)**: 225,349 publication identifiers
   beyond the Justel primary-legislation copy. The catalog includes federal, regional and community
   orders and decrees.
 
@@ -275,11 +275,11 @@ and with the number that the source states.
 
 `BeLaw.Refli` combines 227 French annual index pages and the
 [Lex Iterata Markdown archive](https://github.com/hypered/iterata-md) at revision
-`8434c001db572cf1ff22a6919ce15bb868c8853c`. The archive contains 240,709 publications.
+`3b8b810def0d8fcf1749e432af5d70b3146abb03`. The archive contains 242,434 publications.
 0 archive records lack a confirmed publication identifier.
 The [category counts](results/refli/counts.json) include federal, regional and community orders.
 
-The catalog has 126,423 verified dossiers and 109,519
+The catalog has 126,440 verified dossiers and 111,045
 publications with article headings. Confirmed ELI records use the ELI act date. Gazette records
 with an unknown act date leave that field empty. The `inForce` flag remains false because the
 import establishes publication and article structure. For alphanumeric identifiers,
@@ -287,7 +287,7 @@ import establishes publication and article structure. For alphanumeric identifie
 
 The [frozen inputs](data/refli.json.gz) preserve the original publication identifiers and archive
 fingerprint. The [Codex crosswalk](results/refli/codex_links.csv.gz) contains
-25,922 exact NUMAC matches and includes the Justel dossier where verified.
+25,940 exact NUMAC matches and includes the Justel dossier where verified.
 Catalog counts include separately indexed translations or corrections where the sources list them.
 The [official catalog comparison](docs/legal-coverage.md) explains the scope of the catalog
 counts and the exact NUMAC sample. The [official supplements](data/official-publications.json)

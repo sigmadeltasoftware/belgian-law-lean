@@ -146,7 +146,7 @@ python3 -m tools.sources.refli --freeze cache/refli --date YYYY-MM-DD
 To merge the pinned bulk archive into the catalog, download the source tarball and run:
 
 ```sh
-refli_revision=8434c001db572cf1ff22a6919ce15bb868c8853c
+refli_revision=3b8b810def0d8fcf1749e432af5d70b3146abb03
 curl -fL "https://codeload.github.com/hypered/iterata-md/tar.gz/$refli_revision" -o cache/iterata.tar.gz
 python3 -m tools.sources.refli --archive cache/iterata.tar.gz \
   --archive-commit "$refli_revision" --date 2026-12-14
