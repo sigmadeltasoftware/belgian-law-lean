@@ -24,6 +24,7 @@ SNAPSHOT = Path("data/refli.json.gz")
 DOSSIER_CORRECTIONS = Path("data/justel-dossier-corrections.json")
 ARTICLE_EVIDENCE = Path("data/justel-article-evidence.json")
 OFFICIAL_PUBLICATIONS = Path("data/official-publications.json")
+CHRONO_IDENTIFIER = r"REFLEX([1-9][0-9]*)"
 CHRONO_RECORD = r"http://reflex\.raadvst-consetat\.be/reflex/index\.reflex\?docid=[1-9][0-9]*&lang=fr"
 CHRONO_SCAN = (r"http://reflex\.raadvst-consetat\.be/reflex/pdf/Mbbs/"
                r"[0-9]{4}/[0-9]{2}/[0-9]{2}/[1-9][0-9]*\.pdf(?:#page=[1-9][0-9]*)?")
@@ -121,14 +122,29 @@ def read_official_publications(path: Path):
         url = urlsplit(row["url"])
         params = parse_qs(url.query)
         body = row.get("body", "")
-        if "gazette_source" in row:
-            scan = re.fullmatch(GAZETTE_SCAN, row["gazette_source"])
+        chrono = re.fullmatch(CHRONO_IDENTIFIER, identifier)
+        invalid_url = (not re.fullmatch(IDENTIFIER, identifier) or url.scheme != "https"
+                       or url.netloc != "www.ejustice.just.fgov.be" or params.get("numac") != [identifier])
+        if "gazette_source" in row or chrono:
+            if chrono:
+                edition = "-".join(url.path.split("/")[-4:-1])
+                invalid_url = (not re.fullmatch(CHRONO_SCAN, row["url"])
+                               or Path(url.path).stem != chrono[1])
+                catalog = ("http://reflex.raadvst-consetat.be/reflex/index.reflex"
+                           f"?docid={chrono[1]}&lang=fr")
+                invalid_scan = (row.get("catalog_source") != catalog or row.get("gazette_date") != edition
+                                or type(row.get("gazette_page")) is not int or row["gazette_page"] < 1
+                                or not re.fullmatch(r"[a-f0-9]{64}", row.get("catalog_sha256", ""))
+                                or "gazette_source" in row)
+            else:
+                scan = re.fullmatch(GAZETTE_SCAN, row["gazette_source"])
+                invalid_scan = (not scan or params.get("pd") != ["-".join(scan.groups())]
+                                or "catalog_source" in row or "catalog_sha256" in row)
             headings = tuple(norm_label(label) for label in GAZETTE_HEADING.findall(body))
             consecutive = tuple(map(str, range(1, len(headings) + 1)))
-            invalid_source = (not scan or params.get("pd") != ["-".join(scan.groups())]
+            invalid_source = (invalid_scan
                               or not re.fullmatch(r"[a-f0-9]{64}", row.get("gazette_sha256", ""))
-                              or not headings or headings != consecutive or labels != headings
-                              or "article_source" in row or "catalog_source" in row or "catalog_sha256" in row)
+                              or not headings or headings != consecutive or labels != headings or "article_source" in row)
         elif "article_source" in row:
             article_source = urlsplit(row["article_source"])
             invalid_source = (article_source.scheme != "https" or article_source.netloc != "etaamb.openjustice.be"
@@ -137,9 +153,7 @@ def read_official_publications(path: Path):
         else:
             invalid_source = not (not labels and not body and re.fullmatch(CHRONO_RECORD, row.get("catalog_source", ""))
                                   and re.fullmatch(r"[a-f0-9]{64}", row.get("catalog_sha256", "")))
-        if (not re.fullmatch(IDENTIFIER, identifier) or identifier in seen or not row["title"] or not row["kind"]
-                or url.scheme != "https" or url.netloc != "www.ejustice.just.fgov.be"
-                or params.get("numac") != [identifier] or invalid_source
+        if (identifier in seen or not row["title"] or not row["kind"] or invalid_url or invalid_source
                 or any(not label or label != norm_label(label) for label in labels)):
             raise ValueError(f"{path}: inconsistent publication identity or articles for {identifier}")
         seen.add(identifier)

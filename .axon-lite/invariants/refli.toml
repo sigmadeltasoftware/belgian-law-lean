@@ -325,7 +325,7 @@ runner = "command"
 command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Drop the verified Gazette provisions from search."
-patch = { file = "tools/search_sources.py", symbol = "official_documents", find = 'row.url, row.body, entry.kind', replace = 'row.url, "", entry.kind' }
+patch = { file = "tools/search_sources.py", symbol = "official_documents", find = 'row.url, row.body, document_type', replace = 'row.url, "", document_type' }
 
 [[declarations.proofs]]
 id = "proof:refli:gazette-supplement-headings"
@@ -354,6 +354,33 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Allow article headings from a catalogue page that does not contain them."
 patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'not labels and not body and re.fullmatch(CHRONO_RECORD', replace = 'True and not body and re.fullmatch(CHRONO_RECORD' }
+
+[[declarations]]
+id = "inv:refli:chrono-original-publication"
+rule = "A signed act without a verified NUMAC retains the same refLex identifier in the catalogue and its original Gazette PDF, and resolves in search by that identifier."
+why = "Older signed acts can be absent from indexed Gazette identifiers even when the Council of State preserves the original publication."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_official_publications"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "official_documents"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "search"
+
+[[declarations.proofs]]
+id = "proof:refli:chrono-original-identity"
+test = "tests.test_refli.Coverage.test_signed_chrono_scan_has_an_independent_identity"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow the Gazette scan to belong to another Council of State record."
+patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'or Path(url.path).stem != chrono[1]', replace = 'or False' }
 
 [[declarations]]
 id = "inv:refli:article-coverage-report"

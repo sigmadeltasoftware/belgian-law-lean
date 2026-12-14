@@ -7,7 +7,13 @@
     "title": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale portant désignation des comptables et comptables suppléants dans les organismes administratifs autonomes de première catégorie",
     "url": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=fr&caller=summary&pub_date=25-01-07&numac=2024011969",
     "article_source": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2024011969.html",
-    "articles": ["1", "2", "3", "4", "5"]
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
   },
   {
     "identifier": "2024011971",
@@ -17,7 +23,16 @@
     "title": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale portant désignation des contrôleurs des engagements et des liquidations",
     "url": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=fr&caller=summary&pub_date=25-01-10&numac=2024011971",
     "article_source": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2024011971.html",
-    "articles": ["1", "2", "3", "4", "5", "6", "7", "8"]
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
   },
   {
     "identifier": "2024011972",
@@ -27,7 +42,12 @@
     "title": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale portant désignation du comptable régional, du comptable régional suppléant et du comptable des services du Gouvernement",
     "url": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=fr&caller=summary&pub_date=25-01-06&numac=2024011972",
     "article_source": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2024011972",
-    "articles": ["1", "2", "3", "4"]
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
   },
   {
     "identifier": "2014031677",
@@ -37,7 +57,13 @@
     "title": "Arrêté ministériel fixant les compétences de la Secrétaire d'Etat adjointe au Ministre du Gouvernement de la Région de Bruxelles-Capitale chargé des Travaux publics et des Transports",
     "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2014-09-10&numac=2014031677",
     "article_source": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-juillet-2014_n2014031677.html",
-    "articles": ["1", "2", "3", "4", "5"]
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
   },
   {
     "identifier": "2014031840",
@@ -47,7 +73,12 @@
     "title": "Arrêté ministériel fixant les compétences de la Secrétaire d'Etat adjointe au Ministre du Gouvernement de la Région de Bruxelles-Capitale chargé des Finances, du Budget, des Relations extérieures et de la Coopération au Développement",
     "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2014-09-10&numac=2014031840",
     "article_source": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-juillet-2014_n2014031840.html",
-    "articles": ["1", "2", "3", "4"]
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
   },
   {
     "identifier": "2026009058",
@@ -222,5 +253,104 @@
       "1",
       "2"
     ]
+  },
+  {
+    "identifier": "REFLEX9413",
+    "date": "1990-02-01",
+    "kind": "Brussels government order",
+    "authority": "Région de Bruxelles-Capitale",
+    "title": "Arrêté de l'Exécutif de la Région de Bruxelles-Capitale du 1er février 1990 modifiant l'arrêté royal du 7 avril 1987 instituant une commission consultative pour l'aménagement de l'agglomération bruxelloise et en nommant les membres",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/04/06/9413.pdf#page=2",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=9413&lang=fr",
+    "catalog_sha256": "9be5befc665fcaebfd31a1ed646fa77377ee4463d0f3bf981f4a0bba74ce3a9d",
+    "gazette_sha256": "56fa2b61226bada6194de49f98f74602ae585e70a95753f792df8639c8210434",
+    "gazette_date": "1990-04-06",
+    "gazette_page": 6567,
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "body": "Article 1er. L’arrêté règle une matière relevant de l’article 107 quater de la Constitution.\nArt. 2. Les mandats des secrétaire et secrétaire adjoint en poste cessent à l’entrée en vigueur de l’arrêté.\nArt. 3. Le secrétariat de la commission consultative est confié au service régional de l’aménagement du territoire et de l’urbanisme. Le ministre compétent nomme le secrétaire et son adjoint."
+  },
+  {
+    "identifier": "REFLEX9416",
+    "date": "1990-02-15",
+    "kind": "Brussels government order",
+    "authority": "Région de Bruxelles-Capitale",
+    "title": "Arrêté de l'Exécutif de la Région de Bruxelles-Capitale du 15 février 1990 désignant des membres de la délégation de l'autorité et des secrétaire et secrétaire-adjoint au sein du groupe de travail autonome \"Région bruxelloise\" du comité des services publics provinciaux et locaux",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/04/06/9416.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=9416&lang=fr",
+    "catalog_sha256": "4db550a678289945623677c8d5c32bcd1bccaabb0963de70c98861bc78813d87",
+    "gazette_sha256": "bb725202d9745cd9627014a764005642fe73eb3041a841da902926d2eb57c23e",
+    "gazette_date": "1990-04-06",
+    "gazette_page": 6568,
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "body": "Article 1er. L’arrêté règle une matière relevant de l’article 107 quater de la Constitution.\nArt. 2. La délégation de l’autorité comprend le membre compétent pour les matières de l’article 7 de la loi spéciale du 8 août 1980, le membre chargé du Budget et le titulaire des missions administratives correspondantes. Le président choisit d’autres membres selon l’ordre du jour.\nArt. 3. Les membres de l’Exécutif concernés peuvent mandater un délégué habilité à engager l’Exécutif pour chaque réunion du groupe de travail.\nArt. 4. Deux fonctionnaires des services de l’Exécutif sont désignés comme secrétaire et secrétaire adjoint du groupe de travail.\nArt. 5. L’arrêté entre en vigueur le 8 février 1990. Ses effets prennent fin à l’entrée en vigueur de l’arrêté royal qui modifie l’article 17, § 2, 1°, visé à l’article 2.\nArt. 6. Le membre de l’Exécutif chargé des pouvoirs locaux assure l’exécution de l’arrêté."
+  },
+  {
+    "identifier": "REFLEX10219",
+    "date": "1991-05-14",
+    "kind": "German-speaking Community government order",
+    "authority": "Communauté germanophone",
+    "title": "Arrêté de l’Exécutif de la Communauté germanophone du 14 mai 1991 nommant le président et les membres du conseil d’administration et fixant le siège de l’Office pour les personnes handicapées et l’assistance sociale spéciale",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/08/23/10219.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=10219&lang=fr",
+    "catalog_sha256": "834bcdeff56f346a9538e1aa2e252e1c41cb5efe5d9a7ad5e825f19cf7e1eae5",
+    "gazette_sha256": "995348faf51fbc0bc050665d2b1b9cfc694844c40ce2204d4b82d0db824f15e5",
+    "gazette_date": "1991-08-23",
+    "gazette_page": 18291,
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "body": "Article 1er. Le siège de l’Office de la Communauté germanophone pour les personnes handicapées et l’assistance sociale spéciale est fixé à Saint-Vith.\nArt. 2. L’arrêté nomme le président et les membres du conseil d’administration. Les mandats prennent fin le 31 décembre 1995.\nArt. 3. L’arrêté entre en vigueur le 10 mai 1991."
+  },
+  {
+    "identifier": "REFLEX9224",
+    "date": "1991-07-25",
+    "kind": "Brussels government order",
+    "authority": "Région de Bruxelles-Capitale",
+    "title": "Arrêté de l'Exécutif de la Région de Bruxelles-Capitale du 25 juillet 1991 instituant au Ministère de la Région de Bruxelles-Capitale une commission de concertation relative à la formation des agents et des stagiaires et fixant sa composition",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/12/04/9224.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=9224&lang=fr",
+    "catalog_sha256": "2d86192b882e2baf3cdb9ca8233ac26f3ea5c9b596a228d781f6100f61006887",
+    "gazette_sha256": "0e58c201573b09dbec0b46b006318054361d09e288d7940c0907ac28f846aa09",
+    "gazette_date": "1991-12-04",
+    "gazette_page": 27238,
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "body": "Article 1er. Une commission de concertation pour la formation des agents et des stagiaires est créée au ministère de la Région de Bruxelles-Capitale.\nArt. 2. L’arrêté désigne les membres effectifs et suppléants, dont des représentants de la direction de la formation et des organisations syndicales.\nArt. 3. L’arrêté prend effet le jour de sa publication au Moniteur belge."
+  },
+  {
+    "identifier": "REFLEX113030",
+    "date": "1992-07-23",
+    "kind": "Brussels government order",
+    "authority": "Région de Bruxelles-Capitale",
+    "title": "Arrêté de l'Exécutif de la Région de Bruxelles-Capitale du 23 juillet 1992 désignant les représentants du Ministère de la Région de Bruxelles-Capitale et de l'Institut bruxellois de Gestion de l'Environnement comme membres des commissions de concertation",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/08/05/113030.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=113030&lang=fr",
+    "catalog_sha256": "35f84f9c5cbc9e1de9b2c0365f37140b8c59af7b3c0288c09dadde4bcc144cb0",
+    "gazette_sha256": "b3f65fa4a3f555d354a14e4e69d90600847278c0541d57c425ce2b72295bb9a9",
+    "gazette_date": "1992-08-05",
+    "gazette_page": 17545,
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "body": "Article 1er. L’arrêté désigne comme membres effectifs des commissions de concertation des agents de l’Urbanisme et de l’Aménagement du Territoire, du Service des Monuments et des Sites et de l’Institut bruxellois de Gestion de l’Environnement.\nArt. 2. Les responsables de ces trois services désignent les membres suppléants qui relèvent de leur service.\nArt. 3. Le membre de l’Exécutif responsable de l’urbanisme est chargé de l’exécution de l’arrêté.\nArt. 4. L’arrêté entre en vigueur le 1er septembre 1992."
   }
 ]

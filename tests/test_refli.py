@@ -158,6 +158,47 @@ class Coverage(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "publication identity"):
                     list(refli.read_official_publications(path))
 
+    def test_signed_chrono_scan_has_an_independent_identity(self):
+        import json
+        from pathlib import Path
+        import sqlite3
+        import tempfile
+        from contextlib import closing
+        from tools.search import build_index, search
+        from tools.search_sources import official_documents
+
+        row = {"identifier": "REFLEX9224", "date": "1991-07-25", "articles": ["1", "2"],
+               "kind": "Brussels government order", "authority": "Région de Bruxelles-Capitale",
+               "title": "Arrêté instituant une commission de concertation",
+               "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/12/04/9224.pdf#page=1",
+               "gazette_sha256": "a" * 64, "gazette_date": "1991-12-04", "gazette_page": 27238,
+               "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=9224&lang=fr",
+               "catalog_sha256": "b" * 64,
+               "body": "Article 1er. Il est institué une commission.\nArt. 2. La commission organise la formation."}
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "publications.json"
+            path.write_text(json.dumps([row]))
+            record, = refli.read_official_publications(path)
+            document = record.entry.document()
+            self.assertEqual(document.numac, 0)
+            self.assertEqual([node.label for node in document.nodes], ["1", "2"])
+            found, = official_documents(path)
+            self.assertEqual((found.identifier, found.numac, found.source), ("REFLEX9224", "", "reflex-chrono"))
+            self.assertEqual(found.document_type, "Brussels government order (article summary)")
+            db_path = Path(work) / "search.sqlite"
+            build_index(db_path, [found])
+            with closing(sqlite3.connect(db_path)) as db:
+                self.assertEqual(search(db, "reflex9224")[0]["match"], "exact")
+                self.assertEqual(search(db, "organise la formation")[0]["url"], row["url"])
+            for change in ({"url": row["url"].replace("9224.pdf", "9225.pdf")},
+                           {"catalog_source": row["catalog_source"].replace("9224", "9225")},
+                           {"gazette_date": "1991-12-05"}, {"gazette_page": 0},
+                           {"articles": ["1", "3"]}, {"gazette_sha256": "bad-digest"},
+                           {"article_source": "https://example.test/unrelated"}):
+                path.write_text(json.dumps([row | change]))
+                with self.assertRaisesRegex(ValueError, "publication identity"):
+                    list(refli.read_official_publications(path))
+
     def test_article_evidence_belongs_to_the_publication(self):
         cited = legalize.dossier_code("2024-01-05/03")
         primary = Document("justel", 2024000005, 2024000005, "loi", "", "2024-01-05",

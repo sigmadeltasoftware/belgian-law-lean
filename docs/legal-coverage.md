@@ -204,6 +204,18 @@ Chrono selects acts for their relevance to the Council of State's work.
 [November comparison](../results/coverage/reflex-chrono-2026-11.csv) ·
 [Chrono scope](https://belgiquelex.be/fr/conseil-detat-reflex-partie-chrono/)
 
+The original Gazette scans in Chrono also supplied four historical Brussels
+government orders and one German-speaking Community government order absent
+from the frozen archive. Lean includes their 19 signed article headings.
+Search uses the Council of State record identifier and French article summaries
+with a link to the original Gazette scan. The NUMAC field remains unverified
+for all five orders.
+[Brussels consultative commission](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/04/06/9413.pdf#page=2) ·
+[Brussels public-services working group](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/04/06/9416.pdf#page=1) ·
+[Brussels training commission](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/12/04/9224.pdf#page=1) ·
+[Brussels consultation commissions](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/08/05/113030.pdf#page=1) ·
+[German-speaking Community disability office](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/08/23/10219.pdf#page=1)
+
 The first Gazette edition of 11 December 2026 provided an independent check
 of 72 printed NUMACs. The table counts a publication as present when its exact
 NUMAC occurs in at least one local search source.
@@ -292,7 +304,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 367,930 rows, including 41,365 ruling records. The
+The local index has 367,935 rows, including 41,365 ruling records. The
 Constitutional Court's annual catalogs match by judgment number, date and ECLI
 across both languages. The index searches descriptions, keywords and available
 dispositions and links to the official decisions. Of the 11,606 language records,

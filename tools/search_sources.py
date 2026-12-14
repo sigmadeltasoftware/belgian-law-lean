@@ -58,8 +58,11 @@ def ruling_documents(args):
 def official_documents(path):
     for row in refli.read_official_publications(path):
         entry = row.entry
-        yield SearchDocument("refli", entry.identifier, entry.identifier, entry.dossier, entry.date,
-                             "Legislation", "fr", row.title, row.url, row.body, entry.kind)
+        chrono = re.fullmatch(refli.CHRONO_IDENTIFIER, entry.identifier)
+        source, numac = ("reflex-chrono", "") if chrono else ("refli", entry.identifier)
+        document_type = f"{entry.kind} (article summary)" if chrono else entry.kind
+        yield SearchDocument(source, entry.identifier, numac, entry.dossier, entry.date,
+                             "Legislation", "fr", row.title, row.url, row.body, document_type)
 
 
 WALLEX_CANONICAL = re.compile(r'<meta property="og:url" content="([^"]+)"')

@@ -17,7 +17,7 @@ DEFAULT_MODEL = Path("cache/search-model")
 DEFAULT_PUBLICATIONS = Path("data/official-publications.json")
 KINDS = ("Legislation", "Ruling", "Gazette notice", "Other")
 EXACT = re.compile(r"(?:[0-9]{4}[0-9A-Z]{6}|[0-9]{4}-[0-9]{2}-[0-9]{2}/[0-9A-Z]+|[0-9]{4}/[A-Z]{1,4}/[0-9]+|"
-                   r"[0-9]+(?:/[0-9]{4})?|ECLI:[A-Z0-9:.]+|"
+                   r"[0-9]+(?:/[0-9]{4})?|ECLI:[A-Z0-9:.]+|REFLEX[1-9][0-9]*|"
                    r"[A-Z]\.[0-9]{2}\.[0-9]{4}\.[A-Z]@[0-9]{4}-[0-9]{2}-[0-9]{2})")
 LABOUR_DOCKET = re.compile(r"\b([0-9]{4})\s*/\s*([A-Z]{1,4})\s*/\s*"
                            r"([0-9]{1,3}(?:[. ][0-9]{3})+|[0-9]+)\b(?![./]\s*[0-9])", re.I)
@@ -228,7 +228,7 @@ def main():
     query.add_argument("query")
     query.add_argument("--limit", type=int, choices=range(1, 101), default=10, metavar="1..100")
     query.add_argument("--kind", choices=KINDS)
-    query.add_argument("--source", choices=("refli", "justel", "codex", "gallilex", "wallex",
+    query.add_argument("--source", choices=("refli", "reflex-chrono", "justel", "codex", "gallilex", "wallex",
                                            "constitutional-court", "court-of-cassation", "brussels-court-of-appeal",
                                            "council-of-state", "unia", "terra-laboris"))
     query.add_argument("--language", choices=("fr", "nl", "en", "de"))

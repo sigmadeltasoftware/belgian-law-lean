@@ -203,6 +203,10 @@ is empty until a text can be verified. The [November comparison](results/coverag
 records the exact Gazette identifiers and the disposition of each reviewed entry. The
 11 December Gazette supplements record the source page and PDF checksum.
 The search index reads their verified article text from the same manifest.
+For signed historical acts without a verified NUMAC, it uses the refLex
+identifier, such as `REFLEX9224`. These rows link to the original Gazette scan,
+label the searchable text as an article summary and preserve checksums for both
+the PDF and the catalogue record.
 
 The [Constitutional Court metadata API](https://fr.const-court.be/apis) supplies
 annual judgment lists in French and Dutch. The indexed snapshot covers the
