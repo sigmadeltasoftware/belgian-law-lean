@@ -154,6 +154,11 @@ Justel cap limits inspection of broad categories, and its robots file disallows
 the search and Gazette PDF paths for automated clients.
 [Justel robots file](https://www.ejustice.just.fgov.be/robots.txt)
 
+Seven of the 84 Wallex orders had title records with no searchable provisions.
+The local index now searches the provisions of their consolidated Wallex
+versions and links to the corresponding order by Gazette number.
+[Wallex search manifest](../data/wallex-search-orders.json)
+
 ## Local ruling search
 
 | Source | Distinct ruling records | Search rows |
@@ -166,7 +171,7 @@ the search and Gazette PDF paths for automated clients.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 367,577 rows, including 41,365 ruling records. The
+The local index has 367,584 rows, including 41,365 ruling records. The
 Constitutional Court's annual catalogs match by judgment number, date and ECLI
 across both languages. The index searches descriptions, keywords and available
 dispositions and links to the official decisions. Of the 11,606 language records,

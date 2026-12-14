@@ -45,3 +45,42 @@ class Catalog(unittest.TestCase):
                          ("", "Arrêté & annexe", wallex.BASE + legacy))
         with self.assertRaisesRegex(ValueError, "inconsistent"):
             wallex.listing_identity(act, template.format(legacy.replace("143610", "143611")))
+
+    def test_search_links_the_same_order_and_indexes_its_provisions(self):
+        from contextlib import closing
+        import hashlib
+        import json
+        from pathlib import Path
+        import sqlite3
+        from tempfile import TemporaryDirectory
+
+        from tools.search import build_index, search
+        from tools.search_sources import wallex_documents
+
+        numac = "2026004596"
+        url = f"{wallex.BASE}/eli/arrete/2026/06/04/{numac}/2026/06/04"
+        row = {"numac": numac, "date": "2026-06-04", "url": url, "title": "Arrêté sur le permis de chasse"}
+
+        with TemporaryDirectory() as work:
+            root = Path(work)
+            path = root / "orders.json"
+            body = ('<p class="article-title">Art. 1<sup>er</sup>.</p>'
+                    '<p class="article-paragraph">Le permis comporte un code-barres bidimensionnel.</p>')
+
+            def save(canonical):
+                html = f'<meta property="og:url" content="{canonical}"/>{body}'
+                (root / f"{numac}.html").write_text(html, encoding="utf-8")
+                row["sha256"] = hashlib.sha256(html.encode()).hexdigest()
+                path.write_text(json.dumps([row]), encoding="utf-8")
+
+            save(url)
+            index = root / "search.sqlite"
+            self.assertEqual(build_index(index, wallex_documents(path, root)), {"wallex": 1})
+            with closing(sqlite3.connect(index)) as db:
+                hit, = search(db, "code-barres bidimensionnel")
+                self.assertEqual((hit["numac"], hit["url"]), (numac, url))
+                self.assertEqual(search(db, numac)[0]["match"], "exact")
+
+            save(url.replace(numac, "2026004597"))
+            with self.assertRaisesRegex(ValueError, "canonical"):
+                list(wallex_documents(path, root))

@@ -9,7 +9,7 @@ import zipfile
 
 from tools.fetch import FetchError, Fetcher
 from tools.search import LABOUR_DOCKET, SearchDocument, canonical_labour_docket
-from tools.sources import codex, gallilex, iterata, legalize, refli
+from tools.sources import codex, gallilex, iterata, legalize, refli, wallex
 
 RULING = re.compile(r"^(?:arrêt(?!é)|jugement|vonnis|arrest|urteil)(?:\b|\s)", re.I)
 ECLI = re.compile(r"\bECLI:[A-Z]{2}:[A-Z0-9.]+:[0-9]{4}:[A-Z0-9.]+\b", re.I)
@@ -28,6 +28,8 @@ def local_documents(args):
         yield from codex_documents(args.codex_cache)
     if args.gallilex_cache:
         yield from gallilex_documents(args.gallilex_cache)
+    if args.wallex_dir:
+        yield from wallex_documents(args.wallex_orders, args.wallex_dir)
     yield from ruling_documents(args)
 
 
@@ -58,6 +60,30 @@ def official_documents(path):
         entry = row.entry
         yield SearchDocument("refli", entry.identifier, entry.identifier, entry.dossier, entry.date,
                              "Legislation", "fr", row.title, row.url, "", entry.kind)
+
+
+WALLEX_CANONICAL = re.compile(r'<meta property="og:url" content="([^"]+)"')
+WALLEX_PARAGRAPH = re.compile(r'<p\b[^>]*class="article-(?:title|paragraph)"[^>]*>(.*?)</p>', re.S)
+
+
+def wallex_documents(manifest, directory):
+    for row in json.loads(manifest.read_text(encoding="utf-8")):
+        url, numac, day = row["url"], row["numac"], row["date"]
+        eli = wallex.ELI.fullmatch(url.removeprefix(wallex.BASE)) if url.startswith(wallex.BASE) else None
+        if not eli or (eli[4], "-".join(eli.groups()[:3])) != (numac, day):
+            raise ValueError(f"{manifest}: inconsistent Wallex ELI for {numac}")
+        path = directory / f"{numac}.html"
+        raw = path.read_bytes()
+        if hashlib.sha256(raw).hexdigest() != row["sha256"]:
+            raise ValueError(f"{path}: Wallex document checksum differs from the manifest")
+        html = raw.decode("utf-8")
+        if WALLEX_CANONICAL.findall(html) != [url]:
+            raise ValueError(f"{path}: Wallex canonical URL differs from the manifest")
+        paragraphs = [text for value in WALLEX_PARAGRAPH.findall(html) if (text := refli.plain(value))]
+        if not paragraphs:
+            raise ValueError(f"{path}: Wallex order has no searchable provisions")
+        yield SearchDocument("wallex", numac, numac, "", day, "Legislation", "fr", row["title"], url,
+                             "\n".join(paragraphs), "Walloon government order")
 
 
 CURIA_CARD = re.compile(r'<li class="curia-itemlist-item"\s*>(.*?)</li>\s*<!--curia-itemlist-item -->', re.S)

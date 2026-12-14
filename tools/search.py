@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 from contextlib import closing
+from itertools import chain
 from dataclasses import astuple, dataclass
 import json
 from pathlib import Path
@@ -203,6 +204,9 @@ def main():
     notices = commands.add_parser("append-publications", help="add verified publications to the existing index")
     notices.add_argument("--official-publications", type=Path, default=DEFAULT_PUBLICATIONS)
     append = commands.add_parser("append-rulings", help="add new rulings to the existing index")
+    for command in (build, notices):
+        command.add_argument("--wallex-orders", type=Path, default=Path("data/wallex-search-orders.json"))
+        command.add_argument("--wallex-dir", type=Path, help="directory with the saved Wallex order pages")
     for command in (build, append):
         command.add_argument("--court-catalog", type=Path, action="append", default=[],
                              help="local Constitutional Court judgment metadata (can be repeated)")
@@ -223,7 +227,7 @@ def main():
     query.add_argument("query")
     query.add_argument("--limit", type=int, choices=range(1, 101), default=10, metavar="1..100")
     query.add_argument("--kind", choices=KINDS)
-    query.add_argument("--source", choices=("refli", "justel", "codex", "gallilex",
+    query.add_argument("--source", choices=("refli", "justel", "codex", "gallilex", "wallex",
                                            "constitutional-court", "court-of-cassation", "brussels-court-of-appeal",
                                            "council-of-state", "unia", "terra-laboris"))
     query.add_argument("--language", choices=("fr", "nl", "en", "de"))
@@ -242,8 +246,9 @@ def main():
                 raise ValueError("specify at least one source of rulings")
             result = append_index(args.db, ruling_documents(args))
         elif args.command == "append-publications":
-            from tools.search_sources import official_documents
-            result = append_index(args.db, official_documents(args.official_publications))
+            from tools.search_sources import official_documents, wallex_documents
+            regional = wallex_documents(args.wallex_orders, args.wallex_dir) if args.wallex_dir else ()
+            result = append_index(args.db, chain(official_documents(args.official_publications), regional))
         elif args.command == "model":
             from tools.search_vectors import download_model
             result = download_model(args.model_dir)

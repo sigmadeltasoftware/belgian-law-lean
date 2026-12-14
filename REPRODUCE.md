@@ -241,6 +241,21 @@ curl -fsS 'https://de.const-court.be/api/v2/media/press-releases-concerning-judg
   -o cache/evidence/court-press/press-de.json
 ```
 
+The Wallex search manifest records consolidated order pages for publications
+whose Lex Iterata entries have only metadata. Save those source pages with
+their Gazette identifier as the filename. The index checks their checksums
+and canonical links when reading the provisions.
+
+```sh
+mkdir -p cache/evidence/wallex-search
+python3 -c 'import json, sys; [print(row["numac"], row["url"]) for row in json.load(open(sys.argv[1]))]' \
+  data/wallex-search-orders.json |
+  while read -r numac url; do
+    curl -fsSL "$url" -o "cache/evidence/wallex-search/$numac.html" || exit 1
+    sleep 2
+  done
+```
+
 ```bash
 court_args=()
 for catalog_file in cache/search-court-??-????.json; do
@@ -251,7 +266,7 @@ python3 -m tools.search build \
   --justel-dir cache/legalize-be/be --codex-cache cache --gallilex-cache cache/gallilex \
   --cassation-dir cache/evidence/courts --competition-catalog cache/evidence/courts/competition.zip \
   --council-dir cache/evidence/curia --unia-dir cache/evidence/unia \
-  --labour-dir cache/evidence/terra-laboris \
+  --labour-dir cache/evidence/terra-laboris --wallex-dir cache/evidence/wallex-search \
   --court-press cache/evidence/court-press/press-en.json \
   --court-press cache/evidence/court-press/press-de.json \
   "${court_args[@]}"
@@ -291,7 +306,7 @@ or `--kind Ruling` to narrow results.
 `--mode keyword` and `--mode semantic` select one ranking method.
 
 Use `append-rulings` with the same court input flags to add decisions to an existing index,
-or `append-publications` to add new verified records from the official publication manifest.
-Run `embed` afterward. The encoder reuses vectors from an append-only generation
+or `append-publications` to add new verified records. Pass `--wallex-dir`
+to append the Wallex orders from the search manifest. Run `embed` afterward. The encoder reuses vectors from an append-only generation
 when the previous row IDs and encoder revision agree. A complete SQLite rebuild
 starts a new generation and requires a fresh vector build.
