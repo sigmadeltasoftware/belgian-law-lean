@@ -54,8 +54,8 @@ def d2004200733 : Doc := ⟨2004200733, 2004200733, "Royal decree", "2004-04-12"
 def d2004200735 : Doc := ⟨2004200735, 2004200735, "Royal decree", "2004-04-12", true, false, false,
   .leaf⟩
 
-def d2004200737 : Doc := ⟨2004200737, 2004200737, "Wallonia government order", "2003-11-06", false, false, false,
-  .leaf⟩
+def d2004200737 : Doc := ⟨2004200737, 2004200737, "Wallonia government order", "2003-11-06", false, true, false,
+  .node (.node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, false, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, false, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, false, [], 0⟩ .leaf))) ⟨"article", "9", 9, 0, false, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "10", 10, 0, false, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, false, [], 0⟩ .leaf) ⟨"article", "12", 12, 0, false, [], 0⟩ (.node .leaf ⟨"article", "13", 13, 0, false, [], 0⟩ .leaf)) ⟨"article", "14", 14, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "15", 15, 0, false, [], 0⟩ .leaf) ⟨"article", "16", 16, 0, false, [], 0⟩ (.node .leaf ⟨"article", "17", 17, 0, false, [], 0⟩ .leaf)))) ⟨"article", "18", 18, 0, false, [], 0⟩ (.node (.node (.node (.node (.node .leaf ⟨"article", "19", 19, 0, false, [], 0⟩ .leaf) ⟨"article", "20", 20, 0, false, [], 0⟩ .leaf) ⟨"article", "21", 21, 0, false, [], 0⟩ (.node .leaf ⟨"article", "22", 22, 0, false, [], 0⟩ .leaf)) ⟨"article", "23", 23, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "24", 24, 0, false, [], 0⟩ .leaf) ⟨"article", "25", 25, 0, false, [], 0⟩ (.node .leaf ⟨"article", "26", 26, 0, false, [], 0⟩ .leaf))) ⟨"article", "27", 27, 0, false, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "28", 28, 0, false, [], 0⟩ .leaf) ⟨"article", "29", 29, 0, false, [], 0⟩ .leaf) ⟨"article", "30", 30, 0, false, [], 0⟩ (.node .leaf ⟨"article", "31", 31, 0, false, [], 0⟩ .leaf)) ⟨"article", "32", 32, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "33", 33, 0, false, [], 0⟩ .leaf) ⟨"article", "34", 34, 0, false, [], 0⟩ (.node .leaf ⟨"article", "35", 35, 0, false, [], 0⟩ .leaf))))⟩
 
 def d2004200738 : Doc := ⟨2004200738, 2004200738, "Wallonia government order", "2004-02-12", false, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)) ⟨"article", "7", 7, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf)) ⟨"article", "N1", 11, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "1N1", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "2N1", 13, 0, true, [], 0⟩ .leaf))⟩
@@ -1131,8 +1131,8 @@ def d2004201571 : Doc := ⟨2004201571, 2004201571, "Wallonia government order",
 def d2004201576 : Doc := ⟨2004201576, 2004201576, "Wallonia government order", "2004-04-22", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
-def d2004201578 : Doc := ⟨2004201578, 2004201578, "Wallonia government order", "2003-11-20", false, false, false,
-  .leaf⟩
+def d2004201578 : Doc := ⟨2004201578, 2004201578, "Wallonia government order", "2003-11-20", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2004201584 : Doc := ⟨2004201584, 2004201584, "Royal decree", "2004-06-05", true, false, false,
   .leaf⟩

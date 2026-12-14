@@ -48,8 +48,8 @@ def d1996083051 : Doc := ⟨1996083051, 1996083051, "French Community order", "1
 def d1996091750 : Doc := ⟨1996091750, 1996091750, "Order", "1996-09-17", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d1996092650 : Doc := ⟨1996092650, 1996092650, "Wallonia order", "1996-09-26", false, false, false,
-  .leaf⟩
+def d1996092650 : Doc := ⟨1996092650, 1996092650, "Wallonia order", "1996-09-26", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
 def d1996092750 : Doc := ⟨1996092750, 1996092750, "Order", "1996-09-27", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩

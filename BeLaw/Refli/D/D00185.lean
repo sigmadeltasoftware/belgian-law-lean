@@ -720,8 +720,8 @@ def d1993027105 : Doc := ⟨1993027105, 1993027105, "Wallonia order", "1992-12-2
 def d1993027108 : Doc := ⟨1993027108, 1993027108, "Wallonia order", "1993-02-17", false, false, false,
   .leaf⟩
 
-def d1993027113 : Doc := ⟨1993027113, 1993027113, "Wallonia order", "1993-03-11", false, false, false,
-  .leaf⟩
+def d1993027113 : Doc := ⟨1993027113, 1993027113, "Wallonia order", "1993-03-11", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
 def d1993027115 : Doc := ⟨1993027115, 1993027115, "Wallonia order", "1993-03-04", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩

@@ -7827,5 +7827,2931 @@
     "url": "https://wallex.wallonie.be/eli/arrete/2011/01/27/2011200530/2011/02/17",
     "title": "Arrêté du Gouvernement wallon autorisant le passage des »Legend Boucles de Spa« dans La Clémentine le 19 février 2011",
     "sha256": "eb48476887881abd2cb9164d928c785e47ab42a93ed44bdc8f89924e4619d485"
+  },
+  {
+    "numac": "2013201703",
+    "date": "2013-03-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/2013/03/07/2013201703/2013/04/01",
+    "title": "Arrêté du Gouvernement wallon reconnaissant la dénomination « Plate de Florenville » en qualité d'indication géographique",
+    "sha256": "e4bde29b6891aad92a307b2d1f1259745d0af07ab97b781df6632154d86c66ca"
+  },
+  {
+    "numac": "2016200462",
+    "date": "2015-12-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/2015/12/17/2016200462/2015/12/17",
+    "title": "Arrêté du Gouvernement wallon approuvant le programme communal de développement rural de la commune de Pecq",
+    "sha256": "d280dfec97ed78595be9a1923f11f23bb6862fa1eb6c907337d25401490556eb"
+  },
+  {
+    "numac": "2016027164",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027164/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE33007 - « Vallée de la Gueule en amont de Kelmis »",
+    "sha256": "db5ad6bd4507090477b53e88cfdf92cf054955dd713f87062d9cacfe21586520"
+  },
+  {
+    "numac": "2016027154",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027154/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE33049 - « Mardelles d'Arbrefontaine et vallons fangeux de Fosse »",
+    "sha256": "3aaa3cf75d876ca7718be90625cc58d603865dcbd3812a48c338530bcab76e11"
+  },
+  {
+    "numac": "2016027162",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027162/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE33004 - « Basse Meuse et Meuse mitoyenne »",
+    "sha256": "ec8c3038007c2199913b0d59b25ab8f0f948082011b02c83831838790c600227"
+  },
+  {
+    "numac": "2016027161",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027161/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE33034 - « Vallée de la Hoëgne »",
+    "sha256": "cd0680494d31715a9cab0be4a1ac3bbdf1e7a0b2aa2e98f169eb6ff8d6e78d83"
+  },
+  {
+    "numac": "2016027165",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027165/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE33008 - « Vallée de la Burdinale »",
+    "sha256": "48be7d01409f57ed2225adcbb98f92d94433a86b54d4f9565145a6d5921a4ac6"
+  },
+  {
+    "numac": "2016027169",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027169/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE34005 - « La Calestienne entre Barvaux et Bomal »",
+    "sha256": "f5def2fdd72b22825c5335276d5bd70b2df94633c23247f685613fce6f43b02b"
+  },
+  {
+    "numac": "2016027175",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027175/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE34013 - « Haute vallée de l'Aisne »",
+    "sha256": "a41c91412ebbd367402771e921ab8cebdf98fb62fad111fec57adc7631267af4"
+  },
+  {
+    "numac": "2016027150",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027150/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE33010 - « Vallée de la Meuse à Huy et vallon de la Solières »",
+    "sha256": "4c253f4da35c8ba98155926ed158aea45b655a027cf141ab20266b6ed6c61d69"
+  },
+  {
+    "numac": "2016027172",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027172/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE34009 - « La Calestienne entre Marenne et Hotton »",
+    "sha256": "c44b92d0f46bee106e8da2481d4e8f7853ed89d2dca0c75347bce62c36f2d289"
+  },
+  {
+    "numac": "2016027157",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027157/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE34003 - « Vallée de l'Ourthe entre Hotton et Barvaux-sur-Ourthe »",
+    "sha256": "4d7f23f7ceedc2d4a0b4c3adf274b398366a4d380902986adf8a1bcbe5621ed2"
+  },
+  {
+    "numac": "2016027155",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027155/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE33051 - « Vallée de l'Amblève entre Wanne et Coo »",
+    "sha256": "9666d8dfaca40b50d111481c4183546cd345bb3759ee795b96979ab0ac2e2455"
+  },
+  {
+    "numac": "2016027168",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027168/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE34004 - « Massifs forestiers famenniens entre Hotton et Barvaux-sur-Ourthe »",
+    "sha256": "328ad3295fb91d0be229b3a919bdd1378fe48c506720142f600d6a7a799bb695"
+  },
+  {
+    "numac": "2016027170",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027170/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE34006 - « La Calestienne entre Oppagne et Barvaux »",
+    "sha256": "e388e663b340ab2902d2d00c40c9dd454a2837389a546be2bc47ad030d178eee"
+  },
+  {
+    "numac": "2016027153",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027153/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE33017 - « Basse vallée de l'Amblève »",
+    "sha256": "9ca0a6a737c4007662e44dea5686954fed1011b218de21146a8a4a90e6ff4fde"
+  },
+  {
+    "numac": "2016027171",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027171/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE34007 - « Basse vallée de l'Aisne »",
+    "sha256": "439a004ecbb507b1070d2e3a255001c4974426470c19b66b72c8a0320148f497"
+  },
+  {
+    "numac": "2016027156",
+    "date": "2016-04-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2016/04/14/2016027156/2016/12/31",
+    "title": "Arrêté du Gouvernement wallon de désignation du site Natura 2000 BE33060 - « Haute vallée de la Lienne »",
+    "sha256": "af553afcee4508c0cad20497f7103948fe8dc23c3b05c6986a0e8008501bd08d"
+  },
+  {
+    "numac": "1997027675",
+    "date": "1997-11-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/11/20/1997027675/1997/12/22",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification partielle de la planche 57/7 du plan de secteur de Thuin-Chimay",
+    "sha256": "15c8809ca56a68fa935d126bb1270693fb21b1b039c3373e7b5098f7d485e8cf"
+  },
+  {
+    "numac": "1999027427",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027427/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification du plan de secteur de Verviers-Eupen en vue de l'inscription d'une zone exclusivement destinée à accueillir l'implantation et l'exploitation d'un centre d'enfouissement technique visé par la législation relative aux déchets ainsi que les installations de regroupement de déchets préalables à cette exploitation, sur le territoire de la commune de Limbourg au lieu-dit « Carrière Bouhatte »",
+    "sha256": "805e22d7147ea36ddbd1179a4f84b7a3f6d81024a3f526dabee5a41ae4a4cf86"
+  },
+  {
+    "numac": "1999027411",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027411/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification de la planche 52/7 du plan de secteur de Thuin-Chimay",
+    "sha256": "1c28dfaca3aaa32d90e90d8f11c643b5c7d4a713b59d96dda5231af4d6e2a62f"
+  },
+  {
+    "numac": "1999027429",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027429/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification du plan de secteur de Marche-La Roche en vue de l'inscription d'une zone exclusivement destinée à accueillir l'implantation et l'exploitation d'un centre d'enfouissement technique visé par la législation relative aux déchets ainsi que les installations de regroupement de déchets préalables à cette exploitation, sur le territoire de la commune de Tenneville au lieu-dit: « Al Pisserotte »",
+    "sha256": "60cdec6ae5c89130a672b07e2bd829c6964863f6226cdb076f9b7395cc33950c"
+  },
+  {
+    "numac": "1999027428",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027428/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification du plan de secteur de Sud-Luxembourg en vue de l'inscription d'une zone exclusivement destinée à accueillir l'implantation et l'exploitation d'un centre d'enfouissement technique visé par la législation relative aux déchets ainsi que les installations de regroupement de déchets préalables à cette exploitation, sur le territoire de la commune de Habay au lieu-dit: « Les Coeuvins »",
+    "sha256": "20a624ad5969b9a54359a2839cd1d5825ee318a3f92b6121a54947960d5b12df"
+  },
+  {
+    "numac": "1999027416",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027416/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification de la planche 39/2 du plan de secteur de Nivelles",
+    "sha256": "4eb745d0201cad1635752e4c7844a15d7e37c63c2220242df957c65254e4a3ec"
+  },
+  {
+    "numac": "1999027420",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027420/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification de la planche 46/2 du plan de secteur de La Louvière-Soignies",
+    "sha256": "c27d6700cd0a9564776d215b31269e06c64691c29d23e289a8ea6b2399c8627c"
+  },
+  {
+    "numac": "1999027423",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027423/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification du plan de secteur de Liège en vue de l'inscription d'une zone exclusivement destinée à accueillir l'implantation et l'exploitation d'un centre d'enfouissement technique visé par la législation relative aux déchets ainsi que les installations de regroupement de déchets préalables à cette exploitation et d'une zone d'espaces vert, sur le territoire des communes de Flémalle et Grâce-Hollogne au lieu-dit « Sablière du Rossart »",
+    "sha256": "c3b85be60bd6a35b9007afc2544d1e8c586af592d5768c27ddd08d55cb689d9e"
+  },
+  {
+    "numac": "1999027422",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027422/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification de la planche 39/3 du plan de secteur de Nivelles",
+    "sha256": "96d7fcef825daefb16bb719ca0c436814cb1de9e7cdb8ff76b1b2461f7a33b72"
+  },
+  {
+    "numac": "1999027421",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027421/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification du plan de secteur de Huy-Waremme en vue de l'inscription d'une zone exclusivement destinée à accueillir l'implantation et l'exploitation d'un centre d'enfouissement technique visé par la législation relative aux déchets ainsi que les installations de regroupement de déchets préalables à cette exploitation et d'une zone d'espaces vert, sur le territoire de la commune de Hannut au lieu-dit « Aux Galossys »",
+    "sha256": "7aca0d3d6e5a58f5d1e5aeb9170062b9ba36f475e0195a662e1c76e1a6569b36"
+  },
+  {
+    "numac": "1999027408",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027408/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification de la planche 38/3 du plan de secteur de Ath-Lessines-Enghien",
+    "sha256": "2145604398f94b6c87d428c3616ac634dd287f4377da8193985d163b3c24faf5"
+  },
+  {
+    "numac": "1999027424",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027424/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification de la planche 39/5 du plan de secteur de La Louvière-Soignies",
+    "sha256": "b27d0c5de7701dd1e34178b768271ecc4b4a42b02080a74f3f806c564b11c525"
+  },
+  {
+    "numac": "1999027426",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027426/1999/07/23",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification de la planche 45/7 du plan de secteur de Mons Borinage",
+    "sha256": "5fcaeb4928d121c04ba8d95a76df207eb9f6a221727b4e7cf6feb731624a5ec7"
+  },
+  {
+    "numac": "1999027417",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027417/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification de la planche 38/2 du plan de secteur de Ath-Lessines-Enghien",
+    "sha256": "363957137ec828d1d5f3f595e714a4ecc1a32d3f6c9c7c7c70d65d277435ec33"
+  },
+  {
+    "numac": "1999027418",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027418/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification de la planche 57/7 du plan de secteur de Thuin-Chimay",
+    "sha256": "57693139259fd8de58fe38526380c249740a92d0e9ad65e204926710f8d52ecc"
+  },
+  {
+    "numac": "1999027425",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027425/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification du plan de secteur de Liège en vue de l'inscription d'une zone exclusivement destinée à accueillir l'implantation et l'exploitation d'un centre d'enfouissement technique visé par la législation relative aux déchets ainsi que les installations de regroupement de déchets préalables à cette exploitation et d'une zone d'espaces vert, sur le territoire de la commune de Bassenge au lieu-dit «Sur Hez »",
+    "sha256": "0c834b0a47d096f67218996797bf91593a594d86bc205502f97368c80c5787b7"
+  },
+  {
+    "numac": "1999027415",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027415/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification de la planche 54/6 du plan de secteur de Dinant-Ciney-Rochefort",
+    "sha256": "ddd63f72d93569a57d17a2e85c39f239c07f39e6ac3762a11dc9660a6aa70f60"
+  },
+  {
+    "numac": "1999027414",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027414/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification du plan de secteur de Marche-La Roche en vue de l'inscription d'une zone exclusivement destinée à accueillir l'implantation et l'exploitation d'un centre d'enfouissement technique visé par la législation relative aux déchets ainsi que les installations de regroupement de déchets préalables à cette exploitation, sur le territoire de la commune de Tenneville au lieu-dit: « Al Pisserotte »",
+    "sha256": "c3d3cde3f8b8078aecb44ebe0e86a8e08d1802bb94c07b6ca451095ee43d2b7c"
+  },
+  {
+    "numac": "1999027412",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027412/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification du plan de secteur de Liège en vue de l'inscription d'une zone exclusivement destinée à accueillir l'implantation et l'exploitation d'un centre d'enfouissement technique visé par la législation relative aux déchets ainsi que les installations de regroupement de déchets préalables à cette exploitation et d'une zone d'espaces verts, sur le territoire des communes de Oupeye et Visé au lieu-dit « Hallembaye »",
+    "sha256": "052f5753ec20549a8f014fed84bc82d37c0fc14442cdb4dce5cec027d538af25"
+  },
+  {
+    "numac": "1999027405",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027405/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification de la planche 54/5 du plan de secteur de Dinant-Ciney-Rochefort",
+    "sha256": "2e7856b714634929ca8e400196f669cfb5fb478d7f1978405036d47e511fa770"
+  },
+  {
+    "numac": "1999027406",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027406/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification du plan de secteur de Sud-Luxembourg en vue de l'inscription d'une zone exclusivement destinée à accueillir l'implantation et l'exploitation d'un centre d'enfouissement technique visé par la législation relative aux déchets ainsi que les installations de regroupement de déchets préalables à cette exploitation, sur le territoire de la commune de Habay au lieu-dit: « Les Coeuvins »",
+    "sha256": "9ee267e2ae4f085e229649200c4ed627a8dd54c7c2b96091088618cd3cd023cb"
+  },
+  {
+    "numac": "1999027409",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027409/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification de la planche 37/7 du plan de secteur de Tournai-Leuze-Péruwelz",
+    "sha256": "d8ba2a5d154b913c4f37e8ddf499abf0de662490628ac16bb33f3af9ff501af7"
+  },
+  {
+    "numac": "1999027407",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027407/1999/07/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant définitivement la modification de la planche 38/2 du plan de secteur de Ath-Lessines-Enghien",
+    "sha256": "97e5e3c6f34316f7e696592dcdb8c38077b9f929df0265d6179232b5571f56a7"
+  },
+  {
+    "numac": "2003201459",
+    "date": "2003-09-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/09/18/2003201459/2003/10/24",
+    "title": "Arrêté du Gouvernement wallon adoptant le projet de révision du plan de secteur de Namur en vue de l'inscription d'une zone d'activité économique industrielle sur le territoire de la commune de Namur (Malonne), en extension de la zone d'activité économique de Malonne (planche 47/7N)",
+    "sha256": "edbb723a4ac513614397a74feffffc4bc32521524796509df89470f24efdea26"
+  },
+  {
+    "numac": "2004027115",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027115/2005/09/08",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Liège en vue de l'inscription d'une zone d'activité économique mixte sur le territoire des communes de Soumagne (Cerexhe-Heuseux et Evegnée-Tignée) et Blégny (Evegnée-Tignée) en extension de la zone d'activité économique mixte de Barchon et de l'inscription d'une zone d'habitat à caractère rural à Blégny (Evegnée-Tignée) (planche 42/3S)",
+    "sha256": "5c0eb0f0b51c42c44b4559adc60944ee674403d4c44217f66524d747a66e8772"
+  },
+  {
+    "numac": "2004027132",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027132/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Namur en vue de l'inscription d'une zone d'activité économique industrielle sur le territoire de la commune de Namur (Malonne), en extension de la zone d'activité économique de Malonne (planche 47/7N)",
+    "sha256": "ca137323d420333b063b1f3c96d81931e825a7d248433422057f49fe6220da0a"
+  },
+  {
+    "numac": "2004027125",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027125/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Namur en vue de l'inscription d'une zone d'activité économique mixte à Sambreville (Tamines) au lieu-dit « Sainte Eugénie », d'une zone d'espaces verts et d'une zone forestière (planche 47/5N)",
+    "sha256": "2751ac686cfc7347e464f7b1d0eef72fe9ee577511aeb532d7360d53107072bf"
+  },
+  {
+    "numac": "2004027113",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027113/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Huy-Waremme en vue de l'inscription d'une zone d'activité économique mixte à Sprimont (Louveigné), en extension de la zone d'activité économique mixte de « Damré » (planche 49/3N)",
+    "sha256": "b7ad56be100f48d38b02576accbc7bcba907aeacca638207958ab960c53daddb"
+  },
+  {
+    "numac": "2004027105",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027105/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Wavre-Jodoigne-Perwez en vue de l'inscription d'une zone d'activité économique mixte à Hélécine (Opheylissem) - Jodoigne (Piétrain et Saint-Jean-Geest) - Orp-Jauche (Noduwez) (planche 32/8S) et de la modification du tracé du projet de contournement routier Est-Ouest de Jodoigne (planches 32/8S et 40/4N)",
+    "sha256": "67e68159f8869cd6688037b515116466da5f6da79c85af733ed3d121863570a7"
+  },
+  {
+    "numac": "2004027134",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027134/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Ath-Lessines-Enghien en vue de l'inscription d'une zone d'activité économique mixte à Ath (Ghislenghien et Meslin-l'Evêque) en extension des zones d'activité économique existantes d'Ath-Ghislenghein (planche 38/3S), de la désaffectation partielle de la zone d'activité économique mixte existante d'Ath-Ghislenghein et de leur inscription en zone d'espaces verts (planches 38/2S et 38/3S), de la désaffectation de la zone d'activité économique industrielle de Flobecq et de son inscription en zone agricole (planche 30/6S)",
+    "sha256": "e05088c049d9003b64c8c18fa4afdb10e13c4baac85f19ed7d7cfb3ca6dac6a0"
+  },
+  {
+    "numac": "2004027127",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027127/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Mouscron-Comines en vue de l'inscription de zones d'activité économique mixte à Mouscron (Luingne et Herseaux) (planche 29/5S)",
+    "sha256": "2484bbae383b397fcf7c1989169cd5387245d638f25d4765d312a5c25b20f9b8"
+  },
+  {
+    "numac": "2004202458",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004202458/2004/08/08",
+    "title": "Arrêté du Gouvernement wallon adoptant le projet de révision du plan de secteur de Mouscron-Comines portant sur l'inscription à Comines (Warneton et Bas-Warneton) d'une zone d'activité économique industrielle en extension de la zone d'activité économique industrielle dite de « Bas-Warneton » et d'une zone d'activité économique mixte au lieu-dit « Les Quatre Rois » (planches 28/6N et 28/7S)",
+    "sha256": "02dfd56baa8c07dce90dfb4ee50eff3890f4f88a63973944399893e9a0c32e92"
+  },
+  {
+    "numac": "2004027130",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027130/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Namur du plan en vue de l'inscription d'une zone d'activité économique mixte sur le territoire de la commune de Namur (Bouge et Champion) (planche 47/4S)",
+    "sha256": "4bea0aa4b8699457f63bf45fc3adf862b4f5b5cb9256cfca6a205f591588dcad"
+  },
+  {
+    "numac": "2004027114",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027114/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Liège en vue de l'inscription d'une zone d'activité économique mixte réservée aux activités de recherche-développement à Seraing (Ougrée), d'une zone d'activité économique mixte réservée aux activités de recherche-développement à Liège (Angleur), en extension de la zone d'activité économique du Sart Tilman, de la désaffectation partielle de la zone d'activité économique existante, de l'inscription de deux zones d'espaces verts à Seraing (Ougrée) et d'une zone d'habitat à Liège (Angleur) (planches 42/5N et S et 42/6N et S)",
+    "sha256": "b8a70327af3713f1ad7502f93eb87eaf2ba5c045378f797ba502b4ed168ce36c"
+  },
+  {
+    "numac": "2004027109",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027109/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de La Louvière-Soignies en vue de l'inscription d'une zone d'activité économique mixte à La Louvière au lieu-dit « Plat Marais » en extension de la zone d'activité économique existante (Houdeng-Aimeries et Strépy-Bracquegnies) (planches 45/4S et 46/1S)",
+    "sha256": "f626b0333eae58a4aa6771f7e1582994ccee870829fc49744df45160a6da05bd"
+  },
+  {
+    "numac": "2004027111",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027111/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Liège en vue de l'inscription d'une zone d'activité économique mixte et d'une zone d'activité économique industrielle sur le territoire de la commune d'Oupeye (Vivegnis et Hermée), en extension de la zone d'activité économique industrielle des Hauts Sarts et de l'inscription d'une zone d'espaces verts (planche 42/2N)",
+    "sha256": "11b1a4ec8c52c92df1cbb3ed54ee75eceb2f4d523f71e4acb6d409697d62149b"
+  },
+  {
+    "numac": "2004027128",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027128/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Dinant-Ciney-Rochefort en vue de l'inscription d'une zone d'activité économique industrielle sur le territoire de la commune de Somme-Leuze (Noiseux et Baillonville) (planche 54/4S)",
+    "sha256": "aa5577b2a300cb59d9e7800b10d9f3c13588f4bd14c4543bae755786070650c8"
+  },
+  {
+    "numac": "2004027133",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027133/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant le projet de révision du plan de secteur de Namur en vue de l'inscription d'une zone d'activité économique industrielle sur le territoire de la commune de Sambreville (Moignelée) (planche 47/5N)",
+    "sha256": "af546afa0845c255551542ef4c6dd2aec7ffbfb19d4961598f9c5bc400ccccb8"
+  },
+  {
+    "numac": "2004027118",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027118/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Liège en vue de l'inscription d'une zone d'activité économique industrielle à Visé (Navagne) en extension de la zone d'activité économique industrielle existante et de l'inscription de deux zones d'espaces verts (planche 34/7S)",
+    "sha256": "f5b3091f360478f0675e08e3963457b3ce9b2e6e5cee3fc137fb2aa1e1250cf4"
+  },
+  {
+    "numac": "2004027120",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027120/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Malmedy-Saint-Vith en vue de l'inscription d'une zone d'activité économique industrielle à Amblève (Recht) en extension de la zone d'activité économique existante de Kaiserbaracke (planche 56/2N)",
+    "sha256": "094e626187b24c3b439db494813f0ce8097d97995d7010a98bd18200a95f7148"
+  },
+  {
+    "numac": "2004027137",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027137/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement le projet de révision du plan de secteur de Tournai-Leuze-Pérulwelz en vue de l'inscription d'une zone d'activité économique industrielle sur le territoire de la commune de Pecq (Pecq et Hérinnes), en extension de la zone d'activité économique existante (planche 37/2N) et de l'inscription d'une zone d'espaces verts",
+    "sha256": "b11402c422324a341f5cce46f0f293f168e0ae5dc0255697e94002435c1f8790"
+  },
+  {
+    "numac": "2004027126",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027126/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Tournai-Leuze-Péruwelz en vue de l'inscription d'une zone d'activité économique mixte et d'une zone d'activité économique industrielle sur le territoire de la ville de Tournai (Blandain et Marquain), en extension des zones d'activité économique de Tournai Ouest I et II et de l'inscription d'un périmètre de réservation pour le tracé d'un nouveau raccordement autoroutier à ces zones (planche 37/6N)",
+    "sha256": "196b8fd4983d8a95c09307477547a74ea6387745f5a15490dea71eda0a28a7a8"
+  },
+  {
+    "numac": "2004027119",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027119/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon mettant fin à la procédure de révision du plan de secteur de Liège en vue de l'inscription d'une zone d'activité économique industrielle à Visé (Lanaye) et adoptant définitivement la désaffectation partielle de la zone d'activité économique industrielle de Lixhe à Visé (planches 34/6N, 34/6S et 34/7N)",
+    "sha256": "e90299bf49d9064731379fcf6e3fae6624ac52d108f7d1f561c07467fd92ac76"
+  },
+  {
+    "numac": "2004027129",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027129/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Namur du plan en vue de l'inscription d'une zone d'activité économique mixte et d'une zone d'activité économique industrielle sur le territoire de la commune de Namur (Rhisnes et Suarlée), en extension de la zone d'activité économique existante de Namur-Nord (planche 47/3S)",
+    "sha256": "d0e1f49988a7141a27eec84907494d735868276a54350b596e8474573aadb9b1"
+  },
+  {
+    "numac": "2004027116",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027116/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Huy-Waremme en vue de l'inscription d'une zone d'activité économique spécifique marquée de la surimpression « A.E. » sur le territoire de la commune de Geer en extension de la zone d'activité économique existante (planche 41/2S)",
+    "sha256": "4c7de749818eb9616df21d3407a6f789b7b51ab5d3b64d8d65184178a0466ce7"
+  },
+  {
+    "numac": "2004027110",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027110/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de La Louvière-Soignies en vue de l'inscription d'une zone d'activité économique mixte, d'une zone d'activité économique industrielle et d'une zone d'espaces verts à Soignies et Braine-le-Comte, en extension des zones d'activité économique industrielle et mixte de la Guélenne, et de la modification de la zone de réservation en vue de la réalisation de la voirie de contournement Nord de Soignies planches (38/8S et 39/5S)",
+    "sha256": "eaa5963378db6432d11a4835f59f7e78e7422aac422afc48152c857b6a7ce0e5"
+  },
+  {
+    "numac": "2004027108",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027108/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Mons-Borinage en vue de l'inscription d'une zone d'activité économique mixte sur le territoire de la commune de Mons au lieu-dit « Vieille-Haine » (planches 45/3S et 45/7N), de la désaffectation partielle de la zone d'activité économique industrielle de « Ghlin-Baudour » (planches 45/2S, 45/3S, 45/6N et 45/7N) à Mons, Saint-Ghislain et à Quaregnon, de la désaffectation des zones d'activité économique mixte de « Gronde » à Saint-Ghislain (planche 45/2S) et « Le Culot » à Quaregnon (planche 45/6N), et de l'inscription de plusieurs zones agricoles, d'espaces verts, naturelles, forestières et forestières d'intérêt paysager",
+    "sha256": "617f9146ae142235ea215d27f33394eba55dc04f3bab232f46aa639a554e1338"
+  },
+  {
+    "numac": "2004027117",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027117/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Huy-Waremme en vue de l'inscription d'une zone d'activité économique mixte sur le territoire de la commune de Hannut, en extension de la zone d'activité économique existante (planche 41/1S)",
+    "sha256": "95248859717b10aed3de7384b28889277da80ec55eec1d2fcb922e534e5e11ee"
+  },
+  {
+    "numac": "2004027136",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027136/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Tournai-Leuze-Pérulwelz en vue de l'inscription d'une zone d'activité économique industrielle sur le territoire de la commune de Tournai (Vaulx) en extension de la zone d'activité économique de Gaurain-Ramecroix (planche 37/7S)",
+    "sha256": "bc1a61e92d9215887c7e7b77b1a0d677bc00ad035d7dd46927152b802f36786b"
+  },
+  {
+    "numac": "2004027131",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027131/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Thuin-Chimay en vue de l'inscription d'une zone d'activité économique mixte à Chimay (Baileux) en extension de la zone d'activité économique existante de Baileux (planche 57/7S)",
+    "sha256": "2176dec7527155d8adbf24df215f0a437709d4e31ebbda9b29eb279d90d1aa1e"
+  },
+  {
+    "numac": "2004027123",
+    "date": "2004-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/22/2004027123/2004/08/23",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement la révision du plan de secteur de Bertrix-Libramont-Neufchâteau en vue de l'inscription d'une zone d'activité économique industrielle sur le territoire de la commune de Neufchâteau (Longlier) avec périmètres de liaison écologique en surimpression, d'une zone d'espaces verts de part et d'autre du ruisseau de Morival, d'un périmètre de réservation pour le tracé du raccordement de la zone à la ligne 162 et l'inscription en zone agricole de la partie inoccupée de la zone d'activité économique industrielle de Longlier (planches 65/5N et S)",
+    "sha256": "ae8358f2f7c20a1c92efca65ffe975215ea9cdcb767bf92ff5729f9257db2f7d"
+  },
+  {
+    "numac": "2004027168",
+    "date": "2004-04-29",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/04/29/2004027168/2004/08/20",
+    "title": "Arrêté du Gouvernement wallon mettant fin à la procédure de révision du plan de secteur de Stavelot en vue de l'inscription d'une zone d'activité économique mixte à STAVELOT (Francorchamps), au lieu-dit « Ster », en extension de la zone d'activité économique existante (planche 50/1S)",
+    "sha256": "57b480112226f16f5731e75ed780308e4d610cd0874f09d610a53d8c7e7c8970"
+  },
+  {
+    "numac": "2012204248",
+    "date": "1984-07-04",
+    "url": "https://wallex.wallonie.be/eli/arrete/1984/07/04/2012204248/1984/07/04",
+    "title": "Arrêté de l'Exécutif régional wallon portant exécution de l'article 2 du décret du 22 décembre 1982 fixant le plafond des engagements pouvant être garantis par la Région wallonne en application de la loi du 17 juillet 1959 instaurant et coordonnant des mesures en vue de favoriser l'expansion économique et la création d'industries nouvelles et de la loi du 30 décembre 1970 sur l'expansion économique",
+    "sha256": "438c4f4344a29909d67cd817be61ccb5db1918b9a98510f87df8614a874f13f4"
+  },
+  {
+    "numac": "1985023951",
+    "date": "1985-10-02",
+    "url": "https://wallex.wallonie.be/eli/arrete/1985/10/02/1985023951/1985/12/06",
+    "title": "Arrêté de l'Exécutif attribuant aux ingénieurs principaux-chefs de service du Service des Forêts, de la Chasse et de la Pêche certains pouvoirs conférés à l'Exécutif par la loi du 28 février 1882 sur la chasse et par les arrêtés pris en exécution de cette loi",
+    "sha256": "8dbb6684c71529100c54b629975f270d80a3cf86a28fb0ca2da5dbce190b1b49"
+  },
+  {
+    "numac": "1986027317",
+    "date": "1986-03-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/1986/03/06/1986027317/1990/07/09",
+    "title": "Arrêté de l'Exécutif régional wallon relatif à l'octroi de subventions aux pouvoirs subordonnés pour la construction, l'agrandissement ou la transformation d'abattoirs publics",
+    "sha256": "91e4d269298c0f4c296d4b56c65f6de3d9841790fc3457b38a2898a5247e41e5"
+  },
+  {
+    "numac": "1986027708",
+    "date": "1986-07-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/1986/07/17/1986027708/2023/11/09",
+    "title": "Arrêté de l'Exécutif régional wallon concernant l'agrément des réserves naturelles et le subventionnement des achats de terrains à ériger en réserves naturelles agréées par les associations privées",
+    "sha256": "3855027567a317c1795dbe9375b432528a98513ac4002364bba4606cc2440201"
+  },
+  {
+    "numac": "1987027357",
+    "date": "1987-03-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/1987/03/19/1987027357/1987/05/26",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant le titre Ier du Règlement pour la protection du travail approuvé par l'arrêté du Régent du 11 février 1946",
+    "sha256": "ab852e55c5a7bacce36395939a1a8d869246b21097daa6c1f249ea5264e89ff0"
+  },
+  {
+    "numac": "1988028044",
+    "date": "1988-09-08",
+    "url": "https://wallex.wallonie.be/eli/arrete/1988/09/08/1988028044/2009/06/10",
+    "title": "Arrêté de l'Exécutif régional wallon établissant les conditions d'agrément, les règles de gestion et les modalités de contrôle des sociétés immobilières de service public",
+    "sha256": "fb5f54e4d08886060224e8712e9230e8998b08cf129e734eb2d872206f71d1f0"
+  },
+  {
+    "numac": "1990027060",
+    "date": "1989-09-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/1989/09/19/1990027060/1990/02/27",
+    "title": "Arrêté de l'Exécutif régional wallon relatif au niveau de puissance acoustique admissible des grues à tour",
+    "sha256": "31069d447f8ad9204b2add80c838bfb211f0a3383fc44899c300327092f27725"
+  },
+  {
+    "numac": "1990028347",
+    "date": "1989-10-05",
+    "url": "https://wallex.wallonie.be/eli/arrete/1989/10/05/1990028347/1989/08/13",
+    "title": "Arrêté de l'Exécutif régional wallon relatif aux délégations de pouvoirs accordées aux fonctionnaires du Ministère des Travaux publics et à ceux du Fonds des routes",
+    "sha256": "daa8db1c3555965376dcf0167db370baf4989049de9e5c039010795ab53353e3"
+  },
+  {
+    "numac": "1990028072",
+    "date": "1990-07-26",
+    "url": "https://wallex.wallonie.be/eli/arrete/1990/07/26/1990028072/1990/09/22",
+    "title": "Arrêté de l'Exécutif fixant des conditions particulières d'ouverture et de fermeture de la chasse à l'espèce cerf, dans les territoires du Conseil cynégétique des Grands Bois de Couvin et de Viroinval pour la saison 1990-1991",
+    "sha256": "6ca212897959d089f2da296fe1550f1383869caf925f03eae45af555bca84f64"
+  },
+  {
+    "numac": "1991027020",
+    "date": "1990-11-15",
+    "url": "https://wallex.wallonie.be/eli/arrete/1990/11/15/1991027020/2023/05/25",
+    "title": "Arrêté de l'Exécutif régional wallon instaurant l'octroi de chèques-repas pour les membres du personnel des Services de l'Exécutif régional wallon, des Cabinets des Ministres de l'Exécutif régional wallon, et de certains organismes d'intérêt public soumis à l'autorité, au pouvoir de contrôle ou de tutelle de la Région wallonne",
+    "sha256": "788c9d4903fda20f4cce911edd05e9763c37ba2dd7b83611ad829c71973c1156"
+  },
+  {
+    "numac": "1991027466",
+    "date": "1991-07-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/1991/07/18/1991027466/2014/08/14",
+    "title": "Arrêté de l'Exécutif régional wallon portant agrément de la Réserve naturelle de la Montagne Saint-Pierre, à Visé",
+    "sha256": "d8dad642d707fd8600cf87b484b922900c0d3d1d74580ff9bef08dc8c884059a"
+  },
+  {
+    "numac": "1991027448",
+    "date": "1991-07-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/1991/07/18/1991027448/1991/10/18",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté royal du 23 septembre 1958 portant règlement général sur la fabrication, l'emmagasinage, la détention, le débit, le transport et l'emploi des produits explosifs",
+    "sha256": "d3248799380249e6dfb86071ef378326a107752bcc32af826d11a7950496877a"
+  },
+  {
+    "numac": "1991027465",
+    "date": "1991-07-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/1991/07/18/1991027465/1991/10/21",
+    "title": "Arrêté de l'Exécutif régional wallon portant agrément de la Réserve naturelle de La Buissière",
+    "sha256": "fc63911a9d76321e35d4eabd7c63be5c80821d3c1986760e83abb1144ffc6d18"
+  },
+  {
+    "numac": "1991027447",
+    "date": "1991-07-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/1991/07/18/1991027447/1991/10/15",
+    "title": "Arrêté de l'Exécutif régional wallon portant agrément de la réserve naturelle de Dailly, à Couvin",
+    "sha256": "5ac8f24f7866c10cfbdc4b9ded93ea547714de915d73dc3517ac15ae919e28e8"
+  },
+  {
+    "numac": "1991027468",
+    "date": "1991-07-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/1991/07/18/1991027468/2013/02/11",
+    "title": "Arrêté de l'Exécutif régional wallon portant création de la Réserve naturelle domaniale de « Lesse et Lomme »",
+    "sha256": "89eecc36ebfaccd354b8c947e904df4d1140f74564cb8c9af42f405e59565d8c"
+  },
+  {
+    "numac": "1991027458",
+    "date": "1991-07-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/1991/07/18/1991027458/1991/10/21",
+    "title": "Arrêté de l'Exécutif régional wallon modifiant l'arrêté ministériel du 23 octobre 1975 établissant le règlement relatif à la surveillance, la police et la circulation dans les réserves naturelles domaniales, en dehors des chemins ouverts à la circulation publique",
+    "sha256": "eaae94b428b5207421adcae352fea738b48d6f8a1155b9eda5cf6a0e0a84463c"
+  },
+  {
+    "numac": "1993027113",
+    "date": "1993-03-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1993/03/11/1993027113/2017/01/01",
+    "title": "Arrêté de l'Exécutif régional wallon portant exécution de la loi du 1er juillet 1954 sur la pêche fluviale",
+    "sha256": "4cb762156597aaf753c222eff02c114d43920413f4638b8530450f7b54d7cb34"
+  },
+  {
+    "numac": "1993027350",
+    "date": "1993-07-29",
+    "url": "https://wallex.wallonie.be/eli/arrete/1993/07/29/1993027350/1993/08/20",
+    "title": "Arrêté du Gouvernement wallon portant création des grades d'adjoint de secrétariat de 1re classe, d'adjoint technique de 1re classe, d'adjoint de secrétariat, de premier commis-chef et de chef-opérateur au sein du Ministère wallon de l'Equipement et des Transports",
+    "sha256": "5cdec5cc3e14a206b0971374ab5af081468411c1ef063888db099d48b326b80d"
+  },
+  {
+    "numac": "1994802154",
+    "date": "1994-03-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/1994/03/17/1994802154/1994/03/17",
+    "title": "Arrêté du Gouvernement wallon portant approbation du règlement d'ordre intérieur du Comité subrégional de l'Emploi et de la Formation de Namur",
+    "sha256": "70d89d6bfb319d7009698d20eecba2e1aeca655b07e1fc2f7333a4856c9af00b"
+  },
+  {
+    "numac": "1994027621",
+    "date": "1994-10-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/1994/10/20/1994027621/2017/07/04",
+    "title": "Arrêté du Gouvernement wallon portant organisation des commissions consultatives de gestion des réserves naturelles domaniales",
+    "sha256": "a4fd4aa785daaa990a3c500cf4141f2644f90b1beae04e872de8f6bac677d2cb"
+  },
+  {
+    "numac": "1995027134",
+    "date": "1995-01-26",
+    "url": "https://wallex.wallonie.be/eli/arrete/1995/01/26/1995027134/2017/07/04",
+    "title": "Arrêté du Gouvernement wallon organisant la protection des cavités souterraines d'intérêt scientifique",
+    "sha256": "f9098f44a0f85b41108882fa7cab3fc38dc595d0cad6087edd83affb0923d85b"
+  },
+  {
+    "numac": "1997027291",
+    "date": "1995-03-30",
+    "url": "https://wallex.wallonie.be/eli/arrete/1995/03/30/1997027291/2003/10/25",
+    "title": "Arrêté du Gouvernement wallon réglant l'octroi de primes en vue de promouvoir la modernisation, la création et l'agrandissement d'établissements hôteliers",
+    "sha256": "b4b99675facf713bd26af547415bc011bc221a82b5dbcd1b760e008b9d3a341e"
+  },
+  {
+    "numac": "1995027210",
+    "date": "1995-04-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/1995/04/06/1995027210/1999/06/29",
+    "title": "Arrêté du Gouvernement wallon instituant le congé politique pour les membres du personnel des Services du Gouvernement",
+    "sha256": "35e319aa06e4fa128bb5274492982910c5a9819495b2fa7125b9c7212f8472bb"
+  },
+  {
+    "numac": "1995027236",
+    "date": "1995-05-04",
+    "url": "https://wallex.wallonie.be/eli/arrete/1995/05/04/1995027236/2025/07/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux permis et licences de chasse",
+    "sha256": "114cb84b1083cd0175e7de17deff3035a69c9508b4d661aff79788c9cfd836a7"
+  },
+  {
+    "numac": "1995027405",
+    "date": "1995-05-04",
+    "url": "https://wallex.wallonie.be/eli/arrete/1995/05/04/1995027405/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon portant exécution de l'article 111, §1er, de la loi du 8 juillet 1976 organique des centres publics d'aide sociale",
+    "sha256": "a5f72e20c561dd0319fd9016f3f49bac522410a752abf795f370a24578f2e24a"
+  },
+  {
+    "numac": "1995027513",
+    "date": "1995-09-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/1995/09/07/1995027513/1995/10/03",
+    "title": "Arrêté du Gouvernement wallon autorisant la pêche de tous poissons, à l'exception de la truite, dans le lac de Neufchâteau, au moyen de deux lignes à main manoeuvrées du bord de l'eau pendant les mois d'octobre, de novembre et de décembre des années 1995, 1996, 1997, 1998 et 1999",
+    "sha256": "e926e58bb41f3955fb7f97e849bcadf76d55bea5f0d9975c2e2a35cd86f7a1c5"
+  },
+  {
+    "numac": "1995027660",
+    "date": "1995-11-09",
+    "url": "https://wallex.wallonie.be/eli/arrete/1995/11/09/1995027660/2009/07/02",
+    "title": "Arrêté du Gouvernement wallon portant exécution du décret du 6 avril 1995 relatif à la gestion des hôpitaux psychiatriques de la Région wallonne",
+    "sha256": "a76800747b965fed731d36fc2aac47b580bac093c00ebd9ff34c953def00c2d9"
+  },
+  {
+    "numac": "1996027199",
+    "date": "1995-12-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/1995/12/14/1996027199/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon fixant les cotisations obligatoires destinées au Fonds de Promotion « Agro-alimentaire »",
+    "sha256": "8310cefaba346226f351dd75ee4c332bac977db0eb69ad38f48ec29d790609f0"
+  },
+  {
+    "numac": "1996027200",
+    "date": "1995-12-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/1995/12/14/1996027200/2017/08/24",
+    "title": "Arrêté du Gouvernement wallon fixant les cotisations obligatoires destinées au Fonds de Promotion « Petit Elevage et divers »",
+    "sha256": "5992eda6098796ada8d067a2e203d84669cfdf0de78445ea4b44257fddfaf83b"
+  },
+  {
+    "numac": "1996027198",
+    "date": "1995-12-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/1995/12/14/1996027198/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon fixant les cotisations obligatoires destinées au Fonds de Promotion « Horticulture »",
+    "sha256": "92e80d630dc63646c1dab578731c3f75a0f89ffb188616eb913222eef9e9764c"
+  },
+  {
+    "numac": "1996027201",
+    "date": "1995-12-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/1995/12/14/1996027201/2018/10/18",
+    "title": "Arrêté du Gouvernement wallon fixant les cotisations obligatoires destinées au Fonds de Promotion « Lait »",
+    "sha256": "a0a64b929079b4958b86118e92e7b72bf0521e865eae8bcde3204ce80a11396e"
+  },
+  {
+    "numac": "1996027203",
+    "date": "1995-12-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/1995/12/14/1996027203/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon fixant les cotisations obligatoires destinées au Fonds de Promotion « Produits des Grandes Cultures »",
+    "sha256": "0a3bec8d982d25c9c356f1e28ba709582eef48d2c67d372c327252a3d5dce425"
+  },
+  {
+    "numac": "1996027202",
+    "date": "1995-12-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/1995/12/14/1996027202/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon fixant les cotisations obligatoires destinées au Fonds de Promotion « Elevage et Viande »",
+    "sha256": "21d5cfb29cf7eec23d9f1ad0a4dc0b4203fc5e16902993034e42db657128ff0b"
+  },
+  {
+    "numac": "1996027021",
+    "date": "1996-01-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/1996/01/18/1996027021/1996/01/01",
+    "title": "Arrêté du Gouvernement wallon fixant le cadre du personnel du Centre hospitalier psychiatrique Les Marronniers",
+    "sha256": "b936f26bc715c309b03759bf989055ee1d81340d524f43657edf27b713352b75"
+  },
+  {
+    "numac": "1996027022",
+    "date": "1996-01-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/1996/01/18/1996027022/1996/01/01",
+    "title": "Arrêté du Gouvernement wallon fixant le cadre du personnel du Centre hospitalier psychiatrique Le Chêne aux Haies",
+    "sha256": "d14f44fefabd6b740d78bc73a544df239ebc78e52e032df6c679e4a20654df58"
+  },
+  {
+    "numac": "1996092650",
+    "date": "1996-09-26",
+    "url": "https://wallex.wallonie.be/eli/arrete/1996/09/26/1996092650/1996/09/26",
+    "title": "Arrêté du Gouvernement wallon autorisant temporairement la pêche de tout poisson, à l'exception de la truite, du 1er octobre au 31 décembre, dans les lacs de Bütgenbach et de Robertville",
+    "sha256": "88643467c6e6f73b4980506f2ff6f16af7fa04116a3d488d2c743c9c61aaf952"
+  },
+  {
+    "numac": "1996027668",
+    "date": "1996-11-28",
+    "url": "https://wallex.wallonie.be/eli/arrete/1996/11/28/1996027668/1996/12/06",
+    "title": "Arrêté du Gouvernement wallon fixant la composition de la délégation de l'autorité dans le comité de concertation de base de chacun des centres hospitaliers psychiatriques relevant de la Région wallonne",
+    "sha256": "18aea114323627e7a40f5b24557d8a28992d003c1cabaf87001489e90ce41186"
+  },
+  {
+    "numac": "1996027670",
+    "date": "1996-11-28",
+    "url": "https://wallex.wallonie.be/eli/arrete/1996/11/28/1996027670/1996/12/06",
+    "title": "Arrêté du Gouvernement wallon portant création d'un comité de concertation de base au sein de chacun des centres hospitaliers psychiatriques relevant de la Région wallonne",
+    "sha256": "94e604b448da718fd89267ae705219fde821ad5eb820a54ee555deb34709f3d0"
+  },
+  {
+    "numac": "1997027126",
+    "date": "1997-01-16",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/01/16/1997027126/2003/01/01",
+    "title": "Arrêté du Gouvernement wallon portant approbation du règlement d'ordre intérieur des conseils d'avis de l'Agence wallonne pour l'intégration des personnes handicapées",
+    "sha256": "55f652f1994e1faa8776816dbdac786c66197820c1b26bd84306cc43ba95d353"
+  },
+  {
+    "numac": "1997027069",
+    "date": "1997-01-23",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/01/23/1997027069/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux conditions auxquelles les entreprises de travail adapté sont agréées et subventionnées",
+    "sha256": "042f573f86e2c3337841da6f0cd1bdafb4021214f3fbddc45fc2f3883c612174"
+  },
+  {
+    "numac": "1997027131",
+    "date": "1997-02-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/02/27/1997027131/1996/12/11",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté de l'Exécutif régional wallon du 30 décembre 1981, concernant les Cabinets des Ministres, Membres de l'Exécutif régional wallon.",
+    "sha256": "849d65c2b56fe1b27b8bf6aa741362f5b6eba72eac3a648da49b71dccfee26fd"
+  },
+  {
+    "numac": "1997027187",
+    "date": "1997-03-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/03/06/1997027187/2010/01/01",
+    "title": "Arrêté du Gouvernement wallon portant exécution du décret du 4 juillet 1996 relatif à l'intégration des personnes étrangères ou d'origine étrangère",
+    "sha256": "2b04b9bb3c2df6a1fa7cbd9e85aaa6040e73c60c6dac9920d503f6201d263c7a"
+  },
+  {
+    "numac": "1997027149",
+    "date": "1997-03-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/03/06/1997027149/1997/04/15",
+    "title": "Arrêté du Gouvernement wallon fixant le cadre organique du personnel du Ministère de la Région wallonne",
+    "sha256": "e21a3e4413af1e38143062bbff5aa499da74020ecc0b0f6555f0ac7c05e96183"
+  },
+  {
+    "numac": "1997027185",
+    "date": "1997-03-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/03/20/1997027185/1997/03/20",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi de subventions en vue de la transformation, de l'amélioration ou de la démolition d'ensembles d'habitations insalubres",
+    "sha256": "9f1cd52ec15e5cee2f921e948a66bd086a4fd29e48457090443c65fe35486e24"
+  },
+  {
+    "numac": "1997027182",
+    "date": "1997-03-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/03/27/1997027182/1997/04/18",
+    "title": "Arrêté du Gouvernement wallon fixant le cadre organique du personnel de l'Agence wallonne pour l'intégration des personnes handicapées",
+    "sha256": "936f130f9b2e68b9e00532d9e2087d63733211720528f82b9b3d9aec553359a8"
+  },
+  {
+    "numac": "1997027216",
+    "date": "1997-04-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/04/17/1997027216/1995/07/01",
+    "title": "Arrêté du Gouvernement wallon autorisant l'Agence wallonne pour l'intégration des personnes handicapées à participer au régime de pensions institué par la loi du 28 avril 1958",
+    "sha256": "88992afa1146fa4a870c81cb48fe665218f5283d268224c1979f415574d0c05f"
+  },
+  {
+    "numac": "1997027219",
+    "date": "1997-04-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/04/17/1997027219/2014/01/02",
+    "title": "Arrêté du Gouvernement wallon relatif aux fonctionnaires de l'Administration forestière",
+    "sha256": "f27207dd33aed959e4ad3766d4acbfaf9ea778565aae6f17c2270ad18696175e"
+  },
+  {
+    "numac": "1997027254",
+    "date": "1997-05-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/05/07/1997027254/1997/05/21",
+    "title": "Arrêté du Gouvernement wallon portant création d'un Comité de concertation de base au sein de l'Agence wallonne pour l'intégration des personnes handicapées",
+    "sha256": "e1d44b434813c468d09066c6f400b0b639dc5f387e5b3a7d9529dd27f2509007"
+  },
+  {
+    "numac": "1997027258",
+    "date": "1997-05-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/05/07/1997027258/1997/05/21",
+    "title": "Arrêté du Gouvernement wallon fixant la composition de la délégation de l'autorité dans le Comité de concertation de base de l'Agence wallonne pour l'intégration des personnes handicapées",
+    "sha256": "551693a9b64706d612565e44dfdb533e70f52bc82c5ae5644aa8284dc083e7b5"
+  },
+  {
+    "numac": "1997027349",
+    "date": "1997-05-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/05/22/1997027349/1998/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à la comptabilité communale pour les centres publics d'aide sociale",
+    "sha256": "d20c2f4d49ac14be9d15f28d20d379aa0c25c7d0f07c56b3c4b7ebc717089cb7"
+  },
+  {
+    "numac": "1997027456",
+    "date": "1997-06-12",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/06/12/1997027456/1997/09/26",
+    "title": "Arrêté du Gouvernement wallon portant agrément de la réserve naturelle de Grande fontaine",
+    "sha256": "a35c04bbfce011857c9b0a65fd3583f4926cd21bc1da2b8d7273e119e852bf0d"
+  },
+  {
+    "numac": "1997027449",
+    "date": "1997-06-12",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/06/12/1997027449/1997/09/26",
+    "title": "Arrêté du Gouvernement wallon portant agrément de la réserve naturelle de la Fagne Betzen",
+    "sha256": "4149d2a89b300bb0998cb1d671eaa55f86b2bded1d28301b85edf287bd8ab630"
+  },
+  {
+    "numac": "1997027457",
+    "date": "1997-06-12",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/06/12/1997027457/1997/09/26",
+    "title": "Arrêté du Gouvernement wallon portant agrément de la réserve naturelle de « Limerlé »",
+    "sha256": "1f5c67ae6aaadcbca5f822ae450b8ea605e7dc12a5e400cb13ce1babcf52c56c"
+  },
+  {
+    "numac": "1997027451",
+    "date": "1997-06-12",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/06/12/1997027451/1997/09/26",
+    "title": "Arrêté du Gouvernement wallon portant agrément de la réserve naturelle d'Ourthe",
+    "sha256": "6a1e535d3416526fde279b4d9ec172d0389945514e6ef792f66e9fe2f8cd21c9"
+  },
+  {
+    "numac": "1997027465",
+    "date": "1997-06-12",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/06/12/1997027465/1997/09/26",
+    "title": "Arrêté du Gouvernement wallon portant agrément de la réserve naturelle de Ulf",
+    "sha256": "911b1f87fa357b239be8c2866ba80995c0d39c8398d382f8831fb5dd0d41e7ef"
+  },
+  {
+    "numac": "1997027452",
+    "date": "1997-06-12",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/06/12/1997027452/1997/09/26",
+    "title": "Arrêté du Gouvernement wallon portant agrément de la réserve naturelle du Pont de Bellain",
+    "sha256": "132770f0c952e3e61189294ff2c51d6ac23ba2bbac7cdce78ccb9c48cbb8667d"
+  },
+  {
+    "numac": "1997027453",
+    "date": "1997-06-12",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/06/12/1997027453/1997/09/26",
+    "title": "Arrêté du Gouvernement wallon portant agrément de la réserve naturelle de Steinbach",
+    "sha256": "fa6062a5cd88e7b8801ecda524a732b143cf9270cc5c3011329e984ddb8a1741"
+  },
+  {
+    "numac": "1997027454",
+    "date": "1997-06-12",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/06/12/1997027454/1997/09/26",
+    "title": "Arrêté du Gouvernement wallon portant agrément de la réserve naturelle de Bovigny",
+    "sha256": "b8508b0f706b70901e36706fb6914d41d1950fad835aa18d80af6c2f94537aab"
+  },
+  {
+    "numac": "1997027450",
+    "date": "1997-06-12",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/06/12/1997027450/1997/09/26",
+    "title": "Arrêté du Gouvernement wallon portant agrément de la réserve naturelle du Fond d'Ourthe",
+    "sha256": "d4d163fb4f7bd3e1877945908bcf2c39cb72b0af307743e802e7432f58a408ae"
+  },
+  {
+    "numac": "1997027448",
+    "date": "1997-06-12",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/06/12/1997027448/1997/09/26",
+    "title": "Arrêté du Gouvernement wallon portant agrément de la réserve naturelle de Beho",
+    "sha256": "c64ad8036122c5bce6946d04644a5f58c184f4625c1ba8ce8589d7837d116e68"
+  },
+  {
+    "numac": "1997027335",
+    "date": "1997-06-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/06/19/1997027335/2000/05/30",
+    "title": "Arrêté du Gouvernement wallon relatif au départ anticipé à mi-temps",
+    "sha256": "3ff3787801d4f525bdd8236ac828a4c77d83ee17f30e5f09766fd17a57a70769"
+  },
+  {
+    "numac": "1997027360",
+    "date": "1997-06-26",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/06/26/1997027360/1997/01/01",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté de l'Exécutif régional wallon du 30 décembre 1981 concernant les Cabinets des Ministres, Membres de l'Exécutif régional wallon",
+    "sha256": "b30b51a2c45476cbc2385ed3278614b5f4e1cf10a43cf177c8473834c889da4a"
+  },
+  {
+    "numac": "1997027336",
+    "date": "1997-06-26",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/06/26/1997027336/1997/07/03",
+    "title": "Arrêté du Gouvernement wallon portant désignation des fonctionnaires et agents chargés de la surveillance de l'exécution du décret du 6 avril 1995 relatif à l'intégration des personnes handicapées et de ses arrêtés d'exécution",
+    "sha256": "6d234ac5246774515c2e5645856ebf2bf416b5ca82ba30c71228a4101be6347c"
+  },
+  {
+    "numac": "1997027478",
+    "date": "1997-07-10",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/07/10/1997027478/1997/10/04",
+    "title": "Arrêté du Gouvernement wallon instituant un Comité régional du Trésor (CORET)",
+    "sha256": "f7b4fb11ac63369c81afb515948460816bfaad278c99b21eb8a96f6f54625f86"
+  },
+  {
+    "numac": "1997027535",
+    "date": "1997-07-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/07/17/1997027535/2007/04/05",
+    "title": "Arrêté du Gouvernement wallon concernant les aides à l'agriculture",
+    "sha256": "73aedd557a67742a1e22b2fda10f57a3ea1c3d07407b21feadc74b9612ed0fd6"
+  },
+  {
+    "numac": "1997027404",
+    "date": "1997-07-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/07/17/1997027404/2005/12/16",
+    "title": "Arrêté du Gouvernement wallon relatif au contrôle administratif et budgétaire",
+    "sha256": "5201ea9d6b17ac37b1ca6605cb457c4eb4ffde7cd7fc839ac3d4edda85b94b9a"
+  },
+  {
+    "numac": "1997027405",
+    "date": "1997-07-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/07/17/1997027405/1998/10/23",
+    "title": "Arrêté du Gouvernement wallon portant règlement du fonctionnement du Gouvernement",
+    "sha256": "0f3967ee6de439722961e5c334057e2901c269c216458d0beb8e6fc5c2d269e7"
+  },
+  {
+    "numac": "1997027398",
+    "date": "1997-07-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/07/17/1997027398/1997/08/15",
+    "title": "Arrêté du Gouvernement wallon fixant les conditions de nourrissage du grand gibier",
+    "sha256": "9d872e72d24716f53c62238f06fea772ae506f5d2005afa1d753ef6894e60352"
+  },
+  {
+    "numac": "1997027444",
+    "date": "1997-07-24",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/07/24/1997027444/1996/12/01",
+    "title": "Arrêté du Gouvernement wallon fixant les modalités d'indemnisation des examens effectués par des centres agréés ou des experts à la demande de l'Agence wallonne pour l'intégration des personnes handicapées ou de la Commission d'appel instituées par le décret du 6 avril 1995 relatif à l'intégration des personnes handicapées",
+    "sha256": "9ba408d3276eb5f819aa180eb3351ec9e582addf000d479d7db334f5d64114a3"
+  },
+  {
+    "numac": "1997027505",
+    "date": "1997-07-24",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/07/24/1997027505/1997/10/13",
+    "title": "Arrêté du Gouvernement wallon relatif au programme d'actions 1997-1998 de la Région wallonne pour la protection des eaux potabilisables",
+    "sha256": "206a3e98eda4633083d06fd8936007b15d06d257ab0801f2ff56b2c4d53417b1"
+  },
+  {
+    "numac": "1997027648",
+    "date": "1997-11-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/11/06/1997027648/1999/07/18",
+    "title": "Arrêté du Gouvernement wallon d'exécution du décret du 18 juillet 1997 relatif à la formation professionnelle dans le cadre du programme de transition professionnelle",
+    "sha256": "c3444befd62b11dcb7af7b715830d59cc93ec831af374612feda5297260c1649"
+  },
+  {
+    "numac": "1998027009",
+    "date": "1997-11-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/11/27/1998027009/1998/01/25",
+    "title": "Arrêté du Gouvernement wallon réglementant l'implantation et l'exploitation des dépôts et centres de tri de métaux usagés et de véhicules hors d'usage",
+    "sha256": "ef9e20d142f4ad9da8befc0a23f3634c5ece38f20586d05e85a3561616af0644"
+  },
+  {
+    "numac": "1997027651",
+    "date": "1997-11-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/11/27/1997027651/1997/12/04",
+    "title": "Arrêté du Gouvernement wallon portant exécution du décret du 6 mars 1997 relatif au tourisme social",
+    "sha256": "a60592bf9716716e16f308b78e1d96f286ba7995872cd1856d49eecb6d163abf"
+  },
+  {
+    "numac": "1997027697",
+    "date": "1997-11-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/11/27/1997027697/1997/12/01",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté de l'Exécutif régional wallon du 30 décembre 1981 concernant les Cabinets des Ministres, Membres de l'Exécutif régional wallon",
+    "sha256": "1273d607ec41e59d70d1f8ec684a5befe638f5b666bc6e28b8e22f80299c5f90"
+  },
+  {
+    "numac": "1998027043",
+    "date": "1997-12-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/12/11/1998027043/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon d'exécution du décret du 18 juillet 1997 relatif à l'insertion de demandeurs d'emploi auprès d'employeurs qui organisent une formation permettant d'occuper un poste vacant",
+    "sha256": "11b6738b55cef272f5f833dc3a5550dde3d3b505494b7ade14d338f69c3760a8"
+  },
+  {
+    "numac": "1998027102",
+    "date": "1997-12-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/12/11/1998027102/1998/02/25",
+    "title": "Arrêté du Gouvernement wallon relatif au régime fiscal applicable au déversement d'eaux usées provenant d'établissements où sont gardés ou élevés des animaux",
+    "sha256": "d54f77c9531ed16e2899eae80a004cf2d8ea8b27fccb621090a3e421bac92a9e"
+  },
+  {
+    "numac": "1998027012",
+    "date": "1997-12-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/1997/12/18/1998027012/1998/01/20",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté de l'Exécutif régional wallon du 18 juillet 1991 portant agrément d'organismes certificateurs dans le cadre du décret du 7 septembre 1989 concernant l'attribution du label de qualité wallon, l'appellation d'origine wallonne et l'appellation d'origine locale",
+    "sha256": "e1527aed91d28c71e6f8349ae6634c13015080a9974cd1c5485b628c0596d80a"
+  },
+  {
+    "numac": "1998027240",
+    "date": "1998-01-15",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/01/15/1998027240/1998/05/01",
+    "title": "Arrêté du Gouvernement wallon adoptant le Plan wallon des déchets « Horizon 2010 »",
+    "sha256": "0497b3f0f719152baa4aeb88863690fc1c305fe2d24871b9e7a7c0266d279387"
+  },
+  {
+    "numac": "1998027126",
+    "date": "1998-01-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/01/22/1998027126/1998/03/15",
+    "title": "Arrêté du Gouvernement wallon étendant le bénéfice des prestations de l'Agence wallonne pour l'intégration des personnes handicapées à certaines catégories d'étrangers",
+    "sha256": "4b47977f91ca0f26f29545725538edd315b97d27fd20ace12db79e4618a2929d"
+  },
+  {
+    "numac": "1998027171",
+    "date": "1998-02-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/02/19/1998027171/1998/02/19",
+    "title": "Arrêté du Gouvernement wallon approuvant le programme communal de développement rural de la commune de Léglise",
+    "sha256": "99d77dce512d697736abaceaa7751b779f66b29b4776752adb41f575b85c084c"
+  },
+  {
+    "numac": "1998027123",
+    "date": "1998-02-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/02/19/1998027123/1998/03/04",
+    "title": "Arrêté du Gouvernement wallon autorisant temporairement la capture et la détention de poissons n'ayant pas les dimensions réglementaires, durant le déroulement des concours de pêche publiquement annoncés en Région wallonne",
+    "sha256": "2f378546720939b20667e4e38ed1323e00a909113d94267d52ea91b9ecb61327"
+  },
+  {
+    "numac": "1998027172",
+    "date": "1998-02-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/02/19/1998027172/1998/02/19",
+    "title": "Arrêté du Gouvernement wallon approuvant le programme communal de développement rural de la commune de Houffalize",
+    "sha256": "5aba025ca45d819562c7989997a9b75f360e874419d42904d8a8012041dadf08"
+  },
+  {
+    "numac": "1998027156",
+    "date": "1998-03-05",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/03/05/1998027156/1998/03/29",
+    "title": "Arrêté du Gouvernement wallon instituant la commission de recours en matière de stage de certains organismes d'intérêt public relevant de la Région wallonne",
+    "sha256": "0947b510fa6a24758c6f16fd9f87622fffe42204e526a7defa9d80a86117d487"
+  },
+  {
+    "numac": "1998027157",
+    "date": "1998-03-05",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/03/05/1998027157/1998/03/29",
+    "title": "Arrêté du Gouvernement wallon instituant la commission de recours en matière de stage de l'Institut scientifique de Service public",
+    "sha256": "4ab9e14e21d5854c539918ff9ef23b031ad7c7d92de4e495faf1b35a7bc526a0"
+  },
+  {
+    "numac": "1998027222",
+    "date": "1998-03-12",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/03/12/1998027222/2005/05/23",
+    "title": "Arrêté du Gouvernement relatif aux subventions pour la préparation et le dépôt de projets de recherche européens",
+    "sha256": "8a911ce37403d1207b719f280861097fa36cf2bdcd7edf147d749e5578629ef3"
+  },
+  {
+    "numac": "1998027174",
+    "date": "1998-03-12",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/03/12/1998027174/1998/03/21",
+    "title": "Arrêté du Gouvernement wallon fixant les restrictions de décollage et d'atterrissage sur les aéroports relevant de la Région wallonne",
+    "sha256": "56dab6ecfa996c70c0512173986e6b39de44e1ffd13e7aceb5283791ce4e9838"
+  },
+  {
+    "numac": "1998027299",
+    "date": "1998-04-09",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/04/09/1998027299/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux délégations de pouvoirs pour le service permanent d'assistance en matière administrative et pécuniaire des Cabinets",
+    "sha256": "bb089c1c0379f2dafe492df4f1eaad7c857dc848a9da4be05bd0e619a141b3ca"
+  },
+  {
+    "numac": "1998027286",
+    "date": "1998-04-09",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/04/09/1998027286/2002/10/01",
+    "title": "Arrêté du Gouvernement wallon relatif au financement de la gestion et de la protection des eaux souterraines",
+    "sha256": "643388d3bdcd17dd4f860cc4da9374f8ef1e6b409daabe22def9e19778ab7b96"
+  },
+  {
+    "numac": "1998027297",
+    "date": "1998-04-23",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/04/23/1998027297/1998/05/23",
+    "title": "Arrêté du Gouvernement wallon portant approbation du règlement d'ordre intérieur de la Commission d'appel instituée par l'article 22 du décret du 6 avril 1995 relatif à l'intégration des personnes handicapées",
+    "sha256": "d7880f10c97e833a57730f2af988326754545963a5536fbee178fa07ac57769f"
+  },
+  {
+    "numac": "1998027295",
+    "date": "1998-04-30",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/04/30/1998027295/1998/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif au taux réduit sur les droits de succession en cas de transmission d'entreprises",
+    "sha256": "c620b0e6540a4086a7b389cfac7d5933a47ebf17a89976bf36c9141d55a19d05"
+  },
+  {
+    "numac": "1998027347",
+    "date": "1998-05-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/05/07/1998027347/2006/10/02",
+    "title": "Arrêté du Gouvernement wallon portant exécution du décret du 1er décembre 1988 relatif aux subventions octroyées par la Région wallonne à certains investissements d'intérêt public",
+    "sha256": "f77df8e97a900697ffa109f8921f9ada50b5860abb0a53832748f07b37246e34"
+  },
+  {
+    "numac": "1998027323",
+    "date": "1998-05-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/05/14/1998027323/2003/12/31",
+    "title": "Arrêté du Gouvernement wallon relatif aux missions régionales pour l'emploi",
+    "sha256": "01fed4d08c1f18216c2ee272ce8172eb7dc8a8f6e1b57b94d6f59947d5601e6e"
+  },
+  {
+    "numac": "1998027358",
+    "date": "1998-06-04",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/06/04/1998027358/1998/06/29",
+    "title": "Arrêté du Gouvernement wallon fixant, pour l'année 1998, la somme à attribuer au Fonds spécial de l'aide sociale et la répartition entre la part revenant à la Communauté germanophone et celle destinée aux centres publics d'aide sociale des communes francophones de la Région wallonne",
+    "sha256": "e87d5d75f33b1c07d1ecad3338f9c01c7a2b0c7a70ecce068b8b0ab27eb394bc"
+  },
+  {
+    "numac": "1998027404",
+    "date": "1998-06-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/06/18/1998027404/2008/10/22",
+    "title": "Arrêté du Gouvernement wallon portant exécution du décret du 18 juillet 1997 relatif aux centres de planning et de consultation familiale et conjugale",
+    "sha256": "7b577ba0947c4c215e0c2a7a0557077b3e8a8fce0c73242d2d11a884ae5776b6"
+  },
+  {
+    "numac": "1998027435",
+    "date": "1998-07-09",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/07/09/1998027435/1998/08/01",
+    "title": "Arrêté du Gouvernement wallon relatif au congé accordé pour exercer une activité auprès d'un groupe politique reconnu d'une assemblée législative fédérale, communautaire ou régionale ou auprès du président d'un de ces groupes",
+    "sha256": "d06be9b2fda6a10ca37bd26ffd43f56e8b8d0cf1e312a0febc7781df04e3b7d6"
+  },
+  {
+    "numac": "1998027569",
+    "date": "1998-07-09",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/07/09/1998027569/1998/10/27",
+    "title": "Arrêté du Gouvernement wallon concernant l'attribution du label de qualité « Escargot fermier »",
+    "sha256": "179a2e6c0ea92125fbec64fc2f3c99f98c0367f239fccb1d140340275d9f75b8"
+  },
+  {
+    "numac": "1998027570",
+    "date": "1998-07-09",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/07/09/1998027570/1998/10/17",
+    "title": "Arrêté du Gouvernement wallon désignant les organismes certificateurs habilités à délivrer les attestations du label de qualité « Escargot fermier »",
+    "sha256": "4b343d518860281c37e6c163f7ed245b6174907be3648573bb0ec3e500b98789"
+  },
+  {
+    "numac": "1998027504",
+    "date": "1998-07-16",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/07/16/1998027504/2001/04/01",
+    "title": "Arrêté du Gouvernement wallon portant fixation des redevances à percevoir pour l'utilisation des aéroports relevant de la Région wallonne",
+    "sha256": "70cc76318e10fa4de798da2becf5e97a384b04108de4b62bfde80659618be98c"
+  },
+  {
+    "numac": "1998027513",
+    "date": "1998-07-16",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/07/16/1998027513/2015/09/01",
+    "title": "Arrêté du Gouvernement wallon relatif au plan de formation en alternance dans la formation permanente pour les Classes moyennes et les petites et moyennes entreprises",
+    "sha256": "a79ec8aeb19833d07964deb67da3b37fe1e2c062ab5c3db690d445fd44f227f4"
+  },
+  {
+    "numac": "1998027488",
+    "date": "1998-07-16",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/07/16/1998027488/1999/01/01",
+    "title": "Arrêté du Gouvernement wallon portant approbation du statut de l'aide familiale",
+    "sha256": "7b8edd910bf4f4b7ba7dda602b86b109e470efb3575f0bc6dd7451591cd3f0ad"
+  },
+  {
+    "numac": "1998027517",
+    "date": "1998-07-16",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/07/16/1998027517/1998/09/01",
+    "title": "Arrêté du Gouvernement wallon relatif à la convention de stage dans la formation permanente pour les Classes moyennes et les petites et moyennes entreprises",
+    "sha256": "624372110d90c7f5f7819cdd7e72a13810fa8be435ec01adeb280c06364f54b1"
+  },
+  {
+    "numac": "1998027514",
+    "date": "1998-07-16",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/07/16/1998027514/2015/09/01",
+    "title": "Arrêté du Gouvernement wallon fixant les conditions d'agrément des entreprises dans la formation permanente pour les Classes moyennes et les petites et moyennes entreprises",
+    "sha256": "882cef871faded21668635f0c10ecd21ecd445cbd30dbbaebe7deae65b5ed09c"
+  },
+  {
+    "numac": "1998027478",
+    "date": "1998-07-23",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/07/23/1998027478/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux chèques-formation",
+    "sha256": "a5d7a741463bc32ac7d8bad0d3dd676cfa50d4eb498114702940b8b46c441f02"
+  },
+  {
+    "numac": "1998027503",
+    "date": "1998-07-23",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/07/23/1998027503/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon affectant des moyens financiers au « Fonds de sécurité d'existence pour les entreprises de travail adapté »",
+    "sha256": "70d484ac9fb42eb4a75644d61d5c8fa27253966a8ceaebb1096e4f007d5d9d34"
+  },
+  {
+    "numac": "1998027577",
+    "date": "1998-09-10",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/09/10/1998027577/1998/10/26",
+    "title": "Arrêté du Gouvernement wallon portant création d'un Observatoire de l'emploi",
+    "sha256": "88d7157727115a723d0aaf04df1da80e122fa90ff622269079e26a3c73886311"
+  },
+  {
+    "numac": "1998027581",
+    "date": "1998-09-24",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/09/24/1998027581/1998/10/30",
+    "title": "Arrêté du Gouvernement wallon portant approbation du règlement d'ordre intérieur du conseil d'administration de l'Agence wallonne à l'Exportation",
+    "sha256": "d9c64ffd9abb42b91ed3a2bfae4eb05df834f9a3298f699296d9359d3b42230a"
+  },
+  {
+    "numac": "1998027681",
+    "date": "1998-10-15",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/10/15/1998027681/2002/11/25",
+    "title": "Arrêté du Gouvernement wallon portant réglementation sur la collecte des eaux urbaines résiduaires",
+    "sha256": "e036bee3d34696808b8cfa3f743c14f14fa92a0dcb421a2fa13732bad27732bb"
+  },
+  {
+    "numac": "1998027595",
+    "date": "1998-10-15",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/10/15/1998027595/1998/07/01",
+    "title": "Arrêté du Gouvernement wallon octroyant une prime aux entreprises qui créent ou développent une plate-forme de commerce électronique",
+    "sha256": "284c7cad80c6b2209b634b492dc92c15ce3962f85ec92e61981a6d48893de6bb"
+  },
+  {
+    "numac": "1998027612",
+    "date": "1998-10-29",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/10/29/1998027612/1998/10/29",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi de primes à l'investissement accordées aux entreprises sinistrées en raison des inondations survenues du 13 au 15 septembre 1998",
+    "sha256": "d058eba2dee59bee1468f41def803deb518d8846691e3fd03dda9590cd597067"
+  },
+  {
+    "numac": "1998027634",
+    "date": "1998-11-05",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/11/05/1998027634/2003/10/23",
+    "title": "Arrêté du Gouvernement wallon fixant le cadre organique du personnel du Ministère wallon de l'Equipement et des Transports",
+    "sha256": "bb79c20ded01ce53e7c8cd09b7d6c89735ede2be97a4593d4ffdd046c817092e"
+  },
+  {
+    "numac": "1998027715",
+    "date": "1998-11-05",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/11/05/1998027715/2002/07/01",
+    "title": "Arrêté du Gouvernement wallon visant à promouvoir l'égalité des chances des personnes handicapées sur le marché de l'emploi",
+    "sha256": "c41eab34f1eae1372bb263e2b5db78ef1d580682eda2602161d491fd212b83d2"
+  },
+  {
+    "numac": "1998027646",
+    "date": "1998-11-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/11/19/1998027646/1990/01/01",
+    "title": "Arrêté du Gouvernement wallon déterminant, pour les fonctionnaires des services extérieurs de la Direction générale des voies hydrauliques du Ministère wallon de l'Equipement et des Transports, les fonctions auxquelles est attaché le bénéfice de la gratuité du logement",
+    "sha256": "5bf0876f667eeb096cce8064365c973b892f97e616de9c3732317126e33eb515"
+  },
+  {
+    "numac": "1998027670",
+    "date": "1998-11-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/11/19/1998027670/1998/11/19",
+    "title": "Arrêté du Gouvernement wallon portant création et organisation du comité de concertation pour l'environnement de l'aéroport de Liège-Bierset",
+    "sha256": "6ed65024b26d23d458b6666719e7230dc6d643fb3afdbf4a989b17ad52e24217"
+  },
+  {
+    "numac": "1998027664",
+    "date": "1998-11-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/11/19/1998027664/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon réglant l'octroi d'une indemnité pour frais de tournée à certains fonctionnaires de l'administration forestière",
+    "sha256": "9a958aa98a9a5fd2cf519e30fa7a4c6d00215fa95d145c69d8096b01f700833f"
+  },
+  {
+    "numac": "1998027683",
+    "date": "1998-11-26",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/11/26/1998027683/1999/07/10",
+    "title": "Arrêté du Gouvernement wallon fixant les mesures d'accompagnement relatives aux locataires de la première zone du plan d'exposition au bruit (zone A) des aéroports relevant de la Région wallonne",
+    "sha256": "1012e1706695cb02249aa18726d91c4a931b066db84eaf3bcec33aafe58c1cea"
+  },
+  {
+    "numac": "1999027008",
+    "date": "1998-12-10",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/12/10/1999027008/1999/01/15",
+    "title": "Arrêté du Gouvernement wallon relatif au financement de l'Institut scientifique de service public",
+    "sha256": "ae390d59a7a933be380bb1e20de319c63959c47cf473608d3f287a4bc5d9486f"
+  },
+  {
+    "numac": "1999027006",
+    "date": "1998-12-10",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/12/10/1999027006/2021/10/29",
+    "title": "Arrêté du Gouvernement wallon portant création d'une commission scientifique et technique auprès de l'Institut scientifique de service public",
+    "sha256": "e19ab0ae468ce369f27a4f984d4cde8c85b0b42fd81db9cd91eaafaeed9d8476"
+  },
+  {
+    "numac": "1999027035",
+    "date": "1998-12-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/12/17/1999027035/1999/01/28",
+    "title": "Arrêté du Gouvernement wallon visant à appliquer certaines dispositions du décret du 11 octobre 1985 organisant la réparation des dommages provoqués par des prises et des pompages d'eau souterraine",
+    "sha256": "952661d09806599d2a5d5a7fa581cac6d37f43d32871bf0bc6fc1dd194cb4df1"
+  },
+  {
+    "numac": "1999027084",
+    "date": "1998-12-23",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/12/23/1999027084/2000/12/24",
+    "title": "Arrêté du Gouvernement wallon établissant les modalités de déclaration à la taxe sur les déchets",
+    "sha256": "c3af9d2a6dfe00407490aa0e0c79d4b2f359e4137a5f122d716adb16bb4db681"
+  },
+  {
+    "numac": "1999027041",
+    "date": "1998-12-23",
+    "url": "https://wallex.wallonie.be/eli/arrete/1998/12/23/1999027041/2006/04/20",
+    "title": "Arrêté du Gouvernement wallon relatif aux délégations de pouvoirs en matière de dépenses fixes des Cabinets de la Région wallonne pour le Service permanent d'assistance en matière administrative et pécuniaire des Cabinets",
+    "sha256": "1572792d62dbb56d9dd2d39ab600deba24032f5fb46e85139f56e08b7775f9d1"
+  },
+  {
+    "numac": "1999027083",
+    "date": "1999-01-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/01/07/1999027083/1999/02/22",
+    "title": "Arrêté du Gouvernement wallon relatif aux délégations de pouvoirs des fonctionnaires de l'Agence wallonne à l'Exportation",
+    "sha256": "51ec6514ac9c3b6cf9531d898e6e1bfefd67e28ec71b14bbdd4a23f5050bda34"
+  },
+  {
+    "numac": "1999027042",
+    "date": "1999-01-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/01/14/1999027042/1999/02/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux fonctions supérieures",
+    "sha256": "1d90c5b6072ae9e19979da8a3b200fb113626e3fc084123b62d60839a9ebd3fb"
+  },
+  {
+    "numac": "1999027095",
+    "date": "1999-01-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/01/14/1999027095/2002/10/01",
+    "title": "Arrêté du Gouvernement wallon fixant le cadre organique du personnel du Ministère de la Région wallonne",
+    "sha256": "4b8bd80462e223faae4d95be4b1a1d43277e5426831907fb99765c1ce9925483"
+  },
+  {
+    "numac": "1999027043",
+    "date": "1999-01-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/01/14/1999027043/1999/02/08",
+    "title": "Arrêté du Gouvernement wallon relatif à l'emploi de personnes handicapées dans les Services du Gouvernement et dans certains organismes d'intérêt public",
+    "sha256": "9485b53764db8861d473e68931caaf0937f799ad86ce4758df065b5db198f542"
+  },
+  {
+    "numac": "1999027105",
+    "date": "1999-01-21",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/01/21/1999027105/2013/01/01",
+    "title": "Arrêté du Gouvernement wallon instaurant une prime à la réhabilitation de logements améliorables",
+    "sha256": "a1966b8414cb818f47e2a2d00c617041397453dfea593377b5d46f1c67ad74e9"
+  },
+  {
+    "numac": "1999027069",
+    "date": "1999-01-21",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/01/21/1999027069/1999/01/21",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté de l'Exécutif régional wallon du 30 décembre 1981 concernant les Cabinets des Ministres, Membres de l'Exécutif régional wallon",
+    "sha256": "5503664330c1d2330849f531be4f67b23b01c72def012b5953f9e8712b1706a8"
+  },
+  {
+    "numac": "1999027110",
+    "date": "1999-01-21",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/01/21/1999027110/2009/01/01",
+    "title": "Arrêté du Gouvernement wallon instaurant une assurance contre le risque de perte de revenus pour cause de perte d'emploi ou d'incapacité de travail",
+    "sha256": "1951b0b5133e6ecf7e3c1965854f35e1a1398403755bd5250090f37d2e99565b"
+  },
+  {
+    "numac": "1999027071",
+    "date": "1999-01-28",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/01/28/1999027071/1999/02/09",
+    "title": "Arrêté du Gouvernement wallon relatif à l'organisation de certains concours de recrutement",
+    "sha256": "d7f49e54cdf223e35f1b496b4d24c117ff6e778da524cd4328392b02eb62a239"
+  },
+  {
+    "numac": "1999027072",
+    "date": "1999-01-28",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/01/28/1999027072/2002/12/01",
+    "title": "Arrêté du Gouvernement wallon attribuant une allocation de foyer ou une allocation de résidence aux agents des Services du Gouvernement wallon et aux agents de certains organismes d'intérêt public relevant de la Région wallonne",
+    "sha256": "27cbb8f119448fa712273910250cad2979a3a048195cef8871b4fa01f32b368b"
+  },
+  {
+    "numac": "1999027176",
+    "date": "1999-02-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/11/1999027176/1999/03/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi par la Région d'une aide aux personnes morales en vue de l'équipement d'ensembles de logements",
+    "sha256": "287de71d473ec41ef022d9bab3fe53aaf2b023808cf9bbf2c8d76d28414f0143"
+  },
+  {
+    "numac": "1999027177",
+    "date": "1999-02-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/11/1999027177/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi par la Région d'une aide aux personnes morales en vue de la création de logements d'insertion",
+    "sha256": "e5c161d3937b717a076acd3e4f42d15cb86d332064337205583f5a26e714a726"
+  },
+  {
+    "numac": "1999027178",
+    "date": "1999-02-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/11/1999027178/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi par la Région d'une aide aux personnes morales en vue de la création de logements moyens",
+    "sha256": "415f6e9e16196f0d96431c4bf7fec68d8366e9896e5ab08853a8f7da0e875169"
+  },
+  {
+    "numac": "1999027183",
+    "date": "1999-02-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/11/1999027183/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi par la Société wallonne du Logement d'une aide aux sociétés de logement de service public en vue de la création de logements moyens",
+    "sha256": "1d1a37adfc2804f56b704f51bab509bc874f4c22a022e431a3b96467210be1e7"
+  },
+  {
+    "numac": "1999027173",
+    "date": "1999-02-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/11/1999027173/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi par la Société wallonne du Logement d'une aide aux sociétés de logement de service public en vue de l'acquisition, de la réhabilitation, de la restructuration ou de l'adaptation d'un bâtiment améliorable pour y créer un ou plusieurs logements sociaux",
+    "sha256": "2db1c264bfc9b10863e47d33f1084391175e9ffedf1d768d302dcb4711c9394c"
+  },
+  {
+    "numac": "1999027185",
+    "date": "1999-02-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/11/1999027185/2004/07/30",
+    "title": "Arrêté du Gouvernement wallon déterminant les critères de salubrité, le caractère améliorable ou non des logements ainsi que les critères minimaux d'octroi de subventions",
+    "sha256": "50b0dc462308013a7e55e9266b206d4614e52a5c0509c4697153225d01d661d7"
+  },
+  {
+    "numac": "1999027181",
+    "date": "1999-02-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/11/1999027181/1999/03/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi par la Société wallonne du Logement d'une aide aux sociétés de logement de service public en vue de l'équipement d'ensembles de logements",
+    "sha256": "a55138d7b07372cd4882c76033f3788b9cecf0a3d4062e49ca3ee0815791302e"
+  },
+  {
+    "numac": "1999027184",
+    "date": "1999-02-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/11/1999027184/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi par la Société wallonne du Logement d'une aide aux sociétés de logement de service public en vue de la création de logements de transit",
+    "sha256": "fb72b7396151ebf08d50c6d11f1e6e2271562dc107e8db73e50ef9a3bef7fb9d"
+  },
+  {
+    "numac": "1999027179",
+    "date": "1999-02-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/11/1999027179/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi par la Région d'une aide aux personnes morales en vue de la création de logements de transit",
+    "sha256": "092226ebb675a9a4875b3f3aaae92ea26ef4e8220560ed0ad107defbd992841d"
+  },
+  {
+    "numac": "1999027174",
+    "date": "1999-02-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/11/1999027174/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi par la Région d'une aide aux personnes morales en vue de l'acquisition, de la réhabilitation, de la restructuration ou de l'adaptation d'un bâtiment améliorable pour y créer un ou plusieurs logements sociaux",
+    "sha256": "fe8cac8474e631899faa41566a63670c5b9cf2bcae758100ce6ffdbd7f0a9ee8"
+  },
+  {
+    "numac": "1999027182",
+    "date": "1999-02-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/11/1999027182/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi par la Société wallonne du Logement d'une aide aux sociétés de logement de service public en vue de la création de logements d'insertion",
+    "sha256": "52421ed8f1e5789821fb0b3288d02bbd14d49972fcadafee7aa3ea59016820e6"
+  },
+  {
+    "numac": "1999027258",
+    "date": "1999-02-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/25/1999027258/1999/04/18",
+    "title": "Arrêté du Gouvernement wallon portant extension des surfaces de la réserve naturelle agréée de « Martine Clesse »",
+    "sha256": "a54128b2670420d9e0118eb702261ee820d24a97dd7f6d0c5e35c33fb5290315"
+  },
+  {
+    "numac": "1999027239",
+    "date": "1999-02-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/25/1999027239/2001/02/17",
+    "title": "Arrêté du Gouvernement wallon relatif au traitement des eaux urbaines résiduaires",
+    "sha256": "dd2ef5df8be0cc01ff7f319f0353ddbda36d7221b1db152f285767a7c465a6e5"
+  },
+  {
+    "numac": "1999027273",
+    "date": "1999-02-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/25/1999027273/2007/07/02",
+    "title": "Arrêté du Gouvernement wallon relatif aux comités consultatifs de locataires et de propriétaires",
+    "sha256": "69fdefa2973f5e1734689e44c27dbe3201f9f52894faf16f870e75b055c7b947"
+  },
+  {
+    "numac": "1999027265",
+    "date": "1999-02-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/25/1999027265/2009/01/01",
+    "title": "Arrêté du Gouvernement wallon déterminant les conditions auxquelles la garantie de bonne fin de la Région est accordée au remboursement des prêts hypothécaires visés à l'article 23 du Code wallon du Logement",
+    "sha256": "11950a68b674d8fc582ca0141c3cfa8ca6723f166f76e768e643ca31e585787c"
+  },
+  {
+    "numac": "1999027259",
+    "date": "1999-02-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/25/1999027259/1999/04/18",
+    "title": "Arrêté du Gouvernement wallon portant modification de l'arrêté d'agrément et extension des surfaces de la réserve naturelle agréée de « Emmels »",
+    "sha256": "feba74f5efcf4d666e9db6a0378559826b18f62e4da550b48315cffb1d87f8a1"
+  },
+  {
+    "numac": "1999027253",
+    "date": "1999-02-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/25/1999027253/1999/04/18",
+    "title": "Arrêté du Gouvernement wallon portant modification des limites et extension des surfaces de la réserve naturelle agréée de la « Holzwarche »",
+    "sha256": "f3275ff9c9a50dfdd183b59ddee51f2df4f6f397baee104bfa779cf1e512924a"
+  },
+  {
+    "numac": "1999027264",
+    "date": "1999-02-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/25/1999027264/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux prescriptions particulières aux logements collectifs et aux petits logements individuels, loués ou mis en location à titre de résidence principale",
+    "sha256": "7eb5052c2f6ec16f76e7d00798e300c59fe68b418eb8bc4b287bb36f1e0c4cb3"
+  },
+  {
+    "numac": "1999027272",
+    "date": "1999-02-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/25/1999027272/2014/05/31",
+    "title": "Arrêté du Gouvernement wallon relatif à la location de logements sociaux gérés par la Société wallonne du Logement ou par les sociétés agréées par celle-ci à des personnes morales à des fins d'action sociale",
+    "sha256": "c2272478e764148052221560a52187f191ec658bea1ec756a76ff626819a55dd"
+  },
+  {
+    "numac": "1999027254",
+    "date": "1999-02-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/25/1999027254/1999/04/18",
+    "title": "Arrêté du Gouvernement wallon portant agrément de la réserve naturelle du « Tannebach »",
+    "sha256": "8fce3374ecd1071955aeed97e1d6555bde5a2b71c4e8448319d192bae014b167"
+  },
+  {
+    "numac": "1999027271",
+    "date": "1999-02-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/25/1999027271/1999/04/19",
+    "title": "Arrêté du Gouvernement wallon déterminant les modalités d'octroi d'une dotation en capital à la Société wallonne du Logement, destinée à financer les programmes d'octroi de prêts hypothécaires",
+    "sha256": "9e0192da8e488c2d4f1737bb76f08c84daddaa0b06a70b43ed42f089217493c2"
+  },
+  {
+    "numac": "1999027268",
+    "date": "1999-02-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/25/1999027268/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux régies de quartier sociales",
+    "sha256": "a94da1c988a9f9ef8aa37a153a17651eaa4b649b35a29d959358bbfaf88be9fa"
+  },
+  {
+    "numac": "1999027276",
+    "date": "1999-02-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/02/25/1999027276/2002/12/14",
+    "title": "Arrêté du Gouvernement wallon relatif à la location des logements sociaux gérés par la Société wallonne du Logement ou par les sociétés de logement de service public",
+    "sha256": "1cdae4c9fc67b29953f37d3d71eac6ab2b3e19807c91471435697f563da64ecf"
+  },
+  {
+    "numac": "1999027237",
+    "date": "1999-03-04",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/03/04/1999027237/1999/04/05",
+    "title": "Arrêté du Gouvernement wallon fixant le nombre de personnes handicapées que les centres publics d'aide sociale doivent occuper",
+    "sha256": "e118519a62d452d483d2444d39230e17dc14d43ae972b94ef0ae1f20626c3124"
+  },
+  {
+    "numac": "1999027244",
+    "date": "1999-03-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/03/11/1999027244/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi de subventions agri-environnementales",
+    "sha256": "6731da2ec0561165962d5cbd30d3e5c560ea738a06ac20ea486e9a2fbde0a950"
+  },
+  {
+    "numac": "1999027214",
+    "date": "1999-03-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/03/11/1999027214/1999/03/30",
+    "title": "Arrêté du Gouvernement wallon fixant le cadre de l'Agence wallonne à l'Exportation",
+    "sha256": "0add8666f70cc81751e7daae196e13e9319931837340660f645f3f447ce5cf8c"
+  },
+  {
+    "numac": "1999027280",
+    "date": "1999-03-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/03/17/1999027280/1999/04/20",
+    "title": "Arrêté du Gouvernement wallon fixant, pour l'année 1999, la somme à attribuer au Fonds spécial de l'aide sociale et la répartition entre la part revenant à la Communauté germanophone et celle destinée aux C.P.A.S. des communes francophones de la Région wallonne",
+    "sha256": "c8ba05dbac52788554dedce05246497511c34f696bfbdb76daff36d8d61c6eb5"
+  },
+  {
+    "numac": "1999027301",
+    "date": "1999-03-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/03/17/1999027301/1999/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif au taux réduit sur les droits de succession en cas de transmission d'entreprises",
+    "sha256": "9ed38594bed0543c10e77c62e3091561b4d3d260c5da2f0b7536c727a6d8997e"
+  },
+  {
+    "numac": "1999027507",
+    "date": "1999-03-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/03/17/1999027507/2007/12/30",
+    "title": "Arrêté du Gouvernement wallon relatif à l'organisation d'une filière de formation qualifiante en alternance",
+    "sha256": "a91156a0570888377cd176173b23050f78b456f18f6db6086225381aa6faf8a8"
+  },
+  {
+    "numac": "1999027332",
+    "date": "1999-03-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/03/17/1999027332/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon portant agrément d'agences immobilières sociales",
+    "sha256": "d65a7ce8af60a2383422b7546620f48d34abd1b49d04e59f09ed9bd6184b775b"
+  },
+  {
+    "numac": "1999027442",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027442/1999/06/09",
+    "title": "Arrêté du Gouvernement wallon déterminant la compétence territoriale, la composition et le fonctionnement des commissions consultatives du transport scolaire",
+    "sha256": "809f61acdeceb43f9d6c16b7b0b1ec5ae88847c685a5d0253ef599ee3abf7715"
+  },
+  {
+    "numac": "1999027463",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027463/2006/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux services d'aide aux activités de la vie journalière",
+    "sha256": "8c988a7fb0b0f4c89c7bb2cb4dc7c42e0eb4e8ca72204a778dce0f4cf02cdef7"
+  },
+  {
+    "numac": "1999027338",
+    "date": "1999-04-01",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/01/1999027338/1990/01/01",
+    "title": "Arrêté du Gouvernement wallon déterminant, pour les fonctionnaires de la Division de l'Electricité, de l'Electromécanique, de l'Informatique et des Télécommunications du Ministère wallon de l'Equipement et des Transports, les fonctions auxquelles est attaché le bénéfice de la gratuité du logement",
+    "sha256": "871cc4b50a6afcf9dd8916c972c058a51ad54f4f1d4249b3b520dc7e779301f7"
+  },
+  {
+    "numac": "1999027397",
+    "date": "1999-04-15",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/15/1999027397/1999/06/06",
+    "title": "Arrêté du Gouvernement wallon instituant un Conseil supérieur du Logement",
+    "sha256": "20c4b3a37dd90f9d02855efa8b3a2b1fc095ce58312f43b3bc853078ff73335f"
+  },
+  {
+    "numac": "1999027511",
+    "date": "1999-04-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/22/1999027511/2006/08/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux délégations de pouvoirs spécifiques au Ministère de la Région wallonne",
+    "sha256": "31ad3cad5be029ea4b6e217d3d72e821fc1a5aec94a573965d8f84506eff00d6"
+  },
+  {
+    "numac": "1999027494",
+    "date": "1999-04-29",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/29/1999027494/1999/07/06",
+    "title": "Arrêté du Gouvernement wallon instaurant une prime à l'installation d'un système d'épuration individuelle",
+    "sha256": "bf34e3e60d8fd4eddffb20355cc595a009f74bf53e6d8b1abdf97b13d4a23a3a"
+  },
+  {
+    "numac": "1999027441",
+    "date": "1999-04-29",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/04/29/1999027441/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon affectant des moyens financiers au « Fonds social pour la promotion de l'emploi dans les entreprises de travail adapté »",
+    "sha256": "b8455c9d4bcefc8f4179e51b94d02b1706089e8de540cb24feead3765c1d81e4"
+  },
+  {
+    "numac": "1999027476",
+    "date": "1999-05-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/05/06/1999027476/1999/05/06",
+    "title": "Arrêté du Gouvernement wallon relatif aux incompatibilités de la fonction d'administrateur de la Société wallonne de Gestion et de Participations (SOGEPA)",
+    "sha256": "aa3f7929c39d638704a81d54413b0e0ed60120166140e5246130c9917c780cd3"
+  },
+  {
+    "numac": "1999027477",
+    "date": "1999-05-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/05/06/1999027477/1999/05/06",
+    "title": "Arrêté du Gouvernement wallon relatif aux incompatibilités de la fonction d'administrateur de la Société régionale d'Investissement de Wallonie",
+    "sha256": "22b65f1652b9eacbc5deee5a586857915fe107ef2a9f591a1f90849f1f5f34de"
+  },
+  {
+    "numac": "1999027496",
+    "date": "1999-05-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/05/20/1999027496/1999/07/06",
+    "title": "Arrêté du Gouvernement wallon relatif à l'initiation à l'environnement en Région wallonne",
+    "sha256": "23a09a01600f44111d41ff360b7655b31548521f3e1b75b17fbcc577c90081c8"
+  },
+  {
+    "numac": "1999027502",
+    "date": "1999-05-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/05/20/1999027502/1999/01/01",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 9 octobre 1997 relatif aux conditions d'agrément et de subventionnement des services résidentiels, d'accueil de jour et de placement familial pour personnes handicapées",
+    "sha256": "7033734e70baa99369051392c9b3186b5c9f47f4013469d7338c879f95b292a2"
+  },
+  {
+    "numac": "1999027468",
+    "date": "1999-05-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/05/20/1999027468/1999/06/18",
+    "title": "Arrêté du Gouvernement wallon établissant une liste de matières assimilables à des produits",
+    "sha256": "c757197db2588f3695b7c849a46b125750c2726a1f498be5e6ef6319488b6569"
+  },
+  {
+    "numac": "1999027492",
+    "date": "1999-05-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/05/20/1999027492/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon portant exécution du décret-programme du 16 décembre 1998 portant diverses mesures en matière d'action sociale",
+    "sha256": "04b04ba291d78f0ccf7af8e3df5ef26b341f6b2c3351067bc250f49f8772596b"
+  },
+  {
+    "numac": "1999027432",
+    "date": "1999-05-21",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/05/21/1999027432/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon portant exécution des articles 32.2, 32.4, 32.7 et 32.14 de la loi du 4 août 1978 de réorientation économique",
+    "sha256": "fd28c568e187b816edcccf24ceeedef3d3ddcc99f41707ae0d471cc904f12710"
+  },
+  {
+    "numac": "1999027497",
+    "date": "1999-05-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/05/27/1999027497/2009/05/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'agrément et à l'évaluation des associations de santé intégrée ainsi qu'aux subventions octroyées à ces associations",
+    "sha256": "27e05e8aa474b77822f586c8a94f3a5ce29c278dab4fa3d5e98183e0ed2cbedc"
+  },
+  {
+    "numac": "1999027718",
+    "date": "1999-05-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/05/27/1999027718/1999/10/01",
+    "title": "Arrêté du Gouvernement wallon adoptant définitivement le schéma de développement de l'espace régional",
+    "sha256": "7c24846e8616a16a9521b3926482d66a6d49b78a1069531e71c6689123eed287"
+  },
+  {
+    "numac": "1999027661",
+    "date": "1999-05-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/05/27/1999027661/1999/09/12",
+    "title": "Arrêté du Gouvernement wallon établissant le règlement d'ordre intérieur du Conseil wallon du Troisième Age",
+    "sha256": "0db63907678ab3fed49196a1aeb8d4dd24999ecadc6374bdaad612d5d184f3f0"
+  },
+  {
+    "numac": "1999027553",
+    "date": "1999-05-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/05/27/1999027553/1999/07/10",
+    "title": "Arrêté du Gouvernement wallon fixant les mesures d'accompagnement relatives à l'indemnisation du chef de trouble commercial ou professionnel dans la première zone du plan d'exposition au bruit (zone A) des aéroports relevant de la Région wallonne",
+    "sha256": "bb6e212e05d376ad6ab5d0118290b39b5da94544ff15c5b5c64afdd31b9cc07d"
+  },
+  {
+    "numac": "2001027272",
+    "date": "1999-06-03",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/06/03/2001027272/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux organismes touristiques",
+    "sha256": "c735ef10d1acfff3cbc2acaf935f72aea1d86223b3f1d4e02caae72c4ce8fd62"
+  },
+  {
+    "numac": "1999027574",
+    "date": "1999-06-03",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/06/03/1999027574/1999/07/17",
+    "title": "Arrêté du Gouvernement wallon relatif à la protection de certaines espèces de mollusques",
+    "sha256": "9d0df2fd8d3d681c46fb8513521c9b1b2d7eda07da4b9d08577aefec51883f68"
+  },
+  {
+    "numac": "1999027537",
+    "date": "1999-06-03",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/06/03/1999027537/1999/06/01",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté de l'Exécutif régional wallon du 30 décembre 1981 concernant les Cabinets des Ministres, Membres de l'Exécutif régional wallon",
+    "sha256": "039b23ad7de1c0d519ff60a744f10f3fb48599e05833e77a700ae8e314295fdb"
+  },
+  {
+    "numac": "1999027597",
+    "date": "1999-06-03",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/06/03/1999027597/2003/04/03",
+    "title": "Arrêté du Gouvernement wallon fixant le statut administratif et pécuniaire du personnel scientifique des Services du Gouvernement et de certains organismes d'intérêt public relevant de la Région",
+    "sha256": "ef0bbb5f7b0c4e25f0213e7a2f8f80110dc75f732fedc7e63b0208694943f920"
+  },
+  {
+    "numac": "1999027651",
+    "date": "1999-06-03",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/06/03/1999027651/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon fixant les conditions et les modalités d'intervention d'aide matérielle à l'intégration des personnes handicapées",
+    "sha256": "11299e9d9f6191ac0b55211dacb4bef40919079dc5de264939b4a3e75b7f4a19"
+  },
+  {
+    "numac": "1999027658",
+    "date": "1999-06-10",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/06/10/1999027658/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon fixant les conditions d'agrément et de subventionnement des associations de promotion du logement",
+    "sha256": "46a22d973faaed886499920dbc67ba003e047d46b51cf16af00229e3fac856aa"
+  },
+  {
+    "numac": "1999027655",
+    "date": "1999-06-10",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/06/10/1999027655/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon instaurant une aide à la rénovation et à l'embellissement extérieurs des immeubles d'habitation et remplaçant l'arrêté de l'Exécutif régional wallon du 23 novembre 1989, modifié par l'arrêté de l'Exécutif régional wallon du 10 septembre 1992 et par l'arrêté du Gouvernement wallon du 7 juillet 1994, instaurant une aide à la rénovation et à l'embellissement extérieurs des immeubles d'habitation",
+    "sha256": "bdd70644076b13fd65d165c492c337889bbf3e829aa5e74f4a8cc1478a697648"
+  },
+  {
+    "numac": "1999027669",
+    "date": "1999-06-10",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/06/10/1999027669/2000/06/28",
+    "title": "Arrêté du Gouvernement wallon portant approbation des statuts modifiés de la Société wallonne du Logement et fixant son capital minimum",
+    "sha256": "0f0e0f37990ee3bc50eb16dce7c4b45fb0dcc44c4c868636e37a3401a302ed1f"
+  },
+  {
+    "numac": "1999027605",
+    "date": "1999-07-15",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/07/15/1999027605/1999/07/15",
+    "title": "Arrêté du Gouvernement wallon fixant la répartition des compétences entre les Ministres et réglant la signature des actes du Gouvernement",
+    "sha256": "1bdd39d7bf76fd36a696f843593e7ad4c35cb019a58d70cc45396c61f8d88ea4"
+  },
+  {
+    "numac": "1999027629",
+    "date": "1999-07-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/07/20/1999027629/1999/07/20",
+    "title": "Arrêté du Gouvernement relatif aux Cabinets des Ministres du Gouvernement wallon",
+    "sha256": "ae08dc5764d5b4be77ec71537b4b1b7cd9c7953e7345bbf772a7480f12ad4f4e"
+  },
+  {
+    "numac": "1999027630",
+    "date": "1999-07-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/07/20/1999027630/1999/07/20",
+    "title": "Arrêté du Gouvernement wallon portant règlement du fonctionnement du Gouvernement",
+    "sha256": "1fb75f43108eb0446a83ce6adebf7bec86ed5b8d9128db5e8388229d3afbb486"
+  },
+  {
+    "numac": "1999027762",
+    "date": "1999-09-23",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/09/23/1999027762/1999/10/21",
+    "title": "Arrêté du Gouvernement wallon visant à soutenir les laboratoires d'analyse de produits agro-alimentaires",
+    "sha256": "139d1a0e284fed16311d440091ff853f2cbf636938b5cc1f4ca9597e129d23b0"
+  },
+  {
+    "numac": "1999027792",
+    "date": "1999-11-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/11/18/1999027792/1999/10/13",
+    "title": "Arrêté du Gouvernement wallon portant exécution du décret du 30 septembre 1999 relatif à l'octroi d'une intervention du Fonds de garantie et d'une subvention-intérêt aux entreprises touchées par la crise de la dioxine de 1999",
+    "sha256": "8480ef0a35f3ad924973689786735338dff2bbf6adc9b582a66b0e212e025dd9"
+  },
+  {
+    "numac": "1999027799",
+    "date": "1999-11-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/11/25/1999027799/1999/11/25",
+    "title": "Arrêté du Gouvernement wallon désignant les représentants au comité de suivi institué par le Protocole bancaire régional - Crise de la dioxine",
+    "sha256": "6108bf348a2954b487803e0f4a6dd9d234920694e96f0096a1032f2f52dfae05"
+  },
+  {
+    "numac": "1999027821",
+    "date": "1999-12-09",
+    "url": "https://wallex.wallonie.be/eli/arrete/1999/12/09/1999027821/1998/09/01",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté de l'Exécutif de la Communauté française du 30 octobre 1991 déterminant certaines modalités financières dans le cadre de la formation permanente pour les classes moyennes et les petites et moyennes entreprises",
+    "sha256": "b7847bdefa5a59eb64ce6137038360cf4361fa677f2c0c05222544ab710c4978"
+  },
+  {
+    "numac": "2000027177",
+    "date": "2000-03-30",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/03/30/2000027177/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'établissement, la perception et le recouvrement de la redevance sur les prises d'eau potabilisable et de la contribution de prélèvement sur les prises d'eau souterraine non potabilisable",
+    "sha256": "4988460aa727fe4804565d919a9741c9c9c8b6b9707e383234df0d719e2924b7"
+  },
+  {
+    "numac": "2000027186",
+    "date": "2000-03-30",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/03/30/2000027186/2002/12/24",
+    "title": "Arrêté du Gouvernement wallon relatif à l'établissement, la perception, le recouvrement, l'exemption et la restitution de la taxe sur le déversement des eaux usées industrielles et domestiques",
+    "sha256": "1f003d56e9ecd8033cc47ceb20820e8397a9f362a40ca9c2b0f38d60ae58f664"
+  },
+  {
+    "numac": "2000027163",
+    "date": "2000-04-08",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/04/08/2000027163/2000/10/17",
+    "title": "Arrêté du Gouvernement wallon fixant la répartition des compétences entre les Ministres et réglant la signature des actes du Gouvernement",
+    "sha256": "403f9f26fd87d8f73b7b831d813cad2f4f538cf3a69078bef2d1b3c5cd957670"
+  },
+  {
+    "numac": "2000027243",
+    "date": "2000-05-26",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/05/26/2000027243/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux Cabinets des Ministres du Gouvernement wallon",
+    "sha256": "2acbcfd3367e10ae7d3c614ae2299d2d8338333c3bdae1e52d36489f9c172b2a"
+  },
+  {
+    "numac": "2000027266",
+    "date": "2000-06-15",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/06/15/2000027266/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon portant fixation du montant des indemnités et jetons de présence alloués au président et aux membres du comité d'accompagnement des centres de planning et de consultation familiale et conjugale",
+    "sha256": "71b3c473e7a9d6451085e357b539692dca1d7ffb7f7bc2e7c7c17bc1608752d8"
+  },
+  {
+    "numac": "2000027299",
+    "date": "2000-06-23",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/06/23/2000027299/2008/07/25",
+    "title": "Arrêté du Gouvernement wallon relatif à l'évaluation et la gestion de la qualité de l'air ambiant",
+    "sha256": "1d86ddba346ca9efcf10e744cda9e6f8201ce5cecfe748da625c3cef0f2d2743"
+  },
+  {
+    "numac": "2000027349",
+    "date": "2000-07-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/07/20/2000027349/2000/07/01",
+    "title": "Arrêté du Gouvernement wallon octroyant une prime aux entreprises qui créent ou développent une plate-forme de commerce électronique",
+    "sha256": "80f54fe38f74be25e6363b46c064d9c2bec2593eb5d9e9d1c0443978f0ed6c42"
+  },
+  {
+    "numac": "2000027415",
+    "date": "2000-08-31",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/08/31/2000027415/2000/09/01",
+    "title": "Arrêté du Gouvernement wallon fixant les conditions particulières d'agrément des contrats d'apprentissage pour les professions d'opticien dans la formation permanente pour les classes moyennes et les petites et moyennes entreprises",
+    "sha256": "c09ef0ff22c012ae7fb740768d8fb2272d87433382b8074bbebe84c650f24292"
+  },
+  {
+    "numac": "2000027410",
+    "date": "2000-08-31",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/08/31/2000027410/2000/09/01",
+    "title": "Arrêté du Gouvernement wallon fixant les conditions particulières d'agrément des contrats d'apprentissage pour la profession d'installateur-électricien dans la formation permanente pour les classes moyennes et les petites et moyennes entreprises",
+    "sha256": "7f6d51e112152dc1e7c7819fb65cd43ac7c8222cd383728e133a962fc6bf3dac"
+  },
+  {
+    "numac": "2000027414",
+    "date": "2000-08-31",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/08/31/2000027414/2000/09/01",
+    "title": "Arrêté du Gouvernement wallon fixant les conditions particulières d'agrément des contrats d'apprentissage pour la profession de technicien en prothèses dentaires dans la formation permanente pour les classes moyennes et les petites et moyennes entreprises",
+    "sha256": "61b6e6b64023f5334c1339f13082a6e4478351b0e2371bc9175c701aef9271b2"
+  },
+  {
+    "numac": "2000027411",
+    "date": "2000-08-31",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/08/31/2000027411/2000/09/01",
+    "title": "Arrêté du Gouvernement wallon fixant les conditions particulières d'agrément des contrats d'apprentissage pour la profession d'installateur en chauffage central dans la formation permanente pour les classes moyennes et les petites et moyennes entreprises",
+    "sha256": "c7d4b9f72057c3b7ae53df91ad9ac2ea7a0a0c9c5f1bf9d0b823afa6f3390b28"
+  },
+  {
+    "numac": "2000027416",
+    "date": "2000-08-31",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/08/31/2000027416/2000/09/01",
+    "title": "Arrêté du Gouvernement wallon fixant les conditions particulières d'agrément des contrats d'apprentissage pour les professions de détaillant et de négociant dans la formation permanente pour les classes moyennes et les petites et moyennes entreprises",
+    "sha256": "47dbded576aa07827094264785a212b0f12f848f6830af0993c4939e615d2892"
+  },
+  {
+    "numac": "2000027430",
+    "date": "2000-09-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/09/27/2000027430/2000/10/06",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 11 décembre 1997 portant le règlement d'ordre intérieur de l'Institut scientifique de Service public",
+    "sha256": "dfbb242227ddc31439c9f2e7a2cabec6857725c8ded1e30db8386e15813f5648"
+  },
+  {
+    "numac": "2000027505",
+    "date": "2000-10-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/10/19/2000027505/2000/11/27",
+    "title": "Arrêté du Gouvernement wallon portant organisation du Collège des recours tel que prévu par le décret du 16 juillet 1985 relatif aux parcs naturels",
+    "sha256": "98fdeb0b7f6b2cc61a3d2f3b77c5ca0fa5713be4584769d2638335396a71eb0a"
+  },
+  {
+    "numac": "2000027480",
+    "date": "2000-10-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/10/19/2000027480/2000/01/01",
+    "title": "Arrêté du Gouvernement wallon déterminant les zones de développement en application de la loi du 30 décembre 1970 sur l'expansion économique",
+    "sha256": "f57707e0664b8ea3c5653ae6d95ae1587ae9c70218cf1bb65110accca00d8e1b"
+  },
+  {
+    "numac": "2000027481",
+    "date": "2000-10-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/10/19/2000027481/2000/10/28",
+    "title": "Arrêté du Gouvernement wallon délimitant la première zone du plan d'exposition au bruit de l'aéroport de Liège-Bierset (zone A)",
+    "sha256": "22a47888313a261c4b5eb09f890722b8fef224fe658cac794bcfadf132188cb7"
+  },
+  {
+    "numac": "2000027506",
+    "date": "2000-10-26",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/10/26/2000027506/2000/10/26",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 17 juillet 1997 concernant les aides à l'agriculture",
+    "sha256": "9f37566d6dba435d27f6f3b958376f2395462f25b30d41446b8d97d66ad3d36e"
+  },
+  {
+    "numac": "2000027493",
+    "date": "2000-10-26",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/10/26/2000027493/2000/11/21",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 30 juin 1994 réglementant la circulation des embarcations et des plongeurs sur et dans les cours d'eau",
+    "sha256": "b8bcb73d6863a11e0f5192a43bdc80c90da46d8952f76bfe6810c0c942be88d3"
+  },
+  {
+    "numac": "2001027095",
+    "date": "2000-10-26",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/10/26/2001027095/2001/10/24",
+    "title": "Arrêté du Gouvernement wallon fixant le programme des investissements en matière d'assainissement et de protection des captages pour la période 2000-2004",
+    "sha256": "5077c7c8120a9244fed58b063addf08b7407f75a09f8f078536ad4c688c940ff"
+  },
+  {
+    "numac": "2000027524",
+    "date": "2000-11-08",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/11/08/2000027524/2001/02/28",
+    "title": "Arrêté du Gouvernement wallon portant création du comité de concertation pour l'environnement de l'aéroport de Charleroi-Bruxelles Sud",
+    "sha256": "c5b8b8ad9106288b6cb4cbff04e9d7dd43355fb2b556f54872318d1d56b3795f"
+  },
+  {
+    "numac": "2000027523",
+    "date": "2000-11-08",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/11/08/2000027523/2001/02/28",
+    "title": "Arrêté du Gouvernement wallon portant création du comité de concertation pour l'environnement de l'aéroport de Liège-Bierset",
+    "sha256": "2256be540a00f5d7cd786791ee2b3b06821abd47daf02a7d422f227a5d98865a"
+  },
+  {
+    "numac": "2000027543",
+    "date": "2000-11-08",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/11/08/2000027543/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon portant exécution des articles 2, 12, 16 et 38 de la loi du 30 décembre 1970 sur l'expansion économique",
+    "sha256": "f348f691c983a7876da8a3c95fdb82f91b7e4ad95953809ab535c2903e3a8393"
+  },
+  {
+    "numac": "2000027554",
+    "date": "2000-11-08",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/11/08/2000027554/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à la mise en oeuvre du plan de développement cofinancé par le Fonds de développement régional. - Objectif n° 1",
+    "sha256": "b689f0533492bb5d2693bc42ac3194028492a9e83aff541eff8b830a88bc2e33"
+  },
+  {
+    "numac": "2001027028",
+    "date": "2000-12-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/12/07/2001027028/2003/11/01",
+    "title": "Arrêté du Gouvernement wallon portant organisation des missions à l'étranger",
+    "sha256": "c4b9e9ca846662b16e4e4c4308c7e3830c0cda7d35704bd632097e0fc70f7dc9"
+  },
+  {
+    "numac": "2001027027",
+    "date": "2000-12-15",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/12/15/2001027027/2003/06/10",
+    "title": "Arrêté du Gouvernement wallon visant à octroyer une prime pour l'installation d'un chauffe-eau solaire",
+    "sha256": "1ebd2e1db4ea5a8ff21004a23a454022750bc36192dab8814eb24a167096b64f"
+  },
+  {
+    "numac": "2001027065",
+    "date": "2000-12-15",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/12/15/2001027065/2001/07/11",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 11 mars 1999 relatif à l'octroi de subventions agri-environnementales",
+    "sha256": "fc3e1f7938eff123c6edc44016b3aedc826890207639fb4eed1aa330011666f2"
+  },
+  {
+    "numac": "2001027064",
+    "date": "2000-12-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/12/20/2001027064/2001/02/20",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 20 mai 1999 relatif à l'initiation à l'environnement en Région wallonne",
+    "sha256": "453a497602f82642e39f3df284783baac2f03c973faa384e450d171c8904e032"
+  },
+  {
+    "numac": "2001027026",
+    "date": "2000-12-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/12/20/2001027026/2000/01/01",
+    "title": "Arrêté du Gouvernement wallon portant exécution de l'accord de coopération, conclu le 4 juillet 2000 entre la Communauté française et la Région wallonne relatif à la mise à disposition d'équipements pédagogiques en faveur des élèves de l'enseignement secondaire technique et professionnel",
+    "sha256": "f77cb3b48b26a8abf956daba411c38b927bf28333543d12f2f0aad4232b94176"
+  },
+  {
+    "numac": "2001027025",
+    "date": "2000-12-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/12/20/2001027025/2000/01/01",
+    "title": "Arrêté du Gouvernement wallon portant exécution de l'accord de coopération, conclu le 4 juillet 2000, entre la Communauté française et la Région wallonne, relatif aux programmes d'immersion linguistique",
+    "sha256": "fa3c19f48b2788c4e674cd246da20e5682913bd5137d3b34e8f577b827ebdf57"
+  },
+  {
+    "numac": "2001027007",
+    "date": "2000-12-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/2000/12/20/2001027007/2001/01/16",
+    "title": "Arrêté du Gouvernement wallon délimitant la deuxième zone du plan d'exposition au bruit de l'aéroport de Liège-Bierset (zone B)",
+    "sha256": "b0a36ccf5c18b3764088cec9bc475b0802196d4bafe81b28d7d60a917f49ffb5"
+  },
+  {
+    "numac": "2001027105",
+    "date": "2001-01-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/01/11/2001027105/2001/01/11",
+    "title": "Arrêté du Gouvernement wallon approuvant le règlement d'ordre intérieur portant organisation du Collège des recours tel que prévu par le décret du 16 juillet 1985 relatif aux parcs naturels",
+    "sha256": "9f5735683a10a1bf70a322923ac7b4239629d6085ee4c1adb08804a0c4674613"
+  },
+  {
+    "numac": "2001027134",
+    "date": "2001-02-08",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/02/08/2001027134/2001/03/07",
+    "title": "Arrêté du Gouvernement wallon fixant les mesures d'accompagnement relatives à l'indemnité du chef de trouble commercial ou professionnel dans la première zone du plan d'exposition au bruit (zone A) des aéroports relevant de la Région wallonne",
+    "sha256": "96a6521db61d1bbf00fce5778570b551f3f9282dfcbb68c7d47dac7c022379ff"
+  },
+  {
+    "numac": "2001027133",
+    "date": "2001-02-08",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/02/08/2001027133/2003/05/06",
+    "title": "Arrêté du Gouvernement wallon fixant les mesures d'accompagnement relatives aux locataires de la première zone du plan d'exposition au bruit (zone A) des aéroports relevant de la Région wallonne",
+    "sha256": "bcfcc0be16b1030590012ad90ea7c0bc8aaf7455703b14480b51f5a8786d1049"
+  },
+  {
+    "numac": "2001027217",
+    "date": "2001-03-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/03/07/2001027217/2001/03/14",
+    "title": "Arrêté du Gouvernement wallon portant approbation de modifications aux statuts de la Société régionale d'Investissement de Wallonie",
+    "sha256": "b7c72e2508b3602976e614e0888721f52c5d865c4692445a5221f30159e15d5b"
+  },
+  {
+    "numac": "2001027184",
+    "date": "2001-03-15",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/03/15/2001027184/2001/04/01",
+    "title": "Arrêté du Gouvernement wallon fixant, pour l'année 2001, la somme à attribuer au Fonds spécial de l'aide sociale et la répartition de celle-ci entre la Communauté germanophone et les C.P.A.S. des communes francophones de la Région wallonne",
+    "sha256": "f576506d691561ad7daf6a215d7a18c5a4c473511072728d50e74f35b0219d27"
+  },
+  {
+    "numac": "2001027169",
+    "date": "2001-03-15",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/03/15/2001027169/2001/03/22",
+    "title": "Arrêté du Gouvernement wallon interdisant temporairement le transport de grand gibier mort",
+    "sha256": "bb34634344232014d468880f4d25c383b80a284cb7b2deff2970fc536a9a299a"
+  },
+  {
+    "numac": "2001027257",
+    "date": "2001-04-26",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/04/26/2001027257/2001/06/01",
+    "title": "Arrêté du Gouvernement wallon instituant le congé politique pour les membres du personnel des services du Gouvernement et de certains organismes d'intérêt public relevant de la Région wallonne",
+    "sha256": "416e525de01fa7ee6c0f7b379f2897a7cfbbbc48e51acdb06fed10aaa65f2f33"
+  },
+  {
+    "numac": "2001027305",
+    "date": "2001-05-03",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/05/03/2001027305/2001/06/26",
+    "title": "Arrêté du Gouvernement wallon portant exécution de l'accord de coopération du 21 juin 1999 entre l'Etat fédéral, les Régions flamande et wallonne et la Région de Bruxelles-Capitale concernant la maîtrise des dangers liés aux accidents majeurs impliquant des substances dangereuses et modifiant l'arrêté du Régent du 11 février 1946 portant approbation des titres Ier et II du règlement général pour la protection du travail",
+    "sha256": "e0ded440a6a2a1362f063bbe30da860a663814a91dede676bc57fb0b00f78e1b"
+  },
+  {
+    "numac": "2001027291",
+    "date": "2001-05-10",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/05/10/2001027291/2004/01/01",
+    "title": "Arrêté du Gouvernement wallon d'exécution du décret relatif aux bourses de préactivité",
+    "sha256": "3173ef707e05af37d58c1c67b1bc61ad416069c923974b4298c0d874d48445c0"
+  },
+  {
+    "numac": "2001027297",
+    "date": "2001-05-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/05/17/2001027297/2001/06/10",
+    "title": "Arrêté du Gouvernement wallon fixant les dates de l'ouverture, de la clôture et de la suspension de la chasse, du 1er juillet 2001 au 30 juin 2006",
+    "sha256": "8dd9da570357bfc17b0af87bdb1cb1ebe645b4e9a6521e8dfe4b55b337e73e2f"
+  },
+  {
+    "numac": "2001027304",
+    "date": "2001-05-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/05/17/2001027304/2001/06/16",
+    "title": "Arrêté du Gouvernement wallon portant création d'une cellule administrative provisoire auprès du Secrétariat général du Ministère de la Région wallonne",
+    "sha256": "b625227d9b626d9bde8dd603bbffe94fa0a5b4799747d7a30ccf7400f6166726"
+  },
+  {
+    "numac": "2001027369",
+    "date": "2001-05-23",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/05/23/2001027369/2001/07/14",
+    "title": "Arrêté du Gouvernement wallon portant exécution de l'article 29 du décret du 6 avril 1995 relatif à l'intégration des personnes handicapées, concernant l'autorisation de prise en charge de personnes handicapées par des personnes physiques ou morales qui ne sont pas agréées par une autorité publique",
+    "sha256": "2bf68fec3d8cf662bf2164f2d61dd46b5bc7fc0ef7aa12e54b1dc0c78dcd69be"
+  },
+  {
+    "numac": "2001027399",
+    "date": "2001-06-08",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/06/08/2001027399/2008/11/20",
+    "title": "Arrêté du Gouvernement wallon réglementant le transport de grand gibier mort afin d'en assurer la traçabilité",
+    "sha256": "81ddb99a74ab74ac4c0d9430e496e9b635cf672559b85d4c0e343fc1253ec8ba"
+  },
+  {
+    "numac": "2001027409",
+    "date": "2001-06-28",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/06/28/2001027409/2001/05/14",
+    "title": "Arrêté du Gouvernement wallon portant approbation du règlement d'ordre intérieur de la Commission d'agrément des centres de coordination de soins et services à domicile",
+    "sha256": "5ec46b93a651fe0770c42aab80fa3c11fd7c6137bf3971f69432ad094716ff58"
+  },
+  {
+    "numac": "2001027509",
+    "date": "2001-07-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/07/19/2001027509/2001/10/07",
+    "title": "Arrêté du Gouvernement wallon réglementant l'uniforme et le port de l'uniforme des agents de la Division de l'Exploitation de la Direction générale des Transports du Ministère wallon de l'Equipement et des Transports",
+    "sha256": "6970c3a0c98404c3795ea2e9cb7438886485297f73149180653672b27b5c6bd9"
+  },
+  {
+    "numac": "2001027486",
+    "date": "2001-08-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/08/27/2001027486/2004/07/01",
+    "title": "Arrêté du Gouvernement wallon portant règlement du fonctionnement du Gouvernement",
+    "sha256": "13f5ab9c560047123341a569cf0ab0e0829d379c606a029374e334b4772aff0d"
+  },
+  {
+    "numac": "2001027487",
+    "date": "2001-08-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/08/27/2001027487/2002/07/18",
+    "title": "Arrêté du Gouvernement wallon fixant la répartition des compétences entre les Ministres et réglant la signature des actes du Gouvernement",
+    "sha256": "32b84702bb3a14cea2f6e1ee214b95f843101dcee9ab55d2e5b358d797acd284"
+  },
+  {
+    "numac": "2001027524",
+    "date": "2001-09-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/09/06/2001027524/2001/10/12",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi d'une subvention aux propriétaires particuliers pour la régénération d'espèces feuillues et résineuses",
+    "sha256": "99aa5f46c04a9005fe87443ffe04953395e0bf4a6dcd07b1471e21f42204eeef"
+  },
+  {
+    "numac": "2001027669",
+    "date": "2001-09-13",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/09/13/2001027669/2001/11/23",
+    "title": "Arrêté du Gouvernement wallon délimitant les bassins et sous-bassins hydrographiques en Région wallonne",
+    "sha256": "cfb3a30197d7baf04695eb02ebe855f457e255336ad97622ecdbc98428cc17f2"
+  },
+  {
+    "numac": "2001027648",
+    "date": "2001-10-04",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/10/04/2001027648/2001/11/06",
+    "title": "Arrêté du Gouvernement wallon décidant la mise en révision des plans de secteur de Charleroi et de Philippeville-Couvin en vue de l'inscription d'un projet de tracé d'une voie rapide à grand gabarit au sud de Charleroi sur le tronçon entre Charleroi et Somzée",
+    "sha256": "617d2c887691804b6dd3aa414aaa23c0672128c05d8f9d27806eea2eeff73651"
+  },
+  {
+    "numac": "2001027672",
+    "date": "2001-10-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/10/11/2001027672/2003/02/01",
+    "title": "Arrêté du Gouvernement wallon modifiant les prix à percevoir pour le transport des voyageurs sur le réseau des sociétés de transport en commun de la Région wallonne",
+    "sha256": "4862c8ce0ff868957a091cfb39dcae8435e22d6e90350a7de479c9663f26f803"
+  },
+  {
+    "numac": "2001027690",
+    "date": "2001-11-08",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/11/08/2001027690/2001/12/08",
+    "title": "Arrêté du Gouvernement wallon portant exécution de l'article 12, alinéa 3, du décret du 16 juillet 1985 relatif aux parcs naturels, inséré par le décret du 25 février 1999",
+    "sha256": "55d0d87548ad617e943b67b4aef90092b8c2f26f8684ce420f392eef2df37df0"
+  },
+  {
+    "numac": "2001027718",
+    "date": "2001-11-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/11/14/2001027718/2001/12/11",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi d'une subvention aux propriétaires particuliers pour l'élagage à grande hauteur",
+    "sha256": "4b032b5d3308bc40186996665021f2117a20c1a058495f5fbe5d91b155d59e22"
+  },
+  {
+    "numac": "2001027717",
+    "date": "2001-11-14",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/11/14/2001027717/2001/12/11",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi d'une subvention aux propriétaires particuliers pour l'éclaircie et le débardage au cheval en peuplements feuillus et résineux",
+    "sha256": "d6416eff17b7138cafb16d1fd4335faaab0d6006ad0b2dada2aea4d60fc3e38d"
+  },
+  {
+    "numac": "2001027711",
+    "date": "2001-11-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/11/22/2001027711/2003/07/20",
+    "title": "Arrêté du Gouvernement wallon définissant l'égouttage prioritaire et fixant les modalités de son financement",
+    "sha256": "9bdfc55ee103adb84b520b712b97a124202d90065cfc20b2f643403851b3a782"
+  },
+  {
+    "numac": "2002027008",
+    "date": "2001-12-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/12/06/2002027008/2002/01/26",
+    "title": "Arrêté du Gouvernement wallon portant exécution du décret du 19 novembre 1998 instaurant une taxe sur les logements abandonnés en Région wallonne",
+    "sha256": "15f41b11bf784dbcc085333de249a59775b4bf0498efb8a548ba2153cf324bcd"
+  },
+  {
+    "numac": "2001027776",
+    "date": "2001-12-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/12/06/2001027776/2002/01/20",
+    "title": "Arrêté du Gouvernement wallon portant désignation des inspecteurs sociaux chargés de la surveillance et du contrôle de la législation relative à l'occupation des travailleurs étrangers",
+    "sha256": "e48497e3dcc80f342a59d4d87477629adad04346d62eea476ce712c9f4c2e77f"
+  },
+  {
+    "numac": "2001027758",
+    "date": "2001-12-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/12/06/2001027758/2004/01/01",
+    "title": "Arrêté du Gouvernement wallon portant création d'un Observatoire de la mobilité",
+    "sha256": "34a77865260dbe3833a64f4ce5b43956a592833bca216ea29b024c89d8e7fdd1"
+  },
+  {
+    "numac": "2002027037",
+    "date": "2001-12-13",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/12/13/2002027037/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon portant fixation du montant des indemnités et jetons de présence alloués au président et aux membres de la Commission d'agrément des Centres de coordination de soins et de services à domicile",
+    "sha256": "0e1e22e10bc54e9d1524fbe98bc1ea0bdab76ffc5ebaac68a726436d8c55ee17"
+  },
+  {
+    "numac": "2002027036",
+    "date": "2001-12-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/2001/12/20/2002027036/2010/12/11",
+    "title": "Arrêté du Gouvernement wallon portant exécution du décret du 18 juillet 2001 relatif à l'aide sociale aux justiciables",
+    "sha256": "38bedef73d2b604d970c86e82d4a32aef80c6881967d77ab030fda5e1abebecf"
+  },
+  {
+    "numac": "2002027140",
+    "date": "2002-01-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/01/17/2002027140/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'introduction de l'euro dans les arrêtés concernant le remembrement rural et la politique agricole",
+    "sha256": "6eb3d8cc7cb990d460ae715bb346af7497d4905683d2a7046a9f013b587d7965"
+  },
+  {
+    "numac": "2002027131",
+    "date": "2002-01-24",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/01/24/2002027131/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon étendant le champ d'application de l'arrêté royal n°474 du 28 octobre 1986 portant création d'un régime de contractuels subventionnés par l'Etat auprès de certains pouvoirs locaux et modifiant l'arrêté de l'Exécutif régional wallon du 13 juin 1991 déterminant les critères de répartition des subventions accordées aux pouvoirs locaux occupant des agents contractuels",
+    "sha256": "a06d00dd5d986d571d2bca11cb0ae8b6adb71ea6c69063e748b5866a33e34b92"
+  },
+  {
+    "numac": "2002027245",
+    "date": "2002-02-08",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/02/08/2002027245/2000/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à la mise en oeuvre des régimes spécifiques d'aides à l'investissement prévus dans les Documents uniques de Programmation Objectif 2 (2000-2006) pour les zones Meuse-Vesdre et rural",
+    "sha256": "a0b67c68a801445682f2df0543dedd8fa56cf11a8def87d55cda6feaa3e795e9"
+  },
+  {
+    "numac": "2002027223",
+    "date": "2002-02-08",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/02/08/2002027223/2023/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi de certains avantages aux stagiaires qui reçoivent une formation professionnelle",
+    "sha256": "719d13b347c69c13df9209ff9af006bd4adb62c59e87597fc04ca6454886c288"
+  },
+  {
+    "numac": "2002027186",
+    "date": "2002-02-08",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/02/08/2002027186/2002/03/01",
+    "title": "Arrêté du Gouvernement wallon relatif au Commissariat à la Simplification administrative",
+    "sha256": "aae8ba41f57cad7cee09b79064b2e5c6d8be8db029e09ca4a718bb5579c2ae1b"
+  },
+  {
+    "numac": "2002027188",
+    "date": "2002-02-08",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/02/08/2002027188/2006/12/01",
+    "title": "Arrêté du Gouvernement wallon relatif à la cellule audit de l'Inspection des Finances pour les Fonds européens",
+    "sha256": "725186d4b353106a4193cac3f1ef868bb4e2fb2211bcc97532e4390a0b0a95f0"
+  },
+  {
+    "numac": "2002027315",
+    "date": "2002-02-28",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/02/28/2002027315/2002/01/01",
+    "title": "Arrêté du Gouvernement wallon portant exécution du décret du 12 juillet 2001 relatif à la formation professionnelle dans l'agriculture",
+    "sha256": "889cb57a318b42f2c2f3dfb3d7b12a9298cc7ffa980f966f1f937b8eb561a3fa"
+  },
+  {
+    "numac": "2002027335",
+    "date": "2002-02-28",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/02/28/2002027335/2002/04/19",
+    "title": "Arrêté du Gouvernement wallon portant approbation du règlement d'ordre intérieur de la Commission d'agrément des associations de santé intégrée et du fonctionnement de cette commission",
+    "sha256": "0f737e35282904570385c1ff681eafa1e4a8956d29ea346f80f44c4ce4eba00f"
+  },
+  {
+    "numac": "2002027247",
+    "date": "2002-02-28",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/02/28/2002027247/2002/03/18",
+    "title": "Arrêté du Gouvernement wallon limitant la capture, la détention, le transport d'espèces de poissons prélevés dans les cours d'eau et canaux de la Région wallonne",
+    "sha256": "46c4f26876cdd80f4ad85747bc78ef492365d82828c51bc6209dc8428f4d2ddd"
+  },
+  {
+    "numac": "2002027373",
+    "date": "2002-03-21",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/03/21/2002027373/2002/12/28",
+    "title": "Arrêté du Gouvernement wallon relatif aux clients devenant éligibles et au contrôle de leur éligibilité",
+    "sha256": "94a99dd3951fca7b5033809c91ac2bb921cdb43a1997d6727ac262952d3c187f"
+  },
+  {
+    "numac": "2002027349",
+    "date": "2002-03-21",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/03/21/2002027349/2002/04/17",
+    "title": "Arrêté du Gouvernement wallon relatif aux règles de fonctionnement du Comité des experts chargés de l'examen des demandes d'agrément des systèmes d'épuration individuelle",
+    "sha256": "81b3e28f538f559cdf02a78fe90e1ab7a74a7596529146cac55f301a1849b94e"
+  },
+  {
+    "numac": "2002027347",
+    "date": "2002-03-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/03/27/2002027347/2024/01/01",
+    "title": "Arrêté du Gouvernement wallon portant création d'une cellule fiscale de la Région wallonne",
+    "sha256": "491311f5fdc8762e95950802d07c5bc9e7a34ab4ba1e39f1d45757887ea56ade"
+  },
+  {
+    "numac": "2002027398",
+    "date": "2002-04-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/04/18/2002027398/2002/05/08",
+    "title": "Arrêté du Gouvernement wallon délimitant la première zone du plan d'exposition au bruit de l'aéroport de Charleroi Bruxelles-Sud (zone A)",
+    "sha256": "41235ca097c66f3e4ac5494c3e8e17294ae46aab8c5f423477069ea9f4aacff4"
+  },
+  {
+    "numac": "2002027397",
+    "date": "2002-04-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/04/18/2002027397/2002/05/08",
+    "title": "Arrêté du Gouvernement wallon délimitant la deuxième zone du plan d'exposition au bruit de l'aéroport de Liège-Bierset (zone B)",
+    "sha256": "6cab895888671255ec8204cee0818f08a2ede63db6cf4fade3de3a30c0644a95"
+  },
+  {
+    "numac": "2002027473",
+    "date": "2002-04-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/04/25/2002027473/2002/05/28",
+    "title": "Arrêté du Gouvernement wallon relatif au fonctionnement de l'autorité indépendante chargée du contrôle et du suivi en matière de nuisances sonores aéroportuaires en Région wallonne",
+    "sha256": "70b908c1afb33c065cd4be5439b589085f0f7ce48b9eca9d35bd23c1b1dd18b2"
+  },
+  {
+    "numac": "2002027550",
+    "date": "2002-04-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/04/25/2002027550/2005/04/18",
+    "title": "Arrêté du Gouvernement wallon instaurant une obligation de reprise de certains déchets en vue de leur valorisation ou de leur gestion",
+    "sha256": "fd09b4c40b0af83786b7a4a8eb7958db7b6d3aeb9da96a378a52409329aa59c4"
+  },
+  {
+    "numac": "2002027584",
+    "date": "2002-05-30",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/05/30/2002027584/2012/02/25",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi de subventions pour l'amélioration de l'efficience énergétique et la promotion d'une utilisation plus rationnelle de l'énergie du secteur privé (AMURE)",
+    "sha256": "fc7bb92519ad2db5ae665907ef9751dd553f785ca6cde50aee97537e6af17650"
+  },
+  {
+    "numac": "2002027634",
+    "date": "2002-06-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/06/20/2002027634/2003/06/13",
+    "title": "Arrêté du Gouvernement wallon fixant les mesures d'accompagnement relatives à l'indemnité du chef de trouble commercial ou professionnel dans la première zone du plan d'exposition au bruit (zone A) des aéroports relevant de la Région wallonne",
+    "sha256": "82e3bc34697c91e04b0c64dd30cc3c34bb443684b8a783a894fd06b272ef432e"
+  },
+  {
+    "numac": "2002027816",
+    "date": "2002-07-04",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/07/04/2002027816/2004/02/23",
+    "title": "Arrêté du Gouvernement wallon organisant l'évaluation des incidences sur l'environnement dans la Région wallonne",
+    "sha256": "bb86fd5a5ddbbfae691d249f38874005eb531e738ef3f88d916a1c836e2eb01d"
+  },
+  {
+    "numac": "2002027688",
+    "date": "2002-07-04",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/07/04/2002027688/2004/02/11",
+    "title": "Arrêté du Gouvernement wallon relatif à la promotion de l'électricité verte",
+    "sha256": "366a6531d30fa2809d7575a0ce195412b152eb1bb80a9d7ede51c6846611c1d8"
+  },
+  {
+    "numac": "2002027682",
+    "date": "2002-07-04",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/07/04/2002027682/2006/10/01",
+    "title": "Arrêté du Gouvernement wallon fixant la procédure d'octroi des subventions destinées aux infrastructures et équipements des hôpitaux et des maisons de repos",
+    "sha256": "b64b5c307785ddcf435e506a04220c4507b8b6729fd151930e0572239c6cfb2c"
+  },
+  {
+    "numac": "2002027639",
+    "date": "2002-07-04",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/07/04/2002027639/2002/07/12",
+    "title": "Arrêté du Gouvernement wallon interdisant temporairement la chasse, la destruction et le transport du sanglier sur une partie du territoire de la commune de Burg-Reuland",
+    "sha256": "ff626c1208ee43b869bfe1cda6d177addcd9a5f52ead8a90dbe6ff00703599b5"
+  },
+  {
+    "numac": "2002027845",
+    "date": "2002-07-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/07/18/2002027845/2002/10/04",
+    "title": "Arrêté du Gouvernement wallon portant exécution du décret du 11 juillet 2002 organisant le statut de la Société wallonne de financement et de garantie des petites et moyennes entreprises, en abrégé « SOWALFIN »",
+    "sha256": "656ade15e99e13969c60312be9a485f2a404233726e9f115d585dcc6caf84e08"
+  },
+  {
+    "numac": "2002028006",
+    "date": "2002-09-05",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/09/05/2002028006/2002/11/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi de subventions aux personnes de droit public en matière forestière",
+    "sha256": "ed262d90d152035b55da963974d6b5e191d43d16d3fc367e2ac5a866ea2978c0"
+  },
+  {
+    "numac": "2002028023",
+    "date": "2002-09-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/09/19/2002028023/2004/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'agrément en gestion de projets e-business",
+    "sha256": "5bb128c2f1eef7cf2430deaea27807c5945710bdf43241d789642809e2d7faaa"
+  },
+  {
+    "numac": "2002028025",
+    "date": "2002-09-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/09/19/2002028025/2006/03/03",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi d'une prime aux entreprises ayant recours aux services d'un Rentic",
+    "sha256": "d8637b7fa21bfc3459341f847cc34910df6e2a2f474d6c662a1a870e4c457566"
+  },
+  {
+    "numac": "2002028111",
+    "date": "2002-09-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/09/19/2002028111/2012/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'aide à l'intégration des jeunes handicapés",
+    "sha256": "990eb971f1ed7d0d483e75bfebe49166def69ae70e9a5af6530e1bfb53c6521d"
+  },
+  {
+    "numac": "2002028024",
+    "date": "2002-09-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/09/19/2002028024/2006/07/22",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi d'une prime aux entreprises qui créent un site e-business",
+    "sha256": "c137e280d95a474d0282387f121d7236aa3cdd9f1d4e1bbcbbb0b6847295d654"
+  },
+  {
+    "numac": "2002028133",
+    "date": "2002-10-10",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/10/10/2002028133/2004/09/23",
+    "title": "Arrêté du Gouvernement wallon relatif à la gestion durable de l'azote en agriculture",
+    "sha256": "de0df368eb4cb7c3da697f6a5d23582f8007c1b04444c67a22273697cbe8eff3"
+  },
+  {
+    "numac": "2002028096",
+    "date": "2002-11-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/11/07/2002028096/2004/01/01",
+    "title": "Arrêté du Gouvernement wallon fixant les conditions intégrales d'exploitation relatives aux unités d'épuration individuelle et aux installations d'épuration individuelle",
+    "sha256": "11fb26458a98440e5e327fcf3b77a9f148af5a8d67b10ed78a1b05f230721bea"
+  },
+  {
+    "numac": "2002028186",
+    "date": "2002-11-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/11/07/2002028186/2010/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux missions, à l'agrément et au subventionnement des centres de formation professionnelle",
+    "sha256": "358ffa5e3c97931e1de79dde9ffb7d1975d1d3376dca5b32bbbc64c67b6c0c10"
+  },
+  {
+    "numac": "2002028120",
+    "date": "2002-11-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/11/07/2002028120/2002/12/06",
+    "title": "Arrêté du Gouvernement wallon portant approbation du règlement d'ordre intérieur de la Commission d'accès aux documents administratifs",
+    "sha256": "64bc43406da9880631508c6428fa9c6a6537d8376ac193f01be490516e5bb4d8"
+  },
+  {
+    "numac": "2002028190",
+    "date": "2002-11-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/11/07/2002028190/2003/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux conditions d'octroi de subsides en infrastructures aux centres de formation professionnelle agréés par l'Agence wallonne pour l'intégration des personnes handicapées",
+    "sha256": "b01332a22c01ea21a59b423e9718f493a0c13dae74ea0d7f44c94d8eed188231"
+  },
+  {
+    "numac": "2002028173",
+    "date": "2002-11-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/11/07/2002028173/1997/01/01",
+    "title": "Arrêté du Gouvernement wallon approuvant le plan comptable applicable à l'Agence wallonne pour l'Intégration des Personnes handicapées",
+    "sha256": "ef436603002c1275f775cbf510435e081bca544d1f6b3377ef2b741048d30c0f"
+  },
+  {
+    "numac": "2002028224",
+    "date": "2002-11-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/11/07/2002028224/2013/01/25",
+    "title": "Arrêté du Gouvernement wallon relatif aux conditions auxquelles les entreprises de travail adapté sont agréées et subventionnées",
+    "sha256": "29352da0a569cfffc3a6ad9f8ff9dbe1d45963e16d5f3393eadd0c68d49be151"
+  },
+  {
+    "numac": "2002028179",
+    "date": "2002-11-07",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/11/07/2002028179/2001/01/01",
+    "title": "Arrêté du Gouvernement wallon fixant les règles d'évaluation et d'affectation du résultat applicables à l'Agence wallonne pour l'intégration des personnes handicapées",
+    "sha256": "75e636f5c4410f7e6eb6e31f3435dfdc32c13e550d941bfeb5cf73ec1b0e6f1c"
+  },
+  {
+    "numac": "2002028202",
+    "date": "2002-11-13",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/11/13/2002028202/2004/11/27",
+    "title": "Arrêté du Gouvernement wallon portant conditions sectorielles relatives aux centrales thermiques et autres installations de combustion pour la production d'électricité dont la puissance installée est égale ou supérieure à 50 MWth et qui sont visées à la rubrique 40.10.01.03 ainsi que pour la production de vapeur et d'eau chaude visée à la rubrique 40.30.01",
+    "sha256": "3f4c4258d2843b67ffdbc7d913dbdfd203cf809ed4219c6b420db6b3e4b957f6"
+  },
+  {
+    "numac": "2002028192",
+    "date": "2002-11-13",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/11/13/2002028192/2002/12/24",
+    "title": "Arrêté du Gouvernement wallon fixant des plafonds d'émission pour certains polluants atmosphériques",
+    "sha256": "de2891fef2de83f09a97ec5b82b1614e81a35d03b11556ba4d36dc0a218d58be"
+  },
+  {
+    "numac": "2002028225",
+    "date": "2002-11-28",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/11/28/2002028225/2003/01/03",
+    "title": "Arrêté du Gouvernement wallon portant approbation du règlement d'ordre intérieur de la Commission wallonne pour l'Energie",
+    "sha256": "c8ec8f470e5483c680d51f4357d94c3e6c4f7ade241d820f8f8a81fe2ca17bde"
+  },
+  {
+    "numac": "2003200251",
+    "date": "2002-12-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/12/19/2003200251/2002/10/16",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté ministériel du 3 décembre 2001 relatif aux paiements supplémentaires dans le secteur de la viande bovine",
+    "sha256": "ce0a4be3d9c34a99023aa16461b5e0c73e211e4518c588e6ecb3177fe5674b7e"
+  },
+  {
+    "numac": "2003200242",
+    "date": "2002-12-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/12/19/2003200242/2003/01/01",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté ministériel du 3 décembre 2001 relatif à la prime à la vache allaitante et au paiement à l'extensification pour les vaches allaitantes",
+    "sha256": "c48cd35445b5018fa1d2a401af7c0e3a9ff1e1ea5764574bb268a44dae25b844"
+  },
+  {
+    "numac": "2003200249",
+    "date": "2002-12-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/12/19/2003200249/2003/01/01",
+    "title": "Arrêté du Gouvernement wallon portant application de l'arrêté royal du 3 mai 1994 relatif à la prime au bénéfice des producteurs de viande ovine",
+    "sha256": "489341eb000daa53dbd65ca6cdbd301d2ba0501855275c8473292b8f8da47a5c"
+  },
+  {
+    "numac": "2003027125",
+    "date": "2002-12-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/12/19/2003027125/2003/07/01",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté royal du 19 décembre 2001, instituant un régime de soutien aux producteurs de certaines cultures arables",
+    "sha256": "a81220f08f7fc8138d0091ad6fbcb243dcbb462302d1c7118cc4df42e3ba31fe"
+  },
+  {
+    "numac": "2003200245",
+    "date": "2002-12-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/12/19/2003200245/2003/01/01",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté royal du 30 novembre 2001 relatif à la prime à la vache allaitante et au paiement à l'extensification pour les vaches allaitantes",
+    "sha256": "35a52f4d0c3ecce7e3bad12a36fc1e025f894a14525d70153bafee757907c1ba"
+  },
+  {
+    "numac": "2003200250",
+    "date": "2002-12-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/12/19/2003200250/2002/10/16",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté ministériel du 20 décembre 2001 portant application de l'arrêté royal du 19 décembre 2001 instituant un régime de soutien aux producteurs de certaines cultures arables",
+    "sha256": "3c2d05f5de5db6da31abe452e6c31ac8ba40b100e5d46ca147260d063136c297"
+  },
+  {
+    "numac": "2003200244",
+    "date": "2002-12-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/12/19/2003200244/2002/10/16",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté royal du 3 mai 1994 relatif à la prime au bénéfice des producteurs de viande ovine",
+    "sha256": "4e3efbcc6a31598a7f8a7fc8d49110bdcc95f78a2a19a372065d224a4ea4daf1"
+  },
+  {
+    "numac": "2003200253",
+    "date": "2002-12-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/12/19/2003200253/2002/10/16",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté royal du 30 novembre 2001 relatif aux paiements supplémentaires dans le secteur de la viande bovine",
+    "sha256": "5310572e3502f55ed6bc937967058ce9a9f009c90bfd5716f3ebbef968e643e2"
+  },
+  {
+    "numac": "2003027185",
+    "date": "2002-12-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/12/19/2003027185/2003/04/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'application du prélèvement supplémentaire dans le secteur du lait et des produits laitiers",
+    "sha256": "0261dae67b274c5673e217a4a2f16bc6ae0fc9e23eccb22cf2900e2607c6761c"
+  },
+  {
+    "numac": "2003200252",
+    "date": "2002-12-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/12/19/2003200252/2002/10/16",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté royal du 30 novembre 2001 relatif à la prime à l'abattage dans le secteur de la viande bovine",
+    "sha256": "b1ec7daf805e0c6b68136a272743486259c83e81bab833998781ad3d5326d49a"
+  },
+  {
+    "numac": "2003200247",
+    "date": "2002-12-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/12/19/2003200247/2002/10/16",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté ministériel du 3 décembre 2001 relatif à la prime à l'abattage dans le secteur de la viande bovine",
+    "sha256": "e212022f19daf4646f218bc520018798ce4c458fd57af7a09c573c32e2a5d18b"
+  },
+  {
+    "numac": "2003200248",
+    "date": "2002-12-19",
+    "url": "https://wallex.wallonie.be/eli/arrete/2002/12/19/2003200248/2002/10/16",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté ministériel du 3 décembre 2001 relatif à la prime spéciale et au paiement à l'extensification pour les producteurs de viande bovine",
+    "sha256": "01deb7901ab5963ad2701d972a6137f38e60c181c6c6a376b20c1971018d3c81"
+  },
+  {
+    "numac": "2003200089",
+    "date": "2003-01-09",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/01/09/2003200089/2003/01/09",
+    "title": "Arrêté du Gouvernement wallon portant approbation du règlement d'ordre intérieur du Conseil régional des services de santé mentale",
+    "sha256": "1e05705a3c3df09d77089fa3a1a96bbfedddb3c715f51a35a9c9e50ac0e1a999"
+  },
+  {
+    "numac": "2003027139",
+    "date": "2003-02-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/02/27/2003027139/2003/03/24",
+    "title": "Arrêté du Gouvernement wallon portant conditions sectorielles relatives aux installations d'incinération et de co-incinération de déchets",
+    "sha256": "0fc452b8523e154548b7240a52ed2be91c118a62400517edd11588add1629beb"
+  },
+  {
+    "numac": "2003027271",
+    "date": "2003-03-13",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/03/13/2003027271/2007/02/09",
+    "title": "Arrêté du Gouvernement wallon portant conditions sectorielles relatives aux bassins de natation",
+    "sha256": "0fb41c4a75e33a8c53395e005fd74d15676a4ec3c064f5f0d47e3f15c171b041"
+  },
+  {
+    "numac": "2003027214",
+    "date": "2003-03-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/03/27/2003027214/2006/12/29",
+    "title": "Arrêté du Gouvernement wallon portant approbation du règlement d'ordre intérieur de la Commission wallonne pour l'Energie",
+    "sha256": "668c6160d2408006e98b062f38e58a455d40d9d6dc60813140aac35ef689dc7b"
+  },
+  {
+    "numac": "2003027285",
+    "date": "2003-03-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/03/27/2003027285/2003/03/27",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 17 juillet 1997 concernant les aides à l'agriculture",
+    "sha256": "31b7f947316f5ebab23aa5a6f10f5f50d559981694c3b54f87a6415c47048608"
+  },
+  {
+    "numac": "2003027308",
+    "date": "2003-04-03",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/04/03/2003027308/2003/05/22",
+    "title": "Arrêté du Gouvernement wallon relatif à l'agrément des centres collectifs de recherche",
+    "sha256": "4c7640d120fc8e9fed9009fd7ac1763920a4188a35bbf1b8c872f84cf8e386bf"
+  },
+  {
+    "numac": "2003027421",
+    "date": "2003-04-10",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/04/10/2003027421/2005/01/13",
+    "title": "Arrêté du Gouvernement wallon relatif aux obligations de service public dans le marché de l'électricité",
+    "sha256": "877696c7b67b0198eb5ee0d3aa5e4928fbbc90cf2d41d1b290ecc5ce4d95d9b9"
+  },
+  {
+    "numac": "2003027303",
+    "date": "2003-04-10",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/04/10/2003027303/2003/05/19",
+    "title": "Arrêté du Gouvernement wallon fixant, pour l'année 2003, la somme à attribuer au Fonds spécial de l'aide sociale et la répartition entre la part revenant à la Communauté germanophone et celle destinée aux C.P.A.S. des communes francophones de la Région wallonne",
+    "sha256": "df555266e4317dbd579664bba9310950cca9d341f6ce146a80a9f236bb499c4b"
+  },
+  {
+    "numac": "2003027554",
+    "date": "2003-04-24",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/04/24/2003027554/2003/04/24",
+    "title": "Arrêté du Gouvernement wallon portant approbation du règlement d'ordre intérieur de la Commission consultative wallonne de l'aide sociale aux justiciables",
+    "sha256": "81ddbeaaf2dd085883523b3f214d9d020affc0c177fd2520211d0fcc831f58ab"
+  },
+  {
+    "numac": "2003027514",
+    "date": "2003-04-24",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/04/24/2003027514/2002/04/01",
+    "title": "Arrêté du Gouvernement wallon relatif aux caractères et conditions minimales pour l'examen des variétés des espèces de plantes agricoles et de légumes",
+    "sha256": "88a89c6252995f16c4640dbd08d05f182ec454f8040f2270b9c889d2aa9cf62a"
+  },
+  {
+    "numac": "2003027412",
+    "date": "2003-05-15",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/05/15/2003027412/2002/10/01",
+    "title": "Arrêté du Gouvernement wallon portant conversion des grades des agents transférés des ministères ou services publics fédéraux et des établissements scientifiques fédéraux aux services du Gouvernement wallon",
+    "sha256": "483cefa1b4e3992640053757cd8041c7acbf03a02e7e50d6457c86aefb7e6654"
+  },
+  {
+    "numac": "2003027509",
+    "date": "2003-05-15",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/05/15/2003027509/2003/05/15",
+    "title": "Arrêté du Gouvernement wallon portant approbation du règlement d'ordre intérieur de la Commission d'Agrément et d'avis des Centres d'accueil pour adultes",
+    "sha256": "4e623b33e7353da225a2453d34ecdeeeac44fda559e415962f3ae3f6f10b9bc0"
+  },
+  {
+    "numac": "2003027568",
+    "date": "2003-05-22",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/05/22/2003027568/2003/07/20",
+    "title": "Arrêté du Gouvernement wallon relatif au règlement général d'assainissement des eaux urbaines résiduaires",
+    "sha256": "bd8cd078120d6bba6f8bee59a79ae1af65fdc228a86e1c3cd9de9d99df825128"
+  },
+  {
+    "numac": "2003027429",
+    "date": "2003-05-28",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/05/28/2003027429/2003/06/23",
+    "title": "Arrêté du Gouvernement wallon fixant les conditions de nourrissage du grand gibier",
+    "sha256": "ad9e6cee68d0bb52a6603811ca53dddb1ea226ca7047e5b4f936c2b72976789e"
+  },
+  {
+    "numac": "2003027551",
+    "date": "2003-06-12",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/06/12/2003027551/2009/12/28",
+    "title": "Arrêté du Gouvernement wallon portant exécution de certaines dispositions du décret du 19 décembre 2002 relatif aux chèques-formation à la création d'entreprise",
+    "sha256": "154ad15534e2d4509e03a28fa60b07a5a70e99dd8c9bd93da44fedba08fb548e"
+  },
+  {
+    "numac": "2003027681",
+    "date": "2003-07-17",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/07/17/2003027681/2003/07/17",
+    "title": "Arrêté du Gouvernement wallon fixant la répartition des compétences entre les Ministres et réglant la signature des actes du Gouvernement",
+    "sha256": "1d8cc79740b5b1b63ec9bbf7a3679ee861e4f3e2f849146792901430f153cf05"
+  },
+  {
+    "numac": "2004200110",
+    "date": "2003-07-24",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/07/24/2004200110/2003/04/24",
+    "title": "Arrêté du Gouvernement wallon portant approbation de modifications aux statuts de la Société wallonne de Financement et de Garantie des petites et moyennes Entreprises",
+    "sha256": "4c5ac75e0693d20703533290ef666b094a47e3cddece576098299dd1df58cbfb"
+  },
+  {
+    "numac": "2003200825",
+    "date": "2003-07-24",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/07/24/2003200825/2005/01/01",
+    "title": "Arrêté du Gouvernement wallon désignant les zones de baignade et portant diverses mesures pour la protection des eaux de baignade",
+    "sha256": "89cfa18c1ca344c0f6867733a6e4c0c7b095ec11a07c3163d970501e138a6399"
+  },
+  {
+    "numac": "2003202207",
+    "date": "2003-07-24",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/07/24/2003202207/2003/07/24",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 17 juillet 1997 concernant les aides à l'agriculture",
+    "sha256": "c5b1894af197c94c02e6be184fb4e8c11c934917219898963eb1c73bbb9b92d4"
+  },
+  {
+    "numac": "2004200243",
+    "date": "2003-07-24",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/07/24/2004200243/2003/07/01",
+    "title": "Arrêté du Gouvernement wallon portant modalités d'application du régime de soutien aux producteurs de certaines cultures arables, en ce qui concerne l'utilisation des terres mises en jachère pour la production de matières premières servant à la fabrication, dans la Communauté, de produits qui ne sont pas directement destinés à la consommation humaine ou animale",
+    "sha256": "572d61eb6bda8beff832aa24864063fce15bae820cc0e339e427a427ffa1d738"
+  },
+  {
+    "numac": "2004200058",
+    "date": "2003-07-24",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/07/24/2004200058/2003/08/18",
+    "title": "Arrêté du Gouvernement wallon portant approbation de modifications aux statuts de la Société régionale d'Investissement de Wallonie",
+    "sha256": "aced86976c6f365722777873dab96df8027363303b2e5ff1533fe7fac3976964"
+  },
+  {
+    "numac": "2003027748",
+    "date": "2003-08-26",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/08/26/2003027748/2003/08/15",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté ministériel du 20 décembre 2001 portant application de l'arrêté royal du 19 décembre 2001 instituant un régime de soutien aux producteurs de certaines cultures arables",
+    "sha256": "56bbb265de62943393b77d6a390db00d1cdb66d26e7301d2e4a9ea4c06546925"
+  },
+  {
+    "numac": "2003201117",
+    "date": "2003-09-04",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/09/04/2003201117/2003/09/04",
+    "title": "Arrêté du Gouvernement wallon établissant le règlement d'ordre intérieur du Conseil wallon du troisième âge",
+    "sha256": "f85827d845765a16c77f0b3c97f04a3c2a5acfd122c35e231586b50d70e50232"
+  },
+  {
+    "numac": "2003027803",
+    "date": "2003-09-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/09/18/2003027803/2003/01/01",
+    "title": "Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 19 décembre 2002 portant application de l'arrêté royal du 3 mai 1994 relatif à la prime au bénéfice des producteurs de viande ovine",
+    "sha256": "f9df49d40f99b4df979475bdf8144ea1528757786322211891a3221773ebe8d2"
+  },
+  {
+    "numac": "2004200109",
+    "date": "2003-09-25",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/09/25/2004200109/2004/01/26",
+    "title": "Arrêté du Gouvernement wallon portant application du décret du 7 septembre 1989 concernant l'appellation d'origine locale et l'appellation d'origine wallonne ainsi que la mise en application en Région wallonne des règlements (CEE) n° 2081/92 et n° 2082/92",
+    "sha256": "df5484c1c6089a42765f10ba2634ea924cb653caf53d457e6adf378d34a34767"
+  },
+  {
+    "numac": "2003201554",
+    "date": "2003-10-02",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/10/02/2003201554/2004/02/10",
+    "title": "Arrêté du Gouvernement wallon relatif à la procédure à suivre en cas de survenance d'événement portant atteinte à la qualité de l'eau destinée à la consommation humaine",
+    "sha256": "cb73eb94306112505ae1d8353182131164fbf5f673d6f2dc95fd8893a2306804"
+  },
+  {
+    "numac": "2003201651",
+    "date": "2003-10-09",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/10/09/2003201651/2004/07/24",
+    "title": "Arrêté du Gouvernement wallon organisant le contrôle des systèmes d'épuration individuelle et fixant les conditions d'exemption de la taxe sur le déversement des eaux usées autres qu'industrielles",
+    "sha256": "e717af2fd1a4cffe0998acbbcef801c9b0ef8b74d7c9cef26e9f475dfc39b88c"
+  },
+  {
+    "numac": "2003202131",
+    "date": "2003-10-16",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/10/16/2003202131/2003/12/05",
+    "title": "Arrêté du Gouvernement wallon relatif aux clients devenant éligibles et au contrôle de leur éligibilité dans le marché du gaz",
+    "sha256": "f89f5d88a826b46cf7eaa949d4f79da0b3e85f361304d76bb79d1cbc1fd3bbb9"
+  },
+  {
+    "numac": "2003027779",
+    "date": "2003-10-16",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/10/16/2003027779/2003/12/24",
+    "title": "Arrêté du Gouvernement wallon relatif au règlement technique pour la gestion du réseau de transport local d'électricité en Région wallonne et l'accès à celui-ci",
+    "sha256": "b99839002e85f31ebde3b917e9520a1f8183d5f0e41d65112b29a299c7562e32"
+  },
+  {
+    "numac": "2003027778",
+    "date": "2003-10-16",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/10/16/2003027778/2003/12/24",
+    "title": "Arrêté du Gouvernement wallon relatif au règlement technique pour la gestion des réseaux de distribution d'électricité en Région wallonne et l'accès à ceux-ci",
+    "sha256": "05a70e861baec7a35f16484123d82c1d410fd73a1db63cdb239925cd02ef5e79"
+  },
+  {
+    "numac": "2004200506",
+    "date": "2003-11-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/11/06/2004200506/2003/01/01",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi d'aides à l'agriculture biologique",
+    "sha256": "2939c071291a3590182e935a2a8b51651d75ecf29ab56fde707ddc76e792cd20"
+  },
+  {
+    "numac": "2004200286",
+    "date": "2003-11-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/11/06/2004200286/2004/02/11",
+    "title": "Arrêté du Gouvernement wallon relatif à l'aide à la production octroyée à l'électricité verte et modifiant l'arrêté du Gouvernement wallon du 4 juillet 2002 relatif à la promotion de l'électricité verte",
+    "sha256": "2841f98a66d24aaf203add91b2e320937d53c332deb00e982ce79caff0a20eeb"
+  },
+  {
+    "numac": "2004200737",
+    "date": "2003-11-06",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/11/06/2004200737/2004/03/28",
+    "title": "Arrêté du Gouvernement wallon portant détermination de la grille de classement et des modalités d'application pour le classement des carcasses de gros bovins et des carcasses de porcs",
+    "sha256": "c4205d6d4a12310457bacdf3a7ee0adea8c69b191bf52ee2aa2b2b9684bf028a"
+  },
+  {
+    "numac": "2004200113",
+    "date": "2003-11-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/11/20/2004200113/2004/02/05",
+    "title": "Arrêté du Gouvernement wallon fixant les conditions de remboursement des frais de parcours et de séjour des membres des Commissions de conservation des sites Natura 2000",
+    "sha256": "285edb49adb1d255642cdc97569f59e8912ce233d4488cd0abd7edd4585b96b3"
+  },
+  {
+    "numac": "2004200174",
+    "date": "2003-11-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/11/20/2004200174/2017/07/04",
+    "title": "Arrêté du Gouvernement wallon relatif à l'octroi de dérogations aux mesures de protection des espèces animales et végétales, à l'exception des oiseaux",
+    "sha256": "1a001056f74632912a4352b92fe547195bd5cb0d9aaea86fd2dd84c7edcd9183"
+  },
+  {
+    "numac": "2004201578",
+    "date": "2003-11-20",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/11/20/2004201578/2004/06/13",
+    "title": "Arrêté du Gouvernement wallon arrêtant le règlement d'ordre intérieur des Commissions de conservation des sites Natura 2000",
+    "sha256": "001d921a641761caeca642d9920055112160a3c0e385fbbf6ba539c268078e9b"
+  },
+  {
+    "numac": "2004200212",
+    "date": "2003-11-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/11/27/2004200212/2004/02/05",
+    "title": "Arrêté du Gouvernement wallon portant exécution du décret du 15 mai 2003 promouvant la présence équilibrée d'hommes et de femmes dans les organes consultatifs dans les matières à l'égard desquelles la Région exerce les compétences de la Communauté française",
+    "sha256": "37bcea13a41c365913db106188bf82ad191c1934a2612afc139e8dfdb13d6a3b"
+  },
+  {
+    "numac": "2004200210",
+    "date": "2003-11-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/11/27/2004200210/2007/03/01",
+    "title": "Arrêté du Gouvernement wallon visant à octroyer une prime pour l'installation d'un chauffe-eau solaire",
+    "sha256": "d2ab07bdd00ec7ef2e714c636f598bfd19c1edb79c29c8d1598617c2d3449281"
+  },
+  {
+    "numac": "2004200211",
+    "date": "2003-11-27",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/11/27/2004200211/2004/02/04",
+    "title": "Arrêté du Gouvernement portant exécution du décret du 15 mai 2003 promouvant la présence équilibrée d'hommes et de femmes dans les organes consultatifs",
+    "sha256": "2e85c40278c45578d174a04475dd7d2d18ee39285e074c73ca72b932a3eed19c"
+  },
+  {
+    "numac": "2004200693",
+    "date": "2003-12-04",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/12/04/2004200693/2005/01/13",
+    "title": "Arrêté du Gouvernement wallon relatif aux obligations de service public dans le marché du gaz et modifiant l'arrêté du Gouvernement wallon du 10 avril 2003 relatif aux obligations de service public dans le marché de l'électricité",
+    "sha256": "f3b09f2e92f232a7c04fc307c0fb5356cf0e9a36d744ac1a0057e19923583716"
+  },
+  {
+    "numac": "2004200175",
+    "date": "2003-12-04",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/12/04/2004200175/2004/12/27",
+    "title": "Arrêté du Gouvernement wallon portant exécution du décret du 15 mai 2003 relatif à la prévention de proximité dans les villes et communes de Wallonie",
+    "sha256": "8c0cd9d6476be341c64088de2fa1ca665842d0d31759f38bfe5aa4e143c783d8"
+  },
+  {
+    "numac": "2004200359",
+    "date": "2003-12-11",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/12/11/2004200359/2004/02/23",
+    "title": "Arrêté du Gouvernement wallon déterminant le règlement du service de conciliation et d'arbitrage de la Commission wallonne pour l'énergie",
+    "sha256": "74229372b56442701dcca14409fe0a30767f522c9ed661dcf2323eb5d126683c"
+  },
+  {
+    "numac": "2004200361",
+    "date": "2003-12-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/12/18/2004200361/2003/09/01",
+    "title": "Arrêté du Gouvernement wallon fixant le cadre organique de l'Institut wallon de formation en alternance et des indépendants et petites et moyennes entreprises",
+    "sha256": "676c4be750283746b185448a53cf9a2b98c6e842ef208100f6edd9ee28dbc5b0"
+  },
+  {
+    "numac": "2004200582",
+    "date": "2003-12-18",
+    "url": "https://wallex.wallonie.be/eli/arrete/2003/12/18/2004200582/2004/01/01",
+    "title": "Arrêté du Gouvernement wallon fixant le cadre organique du personnel de l'Institut wallon de l'Evaluation, de la Prospective et de la Statistique",
+    "sha256": "e1ab5d4defb0f61b3b9f5539c7547b187f0816c088b3e3189e75aba040ac7134"
+  },
+  {
+    "numac": "2004200253",
+    "date": "2004-01-15",
+    "url": "https://wallex.wallonie.be/eli/arrete/2004/01/15/2004200253/2004/02/10",
+    "title": "Arrêté du Gouvernement wallon relatif aux valeurs paramétriques applicables aux eaux destinées à la consommation humaine",
+    "sha256": "11b929552f8b1cd166f13b81dca4a1cdf92dc20288022c5679599264176db07c"
   }
 ]

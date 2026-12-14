@@ -279,7 +279,7 @@ and with the number that the source states.
 0 archive records lack a confirmed publication identifier.
 The [category counts](results/refli/counts.json) include federal, regional and community orders.
 
-The catalog has 126,423 verified dossiers and 108,905
+The catalog has 126,423 verified dossiers and 109,204
 publications with article headings. Confirmed ELI records use the ELI act date. Gazette records
 with an unknown act date leave that field empty. The `inForce` flag remains false because the
 import establishes publication and article structure. For alphanumeric identifiers,

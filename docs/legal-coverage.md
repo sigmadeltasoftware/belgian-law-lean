@@ -393,7 +393,8 @@ Searchable provisions were present for 1,398. Of the 622 remaining cards,
 611 had no exact archive match, eight had no unique printed locator and
 three matched multiple archive entries. [Full legacy audit](../results/coverage/wallex-legacy-1980-2026.csv.gz)
 
-Lean now includes 5,864 historical article headings across 653 Walloon orders.
+The Refli namespace now includes 10,627 historical article headings across
+952 Walloon orders.
 Each heading comes from a verified Wallex page that explicitly identifies the
 displayed version as no longer applicable.
 [Historical Wallex article evidence](../data/wallex-article-evidence.json) ·
@@ -413,6 +414,12 @@ searchable Wallex provisions. For 14 of these publications, the Etaamb Lean
 namespace includes 104 historical article headings verified in the archived
 Wallex versions.
 [Wallex and Gazette identification audit](../results/coverage/wallex-etaamb-catalog-comparison.csv)
+
+A further 418 Walloon orders have searchable provisions. The Lex Iterata
+archive independently confirms the title and printed Gazette locator for 348.
+The Council of State catalogue confirms the Gazette number and printed
+locator for 52. The Gazette mirror confirms another 18 by number, date and
+title in the thirteen added editions. [Verified additional provisions](../results/coverage/wallex-new-provisions.csv)
 
 Some Wallex links use `1111111111` or a zero-padded local identifier. The
 comparison keeps these as locators. Wallex gives `1992202272` for the 9 April
