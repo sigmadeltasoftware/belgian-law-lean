@@ -196,12 +196,14 @@ NUMAC occurs in at least one local search source.
 | Gazette section | Present | Absent |
 |---|---:|---:|
 | Main legislation section | 17 | 0 |
-| Other orders | 2 | 33 |
+| Other orders | 6 | 29 |
 | Official notices and later sections | 0 | 20 |
 
-This edition included orders published by extract. The counts measure one
-edition's publication coverage and cannot establish historical Justel or
-Wallex completeness. [NUMAC-level comparison](../results/coverage/gazette-2026-12-11.csv) ·
+Four signed acts from the other-orders section supplied a further 12 verified
+article headings and searchable provisions. They cover the scientific council
+of the State Archives and three French Community appointments. The section
+also contains extracts and grouped notices that carry a publication number.
+The counts measure one edition's publication coverage. [NUMAC-level comparison](../results/coverage/gazette-2026-12-11.csv) ·
 [Official Gazette edition](https://www.ejustice.just.fgov.be/mopdf/2026/12/11_1.pdf)
 
 The public Wallex search enumerated 7,714 distinct records classified as
@@ -243,7 +245,7 @@ join the seven 2026 orders whose searchable provisions also came from Wallex.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 367,877 rows, including 41,365 ruling records. The
+The local index has 367,881 rows, including 41,365 ruling records. The
 Constitutional Court's annual catalogs match by judgment number, date and ECLI
 across both languages. The index searches descriptions, keywords and available
 dispositions and links to the official decisions. Of the 11,606 language records,

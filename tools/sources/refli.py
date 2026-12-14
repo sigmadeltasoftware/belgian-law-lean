@@ -27,6 +27,9 @@ OFFICIAL_PUBLICATIONS = Path("data/official-publications.json")
 CHRONO_RECORD = r"http://reflex\.raadvst-consetat\.be/reflex/index\.reflex\?docid=[1-9][0-9]*&lang=fr"
 CHRONO_SCAN = (r"http://reflex\.raadvst-consetat\.be/reflex/pdf/Mbbs/"
                r"[0-9]{4}/[0-9]{2}/[0-9]{2}/[1-9][0-9]*\.pdf(?:#page=[1-9][0-9]*)?")
+GAZETTE_SCAN = (r"https://www\.ejustice\.just\.fgov\.be/mopdf/"
+                r"([0-9]{4})/([0-9]{2})/([0-9]{2})_[1-9][0-9]*\.pdf#page=[1-9][0-9]*")
+GAZETTE_HEADING = re.compile(r"^(?:Article|Art\.)\s+([1-9][0-9]*(?:er)?)\.\s+", re.M)
 CATEGORIES = {"constitution": "constitution", "order": "arrete", "decree": "decret", "law": "loi", "ordinance": "ordonnance"}
 IDENTIFIER = r"[0-9]{4}[0-9A-Z]{6}"
 CODED_ID = 10**17
@@ -108,6 +111,7 @@ class OfficialPublication:
     entry: Entry
     title: str
     url: str
+    body: str = ""
 
 
 def read_official_publications(path: Path):
@@ -115,23 +119,33 @@ def read_official_publications(path: Path):
     for row in json.loads(path.read_text(encoding="utf-8")):
         identifier, labels = row["identifier"], tuple(row["articles"])
         url = urlsplit(row["url"])
-        if "article_source" in row:
+        params = parse_qs(url.query)
+        body = row.get("body", "")
+        if "gazette_source" in row:
+            scan = re.fullmatch(GAZETTE_SCAN, row["gazette_source"])
+            headings = tuple(norm_label(label) for label in GAZETTE_HEADING.findall(body))
+            consecutive = tuple(map(str, range(1, len(headings) + 1)))
+            invalid_source = (not scan or params.get("pd") != ["-".join(scan.groups())]
+                              or not re.fullmatch(r"[a-f0-9]{64}", row.get("gazette_sha256", ""))
+                              or not headings or headings != consecutive or labels != headings
+                              or "article_source" in row or "catalog_source" in row or "catalog_sha256" in row)
+        elif "article_source" in row:
             article_source = urlsplit(row["article_source"])
             invalid_source = (article_source.scheme != "https" or article_source.netloc != "etaamb.openjustice.be"
                               or not re.fullmatch(rf"/fr/[^/]+_n{identifier}(?:\.html)?", article_source.path)
-                              or "catalog_source" in row or "catalog_sha256" in row)
+                              or "catalog_source" in row or "catalog_sha256" in row or body)
         else:
-            invalid_source = not (not labels and re.fullmatch(CHRONO_RECORD, row.get("catalog_source", ""))
+            invalid_source = not (not labels and not body and re.fullmatch(CHRONO_RECORD, row.get("catalog_source", ""))
                                   and re.fullmatch(r"[a-f0-9]{64}", row.get("catalog_sha256", "")))
         if (not re.fullmatch(IDENTIFIER, identifier) or identifier in seen or not row["title"] or not row["kind"]
                 or url.scheme != "https" or url.netloc != "www.ejustice.just.fgov.be"
-                or parse_qs(url.query).get("numac") != [identifier] or invalid_source
+                or params.get("numac") != [identifier] or invalid_source
                 or any(not label or label != norm_label(label) for label in labels)):
             raise ValueError(f"{path}: inconsistent publication identity or articles for {identifier}")
         seen.add(identifier)
         entry = Entry(identifier, date.fromisoformat(row["date"]).isoformat(), row["kind"], row["authority"],
                       articles=tuple(dict.fromkeys(labels)))
-        yield OfficialPublication(entry, row["title"], row["url"])
+        yield OfficialPublication(entry, row["title"], row["url"], body)
 
 
 def parse_index(page: str, category: str, year: int) -> list[Entry]:

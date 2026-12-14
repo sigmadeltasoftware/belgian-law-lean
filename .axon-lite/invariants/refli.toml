@@ -305,6 +305,38 @@ mutation = "Accept HTTP article evidence from an unverified host."
 patch = { file = "tools/sources/refli.py", symbol = "read_article_evidence", find = 'not re.fullmatch(CHRONO_SCAN, url)', replace = 'not url.startswith("http://")' }
 
 [[declarations]]
+id = "inv:refli:gazette-supplement-text"
+rule = "A signed Gazette supplement carries a dated official scan and consecutive article headings verified in its indexed text."
+why = "The original Gazette can supply searchable provisions for an act missing from other archives."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_official_publications"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "official_documents"
+
+[[declarations.proofs]]
+id = "proof:refli:gazette-supplement-text"
+test = "tests.test_refli.Coverage.test_gazette_supplement_indexes_the_verified_article_text"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Drop the verified Gazette provisions from search."
+patch = { file = "tools/search_sources.py", symbol = "official_documents", find = 'row.url, row.body, entry.kind', replace = 'row.url, "", entry.kind' }
+
+[[declarations.proofs]]
+id = "proof:refli:gazette-supplement-headings"
+test = "tests.test_refli.Coverage.test_gazette_supplement_indexes_the_verified_article_text"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept article labels that disagree with the Gazette text."
+patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'or labels != headings', replace = 'or False' }
+
+[[declarations]]
 id = "inv:refli:chrono-catalog-entry"
 rule = "A Chrono-only supplement has an official Gazette number and a checksummed Council of State record. It carries no article headings."
 why = "A verified catalogue record can precede the publication text in the local archive."
@@ -321,7 +353,7 @@ runner = "command"
 command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Allow article headings from a catalogue page that does not contain them."
-patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'not labels and re.fullmatch(CHRONO_RECORD', replace = 'True and re.fullmatch(CHRONO_RECORD' }
+patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'not labels and not body and re.fullmatch(CHRONO_RECORD', replace = 'True and not body and re.fullmatch(CHRONO_RECORD' }
 
 [[declarations]]
 id = "inv:refli:article-coverage-report"

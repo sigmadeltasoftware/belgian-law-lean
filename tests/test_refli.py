@@ -113,6 +113,29 @@ class Coverage(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "invalid article evidence"):
                 refli.read_article_evidence(path)
 
+    def test_gazette_supplement_indexes_the_verified_article_text(self):
+        import json
+        from pathlib import Path
+        import tempfile
+        from tools.search_sources import official_documents
+
+        text = "Article 1er. Le Conseil est composé.\nArt. 2. Le mandat dure six ans."
+        row = {"identifier": "2026009061", "date": "2026-11-29", "articles": ["1", "2"],
+               "kind": "Royal decree", "authority": "Autorité fédérale", "title": "Arrêté royal",
+               "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-12-11&numac=2026009061",
+               "gazette_source": "https://www.ejustice.just.fgov.be/mopdf/2026/12/11_1.pdf#page=128",
+               "gazette_sha256": "a" * 64, "body": text}
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "publications.json"
+            path.write_text(json.dumps([row]))
+            record, = official_documents(path)
+            self.assertEqual((record.numac, record.body), ("2026009061", text))
+            for change in ({"articles": ["1", "3"]}, {"gazette_source": row["gazette_source"].replace("11_1", "12_1")},
+                           {"body": "Article 1er. Le Conseil est composé.\nArt. 3. Le mandat dure six ans."}):
+                path.write_text(json.dumps([row | change]))
+                with self.assertRaisesRegex(ValueError, "publication identity"):
+                    list(official_documents(path))
+
     def test_chrono_supplement_carries_only_verified_catalog_metadata(self):
         import json
         from pathlib import Path

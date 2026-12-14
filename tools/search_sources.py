@@ -59,7 +59,7 @@ def official_documents(path):
     for row in refli.read_official_publications(path):
         entry = row.entry
         yield SearchDocument("refli", entry.identifier, entry.identifier, entry.dossier, entry.date,
-                             "Legislation", "fr", row.title, row.url, "", entry.kind)
+                             "Legislation", "fr", row.title, row.url, row.body, entry.kind)
 
 
 WALLEX_CANONICAL = re.compile(r'<meta property="og:url" content="([^"]+)"')
