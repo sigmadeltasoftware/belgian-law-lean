@@ -156,6 +156,22 @@ class Readme(unittest.TestCase):
         self.assertIn("deep", full)
         self.assertIn("deep", part)
 
+    def test_template_states_only_what_the_data_holds(self):
+        """Each phrase here was false of the data of 2026-12-14 (final review)."""
+        text = " ".join((ROOT / "tools" / "README.template.md").read_text().split())
+        for false in ("No number is typed by hand", "The table counts each view that was downloaded",
+                      "It holds the decrees and the orders of its government.",
+                      "|,}} texts of the sitemap are not downloaded", "they show no text and no link",
+                      "A relation is shown on the pages of both texts"):
+            self.assertNotIn(false, text)
+        for true in ("No count is typed by hand", "{{self_mirrors|,}} second views",
+                     "federal texts", "court", "normative texts of the sitemap are not downloaded",
+                     "circular", "The Codex cache holds", "open data of the Vlaamse Codex, on a copy of Justel and on Gallilex"):
+            self.assertIn(true, text)
+        full = render_readme.values({"documents_indexed": 1, "documents_with_data": 1}, {})["codex_scope"]
+        self.assertNotIn("is thus not in the data", full)
+        self.assertIn("only for the documents of\n  the `deep` list", full)
+
     def test_justel_keys_have_prefix(self):
         values = render_readme.values({"n": 1}, {}, {"justel": {"art_rels": 7, "relation_types": {}}})
         self.assertEqual(values["justel_art_rels"], 7)

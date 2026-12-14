@@ -15,13 +15,14 @@ then proves, for each block of references, the exact list of references that poi
 
 > [!IMPORTANT]
 > **This is not an official version of Belgian law.** It is a research project built from the
-> open data of the Vlaamse Codex and on a copy of Justel. It can contain errors. For the
-> authoritative text, use https://codex.vlaanderen.be, Justel and the Belgisch Staatsblad.
+> open data of the Vlaamse Codex, on a copy of Justel and on Gallilex. It can contain errors. For
+> the authoritative text, use https://codex.vlaanderen.be, Justel, Gallilex and the Belgisch
+> Staatsblad.
 
 Each number on this page comes from [`results/codex/counts.json`](results/codex/counts.json),
 [`results/justel/counts.json`](results/justel/counts.json),
 [`results/gallilex/counts.json`](results/gallilex/counts.json) or
-[`results/codex/build.json`](results/codex/build.json). `tools/render_readme.py` fills them in. No number is
+[`results/codex/build.json`](results/codex/build.json). `tools/render_readme.py` fills them in. No count is
 typed by hand.
 
 ## In one minute
@@ -82,7 +83,8 @@ Files:
 
 {{relation_types_table}}
 
-The table counts each view that was downloaded, also the views that are kept apart.
+The table counts each view that is in Lean, also the views that are kept apart. It does not count
+the {{self_mirrors|,}} second views of self-relations (see below).
 
 A relation in the Codex is one record. The API shows it from both sides, with the same id and
 the inverse name: "Wijzigt" on one side is "Gewijzigd bij" on the other side. This project
@@ -173,7 +175,8 @@ each act, without the heading tree.
 ## Gallilex: French Community
 
 [Gallilex](https://gallilex.cfwb.be) is the legislation database of the French Community
-(Fédération Wallonie-Bruxelles). It holds the decrees and the orders of its government. Its
+(Fédération Wallonie-Bruxelles). Most of its normative texts are decrees and orders of the
+French Community. The set also holds federal texts, court decisions and texts of other levels. Its
 sitemap lists {{gallilex_documents_indexed|,}} documents: normative texts, circulars and acts of
 delegation. This project downloads each normative text at one request for each 10 seconds, as
 the `robots.txt` of the site asks. The download started on {{gallilex_snapshot_date}}. The
@@ -185,7 +188,8 @@ the connected texts. The text itself is a PDF. **The text is not in Lean, and th
 not in Lean.** The data holds the acts and their relations.
 
 - **{{gallilex_documents_with_data|,}}** normative texts are in Lean. {{gallilex_texts_not_downloaded|,}}
-  texts of the sitemap are not downloaded; they are in the index without data.
+  normative texts of the sitemap are not downloaded. The circulars and the acts of delegation
+  are not downloaded. All of them are in the index without data.
 - **{{gallilex_doc_rels|,}}** relation views. The kernel checked them in
   {{gallilex_theorems|,}} theorems.
 - **{{gallilex_doc_faults|,}}** relations point at a document that is not in the sitemap.
@@ -193,12 +197,14 @@ not in Lean.** The data holds the acts and their relations.
 The faults were read by hand: each target is a recent text whose id the sitemap of the
 download date does not list. The page of the host text names it, with a date in the four weeks before the download.
 
-{{gallilex_empty_rows|,}} relation rows on the pages are empty: they show no text and no link.
+{{gallilex_empty_rows|,}} relation rows on the pages are empty: they show no link, and no text
+other than an empty label.
 They are not relations. The count check adds them back to the relation views, so that the total
 agrees with the rows on the pages.
 
-A relation is shown on the pages of both texts ("Modifie" and "Est modifié par"), so the numbers
-count views. A decree of the French Community is in Gallilex and in Justel, with two ids. This
+A relation between two normative texts is shown on the pages of both texts ("Modifie" and "Est
+modifié par"), so the numbers count views. A relation with a circular or an act of delegation is
+shown only on the page of the normative text, because the other page is not downloaded. A decree of the French Community is in Gallilex and in Justel, with two ids. This
 project does not link the two.
 
 ## How it works
@@ -254,7 +260,7 @@ and with the number that the source states.
 
 ## Reproduce
 
-`tools/run-all.sh` runs the full pipeline. The cache holds {{cached_replies|,}} replies. Each one
+`tools/run-all.sh` runs the full pipeline. The Codex cache holds {{cached_replies|,}} replies. Each one
 is one request, at one request for each second. `lake build` from a clean state took
 {{build_seconds|,}} seconds.
 Details: [REPRODUCE.md](REPRODUCE.md).

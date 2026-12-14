@@ -48,6 +48,7 @@ Secondary legislation:
   This is a gap; it needs a permission of FPS Justice.
 - Walloon and French Community orders are in Wallex and Gallilex. Gallilex permits act pages
   with a 10-second delay; Wallex has no `robots.txt`. They are a later phase, out of this design.
+  Correction (2026-12-14): Gallilex is now in the data. See "Findings of the run".
 
 ## Approaches
 
@@ -136,8 +137,11 @@ The project pattern stays: `source adapter → neutral records → generator →
   cannot resolve to a Wallex act without a guess. Cost if wrong: the Walloon orders stay out.
   The next step is a request to the Walloon public service for an export, under the open data
   decree of 24 November 2022.
-- **Gallilex** (French Community orders) permits act pages with a 10-second delay. It was not
-  probed further, for the same reason: no list of acts was found.
+- **Gallilex** (French Community orders) permits act pages with a 10-second delay. The first
+  probe found no list of acts. Correction (2026-12-14): its sitemap is a list of 42,585 documents.
+  This run downloaded all 27,765 normative texts (2026-12-10 to 2026-12-14) and added their
+  document relations to Lean (`tools/sources/gallilex.py`). The text is a PDF, so the articles
+  are not in Lean. The circulars and the acts of delegation are in the index without data.
 - **Gaps that need a permission:** federal royal and ministerial decrees, and the orders of the
   Brussels and German-speaking governments, are only in Justel. The German-speaking portal
   answers with a Cloudflare challenge.

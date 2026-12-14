@@ -25,7 +25,8 @@ def codex_scope(counts: dict) -> str:
     if "documents_indexed" in counts and counts.get("documents_with_data") == counts["documents_indexed"]:
         return (f"- **The full Codex, at document level.** Each of the {counts['documents_indexed']:,} documents\n"
                 f"  of the index is in the data, with its document relations. {deep}\n"
-                "  A relation from an article to an article is thus not in the data.")
+                "  A relation from an article to an article is thus in the data only for the documents of\n"
+                "  the `deep` list.")
     return ("- **A slice, not the full Codex.** The slice is a breadth-first walk over document relations\n"
             "  from one seed document ([`slice/codex-slice.json`](slice/codex-slice.json)). The full run\n"
             f"  needs a download of more than one day. See [REPRODUCE.md](REPRODUCE.md). {deep}")
