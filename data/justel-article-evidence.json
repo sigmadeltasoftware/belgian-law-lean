@@ -137,6 +137,19 @@
     ]
   },
   {
+    "identifier": "1982000509",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1982/04/03/29890.pdf#page=6",
+    "sha256": "c208d3bbc51901553b81cb348346ecbac86d715039c5d103430069c8425f5bd1",
+    "articles": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "10",
+      "12"
+    ]
+  },
+  {
     "identifier": "1982001299",
     "url": "https://data.legilux.public.lu/file/eli-etat-leg-memorial-1982-81-fr-pdf.pdf#page=6",
     "sha256": "549df708a25cbc78d867d93e83b7043146683c06d2b5dbc053509ee0baa86b9a",
@@ -159,6 +172,15 @@
       "11",
       "12",
       "13"
+    ]
+  },
+  {
+    "identifier": "1983021205",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1983/12/15/28481.pdf#page=13",
+    "sha256": "c903901381a2bba2c1fb10d0e5372ff0375212bd7657c7698fb16721e5bf0d16",
+    "articles": [
+      "15",
+      "16"
     ]
   },
   {
@@ -230,6 +252,26 @@
     "sha256": "52c13e2b22ee9234cee34b593cb50d75612789f0cdf3e134d2d235686276a5fd",
     "articles": [
       "7"
+    ]
+  },
+  {
+    "identifier": "1984021018",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1984/01/21/28675.pdf#page=5",
+    "sha256": "8afed891e3acf592dbc2402421cd375c636468f5d9b0d92290ca3b92e03386e5",
+    "articles": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "identifier": "1984021225",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1984/01/13/28657.pdf#page=6",
+    "sha256": "d102287dd70429b638fd5300f6d2e353c5a20bf9f05e0e760c3196f5ffb68069",
+    "articles": [
+      "1",
+      "2",
+      "6",
+      "9"
     ]
   },
   {

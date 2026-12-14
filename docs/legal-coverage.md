@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations have a publication target. Of those,
-14,343 resolve to an article, 59 to a Constitutional Court disposition, and
+14,359 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 41 links to provisions marked as historical because they were repealed or annulled.
-The remaining 528 relations across 280 publications retain their publication
+The remaining 512 relations across 276 publications retain their publication
 target and original cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -134,6 +134,13 @@ leave, worker representation and Flemish water protection amendments.
 [Urgent-leave law](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/07/10/10654.pdf#page=1) ·
 [Flemish water protection decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/07/04/16258.pdf#page=1) ·
 [All article evidence](../data/justel-article-evidence.json)
+
+The signed orders on workplace accidents, overtime, employment contracts and
+family allowances verified a further 16 citations.
+[Workplace accidents](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1982/04/03/29890.pdf#page=6) ·
+[Overtime](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1983/12/15/28481.pdf#page=13) ·
+[Employment contracts](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1984/01/21/28675.pdf#page=5) ·
+[Family allowances](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1984/01/13/28657.pdf#page=6)
 
 ## Official catalog comparison
 
