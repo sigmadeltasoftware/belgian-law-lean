@@ -5,10 +5,10 @@ The public sources and the local snapshot were compared on 14 December 2026.
 ## Citation targets
 
 All 14,984 recovered amendment relations resolve to a publication. Of those,
-13,754 resolve to an article, 59 to a Constitutional Court disposition, and
+13,790 resolve to an article, 59 to a Constitutional Court disposition, and
 54 to the passage announcing adjusted amounts in one of ten Gazette notices.
 The article total includes 34 links to provisions explicitly marked as repealed.
-The remaining 1,117 relations across 369 publications retain their publication target and original
+The remaining 1,081 relations across 367 publications retain their publication target and original
 cited label. Their dossiers, publication IDs and relation IDs are in the
 unmatched-article export. [Article evidence](../data/justel-article-evidence.json) ·
 [Unmatched article relations](../results/justel/unmatched_articles.csv.gz) ·
@@ -26,6 +26,11 @@ Justel uses `M` for references to some unnumbered notices. In the reviewed
 notices, that label points to the passage publishing the adjusted wage or
 pension amounts. [2010 wage notice in the Gazette mirror](https://etaamb.openjustice.be/fr/loi_n2009204769.html#document_text) ·
 [2021 pension notice in Lex Iterata](https://refli.be/fr/lex/2021020019)
+
+Original Gazette scans verified another 36 links to the 1988 municipal and
+electoral amendment and the 1991 amendment governing the Office national du Ducroire.
+[Municipal and electoral amendment](https://www.ejustice.just.fgov.be/mopdf/1988/08/13_1.pdf#page=10) ·
+[Ducroire amendment](https://www.ejustice.just.fgov.be/mopdf/1991/07/19_1.pdf#page=3)
 
 ## Official catalog comparison
 

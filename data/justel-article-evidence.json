@@ -405,6 +405,25 @@
     ]
   },
   {
+    "identifier": "1988021112",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1988/08/13_1.pdf#page=10",
+    "sha256": "95485b54a49884944edb767148957e43ebaa1ac391b0a78bb0e242605dff31fa",
+    "articles": [
+      "1",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "22"
+    ]
+  },
+  {
     "identifier": "1988025339",
     "url": "https://www.ejustice.just.fgov.be/mopdf/1988/12/13_1.pdf#page=6",
     "sha256": "889ce522a97f80be035f6d2c3def00839f2a727280ee618c3d4a0757aff37d8b",
@@ -658,6 +677,23 @@
     "articles": [
       "2",
       "3"
+    ]
+  },
+  {
+    "identifier": "1991003387",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1991/07/19_1.pdf#page=3",
+    "sha256": "b3bbacc07b16f3a910940b4e60d6716dc25aa763ece842fb8019d138b55a0236",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "13"
     ]
   },
   {

@@ -141,6 +141,11 @@ REVIEWED_PUBLICATIONS = {
     "1988016201": ("https://www.ejustice.just.fgov.be/mopdf/1988/12/06_1.pdf#page=3",
                    "85718c414e1d8ac0f38b89bcebcf82de76e107533d27f9bc5034186a23a64054",
                    tuple(str(i) for i in range(1, 45))),
+    # The municipal and electoral law starts at printed page 11374.
+    # Its own headings were checked in both language columns.
+    "1988021112": ("https://www.ejustice.just.fgov.be/mopdf/1988/08/13_1.pdf#page=10",
+                   "95485b54a49884944edb767148957e43ebaa1ac391b0a78bb0e242605dff31fa",
+                   tuple("1 11 12 13 14 15 16 17 18 19 20 22".split())),
     # The minimum-income decree at printed page 17146 ends with Article 14.
     "1988025339": ("https://www.ejustice.just.fgov.be/mopdf/1988/12/13_1.pdf#page=6",
                    "889ce522a97f80be035f6d2c3def00839f2a727280ee618c3d4a0757aff37d8b",
@@ -186,6 +191,10 @@ REVIEWED_PUBLICATIONS = {
     # Articles 2 and 3 follow the provisions inserted into the municipal law.
     "1991000237": ("https://www.ejustice.just.fgov.be/mopdf/1991/06/06_1.pdf#page=5",
                    "1419613c67bd7b3d397ccf43356fc17f38d6a5171daf1103b38e05579da41ae5", ("2", "3")),
+    # The Ducroire amendment starts at printed page 16091 and ends with Article 13.
+    "1991003387": ("https://www.ejustice.just.fgov.be/mopdf/1991/07/19_1.pdf#page=3",
+                   "b3bbacc07b16f3a910940b4e60d6716dc25aa763ece842fb8019d138b55a0236",
+                   tuple("1 2 3 5 7 8 9 10 11 13".split())),
     # The company-law act starts at printed page 16516 and ends after
     # Article 56. Both columns were checked against the cited headings.
     "1991009960": ("https://www.ejustice.just.fgov.be/mopdf/1991/07/26_1.pdf#page=28",
