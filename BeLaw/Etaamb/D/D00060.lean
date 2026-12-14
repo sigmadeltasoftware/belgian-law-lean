@@ -879,8 +879,8 @@ def d2010011426 : Doc := ⟨2010011426, 2010011426, "Gazette publication", "", f
 def d2010011427 : Doc := ⟨2010011427, 2010011427, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2010011431 : Doc := ⟨2010011431, 2010011431, "Royal decree", "2010-10-26", true, false, false,
-  .leaf⟩
+def d2010011431 : Doc := ⟨2010011431, 2010011431, "Royal decree", "2010-10-26", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2010011433 : Doc := ⟨2010011433, 2010011433, "Gazette publication", "", false, false, false,
   .leaf⟩

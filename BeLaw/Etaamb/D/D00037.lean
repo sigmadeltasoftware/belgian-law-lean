@@ -1209,11 +1209,11 @@ def d2006022118 : Doc := ⟨2006022118, 2006022118, "Gazette publication", "", f
 def d2006022119 : Doc := ⟨2006022119, 2006022119, "Federal ministerial decree", "2006-01-20", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
-def d2006022120 : Doc := ⟨2006022120, 2006022120, "Federal ministerial decree", "2006-01-20", true, false, false,
-  .leaf⟩
+def d2006022120 : Doc := ⟨2006022120, 2006022120, "Federal ministerial decree", "2006-01-20", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
-def d2006022121 : Doc := ⟨2006022121, 2006022121, "Federal ministerial decree", "2006-01-20", true, false, false,
-  .leaf⟩
+def d2006022121 : Doc := ⟨2006022121, 2006022121, "Federal ministerial decree", "2006-01-20", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2006022124 : Doc := ⟨2006022124, 2006022124, "Royal decree", "2005-12-22", true, false, false,
   .leaf⟩

@@ -147,8 +147,8 @@ def d2007200896 : Doc := ⟨2007200896, 2007200896, "Royal decree", "2007-03-21"
 def d2007200899 : Doc := ⟨2007200899, 2007200899, "Royal decree", "2007-03-21", true, false, false,
   .leaf⟩
 
-def d2007200928 : Doc := ⟨2007200928, 2007200928, "Wallonia government order", "2007-03-15", false, false, false,
-  .leaf⟩
+def d2007200928 : Doc := ⟨2007200928, 2007200928, "Wallonia government order", "2007-03-15", false, true, false,
+  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "6", 6, 0, false, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, false, [], 0⟩ (.node .leaf ⟨"article", "8", 8, 0, false, [], 0⟩ .leaf))) ⟨"article", "9", 9, 0, false, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "10", 10, 0, false, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, false, [], 0⟩ (.node .leaf ⟨"article", "12", 12, 0, false, [], 0⟩ .leaf)) ⟨"article", "13", 13, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "14", 14, 0, false, [], 0⟩ .leaf) ⟨"article", "15", 15, 0, false, [], 0⟩ (.node .leaf ⟨"article", "16", 16, 0, false, [], 0⟩ .leaf)))⟩
 
 def d2007200934 : Doc := ⟨2007200934, 2007200934, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -192,8 +192,8 @@ def d2007201043 : Doc := ⟨2007201043, 2007201043, "Royal decree", "2007-04-09"
 def d2007201044 : Doc := ⟨2007201044, 2007201044, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2007201052 : Doc := ⟨2007201052, 2007201052, "Wallonia government order", "2007-03-29", false, false, false,
-  .leaf⟩
+def d2007201052 : Doc := ⟨2007201052, 2007201052, "Wallonia government order", "2007-03-29", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2007201091 : Doc := ⟨2007201091, 2007201091, "Royal decree", "2007-04-27", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩

@@ -78,8 +78,8 @@ def d2003200156 : Doc := ⟨2003200156, 2003200156, "Wallonia government order",
 def d2003200157 : Doc := ⟨2003200157, 2003200157, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2003200184 : Doc := ⟨2003200184, 2003200184, "Wallonia government order", "2003-02-06", false, false, false,
-  .leaf⟩
+def d2003200184 : Doc := ⟨2003200184, 2003200184, "Wallonia government order", "2003-02-06", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2003200190 : Doc := ⟨2003200190, 2003200190, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -333,8 +333,8 @@ def d2003201604 : Doc := ⟨2003201604, 2003201604, "Gazette publication", "", f
 def d2003201682 : Doc := ⟨2003201682, 2003201682, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2003201688 : Doc := ⟨2003201688, 2003201688, "Royal decree", "2003-12-17", true, false, false,
-  .leaf⟩
+def d2003201688 : Doc := ⟨2003201688, 2003201688, "Royal decree", "2003-12-17", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2003201737 : Doc := ⟨2003201737, 2003201737, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -432,8 +432,8 @@ def d2003202179 : Doc := ⟨2003202179, 2003202179, "Wallonia government order",
 def d2003202208 : Doc := ⟨2003202208, 2003202208, "Wallonia government order", "2003-11-06", false, false, false,
   .leaf⟩
 
-def d2003202211 : Doc := ⟨2003202211, 2003202211, "Royal decree", "2003-12-17", true, false, false,
-  .leaf⟩
+def d2003202211 : Doc := ⟨2003202211, 2003202211, "Royal decree", "2003-12-17", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2003202213 : Doc := ⟨2003202213, 2003202213, "Gazette publication", "", false, false, false,
   .leaf⟩

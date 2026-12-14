@@ -21,8 +21,8 @@ def d2008200800 : Doc := ⟨2008200800, 2008200800, "Wallonia government order",
 def d2008200804 : Doc := ⟨2008200804, 2008200804, "Wallonia government order", "2008-01-31", false, false, false,
   .leaf⟩
 
-def d2008200809 : Doc := ⟨2008200809, 2008200809, "Wallonia government order", "2008-03-05", false, false, false,
-  .leaf⟩
+def d2008200809 : Doc := ⟨2008200809, 2008200809, "Wallonia government order", "2008-03-05", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, false, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, false, [], 0⟩ .leaf)⟩
 
 def d2008200810 : Doc := ⟨2008200810, 2008200810, "Wallonia government order", "2008-03-05", false, false, false,
   .leaf⟩
@@ -816,11 +816,11 @@ def d2008204762 : Doc := ⟨2008204762, 2008204762, "Royal decree", "2009-01-11"
 def d2008204767 : Doc := ⟨2008204767, 2008204767, "Wallonia government order", "2008-12-05", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
-def d2008204779 : Doc := ⟨2008204779, 2008204779, "Wallonia government order", "2008-12-05", false, false, false,
-  .leaf⟩
+def d2008204779 : Doc := ⟨2008204779, 2008204779, "Wallonia government order", "2008-12-05", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
-def d2008204780 : Doc := ⟨2008204780, 2008204780, "Wallonia government order", "2008-12-05", false, false, false,
-  .leaf⟩
+def d2008204780 : Doc := ⟨2008204780, 2008204780, "Wallonia government order", "2008-12-05", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2008204781 : Doc := ⟨2008204781, 2008204781, "Wallonia government order", "2008-12-05", false, false, false,
   .leaf⟩

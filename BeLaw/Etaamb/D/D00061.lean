@@ -1224,11 +1224,11 @@ def d2010031089 : Doc := ⟨2010031089, 2010031089, "Gazette publication", "", f
 def d2010031090 : Doc := ⟨2010031090, 2010031090, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2010031095 : Doc := ⟨2010031095, 2010031095, "Brussels government order", "2010-02-04", false, false, false,
-  .leaf⟩
+def d2010031095 : Doc := ⟨2010031095, 2010031095, "Brussels government order", "2010-02-04", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
-def d2010031096 : Doc := ⟨2010031096, 2010031096, "Brussels government order", "2010-02-04", false, false, false,
-  .leaf⟩
+def d2010031096 : Doc := ⟨2010031096, 2010031096, "Brussels government order", "2010-02-04", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2010031100 : Doc := ⟨2010031100, 2010031100, "Gazette publication", "", false, false, false,
   .leaf⟩

@@ -702,11 +702,11 @@ def d2012031033 : Doc := ⟨2012031033, 2012031033, "Gazette publication", "", f
 def d2012031040 : Doc := ⟨2012031040, 2012031040, "Brussels government order", "2011-10-29", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
-def d2012031041 : Doc := ⟨2012031041, 2012031041, "Brussels government order", "2011-10-29", false, false, false,
-  .leaf⟩
+def d2012031041 : Doc := ⟨2012031041, 2012031041, "Brussels government order", "2011-10-29", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
-def d2012031042 : Doc := ⟨2012031042, 2012031042, "Brussels government order", "2011-10-29", false, false, false,
-  .leaf⟩
+def d2012031042 : Doc := ⟨2012031042, 2012031042, "Brussels government order", "2011-10-29", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2012031043 : Doc := ⟨2012031043, 2012031043, "Brussels government order", "2011-10-29", false, false, false,
   .leaf⟩

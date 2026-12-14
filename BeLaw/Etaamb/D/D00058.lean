@@ -372,8 +372,8 @@ def d2009203425 : Doc := ⟨2009203425, 2009203425, "German-speaking Community g
 def d2009203430 : Doc := ⟨2009203430, 2009203430, "German-speaking Community government order", "2009-05-14", false, false, false,
   .leaf⟩
 
-def d2009203431 : Doc := ⟨2009203431, 2009203431, "German-speaking Community government order", "2009-05-28", false, false, false,
-  .leaf⟩
+def d2009203431 : Doc := ⟨2009203431, 2009203431, "German-speaking Community government order", "2009-05-28", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2009203447 : Doc := ⟨2009203447, 2009203447, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -1047,11 +1047,11 @@ def d2009205896 : Doc := ⟨2009205896, 2009205896, "Royal decree", "2009-12-09"
 def d2009205920 : Doc := ⟨2009205920, 2009205920, "German-speaking Community government order", "2009-11-12", false, false, false,
   .leaf⟩
 
-def d2009205921 : Doc := ⟨2009205921, 2009205921, "German-speaking Community government order", "2009-11-12", false, false, false,
-  .leaf⟩
+def d2009205921 : Doc := ⟨2009205921, 2009205921, "German-speaking Community government order", "2009-11-12", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
-def d2009205922 : Doc := ⟨2009205922, 2009205922, "German-speaking Community government order", "2009-11-12", false, false, false,
-  .leaf⟩
+def d2009205922 : Doc := ⟨2009205922, 2009205922, "German-speaking Community government order", "2009-11-12", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
 def d2009205923 : Doc := ⟨2009205923, 2009205923, "German-speaking Community government order", "2009-11-12", false, false, false,
   .leaf⟩
@@ -1089,11 +1089,11 @@ def d2009206083 : Doc := ⟨2009206083, 2009206083, "Gazette publication", "", f
 def d2009206084 : Doc := ⟨2009206084, 2009206084, "Wallonia government order", "2009-12-10", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
-def d2009206085 : Doc := ⟨2009206085, 2009206085, "Wallonia government order", "2009-12-10", false, false, false,
-  .leaf⟩
+def d2009206085 : Doc := ⟨2009206085, 2009206085, "Wallonia government order", "2009-12-10", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
-def d2009206086 : Doc := ⟨2009206086, 2009206086, "Wallonia government order", "2009-12-10", false, false, false,
-  .leaf⟩
+def d2009206086 : Doc := ⟨2009206086, 2009206086, "Wallonia government order", "2009-12-10", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2009206087 : Doc := ⟨2009206087, 2009206087, "Wallonia government order", "2009-12-10", false, false, false,
   .leaf⟩

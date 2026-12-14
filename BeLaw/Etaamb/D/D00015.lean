@@ -1233,11 +1233,11 @@ def d2001022921 : Doc := ⟨2001022921, 2001022921, "Gazette publication", "", f
 def d2001022923 : Doc := ⟨2001022923, 2001022923, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2001022927 : Doc := ⟨2001022927, 2001022927, "Royal decree", "2001-04-02", true, false, false,
-  .leaf⟩
+def d2001022927 : Doc := ⟨2001022927, 2001022927, "Royal decree", "2001-04-02", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
-def d2001022928 : Doc := ⟨2001022928, 2001022928, "Royal decree", "2001-04-29", true, false, false,
-  .leaf⟩
+def d2001022928 : Doc := ⟨2001022928, 2001022928, "Royal decree", "2001-04-29", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
 def d2001022929 : Doc := ⟨2001022929, 2001022929, "Royal decree", "2001-11-26", true, false, false,
   .leaf⟩
@@ -1326,11 +1326,11 @@ def d2001027148 : Doc := ⟨2001027148, 2001027148, "Wallonia government order",
 def d2001027170 : Doc := ⟨2001027170, 2001027170, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2001027173 : Doc := ⟨2001027173, 2001027173, "Wallonia government order", "2001-02-22", false, false, false,
-  .leaf⟩
+def d2001027173 : Doc := ⟨2001027173, 2001027173, "Wallonia government order", "2001-02-22", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
-def d2001027174 : Doc := ⟨2001027174, 2001027174, "Wallonia government order", "2001-02-22", false, false, false,
-  .leaf⟩
+def d2001027174 : Doc := ⟨2001027174, 2001027174, "Wallonia government order", "2001-02-22", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2001027177 : Doc := ⟨2001027177, 2001027177, "Wallonia government order", "2001-02-22", false, false, false,
   .leaf⟩

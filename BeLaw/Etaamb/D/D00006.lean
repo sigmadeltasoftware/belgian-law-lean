@@ -1335,8 +1335,8 @@ def d1999011350 : Doc := ⟨1999011350, 1999011350, "Federal ministerial decree"
 def d1999011361 : Doc := ⟨1999011361, 1999011361, "Royal decree", "1999-10-08", true, false, false,
   .leaf⟩
 
-def d1999011363 : Doc := ⟨1999011363, 1999011363, "Royal decree", "1999-09-27", true, false, false,
-  .leaf⟩
+def d1999011363 : Doc := ⟨1999011363, 1999011363, "Royal decree", "1999-09-27", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d1999011364 : Doc := ⟨1999011364, 1999011364, "Royal decree", "1999-09-27", true, false, false,
   .leaf⟩

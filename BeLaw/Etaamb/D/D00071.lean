@@ -858,8 +858,8 @@ def d2013002063 : Doc := ⟨2013002063, 2013002063, "Gazette publication", "", f
 def d2013002066 : Doc := ⟨2013002066, 2013002066, "Gazette publication", "", false, false, false,
   .leaf⟩
 
-def d2013002069 : Doc := ⟨2013002069, 2013002069, "Royal decree", "2013-12-21", true, false, false,
-  .leaf⟩
+def d2013002069 : Doc := ⟨2013002069, 2013002069, "Royal decree", "2013-12-21", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
 
 def d2013002072 : Doc := ⟨2013002072, 2013002072, "Federal ministerial decree", "2013-12-03", true, false, false,
   .leaf⟩
