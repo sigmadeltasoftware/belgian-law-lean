@@ -199,11 +199,22 @@ search. The comparison added 81 dated orders with verified identifiers
 and 194 Gazette records with an unknown adoption date. The new dated
 records include 22 royal decrees, 24 federal ministerial decrees, 27 Walloon
 government orders and eight Brussels government orders. Both missing
-German-speaking Community records lack an adoption date. Lean includes the
-275 publication records. Search has 519 French and Dutch titles linking to the
-mirror. These records carry publication metadata without verified provisions.
+German-speaking Community records in the March comparison lack an adoption date.
 [Etaamb calendar for March 2024](https://etaamb.openjustice.be/fr/pub/2024/03.html) ·
-[Day audit](../results/coverage/etaamb-2024-03-days.csv) ·
+[March day audit](../results/coverage/etaamb-2024-03-days.csv)
+
+The wider comparison covers 249 publication dates from June 1997 through
+May 1998 and 143 verified dates across 2025 and 2026. A further 253 dates in
+the recent calendar have unverified listings. Across all three windows,
+Lean adds 998 dated acts and 1,231 records with no confirmed adoption date.
+The dated acts include 395 royal decrees, 302 federal ministerial decrees,
+210 Walloon government orders, 67 Brussels government orders, 16
+German-speaking Community government orders and eight German-speaking
+Community decrees. The comparison retains 61 records with conflicting dates.
+Search has 2,473 source titles for the added publications, including the
+available Dutch titles in the March 2024 input.
+[1997–98 day audit](../results/coverage/etaamb-1997-06_1998-05-days.csv) ·
+[2025–26 day audit](../results/coverage/etaamb-2025-2026-days.csv) ·
 [Identifier comparison](../data/etaamb-orders.csv.gz) ·
 [Lean counts](../results/etaamb/counts.json)
 
@@ -391,7 +402,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 368,989 rows, including 41,365 ruling records. The
+The local index has 370,943 rows, including 41,365 ruling records. The
 Gallilex input contributes 27,765 cards, of which 13,691 have searchable
 keywords, expressions or themes. The excerpts for those cards show the
 publisher's topic metadata. The Constitutional Court's annual catalogs match

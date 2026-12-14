@@ -207,13 +207,18 @@ python3 -m tools.sources.refli
 The public [Etaamb publication calendar](https://etaamb.openjustice.be/fr/index.html)
 supplies Gazette metadata for dated publication cards. The collector verifies
 the number, publication date and per-type counts against each listing. This
-example reproduces the March 2024 comparison after the other sources have
-been indexed.
+commands reproduce the frozen comparison after the other sources have been
+indexed.
 
 ```sh
+python3 -m tools.sources.etaamb_catalog collect --from 1997-06-01 \
+  --through 1998-05-31 --language fr --out cache/etaamb-1997-06_1998-05-fr.csv
 python3 -m tools.sources.etaamb_catalog collect --from 2024-03-01 \
   --through 2024-03-31 --out cache/etaamb-2024-03.csv
-python3 -m tools.sources.etaamb_catalog compare cache/etaamb-2024-03.csv \
+python3 -m tools.sources.etaamb_catalog collect --from 2025-01-01 \
+  --through 2026-11-23 --language fr --allow-incomplete --out cache/etaamb-2025-2026-fr.csv
+python3 -m tools.sources.etaamb_catalog compare cache/etaamb-1997-06_1998-05-fr.csv \
+  cache/etaamb-2024-03.csv cache/etaamb-2025-2026-fr.csv \
   --db cache/search.sqlite --out data/etaamb-orders.csv.gz
 python3 -m tools.sources.etaamb_catalog generate data/etaamb-orders.csv.gz
 ```

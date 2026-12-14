@@ -24,9 +24,9 @@ CARD = re.compile(r'<a href="(' + re.escape(HOST) + r'/(fr|nl)/[^"/]+_n(' + IDEN
 TYPE_COUNT = re.compile(r'<li><a href="#[^"]+">(.*?) \(([1-9][0-9]*)\)</a></li>')
 MONTH_LINK = re.compile(r'<a href="' + re.escape(HOST) + r'/fr/pub/(\d{4})/(\d{2})\.html">')
 DAY_LINK = re.compile(r'<a href="' + re.escape(HOST) + r'/fr/pub/(\d{4})/(\d{2})/(\d{2})\.html">')
-ORDER_SCOPES = {
+AUDITED_SCOPES = {
     "Royal decree", "Federal ministerial decree", "Brussels government order",
-    "Wallonia government order", "German-speaking Community government order",
+    "Wallonia government order", "German-speaking Community government order", "German-speaking Community decree",
 }
 AUDIT_STATUSES = {"new-order", "new-undated", "date-conflict", "present", "present-identifier"}
 
@@ -95,10 +95,12 @@ def publication_days(fetcher, start, through):
                 yield day.isoformat()
 
 
-def order_scope(publication):
+def publication_scope(publication):
     kind = folded(publication.kind)
     if kind == "arrete de la communaute germanophone":
         return "German-speaking Community government order"
+    if kind == "decret" or kind.startswith("decret de la communaute germanophone"):
+        return classify_entry("decree", publication.title, publication.authority)
     return classify_entry("order", publication.kind, publication.authority) if kind.startswith("arrete ") else ""
 
 
@@ -108,7 +110,7 @@ def compare_publications(publications, existing):
         by_numac[row.numac].append(row)
     for rows in by_numac.values():
         french = next((row for row in rows if row.language == "fr"), None)
-        if french is None or (category := order_scope(french)) not in ORDER_SCOPES:
+        if french is None or (category := publication_scope(french)) not in AUDITED_SCOPES:
             continue
         prior = existing.get(french.numac, set())
         dates = {(row.date, row.published) for row in rows}
@@ -142,10 +144,10 @@ def compared_publications(path):
             publication = read_publication(row)
             category, status = row["category"], row["status"]
             key = (publication.numac, publication.date, publication.published, publication.language)
-            if (category not in ORDER_SCOPES or status not in AUDIT_STATUSES or key in seen
+            if (category not in AUDITED_SCOPES or status not in AUDIT_STATUSES or key in seen
                     or status == "new-order" and not "" < publication.date <= publication.published
                     or status == "new-undated" and publication.date
-                    or publication.language == "fr" and order_scope(publication) != category):
+                    or publication.language == "fr" and publication_scope(publication) != category):
                 raise ValueError(f"{path}: inconsistent Gazette comparison for {publication.numac}")
             seen.add(key)
             yield Comparison(publication, category, status)

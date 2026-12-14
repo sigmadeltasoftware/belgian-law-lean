@@ -51,3 +51,11 @@ class PublicCatalog(unittest.TestCase):
         self.assertEqual([row.status for row in compared],
                          ["new-order", "new-undated", "date-conflict", "present", "date-conflict"])
         self.assertEqual(compared[1].publication.date, "")
+
+    def test_decrees_resolve_only_for_the_german_speaking_scope(self):
+        publication, = etaamb_catalog.day_publications(listing(), DAY, "fr")
+        decree = replace(publication, kind="décret", authority="ministere de la communaute germanophone")
+        results = [(row.category, row.status) for row in etaamb_catalog.compare_publications([decree], {})]
+        self.assertEqual(results, [("German-speaking Community decree", "new-order")])
+        other = replace(decree, authority="ministere de la communaute francaise")
+        self.assertEqual(list(etaamb_catalog.compare_publications([other], {})), [])
