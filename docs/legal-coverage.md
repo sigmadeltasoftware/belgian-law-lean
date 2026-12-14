@@ -132,15 +132,16 @@ of missing acts. [Justel search](https://www.ejustice.just.fgov.be/cgi_wet/rech.
 [DGLex](https://ostbelgienlive.be/desktopdefault.aspx/tabid-6055/) ·
 [Wallex scope](https://wallex.wallonie.be/home/que-contient-wallex.html)
 
-The exact-identifier sample covered 80 records. The frozen mirror already
+The exact-identifier sample covered 82 records. The frozen mirror already
 contained all 13 sampled Wallex orders, all 40 sampled German-speaking Community
 orders and decrees from Justel, one DGLex ministerial order, one royal decree
 from the Gazette, and 22 of 25 records from the Brussels regional budget and
-accounting list. The remaining three
-Brussels orders are included in Lean and the local search index with Gazette
-links and independently verified headings. The sample is scoped to the listed
-sources and search pages. [Identifier-level results](../results/coverage/official-identifier-sample.csv) ·
-[Brussels regional list](https://be.brussels/fr/propos-de-la-region/valeurs-budget-et-strategie/budget-de-la-region-de-bruxelles-capitale/legislation-budgetaire-et-comptable-regionale) ·
+accounting list. The three other budget orders and two ministerial orders from
+the Brussels government powers list are now included in Lean with verified
+article headings. Search includes their titles and official Gazette links.
+[Identifier-level results](../results/coverage/official-identifier-sample.csv) ·
+[Brussels budget and accounting list](https://be.brussels/fr/propos-de-la-region/valeurs-budget-et-strategie/budget-de-la-region-de-bruxelles-capitale/legislation-budgetaire-et-comptable-regionale) ·
+[Brussels government powers list](https://be.brussels/fr/propos-de-la-region/structure-et-organisation/parlement-ministres/le-gouvernement-regional/accords-et-arretes) ·
 [Imported publications](../data/official-publications.json)
 
 The first Gazette edition of 11 December 2026 provided an independent check
@@ -176,14 +177,13 @@ Justel cap limits inspection of broad categories, and its robots file disallows
 the search and Gazette PDF paths for automated clients.
 [Justel robots file](https://www.ejustice.just.fgov.be/robots.txt)
 
-The first 60 historical cards with local Wallex identifiers yielded 58
-verified Gazette matches. Of those, eight already had searchable text,
-48 gained searchable provisions from Wallex, and two Wallex pages had no
-provisions to index. Two cards remain unconfirmed. One has no archive entry
-at the corresponding Gazette locator. The other has a title with a
-different meaning. The 48 historical orders join the seven 2026 orders
-whose searchable provisions also came from Wallex.
-[Historical comparison](../results/coverage/wallex-legacy-first-60.csv) ·
+The first 200 historical cards with local Wallex identifiers yielded 177
+verified Gazette matches. Of those, 27 already had searchable text,
+146 gained searchable provisions from Wallex, and four Wallex pages had no
+provisions to index. The other 23 cards include 22 without an exact archive
+match and one without a unique Gazette locator. The 146 historical orders
+join the seven 2026 orders whose searchable provisions also came from Wallex.
+[Historical comparison](../results/coverage/wallex-legacy-first-200.csv) ·
 [Wallex search manifest](../data/wallex-search-orders.json)
 
 ## Local ruling search
@@ -198,7 +198,7 @@ whose searchable provisions also came from Wallex.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 367,632 rows, including 41,365 ruling records. The
+The local index has 367,732 rows, including 41,365 ruling records. The
 Constitutional Court's annual catalogs match by judgment number, date and ECLI
 across both languages. The index searches descriptions, keywords and available
 dispositions and links to the official decisions. Of the 11,606 language records,

@@ -184,11 +184,12 @@ gzip -n -c cache/wallex-order-records-1980-2026.csv \
 The legacy comparison starts from cached listings, opens their Wallex pages
 and matches the normalized title, promulgation date and printed Gazette
 locator against the pinned archive. It records unresolved matches and the
-checksum of each retrieved page.
+checksum of each retrieved page. Fill the listing cache with the collector
+before running the legacy comparison.
 
 ```sh
-python3 -m tools.sources.wallex_legacy --archive cache/iterata.tar.gz --limit 60 \
-  --out results/coverage/wallex-legacy-first-60.csv
+python3 -m tools.sources.wallex_legacy --archive cache/iterata.tar.gz --limit 200 \
+  --out results/coverage/wallex-legacy-first-200.csv
 ```
 
 ## Local search index

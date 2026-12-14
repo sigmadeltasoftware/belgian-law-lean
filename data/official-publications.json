@@ -28,5 +28,25 @@
     "url": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=fr&caller=summary&pub_date=25-01-06&numac=2024011972",
     "article_source": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-de-la-region-de-bruxellescapit_n2024011972",
     "articles": ["1", "2", "3", "4"]
+  },
+  {
+    "identifier": "2014031677",
+    "date": "2014-07-20",
+    "kind": "Brussels ministerial order",
+    "authority": "Région de Bruxelles-Capitale",
+    "title": "Arrêté ministériel fixant les compétences de la Secrétaire d'Etat adjointe au Ministre du Gouvernement de la Région de Bruxelles-Capitale chargé des Travaux publics et des Transports",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2014-09-10&numac=2014031677",
+    "article_source": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-juillet-2014_n2014031677.html",
+    "articles": ["1", "2", "3", "4", "5"]
+  },
+  {
+    "identifier": "2014031840",
+    "date": "2014-07-20",
+    "kind": "Brussels ministerial order",
+    "authority": "Région de Bruxelles-Capitale",
+    "title": "Arrêté ministériel fixant les compétences de la Secrétaire d'Etat adjointe au Ministre du Gouvernement de la Région de Bruxelles-Capitale chargé des Finances, du Budget, des Relations extérieures et de la Coopération au Développement",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2014-09-10&numac=2014031840",
+    "article_source": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-20-juillet-2014_n2014031840.html",
+    "articles": ["1", "2", "3", "4"]
   }
 ]
