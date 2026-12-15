@@ -320,8 +320,9 @@ Ten of those NUMACs were missing from search. Eight signed pages establish an
 adoption date consistent with their publication and supply 22 article headings.
 The Géromont and Larbois nature-reserve extracts preserve the nonconsecutive
 article numbers printed in the Gazette. NUMACs `2009024314` and `2023044602`
-still show publication dates before the signed dates in the printed Gazette
-and remain unresolved.
+show publication dates before the signed dates in the printed Gazette. The
+verified records and all nine article headings now resolve under those NUMACs
+with the adoption dates left blank.
 Search now has 60,836 Etaamb records, including the available Dutch titles in
 the March 2024 input. Search holds signed operative passages for 1,843
 publications and Lean holds 6,598 headings from those Gazette editions.
@@ -363,9 +364,10 @@ government orders and 62 Brussels government orders. A further 2,413
 matches were already indexed. The printed notice gives 18 July 2025 as the
 adoption date of the appointment at the Théâtre royal de la Monnaie. In the
 1 July 2026 issue, two royal decrees have signatures dated 4 July and 20 November
-2026. Their dates remain unresolved. Two other entries share existing Gazette
-numbers whose indexed dates differ or are missing. Each new record preserves
-the issue date, issue number, printed page and link to the original publication.
+2026. Their NUMACs `2026004882` and `2026004883` and eight article headings now
+resolve in Lean and search with the adoption dates left blank. Two other
+entries share existing Gazette numbers whose indexed dates differ or are
+missing. Each imported record links to the original publication.
 [Example Gazette table of contents](https://refli.be/fr/lex/journal/2026/12/14) ·
 [Printed appointment notice](https://www.ejustice.just.fgov.be/mopdf/2025/07/28_2.pdf#page=53) ·
 [Printed royal decrees with conflicting dates](https://www.ejustice.just.fgov.be/mopdf/2026/07/01_1.pdf#page=151) ·
@@ -985,7 +987,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,120 rows, including 41,365 ruling records. Its semantic
+The local index has 434,124 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
@@ -995,7 +997,7 @@ judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
 
-The legislation vectors cover 48,792 distinct passages from 4,779 indexed
+The legislation vectors cover 48,796 distinct passages from 4,783 indexed
 records, including 2,832 Wallex versions with searchable provisions. The file
 takes about 38 MiB. An English query about an annual flat rate for regular
 telework returned the Walloon government order on ministerial offices fifth
@@ -1008,9 +1010,15 @@ results for that query. An English search about passing the final exam group
 for the general upper-secondary certificate returned the 1990 German-speaking
 Community order second among refLex Chrono legislation, with the thresholds
 from Article 27. The keyword query returned two results and missed the order.
+An English semantic query about the AVIQ representative taking over a mandate
+on the Health Data Agency's management committee returned `2026004883` first
+among Refli legislation, with its Article 2 summary and the unresolved adoption
+date marked in the result. Adoption-date filters exclude all four conflicting
+records.
 [Wallex version of the ministerial offices order](https://wallex.wallonie.be/eli/arrete/2019/09/14/2019030867/2024/01/01) ·
 [Signed adult education order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/05/25/92177.pdf#page=1) ·
-[Article 27 in the printed Gazette](https://www.ejustice.just.fgov.be/mopdf/1990/06/16_1.pdf#page=42)
+[Article 27 in the printed Gazette](https://www.ejustice.just.fgov.be/mopdf/1990/06/16_1.pdf#page=42) ·
+[Health Data Agency appointment in the printed Gazette](https://www.ejustice.just.fgov.be/mopdf/2026/07/01_1.pdf#page=152)
 
 The Gallilex input contributes 27,765 cards, of which 13,691 have searchable
 keywords, expressions or themes. The excerpts for those cards show the

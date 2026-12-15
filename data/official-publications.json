@@ -16437,5 +16437,82 @@
     "catalog_source": "https://refli.be/fr/lex/journal/2025/07/28",
     "catalog_sha256": "08434af402c89ba8cc3482acfd3dec976be6b94cffead0bca4c668b7c5a89b60",
     "articles": []
+  },
+  {
+    "identifier": "2009024314",
+    "date": "",
+    "printed_adoption_date": "2009-09-23",
+    "kind": "Federal ministerial decree",
+    "authority": "Service public fédéral Santé publique, Sécurité de la Chaîne alimentaire et Environnement",
+    "title": "Arrêté ministériel modifiant l’arrêté ministériel du 22 septembre 2005 portant nomination des membres de la Commission chargée d’administrer le patrimoine de la personnalité juridique du Centre d’Étude et de Recherches Vétérinaires et Agrochimiques",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2009-09-22&numac=2009024314",
+    "gazette_source": "https://www.ejustice.just.fgov.be/mopdf/2009/09/22_1.pdf#page=70",
+    "gazette_sha256": "66e6b97eed9f437307aa5642c99a91099a521e35e800af212ebbc087719901fe",
+    "summary": true,
+    "articles": [
+      "1",
+      "2"
+    ],
+    "body": "Art. 1. L’arrêté remplace l’article premier de l’arrêté de nomination de 2005. Il renouvelle la composition de la commission et distingue les chefs de département des autres membres désignés.\nArt. 2. Le texte indique une entrée en vigueur au 23 septembre 2009."
+  },
+  {
+    "identifier": "2023044602",
+    "date": "",
+    "printed_adoption_date": "2023-10-23",
+    "kind": "Royal decree",
+    "authority": "Service public fédéral Santé publique, Sécurité de la Chaîne alimentaire et Environnement",
+    "title": "Arrêté royal portant nomination des membres du Collège du Conseil Supérieur de la Santé",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2023-09-01&numac=2023044602",
+    "gazette_source": "https://www.ejustice.just.fgov.be/mopdf/2023/09/01_1.pdf#page=59",
+    "gazette_sha256": "d0de30a17787f1a8b33fc4108c52b34526c415bad4800a2a6a3aea5e63770ee9",
+    "summary": true,
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "body": "Art. 1. Le Roi nomme quatre experts pour un quatrième mandat au Collège du Conseil supérieur de la Santé.\nArt. 2. Le Roi nomme Pierrette Melin pour un troisième mandat.\nArt. 3. Le Roi nomme six experts pour un deuxième mandat.\nArt. 4. Le Roi nomme dix-neuf experts pour un premier mandat au Collège.\nArt. 5. L’arrêté royal du 10 juillet 2016 portant nomination des membres du Collège est abrogé.\nArt. 6. Le texte prévoit des effets à compter du 7 septembre 2022.\nArt. 7. Le ministre chargé de la Santé publique assure l’exécution."
+  },
+  {
+    "identifier": "2026004882",
+    "date": "",
+    "printed_adoption_date": "2026-07-04",
+    "kind": "Royal decree",
+    "authority": "Service public fédéral Santé publique, Sécurité de la Chaîne alimentaire et Environnement",
+    "title": "Arrêté royal portant adaptation à la nomination des membres du comité de gestion de l’Agence des données de (soins de) santé",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-07-01&numac=2026004882",
+    "gazette_source": "https://www.ejustice.just.fgov.be/mopdf/2026/07/01_1.pdf#page=151",
+    "gazette_sha256": "c8cc734dbf98fecd10f4dddcd803d83b38640f46e00dc077c302ee7e74ca34f3",
+    "summary": true,
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "body": "Art. 1. L’arrêté renvoie à la loi du 14 mars 2023 instituant l’Agence des données de (soins de) santé.\nArt. 2. Sofie Vanassche remplace Johan Verloop comme membre suppléante du comité de gestion, sur proposition des membres désignés par les organismes assureurs. Elle achève son mandat.\nArt. 3. Le texte prévoit une entrée en vigueur le lendemain de la publication au Moniteur belge.\nArt. 4. Le ministre chargé de la Santé publique exécute l’arrêté."
+  },
+  {
+    "identifier": "2026004883",
+    "date": "",
+    "printed_adoption_date": "2026-11-20",
+    "kind": "Royal decree",
+    "authority": "Service public fédéral Santé publique, Sécurité de la Chaîne alimentaire et Environnement",
+    "title": "Arrêté royal portant adaptation à la nomination des membres du comité de gestion de l’Agence des données de (soins de) santé",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-07-01&numac=2026004883",
+    "gazette_source": "https://www.ejustice.just.fgov.be/mopdf/2026/07/01_1.pdf#page=151",
+    "gazette_sha256": "c8cc734dbf98fecd10f4dddcd803d83b38640f46e00dc077c302ee7e74ca34f3",
+    "summary": true,
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "body": "Art. 1. L’arrêté renvoie à la loi du 14 mars 2023 instituant l’Agence des données de (soins de) santé.\nArt. 2. Laurent Mercier remplace Marius Hanon comme membre effectif du comité de gestion, sur proposition de l’AVIQ. Il achève son mandat.\nArt. 3. Le texte prévoit une entrée en vigueur le lendemain de la publication au Moniteur belge.\nArt. 4. Le ministre chargé de la Santé publique exécute l’arrêté."
   }
 ]

@@ -923,6 +923,56 @@ mutation = "Allow the mirror citation to point to a different edition day."
 patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'row.get("gazette_date") != journal_day', replace = "False" }
 
 [[declarations]]
+id = "inv:refli:printed-adoption-conflict"
+rule = "A verified Gazette order with a conflicting printed adoption date retains its NUMAC and provisions with an unresolved date."
+why = "Exact and passage search can return the published act while adoption-date filters exclude it until the chronology is confirmed."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_official_publications"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "official_documents"
+
+[[declarations.proofs]]
+id = "proof:refli:printed-conflict-leaves-adoption-blank"
+test = "tests.test_refli.Coverage.test_printed_adoption_conflict_keeps_verified_articles_without_a_date"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow a record with an explicitly conflicting printed date to also assert an adoption date."
+patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'row["date"] != ""', replace = "False" }
+
+[[declarations.proofs]]
+id = "proof:refli:printed-conflict-verifies-date-order"
+test = "tests.test_refli.Coverage.test_printed_adoption_conflict_keeps_verified_articles_without_a_date"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept a printed conflict when the adoption date is consistent with the Gazette edition."
+patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = "printed_date <= gazette_day", replace = "False" }
+
+[[declarations.proofs]]
+id = "proof:refli:gazette-adoption-precedes-publication"
+test = "tests.test_refli.Coverage.test_printed_adoption_conflict_keeps_verified_articles_without_a_date"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Publish an adoption date that falls after the verified Gazette edition."
+patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = "adopted > gazette_day", replace = "False" }
+
+[[declarations.proofs]]
+id = "proof:refli:search-discloses-printed-conflict"
+test = "tests.test_refli.Coverage.test_printed_adoption_conflict_keeps_verified_articles_without_a_date"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Leave the unresolved date out of the search result's document description."
+patch = { file = "tools/search_sources.py", symbol = "official_documents", find = 'document_type += " (adoption date unresolved)"', replace = "pass" }
+
+[[declarations]]
 id = "inv:refli:article-coverage-report"
 rule = "A README generated from earlier counts derives the remaining citations from every available provision match type, including article ranges."
 why = "A new report field must agree with the underlying counts in earlier snapshots."

@@ -228,11 +228,64 @@ class Coverage(unittest.TestCase):
             path.write_text(json.dumps([row]))
             record, = official_documents(path)
             self.assertEqual((record.numac, record.body), ("2026009061", text))
+            path.write_text(json.dumps([row | {"date": "20261129"}]))
+            compact, = official_documents(path)
+            self.assertEqual(compact.date, record.date)
             for change in ({"articles": ["1", "3"]}, {"gazette_source": row["gazette_source"].replace("11_1", "12_1")},
                            {"body": "Article 1er. Le Conseil est composé.\nArt. 3. Le mandat dure six ans."}):
                 path.write_text(json.dumps([row | change]))
                 with self.assertRaisesRegex(ValueError, "publication identity"):
                     list(official_documents(path))
+
+    def test_printed_adoption_conflict_keeps_verified_articles_without_a_date(self):
+        from contextlib import closing
+        from datetime import date
+        import json
+        from pathlib import Path
+        import sqlite3
+        import tempfile
+        from tools.search import build_index, search
+        from tools.search_sources import official_documents
+
+        row = {"identifier": "2026004882", "date": "", "printed_adoption_date": "2026-07-04", "articles": ["1"],
+               "kind": "Royal decree", "authority": "Autorité fédérale", "title": "Arrêté royal",
+               "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=2026-07-01&numac=2026004882",
+               "gazette_source": "https://www.ejustice.just.fgov.be/mopdf/2026/07/01_1.pdf#page=151",
+               "gazette_sha256": "a" * 64, "body": "Article 1er. Le comité remplace un membre suppléant."}
+        with tempfile.TemporaryDirectory() as work:
+            root = Path(work)
+            manifest = root / "publications.json"
+            database = root / "search.sqlite"
+            manifest.write_text(json.dumps([row]))
+            build_index(database, official_documents(manifest))
+            with closing(sqlite3.connect(database)) as connection:
+                result, = search(connection, row["identifier"])
+                self.assertEqual((result["date"], result["url"], result["excerpt"]),
+                                 ("", row["gazette_source"], row["body"]))
+                self.assertIn("adoption date unresolved", result["document_type"])
+                self.assertEqual(search(connection, row["identifier"], to_date=date(2026, 12, 31)), [])
+
+            snapshot = root / "refli.json.gz"
+            refli.write_catalog(refli.Catalog("2026-07-01", (), (refli.Entry("2026004881", "2026-07-01", "Law", ""),)),
+                                snapshot)
+            refli.main(["--out", work, "--snapshot", str(snapshot), "--official-publications", str(manifest)])
+            lean = (root / "BeLaw" / "Refli" / "D" / "D00000.lean").read_text()
+            self.assertIn('d2026004882 : Doc := ⟨2026004882, 2026004882, "Royal decree", ""', lean)
+            self.assertIn('⟨"article", "1",', lean)
+
+            for change in ({"date": "2026-06-30"}, {"printed_adoption_date": "2026-07-01"},
+                           {"gazette_sha256": ""}, {"gazette_source": row["gazette_source"].replace("01_1", "02_1")},
+                           {"url": row["url"].replace("2026004882", "2026004883")}):
+                manifest.write_text(json.dumps([row | change]))
+                with self.assertRaisesRegex(ValueError, "publication identity", msg=str(change)):
+                    list(refli.read_official_publications(manifest))
+            unmarked = {key: value for key, value in row.items() if key != "printed_adoption_date"}
+            manifest.write_text(json.dumps([unmarked]))
+            with self.assertRaises(ValueError):
+                list(refli.read_official_publications(manifest))
+            manifest.write_text(json.dumps([unmarked | {"date": "2026-07-04"}]))
+            with self.assertRaisesRegex(ValueError, "publication identity"):
+                list(refli.read_official_publications(manifest))
 
     def test_chrono_supplement_carries_only_verified_catalog_metadata(self):
         import json

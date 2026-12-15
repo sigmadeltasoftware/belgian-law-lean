@@ -71,6 +71,8 @@ def official_documents(path):
             document_type += " (article summary)"
         elif row.summary:
             document_type += " (publication summary)"
+        if not entry.adoption_date:
+            document_type += " (adoption date unresolved)"
         kind = "Gazette notice" if entry.kind == "Gazette notice" else "Legislation"
         yield SearchDocument(source, entry.identifier, numac, entry.dossier, entry.date,
                              kind, row.language, row.title, row.url, row.body, document_type)

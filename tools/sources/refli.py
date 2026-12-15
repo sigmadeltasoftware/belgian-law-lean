@@ -191,11 +191,15 @@ def read_official_publications(path: Path):
         body = row.get("body", "")
         summary = row.get("summary") is True
         language = row.get("language", "fr")
+        date_conflict = "printed_adoption_date" in row
+        adopted = "" if date_conflict else date.fromisoformat(row["date"]).isoformat()
         chrono = re.fullmatch(CHRONO_IDENTIFIER, identifier)
         brussels_local = re.fullmatch(BRUSSELS_LOCAL_IDENTIFIER, identifier)
         journal = re.fullmatch(JOURNAL_RECORD, row.get("catalog_source", ""))
         pdf = row["url"] if chrono else row.get("gazette_source", "")
         chrono_scan = re.fullmatch(CHRONO_SCAN, pdf)
+        gazette_scan = re.fullmatch(GAZETTE_SCAN, pdf)
+        gazette_day = "-".join(gazette_scan.groups()) if gazette_scan else ""
         invalid_url = (not re.fullmatch(IDENTIFIER, identifier) or url.scheme != "https"
                        or url.netloc != "www.ejustice.just.fgov.be"
                        or params.get("numac_search" if journal else "numac") != [identifier])
@@ -224,8 +228,7 @@ def read_official_publications(path: Path):
                                 or (chrono and "gazette_source" in row)
                                 or (not chrono and params.get("pd") != [edition]))
             else:
-                scan = re.fullmatch(GAZETTE_SCAN, pdf)
-                invalid_scan = (not scan or params.get("pd") != ["-".join(scan.groups())]
+                invalid_scan = (not gazette_day or params.get("pd") != [gazette_day] or adopted > gazette_day
                                 or "catalog_source" in row or "catalog_sha256" in row)
             headings = tuple(norm_label(label) for label in GAZETTE_HEADING.findall(body))
             consecutive = tuple(map(str, range(1, len(headings) + 1)))
@@ -253,14 +256,22 @@ def read_official_publications(path: Path):
         else:
             invalid_source = not (not labels and not body and re.fullmatch(CHRONO_RECORD, row.get("catalog_source", ""))
                                   and re.fullmatch(r"[a-f0-9]{64}", row.get("catalog_sha256", "")))
+        if date_conflict:
+            printed_date = row["printed_adoption_date"]
+            invalid_source = (invalid_source or not re.fullmatch(IDENTIFIER, identifier)
+                              or row["date"] != "" or not gazette_scan
+                              or not isinstance(printed_date, str)
+                              or date.fromisoformat(printed_date).isoformat() != printed_date
+                              or printed_date <= gazette_day)
         if (identifier in seen or not row["title"] or not row["kind"] or invalid_url or invalid_source
                 or language not in ("fr", "nl", "de", "en")
                 or any(not label or label != norm_label(label) for label in labels)):
             raise ValueError(f"{path}: inconsistent publication identity or articles for {identifier}")
         seen.add(identifier)
-        entry = Entry(identifier, date.fromisoformat(row["date"]).isoformat(), row["kind"], row["authority"],
+        entry = Entry(identifier, adopted, row["kind"], row["authority"],
                       articles=tuple(dict.fromkeys(labels)))
-        yield OfficialPublication(entry, row["title"], pdf if chrono_scan else row["url"], body, summary, language)
+        yield OfficialPublication(entry, row["title"], pdf if chrono_scan or date_conflict else row["url"],
+                                  body, summary, language)
 
 
 def parse_index(page: str, category: str, year: int) -> list[Entry]:
