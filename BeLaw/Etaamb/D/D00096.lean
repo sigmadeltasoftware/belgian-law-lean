@@ -3,6 +3,21 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2018206345 : Doc := ⟨2018206345, 2018206345, "German-speaking Community decree", "2018-11-22", false, false, false,
+  .leaf⟩
+
+def d2018206346 : Doc := ⟨2018206346, 2018206346, "German-speaking Community government order", "2018-11-22", false, false, false,
+  .leaf⟩
+
+def d2018206348 : Doc := ⟨2018206348, 2018206348, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2018206350 : Doc := ⟨2018206350, 2018206350, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2018206352 : Doc := ⟨2018206352, 2018206352, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d2018206353 : Doc := ⟨2018206353, 2018206353, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -146,6 +161,9 @@ def d2019010195 : Doc := ⟨2019010195, 2019010195, "Gazette publication", "", f
 
 def d2019010204 : Doc := ⟨2019010204, 2019010204, "Gazette publication", "", false, false, false,
   .leaf⟩
+
+def d2019010212 : Doc := ⟨2019010212, 2019010212, "Federal ministerial decree", "2018-12-19", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
 
 def d2019010215 : Doc := ⟨2019010215, 2019010215, "Gazette publication", "", false, false, false,
   .leaf⟩
@@ -1483,24 +1501,6 @@ def d2019013034 : Doc := ⟨2019013034, 2019013034, "Gazette publication", "", f
   .leaf⟩
 
 def d2019013047 : Doc := ⟨2019013047, 2019013047, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2019013061 : Doc := ⟨2019013061, 2019013061, "Brussels government order", "2019-03-21", false, false, false,
-  .leaf⟩
-
-def d2019013093 : Doc := ⟨2019013093, 2019013093, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2019013099 : Doc := ⟨2019013099, 2019013099, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2019013112 : Doc := ⟨2019013112, 2019013112, "Federal ministerial decree", "2019-05-27", true, false, false,
-  .leaf⟩
-
-def d2019013113 : Doc := ⟨2019013113, 2019013113, "Federal ministerial decree", "2019-05-27", true, false, false,
-  .leaf⟩
-
-def d2019013114 : Doc := ⟨2019013114, 2019013114, "Federal ministerial decree", "2019-05-27", true, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

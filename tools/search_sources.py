@@ -86,19 +86,18 @@ def pdg_gazette_documents(path):
 
 
 def etaamb_documents(path, text_directory=None, signed_evidence=etaamb_catalog.SIGNED_EVIDENCE):
-    evidence = etaamb_catalog.read_signed_evidence(signed_evidence) if text_directory else {}
-    for row in etaamb_catalog.compared_publications(path):
+    evidence = etaamb_catalog.read_signed_evidence(signed_evidence)
+    for row in etaamb_catalog.supplemental_publications(path, evidence):
         publication = row.publication
-        if row.status in {"new-order", "new-undated"}:
-            dated = row.status == "new-order"
-            body = ""
-            if dated and publication.language == "fr" and (signed := evidence.get(publication.numac)):
-                raw = (text_directory / f"{publication.numac}.html").read_bytes()
-                body = etaamb_catalog.verified_signed_copy(publication, signed, raw).body
-            yield SearchDocument("etaamb", publication.numac, publication.numac, "", publication.date,
-                                 "Legislation" if dated else "Other", publication.language,
-                                 publication.title, publication.url, body,
-                                 row.category if dated else "Undated Gazette publication")
+        dated = row.status == "new-order"
+        body = ""
+        if text_directory and dated and publication.language == "fr" and (signed := evidence.get(publication.numac)):
+            raw = (text_directory / f"{publication.numac}.html").read_bytes()
+            body = etaamb_catalog.verified_signed_copy(publication, signed, raw).body
+        yield SearchDocument("etaamb", publication.numac, publication.numac, "", publication.date,
+                             "Legislation" if dated else "Other", publication.language,
+                             publication.title, publication.url, body,
+                             row.category if dated else "Undated Gazette publication")
 
 
 WALLEX_CANONICAL = re.compile(r'<meta property="og:url" content="([^"]+)"')

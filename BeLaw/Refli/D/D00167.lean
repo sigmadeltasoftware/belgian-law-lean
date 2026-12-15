@@ -1428,8 +1428,8 @@ def d1990028410 : Doc := ⟨1990028410, 1990028410, "Wallonia government order",
 def d1990028411 : Doc := ⟨1990028411, 1990028411, "Wallonia government order", "1989-11-23", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
 
-def d1990028417 : Doc := ⟨1990028417, 1990028417, "Wallonia order", "1990-09-13", false, false, false,
-  .leaf⟩
+def d1990028417 : Doc := ⟨1990028417, 1990028417, "Wallonia government order", "1990-09-13", false, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
 def d1990028418 : Doc := ⟨1990028418, 1990028418, "Wallonia government order", "1990-07-26", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "1N", 4, 0, true, [], 0⟩ .leaf)⟩

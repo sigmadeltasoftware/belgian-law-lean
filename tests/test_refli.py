@@ -508,6 +508,93 @@ Texte <span class="link"><span class="linktitle">applicable</span><span class="l
         with self.assertRaisesRegex(ValueError, "publication identifier"):
             etaamb_headings("2007011175", page)
 
+    def test_etaamb_uses_the_verified_signature_date_for_a_conflicting_heading(self):
+        import csv
+        import gzip
+        import hashlib
+        import json
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from tools.search_sources import etaamb_documents
+        from tools.sources.etaamb_catalog import generate_lean
+
+        number, adopted, published = "2000022136", "1999-11-25", "2000-02-18"
+        listed = "2000-11-25"
+        title = "Arrêté royal portant nomination"
+        url = f"https://etaamb.openjustice.be/fr/arrete-royal-du-25-novembre-2000_n{number}.html"
+        page = f'''<meta name="DC.Identifier" content="{number}">
+<meta property="og:url" content="{url}">
+<script>{{"legislationDate": "{listed}", "datePublished": "{published}"}}</script>
+<h1 class="doc_title">{title}</h1>
+<main><div id="document_text"><p>Nous avons arrêté et arrêtons :
+<span class="p_article">Article 1er.</span>Texte publié.</p>
+<p>Donné à Bruxelles, le 25 novembre 1999.</p></div></main>'''
+        record = dict(numac=number, date=listed, published=published, language="fr", kind="arrêté royal",
+                      authority="service public federal", title=title, url=url, category="Royal decree",
+                      status="date-conflict")
+        evidence = dict(identifier=number, date=adopted, published=published, url=url,
+                        catalog_date=listed, articles=["1"])
+        with TemporaryDirectory() as work:
+            root = Path(work)
+            comparison = root / "comparison.csv.gz"
+            source = root / f"{number}.html"
+            manifest = root / "signed.json"
+            with gzip.open(comparison, "wt", encoding="utf-8", newline="") as stream:
+                writer = csv.DictWriter(stream, fieldnames=record)
+                writer.writeheader()
+                writer.writerow(record)
+            source.write_text(page)
+            manifest.write_text(json.dumps([{**evidence, "sha256": hashlib.sha256(source.read_bytes()).hexdigest()}]))
+            hits = list(etaamb_documents(comparison, root, manifest))
+            self.assertEqual(len(hits), 1)
+            hit, = hits
+            self.assertEqual((hit.identifier, hit.date, hit.kind), (number, adopted, "Legislation"))
+            self.assertIn("Texte publié.", hit.body)
+            metadata = list(etaamb_documents(comparison, signed_evidence=manifest))
+            self.assertEqual(len(metadata), 1)
+            self.assertEqual(metadata[0].date, adopted)
+            generate_lean(comparison, root, signed_evidence=manifest)
+            lean = next((root / "BeLaw/Etaamb/D").glob("D*.lean")).read_text()
+            self.assertIn(f'"Royal decree", "{adopted}"', lean)
+            self.assertIn('⟨"article", "1"', lean)
+            source.write_text(page.replace("novembre 1999.", "octobre 1999."))
+            manifest.write_text(json.dumps([{**evidence, "sha256": hashlib.sha256(source.read_bytes()).hexdigest()}]))
+            with self.assertRaisesRegex(ValueError, "signature date"):
+                list(etaamb_documents(comparison, root, manifest))
+
+    def test_etaamb_signed_extract_preserves_only_the_printed_heading_numbers(self):
+        from dataclasses import replace
+        import hashlib
+        from tools.sources.article_evidence import etaamb_signed_act
+        from tools.sources.etaamb_catalog import Publication, verified_signed_copy
+
+        number, adopted, published, listed = "2024002800", "2023-12-14", "2024-04-05", "2024-12-14"
+        url = f"https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-14-decembre-2024_n{number}.html"
+        title = "Arrêté du Gouvernement wallon créant une réserve naturelle. - Extrait"
+        publication = Publication(number, adopted, published, "fr", "arrêté du gouvernement wallon",
+                                  "service public de wallonie", title, url)
+        page = f'''<meta name="DC.Identifier" content="{number}">
+<meta property="og:url" content="{url}">
+<script>{{"legislationDate": "{listed}", "datePublished": "{published}"}}</script>
+<h1 class="doc_title">{title}</h1>
+<main><div id="document_text"><p>Arrête : <span class="p_article">Article 1er.</span>Texte.
+<span class="p_article">Art. 2.</span>Texte. (...) <span class="p_article">Art. 9.</span>Texte.
+(...) Namur, le 14 décembre 2023.</p></div></main>'''
+        evidence = dict(identifier=number, date=adopted, published=published, url=url, catalog_date=listed,
+                        articles=["1", "2", "9"], extract=True)
+        raw = page.encode()
+        self.assertIsNotNone(etaamb_signed_act(number, page, extract=True))
+        signed = verified_signed_copy(publication, {**evidence, "sha256": hashlib.sha256(raw).hexdigest()}, raw)
+        self.assertEqual(signed.headings, ("1", "2", "9"))
+        raw = page.replace(" - Extrait", "").encode()
+        with self.assertRaisesRegex(ValueError, "extract"):
+            verified_signed_copy(replace(publication, title=title.removesuffix(" - Extrait")),
+                                 {**evidence, "sha256": hashlib.sha256(raw).hexdigest()}, raw)
+        raw = page.replace("Art. 9.", "Art. 2.").encode()
+        with self.assertRaisesRegex(ValueError, "article headings"):
+            verified_signed_copy(publication, {**evidence, "articles": ["1", "2", "2"],
+                                               "sha256": hashlib.sha256(raw).hexdigest()}, raw)
+
     def test_only_verified_dossiers_resolve(self):
         cited = legalize.dossier_code("2024-01-05/03")
         other = legalize.dossier_code("2024-01-05/04")

@@ -1,10 +1,10 @@
 {
  "source": "etaamb",
  "snapshot_date": "2026-11-23",
- "documents_indexed": 60584,
- "documents_with_data": 60584,
- "nodes": 6583,
- "articles": 6583,
+ "documents_indexed": 60592,
+ "documents_with_data": 60592,
+ "nodes": 6605,
+ "articles": 6605,
  "articles_live": 0,
  "doc_rels": 0,
  "art_rels": 0,
@@ -25,5 +25,5 @@
  "art_old_ver": 0,
  "relation_types": {},
  "wallex_historical_articles": 7,
- "gazette_signed_articles": 6576
+ "gazette_signed_articles": 6598
 }

@@ -3,6 +3,24 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2019206046 : Doc := ⟨2019206046, 2019206046, "Royal decree", "2019-12-11", true, false, false,
+  .leaf⟩
+
+def d2019206071 : Doc := ⟨2019206071, 2019206071, "German-speaking Community government order", "2019-12-05", false, false, false,
+  .leaf⟩
+
+def d2019206082 : Doc := ⟨2019206082, 2019206082, "Royal decree", "2019-12-05", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
+
+def d2019206083 : Doc := ⟨2019206083, 2019206083, "Royal decree", "2019-12-05", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, false, [], 0⟩ .leaf)⟩
+
+def d2019206094 : Doc := ⟨2019206094, 2019206094, "Federal ministerial decree", "2020-01-14", true, false, false,
+  .leaf⟩
+
+def d2019206101 : Doc := ⟨2019206101, 2019206101, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d2019206102 : Doc := ⟨2019206102, 2019206102, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -1483,24 +1501,6 @@ def d2020020983 : Doc := ⟨2020020983, 2020020983, "Gazette publication", "", f
   .leaf⟩
 
 def d2020020985 : Doc := ⟨2020020985, 2020020985, "Royal decree", "2020-05-13", true, false, false,
-  .leaf⟩
-
-def d2020021015 : Doc := ⟨2020021015, 2020021015, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2020021048 : Doc := ⟨2020021048, 2020021048, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2020021064 : Doc := ⟨2020021064, 2020021064, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2020021065 : Doc := ⟨2020021065, 2020021065, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2020021081 : Doc := ⟨2020021081, 2020021081, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2020021082 : Doc := ⟨2020021082, 2020021082, "Gazette publication", "", false, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

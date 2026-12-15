@@ -3,6 +3,21 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2015024038 : Doc := ⟨2015024038, 2015024038, "Royal decree", "2015-01-18", true, false, false,
+  .leaf⟩
+
+def d2015024039 : Doc := ⟨2015024039, 2015024039, "Royal decree", "2015-01-18", true, false, false,
+  .leaf⟩
+
+def d2015024040 : Doc := ⟨2015024040, 2015024040, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2015024043 : Doc := ⟨2015024043, 2015024043, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2015024044 : Doc := ⟨2015024044, 2015024044, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d2015024045 : Doc := ⟨2015024045, 2015024045, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -1486,21 +1501,6 @@ def d2015202739 : Doc := ⟨2015202739, 2015202739, "Wallonia government order",
   .leaf⟩
 
 def d2015202742 : Doc := ⟨2015202742, 2015202742, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2015202748 : Doc := ⟨2015202748, 2015202748, "Wallonia government order", "2015-06-04", false, false, false,
-  .leaf⟩
-
-def d2015202754 : Doc := ⟨2015202754, 2015202754, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2015202782 : Doc := ⟨2015202782, 2015202782, "German-speaking Community government order", "2015-04-29", false, false, false,
-  .leaf⟩
-
-def d2015202783 : Doc := ⟨2015202783, 2015202783, "German-speaking Community government order", "2015-05-21", false, false, false,
-  .leaf⟩
-
-def d2015202785 : Doc := ⟨2015202785, 2015202785, "Gazette publication", "", false, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

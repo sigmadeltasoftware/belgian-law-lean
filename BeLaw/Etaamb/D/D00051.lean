@@ -3,6 +3,12 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2008013338 : Doc := ⟨2008013338, 2008013338, "Royal decree", "2008-09-18", true, false, false,
+  .leaf⟩
+
+def d2008013339 : Doc := ⟨2008013339, 2008013339, "Royal decree", "2008-09-18", true, false, false,
+  .leaf⟩
+
 def d2008013340 : Doc := ⟨2008013340, 2008013340, "Royal decree", "2008-09-18", true, false, false,
   .leaf⟩
 
@@ -1495,12 +1501,6 @@ def d2008022493 : Doc := ⟨2008022493, 2008022493, "Gazette publication", "", f
   .leaf⟩
 
 def d2008022507 : Doc := ⟨2008022507, 2008022507, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2008022508 : Doc := ⟨2008022508, 2008022508, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2008022519 : Doc := ⟨2008022519, 2008022519, "Federal ministerial decree", "2008-09-03", true, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

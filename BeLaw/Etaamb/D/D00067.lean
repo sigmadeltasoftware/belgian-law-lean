@@ -3,6 +3,18 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2012000449 : Doc := ⟨2012000449, 2012000449, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2012000450 : Doc := ⟨2012000450, 2012000450, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2012000452 : Doc := ⟨2012000452, 2012000452, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2012000454 : Doc := ⟨2012000454, 2012000454, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d2012000456 : Doc := ⟨2012000456, 2012000456, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -1489,18 +1501,6 @@ def d2012011092 : Doc := ⟨2012011092, 2012011092, "Federal ministerial decree"
   .leaf⟩
 
 def d2012011095 : Doc := ⟨2012011095, 2012011095, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2012011096 : Doc := ⟨2012011096, 2012011096, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2012011098 : Doc := ⟨2012011098, 2012011098, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2012011099 : Doc := ⟨2012011099, 2012011099, "Federal ministerial decree", "2012-02-27", true, false, false,
-  .leaf⟩
-
-def d2012011100 : Doc := ⟨2012011100, 2012011100, "Gazette publication", "", false, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

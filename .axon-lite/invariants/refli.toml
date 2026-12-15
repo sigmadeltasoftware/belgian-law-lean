@@ -511,7 +511,7 @@ patch = { file = "tools/sources/article_evidence.py", symbol = "wallex_headings"
 
 [[declarations]]
 id = "inv:refli:etaamb-signed-headings"
-rule = "A mirror supplies consecutive numbered headings only inside the signed act with the requested publication number."
+rule = "Gazette headings come from the requested signed act and are consecutive in a complete text."
 why = "A Gazette page can contain unrelated report and annex articles in addition to the signed act."
 category = "behavioral"
 
@@ -536,6 +536,79 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Allow annex headings after the signature."
 patch = { file = "tools/sources/article_evidence.py", symbol = "etaamb_signed_act", find = "body[:signature.start()]", replace = "body" }
+
+[[declarations]]
+id = "inv:refli:etaamb-adoption-date"
+rule = "A corrected adoption date resolves the same Gazette record in Lean and search and agrees with its signature."
+why = "Inconsistent Gazette headings can mask acts whose publication and signed adoption dates establish their identity."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/etaamb_catalog.py"
+symbol = "supplemental_publications"
+
+[[declarations.targets]]
+file = "tools/sources/etaamb_catalog.py"
+symbol = "verified_signed_copy"
+
+[[declarations.proofs]]
+id = "proof:refli:etaamb-reviewed-adoption-date"
+test = "tests.test_refli.Coverage.test_etaamb_uses_the_verified_signature_date_for_a_conflicting_heading"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Discard reviewed date corrections from the corpus."
+patch = { file = "tools/sources/etaamb_catalog.py", symbol = "supplemental_publications", find = 'if signed.get("catalog_date") == publication.date:', replace = "if False:" }
+
+[[declarations.proofs]]
+id = "proof:refli:etaamb-corrected-signature-date"
+test = "tests.test_refli.Coverage.test_etaamb_uses_the_verified_signature_date_for_a_conflicting_heading"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow the corrected date to disagree with the Gazette signature."
+patch = { file = "tools/sources/etaamb_catalog.py", symbol = "verified_signed_copy", find = "signed.date != publication.date", replace = "False" }
+
+[[declarations]]
+id = "inv:refli:etaamb-signed-extract"
+rule = "Only a declared Gazette extract can supply a sparse set of signed article headings in printed order."
+why = "Legally published extracts can omit provisions, and their surviving article numbers must stay accurate."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/etaamb_catalog.py"
+symbol = "verified_signed_copy"
+
+[[declarations.targets]]
+file = "tools/sources/article_evidence.py"
+symbol = "signed_article_labels"
+
+[[declarations.proofs]]
+id = "proof:refli:etaamb-extract-signature-line"
+test = "tests.test_refli.Coverage.test_etaamb_signed_extract_preserves_only_the_printed_heading_numbers"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore an extract's signature when it follows the printed omission marker on the same line."
+patch = { file = "tools/sources/article_evidence.py", symbol = "etaamb_signed_act", find = '''r"(?:<p>|(?<=\(\.\.\.\)))\s*(?:Bruxelles|Namur|Eupen),\s+(?:le\s+)?(?=\d)"''', replace = '''r"<p>\s*(?:Bruxelles|Namur|Eupen),\s+(?:le\s+)?(?=\d)"''' }
+
+[[declarations.proofs]]
+id = "proof:refli:etaamb-extract-title"
+test = "tests.test_refli.Coverage.test_etaamb_signed_extract_preserves_only_the_printed_heading_numbers"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept sparse headings from an act whose title does not identify it as an extract."
+patch = { file = "tools/sources/etaamb_catalog.py", symbol = "verified_signed_copy", find = 'if extract and not re.search', replace = 'if False and not re.search' }
+
+[[declarations.proofs]]
+id = "proof:refli:etaamb-extract-headings"
+test = "tests.test_refli.Coverage.test_etaamb_signed_extract_preserves_only_the_printed_heading_numbers"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept repeated or out-of-order article numbers in a signed extract."
+patch = { file = "tools/sources/article_evidence.py", symbol = "signed_article_labels", find = "return labels == tuple(sorted(set(labels), key=int))", replace = "return True" }
 
 [[declarations]]
 id = "inv:refli:official-catalog-match"

@@ -3,6 +3,18 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2013014371 : Doc := ⟨2013014371, 2013014371, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2013014374 : Doc := ⟨2013014374, 2013014374, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2013014391 : Doc := ⟨2013014391, 2013014391, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2013014395 : Doc := ⟨2013014395, 2013014395, "Federal ministerial decree", "2013-05-23", true, false, false,
+  .leaf⟩
+
 def d2013014420 : Doc := ⟨2013014420, 2013014420, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -1056,6 +1068,9 @@ def d2013024166 : Doc := ⟨2013024166, 2013024166, "Federal ministerial decree"
 def d2013024167 : Doc := ⟨2013024167, 2013024167, "Federal ministerial decree", "2013-05-02", true, false, false,
   .leaf⟩
 
+def d2013024168 : Doc := ⟨2013024168, 2013024168, "Federal ministerial decree", "2013-05-02", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf⟩
+
 def d2013024175 : Doc := ⟨2013024175, 2013024175, "Federal ministerial decree", "2013-05-08", true, false, false,
   .leaf⟩
 
@@ -1486,21 +1501,6 @@ def d2013031340 : Doc := ⟨2013031340, 2013031340, "Brussels government order",
   .leaf⟩
 
 def d2013031341 : Doc := ⟨2013031341, 2013031341, "Brussels government order", "2013-04-25", false, false, false,
-  .leaf⟩
-
-def d2013031342 : Doc := ⟨2013031342, 2013031342, "Brussels government order", "2013-04-25", false, false, false,
-  .leaf⟩
-
-def d2013031344 : Doc := ⟨2013031344, 2013031344, "Brussels government order", "2013-05-02", false, false, false,
-  .leaf⟩
-
-def d2013031374 : Doc := ⟨2013031374, 2013031374, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2013031399 : Doc := ⟨2013031399, 2013031399, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2013031409 : Doc := ⟨2013031409, 2013031409, "Brussels government order", "2013-05-16", false, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

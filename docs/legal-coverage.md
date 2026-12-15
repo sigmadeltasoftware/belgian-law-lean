@@ -311,15 +311,22 @@ Gazette calendar from June 1997 through December 2024, and 143 more dates
 across 2025 and 2026. The Etaamb comparison
 left 253 recent editions unverified. Two additional sets come from
 original publication dates printed on Wallex cards. Across these comparisons,
-Lean adds 21,250 dated acts and 39,334 records with no confirmed adoption date.
-The dated acts include 10,375 royal decrees, 6,250 federal ministerial decrees,
+the listings supplied 21,250 dated acts and 39,334 records with no confirmed adoption date.
+The dated listings include 10,375 royal decrees, 6,250 federal ministerial decrees,
 2,375 Walloon government orders, 1,654 Brussels government orders, 549
 German-speaking Community government orders and 47 German-speaking
-Community decrees. The comparison retains 174 records with conflicting dates.
-Search has 60,828 source titles, including the available Dutch titles in the
-March 2024 input. For 1,835 publications, search also holds the signed
-operative text and Lean holds 6,576 headings from the
-original Gazette editions.
+Community decrees. The comparison retains 174 listing records with conflicting dates.
+Ten of those NUMACs were missing from search. Eight signed pages establish an
+adoption date consistent with their publication and supply 22 article headings.
+The Géromont and Larbois nature-reserve extracts preserve the nonconsecutive
+article numbers printed in the Gazette. NUMACs `2009024314` and `2023044602`
+still show publication dates before the signed dates and remain unresolved.
+Search now has 60,836 Etaamb records, including the available Dutch titles in
+the March 2024 input. Search holds signed operative passages for 1,843
+publications and Lean holds 6,598 headings from those Gazette editions.
+[Géromont extract](https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-14-decembre-2024_n2024002800.html) ·
+[Larbois extract in Wallex](https://wallex.wallonie.be/contents/djas/103/103195.html)
+
 [1997–98 day audit](../results/coverage/etaamb-1997-06_1998-05-days.csv) ·
 [1998–2000 day audit](../results/coverage/etaamb-1998-06_2000-09-days.csv) ·
 [2000–02 day audit](../results/coverage/etaamb-2000-10_2002-06-days.csv) ·
@@ -675,7 +682,7 @@ The historical inventory compares 22,757 entries from 205 available Chrono
 adoption months before 1994. The archive matches 16,808 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,365 entries with an archive locator
-and no confirmed title match. Another 838 have no archive locator match and
+and no confirmed title match. Another 814 have no archive locator match and
 457 lack an adoption date, published edition or printed page in the catalogue.
 The latest 18 historical months added 1,537 entries. The federal issuer label in
 those lists and three 1997 lists established the issuer of 131 existing
@@ -689,6 +696,16 @@ publication identity of `1989016107` and its adoption on 12 July 1989.
 The archived Justel dossier uses 17 July 1989 and still resolves in exact search.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
 [Ministerial issuer evidence](../results/coverage/refli-ministerial-jurisdiction-evidence.csv.gz)
+
+Signed Gazette scans resolved 24 entries previously missing an archive match.
+Ten new Walloon orders contribute 38 article headings. Two new notices cover
+12 catalogue entries, including 11 planning entries printed together. One scan
+confirms the signature date and two article headings of the existing Walloon
+order `1990028417`. A German translation identifies the remaining entry as an
+existing federal ministerial decree, `1977121315`.
+[Grouped Walloon planning notices](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/05/09/2734.pdf#page=1) ·
+[Signed Walloon order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/12/05/2784.pdf#page=1) ·
+[German translation and publication reference](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1978/05/18/32025.pdf#page=1)
 
 Eleven more Gazette notices supply evidence for 12 catalogue entries. The
 printed notices for two orders on 31 March 1981 share the same pages and
@@ -953,7 +970,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,082 rows, including 41,365 ruling records. Its semantic
+The local index has 434,102 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
@@ -963,7 +980,7 @@ judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
 
-The legislation vectors cover 48,736 distinct passages from 4,747 indexed
+The legislation vectors cover 48,769 distinct passages from 4,765 indexed
 records, including 2,832 Wallex versions with searchable provisions. The file
 takes about 38 MiB. An English query about an annual flat rate for regular
 telework returned the Walloon government order on ministerial offices fifth

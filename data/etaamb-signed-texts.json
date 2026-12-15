@@ -6900,6 +6900,20 @@
     ]
   },
   {
+    "identifier": "2000022136",
+    "date": "1999-11-25",
+    "published": "2000-02-18",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-25-novembre-2000_n2000022136.html",
+    "sha256": "232829a0dfbd4258a0b8b2a4c7b15082fdf73753d695f0e810ba8ecc8361f170",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "catalog_date": "2000-11-25"
+  },
+  {
     "identifier": "2000027079",
     "date": "2000-02-10",
     "published": "2000-03-07",
@@ -8448,6 +8462,17 @@
       "4",
       "5"
     ]
+  },
+  {
+    "identifier": "2004000156",
+    "date": "2003-11-18",
+    "published": "2004-05-28",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-18-novembre-2004_n2004000156.html",
+    "sha256": "f9d66914f48fc6a93c64b02da379621ee1d2eaa792a64ccb7e3f7df483d9d1b3",
+    "articles": [
+      "1"
+    ],
+    "catalog_date": "2004-11-18"
   },
   {
     "identifier": "2004000407",
@@ -15331,6 +15356,19 @@
     ]
   },
   {
+    "identifier": "2009003181",
+    "date": "2009-01-14",
+    "published": "2009-05-13",
+    "url": "https://etaamb.openjustice.be/fr/arrete-royal-du-14-mai-2009_n2009003181.html",
+    "sha256": "8f1b34eaa8b4510a2eb80396b8daa17357c7bd62eabd4796187436f66e1e5031",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "catalog_date": "2009-05-14"
+  },
+  {
     "identifier": "2009003419",
     "date": "2009-11-04",
     "published": "2009-11-27",
@@ -17043,6 +17081,18 @@
     ]
   },
   {
+    "identifier": "2010024029",
+    "date": "2010-01-27",
+    "published": "2010-02-09",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-27-fevrier-2010_n2010024029.html",
+    "sha256": "823a31c80c85d4c8b2b2b0e02c888e29f9df8e65526a6bd579ed7a7f43c63491",
+    "articles": [
+      "1",
+      "2"
+    ],
+    "catalog_date": "2010-02-27"
+  },
+  {
     "identifier": "2010024083",
     "date": "2010-02-25",
     "published": "2010-03-23",
@@ -18388,6 +18438,18 @@
     ]
   },
   {
+    "identifier": "2013024168",
+    "date": "2013-05-02",
+    "published": "2013-05-21",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-02-juin-2013_n2013024168.html",
+    "sha256": "de4568dc05c2118cd3b7f976c3cf3051f778548bdf25077fbce19a93b6d6209d",
+    "articles": [
+      "1",
+      "2"
+    ],
+    "catalog_date": "2013-06-02"
+  },
+  {
     "identifier": "2013031043",
     "date": "2012-10-25",
     "published": "2013-02-08",
@@ -19237,6 +19299,20 @@
       "3",
       "4"
     ]
+  },
+  {
+    "identifier": "2019010212",
+    "date": "2018-12-19",
+    "published": "2019-01-15",
+    "url": "https://etaamb.openjustice.be/fr/arrete-ministeriel-du-19-decembre-2019_n2019010212.html",
+    "sha256": "2fa51cb7b61031a0d8b552970bd5c0a306ec9964ddc708e1bfa72785930acea0",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "catalog_date": "2019-12-19"
   },
   {
     "identifier": "2019010228",
@@ -20370,6 +20446,20 @@
     ]
   },
   {
+    "identifier": "2024002800",
+    "date": "2023-12-14",
+    "published": "2024-04-05",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-14-decembre-2024_n2024002800.html",
+    "sha256": "5dcc00d663d98165d5ec83cdcf5a0c08ab0e2558b317907b4f8ccbbb5c9efc42",
+    "articles": [
+      "1",
+      "2",
+      "9"
+    ],
+    "catalog_date": "2024-12-14",
+    "extract": true
+  },
+  {
     "identifier": "2024002839",
     "date": "2024-03-18",
     "published": "2024-03-22",
@@ -20380,6 +20470,20 @@
       "2",
       "3"
     ]
+  },
+  {
+    "identifier": "2024002885",
+    "date": "2023-12-14",
+    "published": "2024-04-02",
+    "url": "https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-14-decembre-2024_n2024002885.html",
+    "sha256": "f0eee093024d51ad02d486487bf0ecf510a8c0a516b80c71dc78a0fe1e1f188c",
+    "articles": [
+      "1",
+      "2",
+      "7"
+    ],
+    "catalog_date": "2024-12-14",
+    "extract": true
   },
   {
     "identifier": "2024002906",

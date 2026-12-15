@@ -3,6 +3,7 @@
 import argparse
 from collections import defaultdict
 from dataclasses import dataclass
+from datetime import date
 from hashlib import sha256
 from html.parser import HTMLParser
 import json
@@ -11,6 +12,7 @@ import re
 
 from tools.fetch import Fetcher, cache_path
 from tools.sources import codex, gallilex, legalize, refli
+from tools.sources.wallex_legacy import FRENCH_MONTHS
 
 WALLEX = {
     "1988021111": "https://wallex.wallonie.be/contents/acts/6/6749/1.html?doc=3125",
@@ -480,6 +482,7 @@ def wallex_headings(identifier, page, reference):
 class SignedAct:
     headings: tuple[str, ...]
     body: str
+    date: str = ""
 
 
 class OperativeText(HTMLParser):
@@ -508,7 +511,17 @@ class OperativeText(HTMLParser):
             self.parts.append(data)
 
 
-def etaamb_signed_act(identifier, page):
+def signed_article_labels(labels, *, extract=False):
+    if labels == ("unique",):
+        return True
+    if not labels or any(not re.fullmatch(r"[1-9][0-9]*", label) for label in labels):
+        return False
+    if extract:
+        return labels == tuple(sorted(set(labels), key=int))
+    return labels == tuple(map(str, range(1, len(labels) + 1)))
+
+
+def etaamb_signed_act(identifier, page, *, extract=False):
     """Read article headings and operative text from the same signed Gazette act."""
     identifiers = re.findall(r'<meta name="DC\.Identifier" content="([^"<>]+)"', page)
     if identifiers != [identifier]:
@@ -517,8 +530,8 @@ def etaamb_signed_act(identifier, page):
     if not document:
         return None
     body = document[1]
-    signature = re.search(r"\b(?:Donn[ée]|Fait) à [^<,]+,\s+le\s+\d|"
-                          r"<p>\s*(?:Promulguons\b|(?:Bruxelles|Namur|Eupen),\s+le\s+\d)", body)
+    signature = re.search(r"\b(?:Donn[ée]|Fait) à [^<,]+,\s+le\s+(?=\d)|<p>\s*Promulguons\b|"
+                          r"(?:<p>|(?<=\(\.\.\.\)))\s*(?:Bruxelles|Namur|Eupen),\s+(?:le\s+)?(?=\d)", body)
     if not signature:
         return None
     signed_text = body[:signature.start()]
@@ -528,13 +541,21 @@ def etaamb_signed_act(identifier, page):
     operative = signed_text[preamble[-1].end():]
     headings = re.findall(r'<span class="p_article">([^<]+)</span>', operative)
     labels = tuple(legalize.norm_label(refli.plain(heading)) for heading in headings)
-    if not labels or (labels != ("unique",) and labels != tuple(map(str, range(1, len(headings) + 1)))):
+    if not signed_article_labels(labels, extract=extract):
         return None
     parser = OperativeText()
     parser.feed(operative)
     parser.close()
+    signed_date = ""
+    day = refli.folded(refli.plain(body[signature.end():signature.end() + 60]))
+    stamp = re.match(r"(\d{1,2})(?:er)? ([a-z]+) (\d{4})\b", day)
+    if stamp and stamp[2] in FRENCH_MONTHS:
+        try:
+            signed_date = date(int(stamp[3]), FRENCH_MONTHS.index(stamp[2]) + 1, int(stamp[1])).isoformat()
+        except ValueError:
+            pass
     body = "\n".join(line for text in "".join(parser.parts).splitlines() if (line := " ".join(text.split())))
-    return SignedAct(labels, body)
+    return SignedAct(labels, body, signed_date)
 
 
 def etaamb_headings(identifier, page):

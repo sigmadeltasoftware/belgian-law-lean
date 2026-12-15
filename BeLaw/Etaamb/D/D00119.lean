@@ -3,6 +3,30 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2024003101 : Doc := ⟨2024003101, 2024003101, "Royal decree", "2024-03-21", true, false, false,
+  .leaf⟩
+
+def d2024003103 : Doc := ⟨2024003103, 2024003103, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2024003106 : Doc := ⟨2024003106, 2024003106, "Wallonia government order", "2023-12-07", false, false, false,
+  .leaf⟩
+
+def d2024003107 : Doc := ⟨2024003107, 2024003107, "Wallonia government order", "2023-12-07", false, false, false,
+  .leaf⟩
+
+def d2024003108 : Doc := ⟨2024003108, 2024003108, "Wallonia government order", "2023-12-07", false, false, false,
+  .leaf⟩
+
+def d2024003109 : Doc := ⟨2024003109, 2024003109, "Wallonia government order", "2023-12-07", false, false, false,
+  .leaf⟩
+
+def d2024003110 : Doc := ⟨2024003110, 2024003110, "Federal ministerial decree", "2024-03-26", true, false, false,
+  .leaf⟩
+
+def d2024003111 : Doc := ⟨2024003111, 2024003111, "Federal ministerial decree", "2024-03-26", true, false, false,
+  .leaf⟩
+
 def d2024003112 : Doc := ⟨2024003112, 2024003112, "Royal decree", "2024-03-24", true, false, false,
   .leaf⟩
 
@@ -1477,30 +1501,6 @@ def d2024010926 : Doc := ⟨2024010926, 2024010926, "Royal decree", "2024-11-24"
   .leaf⟩
 
 def d2024010948 : Doc := ⟨2024010948, 2024010948, "Federal ministerial decree", "2024-11-26", true, false, false,
-  .leaf⟩
-
-def d2024011046 : Doc := ⟨2024011046, 2024011046, "Brussels government order", "2024-10-03", false, false, false,
-  .leaf⟩
-
-def d2024011048 : Doc := ⟨2024011048, 2024011048, "Brussels government order", "2024-10-24", false, false, false,
-  .leaf⟩
-
-def d2024011066 : Doc := ⟨2024011066, 2024011066, "Royal decree", "2024-11-27", true, false, false,
-  .leaf⟩
-
-def d2024011067 : Doc := ⟨2024011067, 2024011067, "Royal decree", "2024-11-18", true, false, false,
-  .leaf⟩
-
-def d2024011068 : Doc := ⟨2024011068, 2024011068, "Royal decree", "2024-11-18", true, false, false,
-  .leaf⟩
-
-def d2024011106 : Doc := ⟨2024011106, 2024011106, "Federal ministerial decree", "2024-11-29", true, false, false,
-  .leaf⟩
-
-def d2024011133 : Doc := ⟨2024011133, 2024011133, "Federal ministerial decree", "2024-12-03", true, false, false,
-  .leaf⟩
-
-def d2024011172 : Doc := ⟨2024011172, 2024011172, "Royal decree", "2024-12-10", true, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

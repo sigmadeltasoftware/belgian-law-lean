@@ -3,6 +3,18 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2010031432 : Doc := ⟨2010031432, 2010031432, "Brussels government order", "2010-07-16", false, false, false,
+  .leaf⟩
+
+def d2010031433 : Doc := ⟨2010031433, 2010031433, "Brussels government order", "2010-07-16", false, false, false,
+  .leaf⟩
+
+def d2010031434 : Doc := ⟨2010031434, 2010031434, "Brussels government order", "2010-07-16", false, false, false,
+  .leaf⟩
+
+def d2010031435 : Doc := ⟨2010031435, 2010031435, "Brussels government order", "2010-07-16", false, false, false,
+  .leaf⟩
+
 def d2010031436 : Doc := ⟨2010031436, 2010031436, "Brussels government order", "2010-07-16", false, false, false,
   .leaf⟩
 
@@ -1489,18 +1501,6 @@ def d2010206062 : Doc := ⟨2010206062, 2010206062, "German-speaking Community g
   .leaf⟩
 
 def d2010206210 : Doc := ⟨2010206210, 2010206210, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2010206224 : Doc := ⟨2010206224, 2010206224, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2010206262 : Doc := ⟨2010206262, 2010206262, "Royal decree", "2010-11-19", true, false, false,
-  .leaf⟩
-
-def d2010206263 : Doc := ⟨2010206263, 2010206263, "Royal decree", "2010-11-19", true, false, false,
-  .leaf⟩
-
-def d2010206269 : Doc := ⟨2010206269, 2010206269, "Gazette publication", "", false, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

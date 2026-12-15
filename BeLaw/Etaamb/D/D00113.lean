@@ -3,6 +3,24 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2022203313 : Doc := ⟨2022203313, 2022203313, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2022203328 : Doc := ⟨2022203328, 2022203328, "Royal decree", "2022-05-31", true, false, false,
+  .leaf⟩
+
+def d2022203337 : Doc := ⟨2022203337, 2022203337, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2022203338 : Doc := ⟨2022203338, 2022203338, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2022203342 : Doc := ⟨2022203342, 2022203342, "Wallonia government order", "2022-06-02", false, false, false,
+  .leaf⟩
+
+def d2022203353 : Doc := ⟨2022203353, 2022203353, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d2022203367 : Doc := ⟨2022203367, 2022203367, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -1483,24 +1501,6 @@ def d2023030674 : Doc := ⟨2023030674, 2023030674, "Gazette publication", "", f
   .leaf⟩
 
 def d2023030676 : Doc := ⟨2023030676, 2023030676, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2023030677 : Doc := ⟨2023030677, 2023030677, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2023030684 : Doc := ⟨2023030684, 2023030684, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2023030685 : Doc := ⟨2023030685, 2023030685, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2023030691 : Doc := ⟨2023030691, 2023030691, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2023030694 : Doc := ⟨2023030694, 2023030694, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2023030713 : Doc := ⟨2023030713, 2023030713, "Gazette publication", "", false, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

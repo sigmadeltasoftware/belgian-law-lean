@@ -3,6 +3,18 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2013007287 : Doc := ⟨2013007287, 2013007287, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2013007288 : Doc := ⟨2013007288, 2013007288, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2013007295 : Doc := ⟨2013007295, 2013007295, "Federal ministerial decree", "2013-10-24", true, false, false,
+  .leaf⟩
+
+def d2013007299 : Doc := ⟨2013007299, 2013007299, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d2013007300 : Doc := ⟨2013007300, 2013007300, "Gazette publication", "", false, false, false,
   .leaf⟩
 
@@ -1489,18 +1501,6 @@ def d2013014336 : Doc := ⟨2013014336, 2013014336, "Gazette publication", "", f
   .leaf⟩
 
 def d2013014370 : Doc := ⟨2013014370, 2013014370, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2013014371 : Doc := ⟨2013014371, 2013014371, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2013014374 : Doc := ⟨2013014374, 2013014374, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2013014391 : Doc := ⟨2013014391, 2013014391, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2013014395 : Doc := ⟨2013014395, 2013014395, "Federal ministerial decree", "2013-05-23", true, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

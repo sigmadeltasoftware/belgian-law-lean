@@ -3,6 +3,21 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2014011134 : Doc := ⟨2014011134, 2014011134, "Federal ministerial decree", "2014-02-12", true, false, false,
+  .leaf⟩
+
+def d2014011135 : Doc := ⟨2014011135, 2014011135, "Federal ministerial decree", "2014-02-12", true, false, false,
+  .leaf⟩
+
+def d2014011136 : Doc := ⟨2014011136, 2014011136, "Federal ministerial decree", "2014-02-12", true, false, false,
+  .leaf⟩
+
+def d2014011140 : Doc := ⟨2014011140, 2014011140, "Federal ministerial decree", "2014-02-17", true, false, false,
+  .leaf⟩
+
+def d2014011147 : Doc := ⟨2014011147, 2014011147, "Royal decree", "2014-02-18", true, false, false,
+  .leaf⟩
+
 def d2014011151 : Doc := ⟨2014011151, 2014011151, "Federal ministerial decree", "2014-02-18", true, false, false,
   .leaf⟩
 
@@ -1486,21 +1501,6 @@ def d2014024179 : Doc := ⟨2014024179, 2014024179, "Royal decree", "2014-04-10"
   .leaf⟩
 
 def d2014024183 : Doc := ⟨2014024183, 2014024183, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2014024195 : Doc := ⟨2014024195, 2014024195, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2014024199 : Doc := ⟨2014024199, 2014024199, "Royal decree", "2014-04-25", true, false, false,
-  .leaf⟩
-
-def d2014024200 : Doc := ⟨2014024200, 2014024200, "Royal decree", "2014-04-25", true, false, false,
-  .leaf⟩
-
-def d2014024203 : Doc := ⟨2014024203, 2014024203, "Royal decree", "2014-04-25", true, false, false,
-  .leaf⟩
-
-def d2014024204 : Doc := ⟨2014024204, 2014024204, "Federal ministerial decree", "2014-04-10", true, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D

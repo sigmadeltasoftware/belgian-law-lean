@@ -156,13 +156,20 @@ def compared_publications(path):
 
 
 def read_signed_evidence(path):
+    from tools.sources.article_evidence import signed_article_labels
+
     evidence = {}
     if path.is_file():
         for row in json.loads(path.read_text(encoding="utf-8")):
             number, articles = row["identifier"], tuple(row["articles"])
+            catalog_date = row.get("catalog_date")
             if (not re.fullmatch(IDENTIFIER, number) or number in evidence
-                    or not re.fullmatch(r"[a-f0-9]{64}", row["sha256"]) or not articles
-                    or (articles != ("unique",) and articles != tuple(map(str, range(1, len(articles) + 1))))):
+                    or not re.fullmatch(r"[a-f0-9]{64}", row["sha256"])
+                    or not signed_article_labels(articles, extract=row.get("extract") is True)
+                    or catalog_date is not None and (catalog_date == row["date"]
+                                                     or row["date"] > row["published"]
+                                                     or any(date.fromisoformat(day).isoformat() != day
+                                                            for day in (catalog_date, row["date"], row["published"])))):
                 raise ValueError(f"{path}: invalid signed article evidence for {number}")
             evidence[number] = row
     return evidence
@@ -173,6 +180,19 @@ def verify_signed_locator(publication, evidence):
             (publication.numac, publication.date, publication.published, publication.url) !=
             (evidence["identifier"], evidence["date"], evidence["published"], evidence["url"])):
         raise ValueError(f"{publication.url}: inconsistent signed publication locator")
+
+
+def supplemental_publications(comparison, evidence):
+    for row in compared_publications(comparison):
+        publication = row.publication
+        if row.status == "date-conflict" and publication.language == "fr":
+            signed = evidence.get(publication.numac, {})
+            if signed.get("catalog_date") == publication.date:
+                publication = replace(publication, date=signed["date"])
+                verify_signed_locator(publication, signed)
+                row = Comparison(publication, row.category, "new-order")
+        if row.status in {"new-order", "new-undated"}:
+            yield row
 
 
 def verified_signed_copy(publication, evidence, raw):
@@ -187,12 +207,18 @@ def verified_signed_copy(publication, evidence, raw):
     adopted = re.findall(r'"legislationDate"\s*:\s*"([^"]+)"', page)
     published = re.findall(r'"datePublished"\s*:\s*"([^"]+)"', page)
     title = re.search(r'<h1 class="doc_title">(.*?)</h1>', page, re.S)
-    if (canonical != [publication.url] or adopted != [publication.date] or published != [publication.published]
+    catalog_date = evidence.get("catalog_date", publication.date)
+    if (canonical != [publication.url] or adopted != [catalog_date] or published != [publication.published]
             or not title or folded(plain(title[1])) != folded(publication.title)):
         raise ValueError(f"{publication.url}: signed publication identity differs")
-    signed = etaamb_signed_act(publication.numac, page)
+    extract = evidence.get("extract") is True
+    if extract and not re.search(r"[.\s–—-]extrait\.?$", folded(plain(title[1]))):
+        raise ValueError(f"{publication.url}: the publication title does not identify a signed extract")
+    signed = etaamb_signed_act(publication.numac, page, extract=extract)
     if signed is None or signed.headings != tuple(evidence["articles"]) or not signed.body:
         raise ValueError(f"{publication.url}: signed text does not confirm the reviewed article headings")
+    if catalog_date != publication.date and signed.date != publication.date:
+        raise ValueError(f"{publication.url}: signature date does not confirm the corrected adoption date")
     return signed
 
 
@@ -234,9 +260,9 @@ def generate_lean(comparison, output, *, historical_evidence=WALLEX_ARTICLE_EVID
     archived = read_article_evidence(historical_evidence) if historical_evidence.is_file() else {}
     signed = read_signed_evidence(signed_evidence)
     wallex_articles = signed_articles = 0
-    for row in compared_publications(comparison):
+    for row in supplemental_publications(comparison, signed):
         publication = row.publication
-        if row.status not in {"new-order", "new-undated"} or publication.language != "fr":
+        if publication.language != "fr":
             continue
         kind = row.category if row.status == "new-order" else "Gazette publication"
         entry = Entry(publication.numac, publication.date, kind, publication.authority)

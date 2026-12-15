@@ -3,6 +3,24 @@ import BeLaw.Basic
 namespace BeLaw.Etaamb.D
 open BeLaw
 
+def d2021043057 : Doc := ⟨2021043057, 2021043057, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2021043069 : Doc := ⟨2021043069, 2021043069, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2021043074 : Doc := ⟨2021043074, 2021043074, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2021043075 : Doc := ⟨2021043075, 2021043075, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2021043076 : Doc := ⟨2021043076, 2021043076, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
+def d2021043077 : Doc := ⟨2021043077, 2021043077, "Gazette publication", "", false, false, false,
+  .leaf⟩
+
 def d2021043090 : Doc := ⟨2021043090, 2021043090, "Royal decree", "2021-10-25", true, false, false,
   .leaf⟩
 
@@ -1483,24 +1501,6 @@ def d2021204411 : Doc := ⟨2021204411, 2021204411, "Royal decree", "2021-09-12"
   .leaf⟩
 
 def d2021204414 : Doc := ⟨2021204414, 2021204414, "Royal decree", "2021-10-05", true, false, false,
-  .leaf⟩
-
-def d2021204415 : Doc := ⟨2021204415, 2021204415, "Federal ministerial decree", "2021-09-13", true, false, false,
-  .leaf⟩
-
-def d2021204417 : Doc := ⟨2021204417, 2021204417, "German-speaking Community government order", "2021-05-27", false, true, false,
-  .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf)⟩
-
-def d2021204448 : Doc := ⟨2021204448, 2021204448, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2021204450 : Doc := ⟨2021204450, 2021204450, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2021204451 : Doc := ⟨2021204451, 2021204451, "Gazette publication", "", false, false, false,
-  .leaf⟩
-
-def d2021204453 : Doc := ⟨2021204453, 2021204453, "Gazette publication", "", false, false, false,
   .leaf⟩
 
 end BeLaw.Etaamb.D
