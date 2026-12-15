@@ -19,6 +19,10 @@ class Archive(unittest.TestCase):
             ("Order", "Royal decree", "Royal decree"),
             ("Order", "Ministerial order, issuer unclassified", "Ministerial order, issuer unclassified"),
             ("Ministerial order, issuer unclassified", "Federal ministerial decree", "Federal ministerial decree"),
+            ("Ministerial order, issuer unclassified", "Brussels ministerial order", "Brussels ministerial order"),
+            ("Ministerial order, issuer unclassified", "Brussels government order", "Ministerial order, issuer unclassified"),
+            ("Federal ministerial decree", "Brussels ministerial order", "Federal ministerial decree"),
+            ("Wallonia ministerial order", "Brussels ministerial order", "Wallonia ministerial order"),
             ("Wallonia order", "Wallonia government order", "Wallonia government order"),
             ("Wallonia order", "Brussels government order", "Wallonia order"),
             ("Brussels government order", "Wallonia government order", "Brussels government order"),
@@ -99,6 +103,23 @@ title-fr: "Arrêté ministériel fixant les critères (1)"
             "critères (1)", "critères. - Erratum")).kind, "Ministerial order, issuer unclassified")
         self.assertEqual(iterata.parse_markdown(identifier, archive_record.replace(
             "Santé Publique et Famille", "Région wallonne")).kind, "Wallonia ministerial order")
+
+        for adoption, expected in (
+                ("1984-06-24", "Ministerial order, issuer unclassified"),
+                ("1984-06-25", "Federal ministerial decree"),
+                ("1994-09-18", "Federal ministerial decree"),
+                ("1994-09-19", "Ministerial order, issuer unclassified")):
+            with self.subTest(adoption=adoption):
+                order = (archive_record.replace("1987/02/04", adoption.replace("-", "/"))
+                         .replace("1987-02-04", adoption)
+                         .replace("Santé Publique et Famille", "Intérieur - Fonction publique"))
+                self.assertEqual(iterata.parse_markdown(identifier, order).kind, expected)
+
+        foreign_affairs = archive_record.replace(
+            "Santé Publique et Famille", "Affaires étrangères - Commerce extérieur - Coopération au Développement")
+        self.assertEqual(iterata.parse_markdown(identifier, foreign_affairs).kind, "Federal ministerial decree")
+        self.assertEqual(iterata.parse_markdown(identifier, foreign_affairs.replace(
+            "1987/02/04", "1999/02/04")).kind, "Ministerial order, issuer unclassified")
 
     def test_pre_reform_ministerial_order_requires_original_dated_eli(self):
         identifier = "1969122001"

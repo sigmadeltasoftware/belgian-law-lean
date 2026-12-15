@@ -1299,31 +1299,31 @@ def d1990014343 : Doc := ⟨1990014343, 1990014343, "Royal decree", "1990-12-14"
 def d1990014834 : Doc := ⟨1990014834, 1990014834, "Federal ministerial decree", "1990-07-30", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d1990015017 : Doc := ⟨1990015017, 1990015017, "Ministerial order, issuer unclassified", "1990-01-02", false, false, false,
+def d1990015017 : Doc := ⟨1990015017, 1990015017, "Federal ministerial decree", "1990-01-02", true, false, false,
   .leaf⟩
 
-def d1990015018 : Doc := ⟨1990015018, 1990015018, "Ministerial order, issuer unclassified", "1990-01-02", false, false, false,
+def d1990015018 : Doc := ⟨1990015018, 1990015018, "Federal ministerial decree", "1990-01-02", true, false, false,
   .leaf⟩
 
-def d1990015019 : Doc := ⟨1990015019, 1990015019, "Ministerial order, issuer unclassified", "1990-01-02", false, false, false,
+def d1990015019 : Doc := ⟨1990015019, 1990015019, "Federal ministerial decree", "1990-01-02", true, false, false,
   .leaf⟩
 
-def d1990015020 : Doc := ⟨1990015020, 1990015020, "Ministerial order, issuer unclassified", "1990-01-02", false, false, false,
+def d1990015020 : Doc := ⟨1990015020, 1990015020, "Federal ministerial decree", "1990-01-02", true, false, false,
   .leaf⟩
 
-def d1990015021 : Doc := ⟨1990015021, 1990015021, "Ministerial order, issuer unclassified", "1990-01-11", false, false, false,
+def d1990015021 : Doc := ⟨1990015021, 1990015021, "Federal ministerial decree", "1990-01-11", true, false, false,
   .leaf⟩
 
-def d1990015022 : Doc := ⟨1990015022, 1990015022, "Ministerial order, issuer unclassified", "1990-01-11", false, false, false,
+def d1990015022 : Doc := ⟨1990015022, 1990015022, "Federal ministerial decree", "1990-01-11", true, false, false,
   .leaf⟩
 
-def d1990015023 : Doc := ⟨1990015023, 1990015023, "Ministerial order, issuer unclassified", "1990-01-11", false, false, false,
+def d1990015023 : Doc := ⟨1990015023, 1990015023, "Federal ministerial decree", "1990-01-11", true, false, false,
   .leaf⟩
 
-def d1990015024 : Doc := ⟨1990015024, 1990015024, "Ministerial order, issuer unclassified", "1990-01-22", false, false, false,
+def d1990015024 : Doc := ⟨1990015024, 1990015024, "Federal ministerial decree", "1990-01-22", true, false, false,
   .leaf⟩
 
-def d1990015025 : Doc := ⟨1990015025, 1990015025, "Ministerial order, issuer unclassified", "1990-01-22", false, false, false,
+def d1990015025 : Doc := ⟨1990015025, 1990015025, "Federal ministerial decree", "1990-01-22", true, false, false,
   .leaf⟩
 
 def d1990015026 : Doc := ⟨1990015026, 1990015026, "Law", "1986-08-08", false, false, false,

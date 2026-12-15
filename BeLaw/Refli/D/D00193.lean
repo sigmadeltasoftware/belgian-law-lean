@@ -162,7 +162,7 @@ def d1994071352 : Doc := ⟨1994071352, 1994071352, "French Community government
 def d1994071353 : Doc := ⟨1994071353, 1994071353, "French Community government order", "1994-07-13", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d1994071450 : Doc := ⟨1994071450, 1994071450, "Ministerial order, issuer unclassified", "1994-07-14", false, true, false,
+def d1994071450 : Doc := ⟨1994071450, 1994071450, "Federal ministerial decree", "1994-07-14", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
 
 def d1994071453 : Doc := ⟨1994071453, 1994071453, "Flanders order", "1994-07-14", false, true, false,

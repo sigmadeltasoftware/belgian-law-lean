@@ -426,7 +426,7 @@ def d1990021026 : Doc := ⟨1990021026, 1990021026, "Royal decree", "1990-01-23"
 def d1990021027 : Doc := ⟨1990021027, 1990021027, "Federal ministerial decree", "1990-01-24", true, false, false,
   .leaf⟩
 
-def d1990021028 : Doc := ⟨1990021028, 1990021028, "Ministerial order, issuer unclassified", "1990-01-24", false, false, false,
+def d1990021028 : Doc := ⟨1990021028, 1990021028, "Federal ministerial decree", "1990-01-24", true, false, false,
   .leaf⟩
 
 def d1990021030 : Doc := ⟨1990021030, 1990021030, "Royal decree", "1990-01-30", true, false, false,

@@ -20,10 +20,12 @@ ORDER_REFINEMENTS = {
 }
 FEDERAL_GAZETTE_TYPES = {"arrete royal": "Royal decree", "arrete ministeriel": "Federal ministerial decree"}
 HISTORICAL_MINISTRY_PERIODS = {
+    "affaires etrangeres - commerce exterieur - cooperation au developpement": ("1971-04-14", "1998-07-16"),
     "agriculture": ("1884-06-16", "1994-12-31"),
     "classes moyennes - agriculture": ("1995-01-01", "2001-12-31"),
     "communications": ("1939-04-16", "1990-06-30"),
     "communications - postes, telegraphes et telephones": ("1939-04-16", "1990-06-30"),
+    "interieur - fonction publique": ("1984-06-25", "1994-09-18"),
     "travaux publics": ("1884-06-16", "1990-06-30"),
     "prevoyance sociale": ("1959-01-27", "1995-09-30"),
     "sante publique et famille": ("1950-06-08", "1987-02-04"),
@@ -185,6 +187,8 @@ def merge_archive(catalog, path, revision, snapshot_date):
                 refinements = (f"{regional[1]} order",)
                 if record.kind.endswith(" government order"):
                     refinements += (f"{regional[1]} gazette publication",)
+                else:
+                    refinements += ("Ministerial order, issuer unclassified",)
             record = replace(previous, date=record.date or previous.date, dossier=record.dossier or previous.dossier,
                              articles=record.articles or previous.articles,
                              kind=record.kind if previous.kind in refinements else previous.kind)

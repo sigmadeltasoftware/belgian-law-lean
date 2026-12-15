@@ -201,7 +201,7 @@ def d2026001477 : Doc := ⟨2026001477, 2026001477, "Royal decree", "2026-02-14"
 def d2026001478 : Doc := ⟨2026001478, 2026001478, "Royal decree", "2026-02-14", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2026001479 : Doc := ⟨2026001479, 2026001479, "Ministerial order, issuer unclassified", "2026-02-19", false, true, false,
+def d2026001479 : Doc := ⟨2026001479, 2026001479, "Brussels ministerial order", "2026-02-19", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d2026001481 : Doc := ⟨2026001481, 2026001481, "Flanders government order", "2026-02-13", false, true, false,

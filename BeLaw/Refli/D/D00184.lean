@@ -216,7 +216,7 @@ def d1993015050 : Doc := ⟨1993015050, 1993015050, "Royal decree", "1993-03-08"
 def d1993015055 : Doc := ⟨1993015055, 1993015055, "Royal decree", "1993-03-08", true, false, false,
   .leaf⟩
 
-def d1993015056 : Doc := ⟨1993015056, 1993015056, "Ministerial order, issuer unclassified", "1993-02-15", false, false, false,
+def d1993015056 : Doc := ⟨1993015056, 1993015056, "Federal ministerial decree", "1993-02-15", true, false, false,
   .leaf⟩
 
 def d1993015060 : Doc := ⟨1993015060, 1993015060, "Royal decree", "1993-03-23", true, true, false,
@@ -279,7 +279,7 @@ def d1993015142 : Doc := ⟨1993015142, 1993015142, "Federal ministerial decree"
 def d1993015145 : Doc := ⟨1993015145, 1993015145, "Federal ministerial decree", "1993-08-30", true, false, false,
   .leaf⟩
 
-def d1993015146 : Doc := ⟨1993015146, 1993015146, "Ministerial order, issuer unclassified", "1993-08-30", false, false, false,
+def d1993015146 : Doc := ⟨1993015146, 1993015146, "Federal ministerial decree", "1993-08-30", true, false, false,
   .leaf⟩
 
 def d1993015147 : Doc := ⟨1993015147, 1993015147, "Royal decree", "1993-02-02", true, false, false,
@@ -294,10 +294,10 @@ def d1993015149 : Doc := ⟨1993015149, 1993015149, "Royal decree", "1993-02-02"
 def d1993015150 : Doc := ⟨1993015150, 1993015150, "Royal decree", "1993-02-02", true, false, false,
   .leaf⟩
 
-def d1993015152 : Doc := ⟨1993015152, 1993015152, "Ministerial order, issuer unclassified", "1993-08-02", false, false, false,
+def d1993015152 : Doc := ⟨1993015152, 1993015152, "Federal ministerial decree", "1993-08-02", true, false, false,
   .leaf⟩
 
-def d1993015157 : Doc := ⟨1993015157, 1993015157, "Ministerial order, issuer unclassified", "1993-09-06", false, false, false,
+def d1993015157 : Doc := ⟨1993015157, 1993015157, "Federal ministerial decree", "1993-09-06", true, false, false,
   .leaf⟩
 
 def d1993015168 : Doc := ⟨1993015168, 1993015168, "Law", "1993-02-17", false, false, false,

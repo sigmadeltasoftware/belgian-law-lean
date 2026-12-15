@@ -686,7 +686,7 @@ def d1990000645 : Doc := ⟨1990000645, 1990000645, "Royal decree", "1989-11-17"
 def d1990000646 : Doc := ⟨1990000646, 1990000646, "Royal decree", "1989-07-27", true, false, false,
   .leaf⟩
 
-def d1990000653 : Doc := ⟨1990000653, 1990000653, "Ministerial order, issuer unclassified", "1990-01-31", false, false, false,
+def d1990000653 : Doc := ⟨1990000653, 1990000653, "Federal ministerial decree", "1990-01-31", true, false, false,
   .leaf⟩
 
 def d1990000656 : Doc := ⟨1990000656, 1990000656, "Federal ministerial decree", "1989-12-04", true, false, false,

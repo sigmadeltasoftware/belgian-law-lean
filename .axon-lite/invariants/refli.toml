@@ -114,6 +114,15 @@ timeout_secs = 30
 mutation = "Replace a specific classification with an archive classification from a different jurisdiction."
 patch = { file = "tools/sources/iterata.py", symbol = "merge_archive", find = "kind=record.kind if previous.kind in refinements else previous.kind", replace = "kind=record.kind" }
 
+[[declarations.proofs]]
+id = "proof:refli:archive-regional-ministerial-order"
+test = "tests.test_iterata.Archive.test_verified_order_type_refines_only_generic_classification"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Keep a ministerial order unclassified even when the archive identifies its regional issuer."
+patch = { file = "tools/sources/iterata.py", symbol = "merge_archive", find = 'refinements += ("Ministerial order, issuer unclassified",)', replace = "refinements += ()" }
+
 [[declarations]]
 id = "inv:refli:archive-federal-gazette-order"
 rule = "A generic Gazette publication is a federal order only when the dated Gazette link, legislative section, type, title and issuer support the classification. A correction, addendum or translation retains its publication classification."

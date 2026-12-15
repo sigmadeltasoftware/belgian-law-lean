@@ -391,7 +391,7 @@ publication, since citations to distinct acts may share a publication.
 | Scope | Public observation | Frozen Lex Iterata catalog |
 |---|---|---:|
 | Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 119,971 classified as royal decrees |
-| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 28,883 federal and 4,507 with issuer unclassified |
+| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 29,449 federal and 3,925 with issuer unclassified |
 | Walloon orders | Justel displayed 8,026 alongside `Besluit Waalse Gewest` | 8,660 classified as Walloon government orders |
 | Brussels orders | Justel displayed 5,453 alongside `Besluit (Brussel)` | 4,087 classified as Brussels government orders |
 | German-speaking Community | DGLex listed 966 records under `DG - Erlasse` and 626 under `DG - Dekrete`. The corresponding Justel lists ended at pages 59 and 37. | 1,931 classified as government orders and 1,094 as decrees |
@@ -467,6 +467,17 @@ match a single archived publication. It identifies 157 as federal
 ministerial decrees and `1980010711` as a French Community ministerial order.
 [Ministerial issuer evidence](../results/coverage/refli-ministerial-jurisdiction-evidence.csv.gz) ·
 [French Community order in Chrono](http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=70022&lang=fr)
+
+Another 582 archived ministerial orders now have verified issuers. The
+Council of State’s Chrono catalogue identifies 465 federal decrees by their
+full title, adoption date, Gazette edition and printed page. The dated
+captions of the Interior and Public Service ministry and the Foreign Affairs,
+Foreign Trade and Development Cooperation ministry identify 101 federal
+decrees. The archived Gazette records identify 16 Brussels ministerial orders
+by publication number, adoption date and the named regional authority.
+[Ministerial issuer evidence](../results/coverage/refli-ministerial-jurisdiction-evidence.csv.gz) ·
+[Parliamentary record of Interior and Public Service](https://www.lachambre.be/doc/flwb/pdf/digidoc/DPS/K2032/K20323626/K20323626.pdf#page=3) ·
+[Senate history of Development Cooperation](https://www.senate.be/www/?MIcolObj=pdf&MInamObj=pdfid&MItabObj=pdf&MItypeObj=application%2Fpdf&MIvalObj=16780652#page=4)
 
 The four Justel figures appeared on result forms that also displayed the
 10,000-result cap. The Justel ministerial category spans authorities.
@@ -642,12 +653,13 @@ summaries of their signed provisions.
 [German-speaking Community study grants](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/08/20/129360.pdf#page=1) ·
 [German-speaking Community budget decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/04/26/18952.pdf#page=1)
 
-The historical inventory compares 13,117 entries from 116 available Chrono
-adoption months before 1994. The archive matches 9,370 entries by title,
+The historical inventory compares 15,334 entries from 132 available Chrono
+adoption months before 1994. The archive matches 11,080 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
-NUMAC and date for another 85. There are 2,865 entries with an archive locator
-and no confirmed title match. Another 446 have no archive locator match and
-221 lack an adoption date, published edition or printed page in the catalogue.
+NUMAC and date for another 85. There are 3,197 entries with an archive locator
+and no confirmed title match. Another 563 have no archive locator match and
+275 lack an adoption date, published edition or printed page in the catalogue.
+The 16 added months account for 2,217 entries and 117 of the unmatched locators.
 Original scans identify three additional records already in the archive,
 including the royal decree of 29 July 1988 on collective agreement 19bis.
 The original bovine tuberculosis decree and its erratum verify the

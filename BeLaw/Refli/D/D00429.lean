@@ -1315,7 +1315,7 @@ def d2024009030 : Doc := ⟨2024009030, 2024009030, "Federal ministerial decree"
 def d2024009032 : Doc := ⟨2024009032, 2024009032, "Royal decree", "2024-09-29", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
-def d2024009034 : Doc := ⟨2024009034, 2024009034, "Ministerial order, issuer unclassified", "2024-06-13", false, true, false,
+def d2024009034 : Doc := ⟨2024009034, 2024009034, "Brussels ministerial order", "2024-06-13", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d2024009038 : Doc := ⟨2024009038, 2024009038, "French Community government order", "2024-09-20", false, true, false,

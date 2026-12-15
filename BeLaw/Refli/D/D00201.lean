@@ -633,7 +633,7 @@ def d1996015169 : Doc := ⟨1996015169, 1996015169, "Royal decree", "1996-11-10"
 def d1996015170 : Doc := ⟨1996015170, 1996015170, "Royal decree", "1995-10-12", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d1996015185 : Doc := ⟨1996015185, 1996015185, "Ministerial order, issuer unclassified", "1995-10-13", false, true, false,
+def d1996015185 : Doc := ⟨1996015185, 1996015185, "Federal ministerial decree", "1995-10-13", true, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1996015186 : Doc := ⟨1996015186, 1996015186, "Royal decree", "1995-11-20", true, true, false,

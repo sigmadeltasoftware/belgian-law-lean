@@ -1407,7 +1407,7 @@ def d1992121850 : Doc := ⟨1992121850, 1992121850, "French Community government
 def d1992121851 : Doc := ⟨1992121851, 1992121851, "Flanders ministerial order", "1992-12-18", false, false, false,
   .leaf⟩
 
-def d1992122850 : Doc := ⟨1992122850, 1992122850, "Ministerial order, issuer unclassified", "1992-12-28", false, false, false,
+def d1992122850 : Doc := ⟨1992122850, 1992122850, "Federal ministerial decree", "1992-12-28", true, false, false,
   .leaf⟩
 
 def d1992122951 : Doc := ⟨1992122951, 1992122951, "French Community government order", "1992-12-29", false, true, false,
