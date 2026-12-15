@@ -3,6 +3,12 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d1976122018 : Doc := ⟨1976122018, 1976122018, "German-speaking Community order", "1976-12-20", false, true, false,
+  .node .leaf ⟨"article", "unique", 1, 0, true, [], 0⟩ .leaf⟩
+
+def d1981000575 : Doc := ⟨1981000575, 1981000575, "German-speaking Community order", "1976-12-20", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
+
 def d1990020251 : Doc := ⟨1990020251, 1990020251, "Gazette notice", "1990-02-02", false, false, false,
   .leaf⟩
 

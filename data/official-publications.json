@@ -14711,5 +14711,49 @@
     "catalog_sha256": "b19eefcce98970e0aac451aa7f75990f890d917cf4a86f1caef873a980dd4731",
     "gazette_sha256": "1136dd20113694a2bf28079d624c0f40b3a6241a73c404cd5d440a3b812f2774",
     "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/16/12863.pdf#page=1"
+  },
+  {
+    "identifier": "1981000575",
+    "date": "1976-12-20",
+    "kind": "German-speaking Community order",
+    "authority": "Rat der deutschen Kulturgemeinschaft",
+    "title": "Erlass des Rates der deutschen Kulturgemeinschaft zur Abänderung des Erlasses vom 21. Juni 1976 betreffend die Festlegung des Stellenplans und die Besoldung des Personals",
+    "language": "de",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "body": "Artikel 1. Der Erlass fügt Artikel 1bis in den Erlass vom 21. Juni 1976 ein. Der neue Artikel legt drei Stellen für den Ausschuss für die offizielle deutsche Übersetzung der Gesetze und Erlasse fest.\nArtikel 2. Der Verweis in Artikel 2 des geänderten Erlasses wird um Artikel 1bis ergänzt.\nArtikel 3. Der Verweis in Artikel 3 des geänderten Erlasses wird um Artikel 1bis ergänzt.\nArtikel 4. Der Verweis in Artikel 4 § 1 des geänderten Erlasses wird um Artikel 1bis ergänzt.\nArtikel 5. Die Angabe zum Personal in Artikel 5 des geänderten Erlasses wird auf das in Artikel 1 genannte Personal präzisiert.",
+    "summary": true,
+    "gazette_date": "1981-04-16",
+    "gazette_page": 4730,
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=36962&lang=fr",
+    "catalog_sha256": "bdd3d0e181915c1d4a6f97f6ee9e0175c9880df69e67f6193e72e72070c873d0",
+    "gazette_source": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1981/04/16/36962.pdf#page=5",
+    "gazette_sha256": "a56e7041c95777e2110c2f0d2fb9a67247068569f903f5d982cb1162f32160a3",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=1981-04-16&numac=1981000575"
+  },
+  {
+    "identifier": "1976122018",
+    "date": "1976-12-20",
+    "kind": "German-speaking Community order",
+    "authority": "Rat der deutschen Kulturgemeinschaft",
+    "title": "Erlass des Rates der deutschen Kulturgemeinschaft zur Ausführung von Artikel 69 Absatz 4 des Gesetzes vom 10. Juli 1973 über den Rat der deutschen Kulturgemeinschaft",
+    "language": "de",
+    "articles": [
+      "unique"
+    ],
+    "body": "Einziger Artikel. Für die Gewährung von Subventionen, Preisen und Stipendien nach Artikel 31 Absatz 2 des Gesetzes vom 10. Juli 1973 ist ein Gutachten des Präsidiums des Rates erforderlich. Ausnahmen gelten für die Ausführung von Grundbestimmungen oder eines Haushaltsartikels mit namentlich genanntem Empfänger sowie für Beträge unter 50 000 Franken.",
+    "summary": true,
+    "gazette_date": "1977-06-03",
+    "gazette_page": 7477,
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=36964&lang=fr",
+    "catalog_sha256": "53f8f6cc31cfe0bbca31171ab67734aad387231abd7864a7251a3dbc7059f04d",
+    "gazette_source": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/06/03/36964.pdf#page=1",
+    "gazette_sha256": "277a3d3985ef94fb8c56c84e0d988e81d9160855f3154aad82d912ef49722af7",
+    "url": "https://www.ejustice.just.fgov.be/cgi/api2.pl?lg=fr&pd=1977-06-03&numac=1976122018"
   }
 ]

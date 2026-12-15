@@ -677,6 +677,25 @@ mutation = "Allow article headings from a catalogue page that does not contain t
 patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'not labels and not body and re.fullmatch(CHRONO_RECORD', replace = 'True and not body and re.fullmatch(CHRONO_RECORD' }
 
 [[declarations]]
+id = "inv:refli:chrono-single-article"
+rule = "A signed Chrono scan records a sole article under the unique label only when the text contains exactly one sole-article heading and no numbered headings."
+why = "A sole article is a real provision with its own heading in the Gazette."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_official_publications"
+
+[[declarations.proofs]]
+id = "proof:refli:chrono-single-article"
+test = "tests.test_refli.Coverage.test_chrono_scan_preserves_a_verified_numac_and_unnumbered_text"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore sole-article headings in verified Chrono scans."
+patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'if chrono_scan and (single_articles := GAZETTE_SINGLE_ARTICLE.findall(body)):', replace = 'if False:' }
+
+[[declarations]]
 id = "inv:refli:chrono-original-publication"
 rule = "A signed act without a verified NUMAC retains the same refLex identifier in the catalogue and its original Gazette PDF, and resolves in search by that identifier."
 why = "Older signed acts can be absent from indexed Gazette identifiers even when the Council of State preserves the original publication."

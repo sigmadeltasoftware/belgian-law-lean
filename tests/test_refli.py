@@ -371,6 +371,22 @@ class Coverage(unittest.TestCase):
             unnumbered_entry = next(refli.read_official_publications(path)).entry
             self.assertEqual(unnumbered_entry.articles, ())
             self.assertTrue(unnumbered_entry.document().federal)
+            sole = row | {"kind": "German-speaking Community order", "language": "de",
+                          "articles": ["unique"], "body": "Einziger Artikel. Der Rat genehmigt die Beihilfe."}
+            path.write_text(json.dumps([sole]))
+            try:
+                record, = refli.read_official_publications(path)
+            except ValueError as error:
+                self.fail(f"The verified sole article was rejected: {error}")
+            self.assertEqual(tuple(n.label for n in record.entry.document().nodes), ("unique",))
+            result, = official_documents(path)
+            self.assertEqual((result.language, result.body), ("de", sole["body"]))
+            for text in (sole["body"] + "\nArtikel 2. Neuer Absatz.",
+                         sole["body"] + "\n" + sole["body"],
+                         "Innerhalb des Textes steht: " + sole["body"]):
+                path.write_text(json.dumps([sole | {"body": text}]))
+                with self.assertRaisesRegex(ValueError, "publication identity"):
+                    list(refli.read_official_publications(path))
             for change in ({"catalog_source": row["catalog_source"].replace("16531", "16532")},
                            {"url": row["url"].replace("1993-07-02", "1993-07-03")},
                            {"gazette_page": 0}, {"articles": []}, {"gazette_sha256": "bad-digest"},

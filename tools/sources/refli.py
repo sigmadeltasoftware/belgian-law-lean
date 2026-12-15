@@ -38,6 +38,7 @@ CHRONO_DATED_EVIDENCE = CHRONO_PDF + r"e?\.pdf(?:#page=[1-9][0-9]*)?"
 GAZETTE_SCAN = (r"https://www\.ejustice\.just\.fgov\.be/mopdf/"
                 r"([0-9]{4})/([0-9]{2})/([0-9]{2})_[1-9][0-9]*\.pdf#page=[1-9][0-9]*")
 GAZETTE_HEADING = re.compile(r"^(?:Article|Artikel|Art\.)\s+([1-9][0-9]*(?:er)?)\.\s+", re.M)
+GAZETTE_SINGLE_ARTICLE = re.compile(r"^(?:Article unique|Einziger Artikel|Enig artikel)\.[ \t]+\S", re.M | re.I)
 CATEGORIES = {"constitution": "constitution", "order": "arrete", "decree": "decret", "law": "loi", "ordinance": "ordonnance"}
 IDENTIFIER = r"[0-9]{4}[0-9A-Z]{6}"
 CODED_ID = 10**17
@@ -228,6 +229,9 @@ def read_official_publications(path: Path):
                                 or "catalog_source" in row or "catalog_sha256" in row)
             headings = tuple(norm_label(label) for label in GAZETTE_HEADING.findall(body))
             consecutive = tuple(map(str, range(1, len(headings) + 1)))
+            if chrono_scan and (single_articles := GAZETTE_SINGLE_ARTICLE.findall(body)):
+                headings += ("unique",) * len(single_articles)
+                consecutive = ("unique",)
             invalid_source = (invalid_scan
                               or not re.fullmatch(r"[a-f0-9]{64}", row.get("gazette_sha256", ""))
                               or (not headings and not (chrono_scan and summary and body.strip()))

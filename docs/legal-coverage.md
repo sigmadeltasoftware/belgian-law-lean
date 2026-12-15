@@ -657,9 +657,9 @@ The historical inventory compares 15,334 entries from 132 available Chrono
 adoption months before 1994. The archive matches 11,080 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 3,197 entries with an archive locator
-and no confirmed title match. Another 563 have no archive locator match and
+and no confirmed title match. Another 561 have no archive locator match and
 275 lack an adoption date, published edition or printed page in the catalogue.
-The 16 added months account for 2,217 entries and 117 of the unmatched locators.
+The 16 added months account for 2,217 entries and 115 of the unmatched locators.
 Original scans identify three additional records already in the archive,
 including the royal decree of 29 July 1988 on collective agreement 19bis.
 The original bovine tuberculosis decree and its erratum verify the
@@ -704,6 +704,15 @@ closing pages. Its intervening pages still need verification.
 [Lower-secondary order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/16/12861.pdf#page=1) ·
 [Continuation and start of the general education order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/16/12862.pdf#page=2) ·
 [Upper-secondary technical, vocational and arts order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/16/12863.pdf#page=1)
+
+The original Gazette scans also verify two German Cultural Community Council
+orders of 20 December 1976. Order `1981000575` amends the staffing and pay
+framework of June 1976 in five numbered articles. Order `1976122018` sets the
+conditions for consulting the Council’s bureau on grants, prizes and
+scholarships. Lean records its sole article as `unique`. Search returns German
+summaries with links to the signed Gazette pages.
+[Staffing and pay amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1981/04/16/36962.pdf#page=5) ·
+[Grants, prizes and scholarships order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/06/03/36964.pdf#page=1)
 
 The archive already contained the German-speaking Community funding decree
 `1985024614`. The signed September 1985 Gazette original supplies 11 article
