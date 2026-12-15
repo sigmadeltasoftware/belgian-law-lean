@@ -321,8 +321,8 @@ def archive_documents(path, catalog):
         if re.match(r"^(?:avis\b|notice\b|adaptation\b)", title, re.I) or "avis" == document_type.casefold():
             kind = "Gazette notice"
         ecli = ECLI.search(fields.get("ecli") or title)
-        yield SearchDocument("refli", identifier, identifier, publication.dossier, publication.date, kind,
-                             "fr", title, fields["url"], body.strip(), document_type,
+        yield SearchDocument("refli", identifier, identifier, publication.dossier, publication.adoption_date, kind,
+                             "fr", title, publication.signed_source or fields["url"], body.strip(), document_type,
                              ecli[0].upper() if ecli else "")
 
 

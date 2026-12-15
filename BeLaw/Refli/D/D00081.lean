@@ -1449,8 +1449,8 @@ def d1972062602 : Doc := ⟨1972062602, 1972062602, "Royal decree", "1972-06-26"
 def d1972062603 : Doc := ⟨1972062603, 1972062603, "Royal decree", "1972-06-26", true, false, false,
   .leaf⟩
 
-def d1972062604 : Doc := ⟨1972062604, 1972062604, "Royal decree", "1972-06-26", true, false, false,
-  .leaf⟩
+def d1972062604 : Doc := ⟨1972062604, 1972062604, "Royal decree", "1972-06-26", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 def d1972062606 : Doc := ⟨1972062606, 1972062606, "Royal decree", "1972-06-26", true, false, false,
   .leaf⟩

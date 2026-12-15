@@ -135,7 +135,7 @@ def main():
     args = parser.parse_args()
     client = Fetcher(args.cache, min_interval=2, opener=open_session())
     local_dates = {} if args.list_only else {
-        row.identifier: row.date for row in refli.read_catalog(args.catalog).entries
+        row.identifier: row.adoption_date for row in refli.read_catalog(args.catalog).entries
     }
 
     def search(first, last):

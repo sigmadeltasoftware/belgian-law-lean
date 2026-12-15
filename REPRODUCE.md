@@ -111,7 +111,10 @@ The committed input, `data/refli.json.gz`, is an offline snapshot of the French 
 and the [Lex Iterata Markdown archive](https://github.com/hypered/iterata-md). The snapshot
 preserves the publication identifier, act date, category, dossier when verified and article
 headings when supplied. Archive records must agree with their official ELI or Gazette publication
-link. Reviewed dossier corrections are in `data/justel-dossier-corrections.json`.
+link. Reviewed `signed_date` and `signed_source` fields preserve the original Justel dossier and
+supply the adoption date and citation link used in search. The source checksums are recorded under
+`results/coverage/search-inputs.sha256`. Reviewed dossier corrections are in
+`data/justel-dossier-corrections.json`.
 This file also holds identifiers and article headings verified in individual Justel browser lookups
 for publications outside the archive.
 The article evidence manifest records source URLs and checksums for reviewed

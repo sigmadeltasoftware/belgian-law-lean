@@ -103,6 +103,12 @@ class Entry:
     authority: str
     dossier: str = ""
     articles: tuple = ()
+    signed_date: str = ""
+    signed_source: str = ""
+
+    @property
+    def adoption_date(self) -> str:
+        return self.signed_date or self.date
 
     @property
     def sid(self) -> int:
@@ -115,7 +121,7 @@ class Entry:
                       for i, label in enumerate(self.articles + history, 1))
         federal = self.kind in ("Royal decree", "Federal ministerial decree") or self.authority == "Autorité fédérale"
         return Document("refli", self.sid, int(self.identifier) if self.identifier.isdigit() else 0,
-                        self.kind, "", self.date, federal, bool(nodes), False, nodes)
+                        self.kind, "", self.adoption_date, federal, bool(nodes), False, nodes)
 
 
 @dataclass(frozen=True)
@@ -538,6 +544,21 @@ def read_catalog(path: Path) -> Catalog:
             raise ValueError(f"{path}: invalid identity for {entry.identifier}")
         if entry.dossier and (not DOSSIER.fullmatch(entry.dossier) or entry.dossier.split("/")[0] != entry.date):
             raise ValueError(f"{path}: invalid dossier for {entry.identifier}")
+        if entry.signed_date or entry.signed_source:
+            if scan := re.fullmatch(GAZETTE_SCAN, entry.signed_source):
+                published = "-".join(scan.groups())
+            elif re.fullmatch(CHRONO_SCAN, entry.signed_source):
+                published = "-".join(urlsplit(entry.signed_source).path.split("/")[-4:-1])
+            else:
+                published = ""
+            try:
+                if (date.fromisoformat(entry.signed_date).isoformat() == entry.signed_date
+                        and date.fromisoformat(published).isoformat() == published
+                        and entry.signed_date <= published):
+                    continue
+            except ValueError:
+                pass
+            raise ValueError(f"{path}: invalid signed adoption evidence for {entry.identifier}")
     if not entries or len(entries) != len({entry.sid for entry in entries}):
         raise ValueError(f"{path}: empty catalog or duplicate identifier")
     return Catalog(data["date"], tuple(data["indexes"]), entries, data.get("archive"))

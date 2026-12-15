@@ -1,11 +1,16 @@
+from contextlib import closing
+from dataclasses import replace
+from datetime import date
 from pathlib import Path
+import sqlite3
 import tempfile
 import unittest
 from unittest.mock import patch
 
+from tools.search import build_index, search
 from tools.search_sources import archive_documents
 from tools.sources import iterata
-from tools.sources.refli import Catalog, Entry
+from tools.sources.refli import Catalog, Entry, read_catalog, write_catalog
 
 
 class Archive(unittest.TestCase):
@@ -180,6 +185,45 @@ section: Lois, décrets, ordonnances et règlements
                 found, = archive_documents(archive, catalog)
                 self.assertEqual((found.numac, found.kind, found.document_type),
                                  (identifier, "Legislation", "Federal ministerial decree"))
+
+    def test_signed_date_preserves_archived_dossier_and_filters_on_adoption(self):
+        identifier = "1980013100"
+        text = """---
+url: https://www.ejustice.just.fgov.be/eli/arrete/1980/04/16/1980013100/justel
+number: 1980013100
+date: 1980-04-16
+publication: 1980-04-16
+case: 1980-04-16/01
+source: Santé Publique et Famille
+title-fr: "Arrêté ministériel fixant le barème des crèches"
+---
+"""
+        original = iterata.parse_markdown(identifier, text)
+        verified = replace(original, kind="Flanders ministerial order", signed_date="1980-01-31",
+                           signed_source="http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1980/04/16/70139.pdf#page=1")
+        with tempfile.TemporaryDirectory() as work:
+            archive, snapshot, index = (Path(work) / path for path in ("archive.tar.gz", "refli.json.gz", "search.sqlite"))
+            archive.write_bytes(b"fixture")
+            catalog = Catalog("2026-12-15", (), (verified,))
+            for bad in (replace(verified, signed_source=""), replace(verified, signed_date="1980-04-17"),
+                        replace(verified, signed_source=verified.signed_source.replace("/04/16/", "/04/31/"))):
+                write_catalog(replace(catalog, entries=(bad,)), snapshot)
+                with self.assertRaisesRegex(ValueError, "invalid signed adoption evidence"):
+                    read_catalog(snapshot)
+            write_catalog(catalog, snapshot)
+            with patch.object(iterata, "archive_markdown", return_value=[(identifier, text)]):
+                merged = iterata.merge_archive(read_catalog(snapshot), archive, "archive", "2026-12-15")
+                entry, = merged.entries
+                self.assertEqual((entry.date, entry.dossier), (original.date, original.dossier))
+                self.assertEqual(entry.document().date, "1980-01-31")
+                row, = archive_documents(archive, merged)
+            self.assertEqual((row.date, row.dossier, row.url, row.document_type),
+                             ("1980-01-31", original.dossier, verified.signed_source, verified.kind))
+            build_index(index, [row])
+            with closing(sqlite3.connect(index)) as db:
+                found, = search(db, original.dossier, to_date=date(1980, 1, 31))
+                self.assertEqual(found["numac"], identifier)
+                self.assertEqual(search(db, original.dossier, from_date=date(1980, 4, 16)), [])
 
     def test_signed_regional_order_keeps_verified_type_in_lean_and_search(self):
         identifier = "2022015360"

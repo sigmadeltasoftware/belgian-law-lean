@@ -217,6 +217,51 @@ mutation = "Allow the rule to infer an issuer when the exile government and the 
 patch = { file = "tools/sources/iterata.py", symbol = "national_ministerial_order_before_regionalisation", find = '"1940-06-07" <= published <= "1944-09-03"', replace = "False" }
 
 [[declarations]]
+id = "inv:refli:signed-adoption-date"
+rule = "A verified Gazette signature supplies the adoption date in Lean and search while preserving the original Justel dossier."
+why = "A publication date in a Justel dossier can differ from the date signed on the original order."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "Entry.document"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_catalog"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "archive_documents"
+
+[[declarations.proofs]]
+id = "proof:refli:signed-adoption-date-lean"
+test = "tests.test_iterata.Archive.test_signed_date_preserves_archived_dossier_and_filters_on_adoption"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Emit the archival date in Lean despite a verified signature date."
+patch = { file = "tools/sources/refli.py", symbol = "Entry.document", find = 'self.adoption_date', replace = 'self.date' }
+
+[[declarations.proofs]]
+id = "proof:refli:signed-adoption-date-search"
+test = "tests.test_iterata.Archive.test_signed_date_preserves_archived_dossier_and_filters_on_adoption"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Pass the archival date to search instead of the verified date."
+patch = { file = "tools/search_sources.py", symbol = "archive_documents", find = 'publication.adoption_date', replace = 'publication.date' }
+
+[[declarations.proofs]]
+id = "proof:refli:signed-adoption-date-evidence"
+test = "tests.test_iterata.Archive.test_signed_date_preserves_archived_dossier_and_filters_on_adoption"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Accept a signed adoption date after its Gazette edition."
+patch = { file = "tools/sources/refli.py", symbol = "read_catalog", find = 'entry.signed_date <= published', replace = 'True' }
+
+[[declarations]]
 id = "inv:refli:archive-identity"
 rule = "A Markdown record supplies evidence only when its archive filename, declared number and federal source link identify the same publication."
 why = "A false identifier would assign another act's dossier and article labels to a citation."

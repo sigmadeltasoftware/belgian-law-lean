@@ -961,8 +961,8 @@ def d1974061703 : Doc := ⟨1974061703, 1974061703, "Royal decree", "1974-06-17"
 def d1974061801 : Doc := ⟨1974061801, 1974061801, "Royal decree", "1974-06-18", true, false, false,
   .leaf⟩
 
-def d1974061802 : Doc := ⟨1974061802, 1974061802, "Order", "1974-06-18", false, false, false,
-  .leaf⟩
+def d1974061802 : Doc := ⟨1974061802, 1974061802, "Federal ministerial decree", "1974-06-18", true, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))⟩
 
 def d1974061803 : Doc := ⟨1974061803, 1974061803, "Federal ministerial decree", "1974-06-18", true, false, false,
   .leaf⟩

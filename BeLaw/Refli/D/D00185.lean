@@ -306,8 +306,8 @@ def d1993025168 : Doc := ⟨1993025168, 1993025168, "Federal ministerial decree"
 def d1993025175 : Doc := ⟨1993025175, 1993025175, "Royal decree", "1993-05-04", true, false, false,
   .leaf⟩
 
-def d1993025176 : Doc := ⟨1993025176, 1993025176, "Royal decree", "1993-05-05", true, false, false,
-  .leaf⟩
+def d1993025176 : Doc := ⟨1993025176, 1993025176, "Royal decree", "1993-05-04", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d1993025179 : Doc := ⟨1993025179, 1993025179, "Royal decree", "1993-04-28", true, false, false,
   .leaf⟩

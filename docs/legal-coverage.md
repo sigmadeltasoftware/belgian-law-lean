@@ -646,13 +646,13 @@ The historical inventory compares 13,117 entries from 116 available Chrono
 adoption months before 1994. The archive matches 9,370 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 2,865 entries with an archive locator
-and no confirmed title match. Another 452 have no archive locator match and
+and no confirmed title match. Another 450 have no archive locator match and
 221 lack an adoption date, published edition or printed page in the catalogue.
 Original scans identify three additional records already in the archive,
 including the royal decree of 29 July 1988 on collective agreement 19bis.
-The original bovine tuberculosis decree and its erratum also verify the
-publication identity of `1989016107`. The archive records 17 July 1989 as its
-date, while the signature and the erratum give 12 July 1989.
+The original bovine tuberculosis decree and its erratum verify the
+publication identity of `1989016107` and its adoption on 12 July 1989.
+The archived Justel dossier uses 17 July 1989 and still resolves in exact search.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz)
 [Collective agreement decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/09/08/19833.pdf#page=1) ·
 [Bovine tuberculosis decree and signature](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/08/08/17571.pdf#page=1) ·
@@ -666,11 +666,21 @@ Three further Gazette notices cover the Royal Institute for Cultural Heritage,
 Sabena and pedagogical inspection in French- and German-language social
 promotion education. The five publications use Council of State identifiers.
 Four other scans match existing publications despite a different archived locator.
-The Flemish childcare-fee order `1980013100` was signed on 31 January 1980.
-The frozen archive uses its 16 April publication date as the act date.
+
+Six archived acts now have 24 article headings verified in signed Gazette scans.
+The Flemish childcare-fee order `1980013100` was signed on 31 January 1980,
+with publication on 16 April. Its signature identifies the Flemish authority.
+The signed text also gives 4 May 1993 for the European Pharmacopoeia decree
+`1993025176`. Lean and search use these adoption dates and link search results
+from all six acts to the signed Gazette scans. The preserved Justel dossiers
+remain searchable by their archival identifiers. For `1991000180`, the Gazette
+heading gives 8 April 1991 and both signatures give 16 January 1991. Its public
+adoption date still needs independent confirmation.
 [Hospital construction delegation](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1973/11/24/39873.pdf#page=1) ·
 [German Cultural Community Council staffing order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1981/04/16/35448.pdf#page=1) ·
-[Childcare-fee order and signature](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1980/04/16/70139.pdf#page=1)
+[Childcare-fee order and signature](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1980/04/16/70139.pdf#page=1) ·
+[European Pharmacopoeia decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/06/30/3038.pdf#page=1) ·
+[Council of State staffing decree with conflicting dates](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/08/28/76888.pdf#page=1)
 
 Five historical federal publications absent from the archive match the Gazette
 numbers and editions identified by Chrono. They include the two Council of
