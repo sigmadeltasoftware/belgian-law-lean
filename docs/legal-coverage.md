@@ -543,14 +543,16 @@ Gazette listing.
 [Gazette list in issue 38](https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI38-26.pdf#page=11)
 
 The earlier bulletins in issues 18–23 list 12 further orders and decrees.
-Six signed originals add 20 verified article headings and German summaries.
+Seven signed originals add 24 verified article headings and German summaries.
 The two childcare board orders were signed on 9 October 2025 and published
 in the same issue. The printed numbers `2026003316` and `2026003317` identify
 separate orders with different effective dates. Five other entries now have
-searchable German titles matched to their French Gazette entries. The
-publication number of the 9 April 2026 health advisory board order listed in
-issue 18 is still unverified.
+searchable German titles matched to their French Gazette entries. The signed
+9 April 2026 order in issue 18 identifies publication `2026003073` and records
+four articles on the membership of the health advisory board and the order's
+entry into force.
 [Early bulletin comparison](../results/coverage/pdg-gazette-2026.csv) ·
+[Health advisory board order](https://www.ejustice.just.fgov.be/mopdf/2026/04/24_1.pdf#page=95) ·
 [Childcare rules effective July 2025](https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI21-26.pdf#page=16) ·
 [Childcare rules effective December 2023](https://pdg.be/PortalData/34/Resources/dokumente/aadi/AADI21-26.pdf#page=22) ·
 [Youth commission order](https://www.ejustice.just.fgov.be/mopdf/2026/04/30_1.pdf#page=287) ·
@@ -805,7 +807,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,019 rows, including 41,365 ruling records. Its semantic
+The local index has 434,020 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
