@@ -175,6 +175,35 @@ class LegalSearch(unittest.TestCase):
             self.assertEqual(rank.call_args.kwargs["legislation_generation"], generation)
             self.assertIsNone(rank.call_args.kwargs["ruling_path"])
 
+    def test_reviewed_gazette_notices_supply_semantic_passages(self):
+        from argparse import Namespace
+        from unittest.mock import patch
+        from tools.search import append_index, legislation_generation, open_index
+        from tools.search_vectors import legislation_embedding_rows
+
+        target = SearchDocument("reflex-chrono", "REFLEX5048", "", "", "1991-08-28", "Gazette notice", "fr",
+                                "Licence d’exploitation",
+                                "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/11/09/5048.pdf#page=1",
+                                "La licence exige un certificat valable de classification.")
+        metadata = replace(target, identifier="REFLEX222", body="")
+        secondary = replace(target, identifier="REFLEX333", url="https://example.test/notice")
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "search.sqlite"
+            build_index(path, [metadata, secondary])
+            with closing(sqlite3.connect(path)) as db:
+                original = legislation_generation(db)
+                append_index(path, [target])
+                generation = legislation_generation(db)
+                self.assertNotEqual(generation, original)
+                self.assertEqual(list(legislation_embedding_rows(db)), [(target.body, 3, 0)])
+            args = Namespace(db=path, command="query", query="vessel classification certificate", kind=target.kind,
+                             source=None, language=None, limit=1, mode="semantic", model_dir=Path(work))
+            with patch("tools.search_vectors.semantic_search", return_value=lambda *_: {3: 0}) as rank:
+                hit, = open_index(args)
+            self.assertEqual((hit["identifier"], hit["kind"], hit["excerpt"]), (target.identifier, target.kind, target.body))
+            self.assertEqual(rank.call_args.kwargs["legislation_path"], path.with_suffix(".legislation.npz"))
+            self.assertEqual(rank.call_args.kwargs["legislation_generation"], generation)
+
     def test_codex_refresh_removes_the_disproved_number_and_keeps_title_vectors(self):
         from tools.search import refresh_codex
         from tools.sources.codex import GazetteLink

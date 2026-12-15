@@ -20,8 +20,10 @@ DEFAULT_ETAAMB = Path("data/etaamb-orders.csv.gz")
 DEFAULT_ETAAMB_SIGNED = Path("data/etaamb-signed-texts.json")
 KINDS = ("Legislation", "Ruling", "Gazette notice", "Other")
 PASSAGE_LEGISLATION = (
-    "d.kind = 'Legislation' AND (d.source IN ('wallex', 'etaamb', 'reflex-chrono', 'pdg-gazette', 'brussels-local-powers') "
-    "OR (d.source = 'refli' AND (d.url LIKE '%/mopdf/%' OR d.url LIKE '%/reflex/pdf/Mbbs/%')))"
+    "((d.kind = 'Legislation' AND (d.source IN ('wallex', 'etaamb', 'reflex-chrono', 'pdg-gazette', 'brussels-local-powers') "
+    "OR (d.source = 'refli' AND (d.url LIKE '%/mopdf/%' OR d.url LIKE '%/reflex/pdf/Mbbs/%')))) "
+    "OR (d.kind = 'Gazette notice' AND d.source = 'reflex-chrono' "
+    "AND d.url LIKE 'http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/%'))"
 )
 # Refli alternate numbers keep their own identifier and point at the signed order's NUMAC.
 REFLI_ALIAS = "(d.source = 'refli' AND d.numac <> '' AND d.identifier <> d.numac)"
@@ -445,7 +447,8 @@ def open_index(args):
             from tools.search_vectors import semantic_search
             try:
                 ruling_path = args.db.with_suffix(".rulings.npz") if args.kind in (None, "Ruling") else None
-                legislation_path = args.db.with_suffix(".legislation.npz") if args.kind in (None, "Legislation") else None
+                legislation_path = (args.db.with_suffix(".legislation.npz")
+                                    if args.kind in (None, "Legislation", "Gazette notice") else None)
                 semantic = semantic_search(vector_path, generation, args.model_dir, ruling_path=ruling_path,
                                            ruling_generation=ruling_generation(connection) if ruling_path else None,
                                            legislation_path=legislation_path,

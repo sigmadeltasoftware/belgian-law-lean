@@ -728,7 +728,7 @@ The historical inventory compares 23,873 entries from 216 available Chrono
 adoption months before 1994. The archive matches 17,608 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,618 entries with an archive locator
-and no confirmed title match. Another 845 have no archive locator match and
+and no confirmed title match. Another 815 have no archive locator match and
 469 lack an adoption date, published edition or printed page in the catalogue.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
 matches and 50 entries for which the archive has no matching locator.
@@ -754,6 +754,17 @@ school authorizing officers returned the ministerial order first within Dutch
 Chrono legislation, with the excerpt naming the serving head of the school.
 [State-school designation decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/03/20/20897.pdf#page=1) ·
 [Designation of financial officers](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/03/20/20905.pdf#page=1)
+
+A further 30 Chrono entries were checked against original Gazette pages. Six
+signed orders supply 23 article headings and summaries. Sixteen records have
+searchable Gazette notices, including an excerpt on inland-vessel licence
+documentation and an extract on the funding of school boarding costs. Eight
+Walloon planning notices match Wallex records already in search. The printed
+notice for the Mons-Borinage sector plan gives 22 October 1992 as the adoption
+date, while the Chrono date field gives 2 October.
+[Walloon housing-fund order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/06/23/19658.pdf#page=1) ·
+[Inland navigation licence notice](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/11/09/5048.pdf#page=1) ·
+[Mons-Borinage planning notice](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/12/17/107080.pdf#page=2)
 
 Signed Gazette scans resolved 24 entries previously missing an archive match.
 Ten new Walloon orders contribute 38 article headings. Two new notices cover
@@ -1036,7 +1047,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,126 rows, including 41,365 ruling records. Its semantic
+The local index has 434,148 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
@@ -1046,9 +1057,13 @@ judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
 
-The legislation vectors cover 48,959 distinct passages from 4,888 indexed
-records, including 2,832 Wallex versions with searchable provisions. The file
-takes about 38 MiB. English semantic searches within Refli and the relevant
+The legislation and reviewed Gazette notice vectors cover 49,008 distinct
+passages from 4,936 indexed records, including 2,832 Wallex versions. An English
+semantic query about inland-vessel seaworthiness certificates ranked the 1991
+licence notice first among French Chrono notices and returned the certificate
+requirement. [Inland navigation licence notice](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/11/09/5048.pdf#page=1)
+
+The passage vectors take about 38 MiB. English semantic searches within Refli and the relevant
 adoption date ranges ranked the Flemish Braille League library order and the
 1981 taxi fare order first. The returned French excerpts name the Braille
 League and explain the two-kilometre pickup rule.

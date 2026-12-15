@@ -3,6 +3,37 @@ id = "search"
 enforced = true
 
 [[declarations]]
+id = "inv:search:reviewed-gazette-notice-passages"
+rule = "A reviewed Chrono Gazette notice contributes passages and retains its notice label in semantic search."
+why = "Official notices can contain operative facts omitted from their titles."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_vectors.py"
+symbol = "legislation_embedding_rows"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "open_index"
+
+[[declarations.proofs]]
+id = "proof:search:reviewed-gazette-notice-corpus"
+test = "tests.test_search.LegalSearch.test_reviewed_gazette_notices_supply_semantic_passages"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Exclude reviewed Gazette notices from passage embedding."
+patch = { file = "tools/search_vectors.py", symbol = "legislation_embedding_rows", find = '''f"WHERE {PASSAGE_LEGISLATION} AND t.body <> ''"''', replace = '''f"WHERE {PASSAGE_LEGISLATION} AND d.kind = 'Legislation' AND t.body <> ''"''' }
+
+[[declarations.proofs]]
+id = "proof:search:reviewed-gazette-notice-query"
+test = "tests.test_search.LegalSearch.test_reviewed_gazette_notices_supply_semantic_passages"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Open the passage sidecar only for legislation and unfiltered queries."
+patch = { file = "tools/search.py", symbol = "open_index", find = '(None, "Legislation", "Gazette notice")', replace = '(None, "Legislation")' }
+[[declarations]]
 id = "inv:search:identity"
 rule = "A citation lookup returns only exact publication identities, and topic hits preserve the matched document and its source link."
 why = "A search result can support a citation only when the evidence belongs to that publication."
