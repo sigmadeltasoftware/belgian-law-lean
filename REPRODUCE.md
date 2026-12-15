@@ -112,7 +112,7 @@ and the [Lex Iterata Markdown archive](https://github.com/hypered/iterata-md). T
 preserves the publication identifier, act date, category, dossier when verified and article
 headings when supplied. Archive records must agree with their official ELI or Gazette publication
 link. Reviewed `signed_date` and `signed_source` fields preserve the original Justel dossier and
-supply the adoption date and citation link used in search. The source checksums are recorded under
+supply the adoption date and citation link from the signed Gazette or a published erratum. The source checksums are recorded under
 `results/coverage/search-inputs.sha256`. Reviewed dossier corrections are in
 `data/justel-dossier-corrections.json`.
 This file also holds identifiers and article headings verified in individual Justel browser lookups
@@ -522,6 +522,7 @@ or `--kind Ruling` to narrow results.
 Pass `--from-date`, `--to-date` or both to restrict all search modes to records
 with an adoption or decision date in the inclusive range. Date bounds exclude
 undated records. Leave the date out of the topic text when using these bounds.
+Verified German-language Gazette summaries are available under `--language de`.
 
 Gallilex cards use local record numbers. Search also supports exact Gazette
 number lookup for cards whose normalized title, promulgation date, publication

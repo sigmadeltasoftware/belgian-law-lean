@@ -253,7 +253,7 @@ The [category counts](results/refli/counts.json) include federal, regional and c
 
 The catalog has {{refli_verified_dossiers|,}} verified dossiers and {{refli_documents_with_articles|,}}
 publications with article headings. Confirmed ELI records use the ELI act date unless a
-reviewed Gazette signature supplies the adoption date. Gazette records
+reviewed Gazette signature or erratum supplies the adoption date. Gazette records
 with an unknown act date leave that field empty. The `inForce` flag remains false because the
 import establishes publication and article structure. For alphanumeric identifiers,
 `sid = 10^17 + base36(identifier)` and the numeric-only `numac` field is zero.

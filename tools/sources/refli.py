@@ -31,11 +31,13 @@ BRUSSELS_LOCAL_IDENTIFIER = r"BPL([1-9][0-9]*)"
 BRUSSELS_LOCAL_PDF = r"https://pouvoirs-locaux\.brussels/sites/default/files/(?:legislation_pdf/)?[^/?#]+\.pdf"
 CHRONO_RECORD = r"http://reflex\.raadvst-consetat\.be/reflex/index\.reflex\?docid=[1-9][0-9]*&lang=fr"
 JOURNAL_RECORD = r"https://refli\.be/fr/lex/journal/(\d{4})/(\d{2})/(\d{2})"
-CHRONO_SCAN = (r"http://reflex\.raadvst-consetat\.be/reflex/pdf/Mbbs/"
-               r"[0-9]{4}/[0-9]{2}/[0-9]{2}/[1-9][0-9]*\.pdf(?:#page=[1-9][0-9]*)?")
+CHRONO_PDF = (r"http://reflex\.raadvst-consetat\.be/reflex/pdf/Mbbs/"
+              r"[0-9]{4}/[0-9]{2}/[0-9]{2}/[1-9][0-9]*")
+CHRONO_SCAN = CHRONO_PDF + r"\.pdf(?:#page=[1-9][0-9]*)?"
+CHRONO_DATED_EVIDENCE = CHRONO_PDF + r"e?\.pdf(?:#page=[1-9][0-9]*)?"
 GAZETTE_SCAN = (r"https://www\.ejustice\.just\.fgov\.be/mopdf/"
                 r"([0-9]{4})/([0-9]{2})/([0-9]{2})_[1-9][0-9]*\.pdf#page=[1-9][0-9]*")
-GAZETTE_HEADING = re.compile(r"^(?:Article|Art\.)\s+([1-9][0-9]*(?:er)?)\.\s+", re.M)
+GAZETTE_HEADING = re.compile(r"^(?:Article|Artikel|Art\.)\s+([1-9][0-9]*(?:er)?)\.\s+", re.M)
 CATEGORIES = {"constitution": "constitution", "order": "arrete", "decree": "decret", "law": "loi", "ordinance": "ordonnance"}
 IDENTIFIER = r"[0-9]{4}[0-9A-Z]{6}"
 CODED_ID = 10**17
@@ -131,6 +133,7 @@ class OfficialPublication:
     url: str
     body: str = ""
     summary: bool = False
+    language: str = "fr"
 
 
 def read_pdg_gazette(path: Path):
@@ -169,7 +172,7 @@ def read_pdg_gazette(path: Path):
         seen.add(identifier)
         entry = Entry(identifier, signed, kind, "Deutschsprachige Gemeinschaft", articles=articles)
         body = "\n".join(f"Artikel {label}. {text}" for label, text in zip(articles, summaries))
-        yield OfficialPublication(entry, row["title"], original or source, body, bool(summaries)), supplement
+        yield OfficialPublication(entry, row["title"], original or source, body, bool(summaries), language="de"), supplement
 
 
 def pdg_supplements(path: Path, known: set[int]):
@@ -186,6 +189,7 @@ def read_official_publications(path: Path):
         params = parse_qs(url.query)
         body = row.get("body", "")
         summary = row.get("summary") is True
+        language = row.get("language", "fr")
         chrono = re.fullmatch(CHRONO_IDENTIFIER, identifier)
         brussels_local = re.fullmatch(BRUSSELS_LOCAL_IDENTIFIER, identifier)
         journal = re.fullmatch(JOURNAL_RECORD, row.get("catalog_source", ""))
@@ -246,12 +250,13 @@ def read_official_publications(path: Path):
             invalid_source = not (not labels and not body and re.fullmatch(CHRONO_RECORD, row.get("catalog_source", ""))
                                   and re.fullmatch(r"[a-f0-9]{64}", row.get("catalog_sha256", "")))
         if (identifier in seen or not row["title"] or not row["kind"] or invalid_url or invalid_source
+                or language not in ("fr", "nl", "de", "en")
                 or any(not label or label != norm_label(label) for label in labels)):
             raise ValueError(f"{path}: inconsistent publication identity or articles for {identifier}")
         seen.add(identifier)
         entry = Entry(identifier, date.fromisoformat(row["date"]).isoformat(), row["kind"], row["authority"],
                       articles=tuple(dict.fromkeys(labels)))
-        yield OfficialPublication(entry, row["title"], pdf if chrono_scan else row["url"], body, summary)
+        yield OfficialPublication(entry, row["title"], pdf if chrono_scan else row["url"], body, summary, language)
 
 
 def parse_index(page: str, category: str, year: int) -> list[Entry]:
@@ -547,7 +552,7 @@ def read_catalog(path: Path) -> Catalog:
         if entry.signed_date or entry.signed_source:
             if scan := re.fullmatch(GAZETTE_SCAN, entry.signed_source):
                 published = "-".join(scan.groups())
-            elif re.fullmatch(CHRONO_SCAN, entry.signed_source):
+            elif re.fullmatch(CHRONO_DATED_EVIDENCE, entry.signed_source):
                 published = "-".join(urlsplit(entry.signed_source).path.split("/")[-4:-1])
             else:
                 published = ""

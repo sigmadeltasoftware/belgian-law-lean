@@ -1444,8 +1444,8 @@ def d1985024594 : Doc := ⟨1985024594, 1985024594, "Flanders decree", "1985-06-
 def d1985024608 : Doc := ⟨1985024608, 1985024608, "Flanders ministerial order", "1985-06-26", false, false, false,
   .leaf⟩
 
-def d1985024614 : Doc := ⟨1985024614, 1985024614, "German-speaking Community decree", "1985-06-25", false, false, false,
-  .leaf⟩
+def d1985024614 : Doc := ⟨1985024614, 1985024614, "German-speaking Community decree", "1985-06-26", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf))⟩
 
 def d1985024615 : Doc := ⟨1985024615, 1985024615, "German-speaking Community decree", "1985-06-25", false, false, false,
   .leaf⟩

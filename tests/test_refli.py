@@ -305,6 +305,34 @@ class Coverage(unittest.TestCase):
             found, = official_documents(path)
             self.assertEqual(found.document_type, "Gazette notice (publication summary)")
 
+    def test_chrono_search_indexes_german_article_headings_in_their_language(self):
+        import json
+        from pathlib import Path
+        import tempfile
+        from tools.search_sources import official_documents
+
+        row = {"identifier": "REFLEX12861", "date": "1990-04-25", "articles": ["1", "2"],
+               "kind": "German-speaking Community ministerial order", "authority": "Deutschsprachige Gemeinschaft",
+               "title": "Ministerieller Erlass über die Prüfungsmodalitäten der Unterstufe", "language": "de",
+               "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/16/12861.pdf#page=1",
+               "gazette_sha256": "a" * 64, "gazette_date": "1990-06-16", "gazette_page": 12317,
+               "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=12861&lang=fr",
+               "catalog_sha256": "b" * 64, "summary": True,
+               "body": "Artikel 1. Der Erlass regelt die Prüfungen der Unterstufe.\nArt. 2. Der Ausschuss tagt in Eupen."}
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "publications.json"
+            path.write_text(json.dumps([row]))
+            try:
+                record, = refli.read_official_publications(path)
+            except ValueError as error:
+                self.fail(f"The verified German article headings were rejected: {error}")
+            self.assertEqual(tuple(n.label for n in record.entry.document().nodes), ("1", "2"))
+            hit, = official_documents(path)
+            self.assertEqual((hit.language, hit.title, hit.body), ("de", row["title"], row["body"]))
+            path.write_text(json.dumps([row | {"language": "unknown"}]))
+            with self.assertRaisesRegex(ValueError, "publication identity"):
+                list(official_documents(path))
+
     def test_chrono_scan_preserves_a_verified_numac_and_unnumbered_text(self):
         import json
         from pathlib import Path

@@ -646,7 +646,7 @@ The historical inventory compares 13,117 entries from 116 available Chrono
 adoption months before 1994. The archive matches 9,370 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 2,865 entries with an archive locator
-and no confirmed title match. Another 450 have no archive locator match and
+and no confirmed title match. Another 446 have no archive locator match and
 221 lack an adoption date, published edition or printed page in the catalogue.
 Original scans identify three additional records already in the archive,
 including the royal decree of 29 July 1988 on collective agreement 19bis.
@@ -681,6 +681,25 @@ adoption date still needs independent confirmation.
 [Childcare-fee order and signature](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1980/04/16/70139.pdf#page=1) ·
 [European Pharmacopoeia decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/06/30/3038.pdf#page=1) ·
 [Council of State staffing decree with conflicting dates](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/08/28/76888.pdf#page=1)
+
+The 16 June 1990 Gazette identifies three German-speaking Community orders
+of 25 April 1990 on examinations for lower and upper secondary education.
+Lean and search give the three examination boards separate Chrono identifiers.
+The lower-secondary and upper-secondary technical, vocational and arts orders
+supply 50 article headings and German summaries. The upper-secondary general
+education order has a searchable German summary based on the opening and signed
+closing pages. Its intervening pages still need verification.
+[Lower-secondary order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/16/12861.pdf#page=1) ·
+[Continuation and start of the general education order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/16/12862.pdf#page=2) ·
+[Upper-secondary technical, vocational and arts order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/16/12863.pdf#page=1)
+
+The archive already contained the German-speaking Community funding decree
+`1985024614`. The signed September 1985 Gazette original supplies 11 article
+headings. The October erratum changes both the title and signature date from
+25 to 26 June 1985. Lean and search use the corrected date under the existing
+NUMAC.
+[Signed decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1985/09/18/26505.pdf#page=1) ·
+[October erratum](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1985/10/18/26505e.pdf#page=2)
 
 Five historical federal publications absent from the archive match the Gazette
 numbers and editions identified by Chrono. They include the two Council of
@@ -838,7 +857,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,025 rows, including 41,365 ruling records. Its semantic
+The local index has 434,028 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned

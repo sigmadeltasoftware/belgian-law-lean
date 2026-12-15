@@ -218,7 +218,7 @@ patch = { file = "tools/sources/iterata.py", symbol = "national_ministerial_orde
 
 [[declarations]]
 id = "inv:refli:signed-adoption-date"
-rule = "A verified Gazette signature supplies the adoption date in Lean and search while preserving the original Justel dossier."
+rule = "A verified Gazette signature or erratum supplies the adoption date in Lean and search while preserving the original Justel dossier."
 why = "A publication date in a Justel dossier can differ from the date signed on the original order."
 category = "behavioral"
 
@@ -260,6 +260,15 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Accept a signed adoption date after its Gazette edition."
 patch = { file = "tools/sources/refli.py", symbol = "read_catalog", find = 'entry.signed_date <= published', replace = 'True' }
+
+[[declarations.proofs]]
+id = "proof:refli:signed-adoption-date-erratum"
+test = "tests.test_iterata.Archive.test_signed_date_preserves_archived_dossier_and_filters_on_adoption"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Reject a published Chrono erratum as evidence of the corrected adoption date."
+patch = { file = "tools/sources/refli.py", symbol = "read_catalog", find = 're.fullmatch(CHRONO_DATED_EVIDENCE, entry.signed_source)', replace = 're.fullmatch(CHRONO_SCAN, entry.signed_source)' }
 
 [[declarations]]
 id = "inv:refli:archive-identity"
@@ -719,6 +728,38 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Ignore the verified federal issuing authority on orders outside the royal or ministerial decree classes."
 patch = { file = "tools/sources/refli.py", symbol = "Entry.document", find = 'or self.authority == "Autorité fédérale"', replace = 'or False' }
+
+[[declarations]]
+id = "inv:refli:chrono-source-language"
+rule = "A verified Gazette scan with German article headings supplies those headings and retains the language of its indexed title and summaries."
+why = "German publication text must be discoverable through the German search filter and retain the scanned article structure."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_official_publications"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "official_documents"
+
+[[declarations.proofs]]
+id = "proof:refli:chrono-source-language"
+test = "tests.test_refli.Coverage.test_chrono_search_indexes_german_article_headings_in_their_language"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Index every Gazette supplement in French regardless of its verified text language."
+patch = { file = "tools/search_sources.py", symbol = "official_documents", find = 'kind, row.language, row.title', replace = 'kind, "fr", row.title' }
+
+[[declarations.proofs]]
+id = "proof:refli:chrono-german-headings"
+test = "tests.test_refli.Coverage.test_chrono_search_indexes_german_article_headings_in_their_language"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Ignore article headings that begin with the German word Artikel."
+patch = { file = "tools/sources/refli.py", symbol = 'GAZETTE_HEADING = re.compile(r"^(?:Article|Artikel|Art\.)\s+([1-9][0-9]*(?:er)?)\.\s+", re.M)', find = 'Article|Artikel|', replace = 'Article|' }
 
 [[declarations]]
 id = "inv:refli:chrono-summary-kind"

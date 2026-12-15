@@ -210,6 +210,13 @@ title-fr: "Arrêté ministériel fixant le barème des crèches"
                 write_catalog(replace(catalog, entries=(bad,)), snapshot)
                 with self.assertRaisesRegex(ValueError, "invalid signed adoption evidence"):
                     read_catalog(snapshot)
+            erratum = replace(verified, signed_source=verified.signed_source.replace("70139.pdf", "70139e.pdf"))
+            write_catalog(replace(catalog, entries=(erratum,)), snapshot)
+            try:
+                reviewed, = read_catalog(snapshot).entries
+            except ValueError as error:
+                self.fail(f"The verified Gazette erratum was rejected: {error}")
+            self.assertEqual(reviewed.signed_source, erratum.signed_source)
             write_catalog(catalog, snapshot)
             with patch.object(iterata, "archive_markdown", return_value=[(identifier, text)]):
                 merged = iterata.merge_archive(read_catalog(snapshot), archive, "archive", "2026-12-15")

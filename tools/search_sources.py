@@ -73,7 +73,7 @@ def official_documents(path):
             document_type += " (publication summary)"
         kind = "Gazette notice" if entry.kind == "Gazette notice" else "Legislation"
         yield SearchDocument(source, entry.identifier, numac, entry.dossier, entry.date,
-                             kind, "fr", row.title, row.url, row.body, document_type)
+                             kind, row.language, row.title, row.url, row.body, document_type)
 
 
 def pdg_gazette_documents(path):
