@@ -496,6 +496,8 @@ cache/search-venv/bin/python -m tools.search query "ECLI:BE:GHCC:2025:ARR.031" -
 cache/search-venv/bin/python -m tools.search query \
   "recognition and funding for adult education organisations in the German-speaking Community" \
   --mode semantic --kind Legislation --source reflex-chrono
+cache/search-venv/bin/python -m tools.search query "regular telework reimbursement annual flat rate" \
+  --mode semantic --kind Legislation --source wallex
 cache/search-venv/bin/python -m tools.search query "changing the members of the health advisory board" \
   --source pdg-gazette --from-date 2026-04-01 --to-date 2026-04-30
 ```
@@ -515,10 +517,11 @@ structured dockets can be looked up directly, for example `2024/AM/337`.
 
 Keyword search covers the indexed text. Embedding search ranks titles and overlapping
 passages across languages. Passage search covers available ruling text, summaries and
-abstracts, plus the indexed text or summaries of verified Gazette acts from Etaamb,
-refLex Chrono, the German-speaking Community and Brussels Local Powers, and Lex Iterata
-records with a direct Gazette scan link. Results include the matching excerpt and its
-source link. After appending records, rerun `embed` for the title vectors. Rerun
+abstracts, the text available in indexed Wallex versions, and the text or summaries
+of verified Gazette acts from Etaamb, refLex Chrono, the German-speaking Community
+and Brussels Local Powers, and Lex Iterata records with a direct Gazette scan link.
+Results include the matching excerpt and the link to the source version that supplied it.
+After appending records, rerun `embed` for the title vectors. Rerun
 `embed-rulings` or `embed-legislation` after adding or editing searchable text in the
 corresponding corpus. The commands reuse verified existing vectors.
 In hybrid mode, matches to only some query terms receive

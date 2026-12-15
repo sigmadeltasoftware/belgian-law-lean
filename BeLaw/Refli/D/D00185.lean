@@ -3,6 +3,12 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d1993022441 : Doc := ⟨1993022441, 1993022441, "Royal decree", "1993-10-05", true, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf)⟩
+
+def d1993022442 : Doc := ⟨1993022442, 1993022442, "Royal decree", "1993-10-07", true, false, false,
+  .leaf⟩
+
 def d1993022443 : Doc := ⟨1993022443, 1993022443, "Royal decree", "1993-10-07", true, false, false,
   .leaf⟩
 
@@ -1507,12 +1513,6 @@ def d1993029384 : Doc := ⟨1993029384, 1993029384, "French Community government
   .leaf⟩
 
 def d1993029387 : Doc := ⟨1993029387, 1993029387, "French Community decree", "1993-07-19", false, false, false,
-  .leaf⟩
-
-def d1993029389 : Doc := ⟨1993029389, 1993029389, "French Community decree", "1993-07-05", false, false, false,
-  .leaf⟩
-
-def d1993029392 : Doc := ⟨1993029392, 1993029392, "French Community government order", "1993-07-27", false, false, false,
   .leaf⟩
 
 end BeLaw.Refli.D

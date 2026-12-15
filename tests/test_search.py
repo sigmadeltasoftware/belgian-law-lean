@@ -101,7 +101,7 @@ class LegalSearch(unittest.TestCase):
                 refresh_metadata(path, ruling.source, [replace(ruling, body="Gewijzigde samenvatting.")])
                 self.assertNotEqual(ruling_generation(db), appended)
 
-    def test_gazette_legislation_passages_preserve_the_source_and_offset(self):
+    def test_legislation_passages_preserve_the_source_and_offset(self):
         from tools.search_vectors import legislation_embedding_rows
 
         provision = "L’association doit disposer d’une assurance en responsabilité civile."
@@ -110,18 +110,22 @@ class LegalSearch(unittest.TestCase):
         ruling = replace(target, identifier="ruling", kind="Ruling")
         other = replace(target, source="justel", identifier="duplicate")
         empty = replace(target, identifier="metadata", body="")
+        wallex = replace(target, source="wallex", identifier="WALLEX934DED95916A4FF7810E6DA8F9AEE7C0", title="Énergie",
+                         url="https://wallex.wallonie.be/contents/acts/6/6682/1.html",
+                         body="Introduction. " * 100 + "Le diagnostic thermique est établi par le Guichet de l’Énergie.")
         with tempfile.TemporaryDirectory() as work:
             path = Path(work) / "search.sqlite"
-            build_index(path, [ruling, target, other, empty])
+            build_index(path, [ruling, target, other, empty, wallex])
             with closing(sqlite3.connect(path)) as db:
                 rows = list(legislation_embedding_rows(db))
-                self.assertEqual({rowid for _, rowid, _ in rows}, {2})
-                text, rowid, offset = next(row for row in rows if provision in row[0])
-                self.assertGreater(offset, 0)
-                self.assertEqual(target.body[offset:offset + len(text)], text)
-                hit, = search(db, "civil liability coverage", keyword=False,
-                              semantic=lambda _, limit, allowed: {rowid: offset})
-                self.assertEqual((hit["identifier"], hit["url"], hit["excerpt"]), (target.identifier, target.url, text))
+                self.assertEqual({rowid for _, rowid, _ in rows}, {2, 5})
+                for doc, expected_rowid, query in ((target, 2, "civil liability coverage"),
+                                                   (wallex, 5, "thermal assessment")):
+                    text, rowid, offset = max((row for row in rows if row[1] == expected_rowid), key=lambda row: row[2])
+                    self.assertGreater(offset, 0)
+                    self.assertEqual(doc.body[offset:], text)
+                    hit, = search(db, query, keyword=False, semantic=lambda _, limit, allowed: {rowid: offset})
+                    self.assertEqual((hit["identifier"], hit["url"], hit["excerpt"]), (doc.identifier, doc.url, text))
 
     def test_legislation_vectors_expire_when_indexed_legislation_text_changes(self):
         from tools.search import append_index, legislation_generation, refresh_metadata, ruling_generation
@@ -129,6 +133,7 @@ class LegalSearch(unittest.TestCase):
         law = SearchDocument("etaamb", "2025000123", "2025000123", "", "2025-03-01", "Legislation", "fr",
                              "Arrêté ministériel", "https://example.test/gazette", "Texte signé.")
         ruling = replace(law, source="court-of-cassation", identifier="case", kind="Ruling")
+        wallex = replace(law, source="wallex", url="https://wallex.wallonie.be/contents/acts/6/6682/1.html")
         with tempfile.TemporaryDirectory() as work:
             path = Path(work) / "search.sqlite"
             build_index(path, [law])
@@ -137,13 +142,16 @@ class LegalSearch(unittest.TestCase):
                 append_index(path, [ruling, replace(law, identifier="empty", body="")])
                 self.assertEqual(legislation_generation(db), original)
                 original_ruling = ruling_generation(db)
-                append_index(path, [replace(law, identifier="second")])
+                append_index(path, [wallex])
                 appended = legislation_generation(db)
                 self.assertNotEqual(appended, original)
                 refresh_metadata(path, law.source, [replace(law, document_type="Arrêté")])
                 self.assertEqual(legislation_generation(db), appended)
                 refresh_metadata(path, law.source, [replace(law, body="Texte corrigé.")])
-                self.assertNotEqual(legislation_generation(db), appended)
+                corrected = legislation_generation(db)
+                self.assertNotEqual(corrected, appended)
+                refresh_metadata(path, wallex.source, [replace(wallex, body="Version corrigée.")])
+                self.assertNotEqual(legislation_generation(db), corrected)
                 self.assertEqual(ruling_generation(db), original_ruling)
 
     def test_legislation_semantic_query_uses_the_current_passage_sidecar(self):

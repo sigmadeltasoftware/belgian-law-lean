@@ -3,6 +3,9 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d1989800629 : Doc := ⟨1989800629, 1989800629, "Royal decree", "1988-12-29", true, false, false,
+  .leaf⟩
+
 def d1989800634 : Doc := ⟨1989800634, 1989800634, "Wallonia government order", "1988-09-15", false, false, false,
   .leaf⟩
 
@@ -1506,9 +1509,6 @@ def d1990007367 : Doc := ⟨1990007367, 1990007367, "Royal decree", "1990-11-05"
   .leaf⟩
 
 def d1990007401 : Doc := ⟨1990007401, 1990007401, "Royal decree", "1990-11-19", true, false, false,
-  .leaf⟩
-
-def d1990007402 : Doc := ⟨1990007402, 1990007402, "Royal decree", "1990-11-19", true, false, false,
   .leaf⟩
 
 end BeLaw.Refli.D

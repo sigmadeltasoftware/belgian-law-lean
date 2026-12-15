@@ -1243,6 +1243,9 @@ def d1975121514 : Doc := ⟨1975121514, 1975121514, "Royal decree", "1975-12-15"
 def d1975121515 : Doc := ⟨1975121515, 1975121515, "Federal ministerial decree", "1975-12-15", true, false, false,
   .leaf⟩
 
+def d1975121516 : Doc := ⟨1975121516, 1975121516, "German-speaking Community order", "1975-12-15", false, false, false,
+  .leaf⟩
+
 def d1975121517 : Doc := ⟨1975121517, 1975121517, "Federal ministerial decree", "1975-12-15", true, false, false,
   .leaf⟩
 
@@ -1502,9 +1505,6 @@ def d1975122234 : Doc := ⟨1975122234, 1975122234, "Royal decree", "1975-12-22"
   .leaf⟩
 
 def d1975122235 : Doc := ⟨1975122235, 1975122235, "Royal decree", "1975-12-22", true, false, false,
-  .leaf⟩
-
-def d1975122236 : Doc := ⟨1975122236, 1975122236, "Royal decree", "1975-12-22", true, false, false,
   .leaf⟩
 
 end BeLaw.Refli.D

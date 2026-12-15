@@ -3,6 +3,12 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d2005203432 : Doc := ⟨2005203432, 2005203432, "Wallonia government order", "2005-12-22", false, false, false,
+  .leaf⟩
+
+def d2006000003 : Doc := ⟨2006000003, 2006000003, "Royal decree", "2006-01-12", true, false, false,
+  .leaf⟩
+
 def d2006000004 : Doc := ⟨2006000004, 2006000004, "Royal decree", "2006-01-12", true, false, false,
   .leaf⟩
 
@@ -1500,11 +1506,5 @@ def d2006002150 : Doc := ⟨2006002150, 2006002150, "Royal decree", "2006-10-11"
 
 def d2006002151 : Doc := ⟨2006002151, 2006002151, "Federal ministerial decree", "2006-10-11", true, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
-
-def d2006002152 : Doc := ⟨2006002152, 2006002152, "Royal decree", "2006-11-22", true, true, false,
-  .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))) ⟨"article", "9bis", 10, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "10", 11, 0, true, [], 0⟩ .leaf) ⟨"article", "11", 12, 0, true, [], 0⟩ .leaf) ⟨"article", "12", 13, 0, true, [], 0⟩ (.node .leaf ⟨"article", "13", 14, 0, true, [], 0⟩ .leaf)) ⟨"article", "14", 15, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "15", 16, 0, true, [], 0⟩ .leaf) ⟨"article", "15bis", 17, 0, true, [], 0⟩ .leaf) ⟨"article", "16", 18, 0, true, [], 0⟩ (.node .leaf ⟨"article", "17", 19, 0, true, [], 0⟩ .leaf)))⟩
-
-def d2006002153 : Doc := ⟨2006002153, 2006002153, "Federal ministerial decree", "2006-04-26", true, true, false,
-  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)⟩
 
 end BeLaw.Refli.D

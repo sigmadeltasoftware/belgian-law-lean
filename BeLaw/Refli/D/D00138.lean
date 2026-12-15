@@ -3,6 +3,9 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d1984009649 : Doc := ⟨1984009649, 1984009649, "Royal decree", "1984-08-16", true, false, false,
+  .leaf⟩
+
 def d1984009656 : Doc := ⟨1984009656, 1984009656, "Law", "1984-07-12", false, false, false,
   .leaf⟩
 
@@ -129,7 +132,7 @@ def d1984010220 : Doc := ⟨1984010220, 1984010220, "Royal decree", "1984-05-15"
 def d1984010244 : Doc := ⟨1984010244, 1984010244, "Royal decree", "1984-02-22", true, true, false,
   .node (.node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf)) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ (.node .leaf ⟨"article", "15", 15, 0, true, [], 0⟩ .leaf)))) ⟨"article", "16", 16, 0, true, [], 0⟩ (.node (.node (.node (.node .leaf ⟨"article", "17", 17, 0, true, [], 0⟩ .leaf) ⟨"article", "18", 18, 0, true, [], 0⟩ (.node .leaf ⟨"article", "19", 19, 0, true, [], 0⟩ .leaf)) ⟨"article", "20", 20, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "21", 21, 0, true, [], 0⟩ .leaf) ⟨"article", "22", 22, 0, true, [], 0⟩ (.node .leaf ⟨"article", "23", 23, 0, true, [], 0⟩ .leaf))) ⟨"article", "24", 24, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "25", 25, 0, true, [], 0⟩ .leaf) ⟨"article", "26", 26, 0, true, [], 0⟩ (.node .leaf ⟨"article", "27", 27, 0, true, [], 0⟩ .leaf)) ⟨"article", "28", 28, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "29", 29, 0, true, [], 0⟩ .leaf) ⟨"article", "30", 30, 0, true, [], 0⟩ (.node .leaf ⟨"article", "31", 31, 0, true, [], 0⟩ .leaf))))⟩
 
-def d1984010301 : Doc := ⟨1984010301, 1984010301, "Ministerial order, issuer unclassified", "1984-01-03", false, false, false,
+def d1984010301 : Doc := ⟨1984010301, 1984010301, "Federal ministerial decree", "1984-01-03", true, false, false,
   .leaf⟩
 
 def d1984010319 : Doc := ⟨1984010319, 1984010319, "Royal decree", "1984-02-15", true, false, false,
@@ -378,7 +381,7 @@ def d1984011057 : Doc := ⟨1984011057, 1984011057, "Federal ministerial decree"
 def d1984011061 : Doc := ⟨1984011061, 1984011061, "Royal decree", "1984-02-14", true, false, false,
   .leaf⟩
 
-def d1984011062 : Doc := ⟨1984011062, 1984011062, "Ministerial order, issuer unclassified", "1984-02-28", false, false, false,
+def d1984011062 : Doc := ⟨1984011062, 1984011062, "Federal ministerial decree", "1984-02-28", true, false, false,
   .leaf⟩
 
 def d1984011063 : Doc := ⟨1984011063, 1984011063, "Royal decree", "1984-02-28", true, false, false,
@@ -651,10 +654,10 @@ def d1984011404 : Doc := ⟨1984011404, 1984011404, "Royal decree", "1984-11-12"
 def d1984011415 : Doc := ⟨1984011415, 1984011415, "Federal ministerial decree", "1984-12-12", true, false, false,
   .leaf⟩
 
-def d1984011416 : Doc := ⟨1984011416, 1984011416, "Ministerial order, issuer unclassified", "1984-01-13", false, false, false,
+def d1984011416 : Doc := ⟨1984011416, 1984011416, "Federal ministerial decree", "1984-01-13", true, false, false,
   .leaf⟩
 
-def d1984011417 : Doc := ⟨1984011417, 1984011417, "Ministerial order, issuer unclassified", "1984-01-18", false, false, false,
+def d1984011417 : Doc := ⟨1984011417, 1984011417, "Federal ministerial decree", "1984-01-18", true, false, false,
   .leaf⟩
 
 def d1984011418 : Doc := ⟨1984011418, 1984011418, "Ministerial order, issuer unclassified", "1984-01-18", false, false, false,
@@ -666,7 +669,7 @@ def d1984011472 : Doc := ⟨1984011472, 1984011472, "Royal decree", "1983-12-22"
 def d1984011473 : Doc := ⟨1984011473, 1984011473, "Royal decree", "1983-12-21", true, false, false,
   .leaf⟩
 
-def d1984011601 : Doc := ⟨1984011601, 1984011601, "Ministerial order, issuer unclassified", "1984-01-16", false, false, false,
+def d1984011601 : Doc := ⟨1984011601, 1984011601, "Federal ministerial decree", "1984-01-16", true, false, false,
   .leaf⟩
 
 def d1984011901 : Doc := ⟨1984011901, 1984011901, "Ministerial order, issuer unclassified", "1984-01-19", false, false, false,
@@ -1498,9 +1501,6 @@ def d1984012702 : Doc := ⟨1984012702, 1984012702, "Royal decree", "1984-10-10"
   .leaf⟩
 
 def d1984012703 : Doc := ⟨1984012703, 1984012703, "Royal decree", "1984-10-10", true, false, false,
-  .leaf⟩
-
-def d1984012704 : Doc := ⟨1984012704, 1984012704, "Royal decree", "1984-10-15", true, false, false,
   .leaf⟩
 
 end BeLaw.Refli.D

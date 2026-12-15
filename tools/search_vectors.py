@@ -18,7 +18,7 @@ DIMENSIONS = 384
 PASSAGE_CHARS = 640
 PASSAGE_OVERLAP = 160
 RULING_PROFILE = "ruling-passages"
-LEGISLATION_PROFILE = "gazette-legislation-passages"
+LEGISLATION_PROFILE = "legislation-passages"
 
 
 def file_hash(path):
@@ -98,11 +98,11 @@ def ruling_embedding_rows(connection):
 
 
 def legislation_embedding_rows(connection):
-    from tools.search import GAZETTE_LEGISLATION
+    from tools.search import PASSAGE_LEGISLATION
 
     rows = connection.execute(
         "SELECT t.body, d.rowid FROM documents d JOIN document_text t ON d.rowid=t.rowid "
-        f"WHERE {GAZETTE_LEGISLATION} AND t.body <> ''"
+        f"WHERE {PASSAGE_LEGISLATION} AND t.body <> ''"
     )
     yield from overlapping_passages(rows)
 
@@ -133,9 +133,11 @@ def embed_index(connection, generation, path, model_dir, threads, *, rulings=Fal
     text_index = {}
     previous_vectors = np.empty((0, DIMENSIONS), dtype=np.float16)
     if path.exists():
+        # Gazette passages used the same encoding and can still be reused by hash.
+        reusable_profiles = (profile, "gazette-legislation-passages") if legislation else (profile,)
         with np.load(path, allow_pickle=False) as previous:
             if (previous["revision"].item() == REVISION
-                    and (previous["profile"].item() if "profile" in previous else "title") == profile):
+                    and (previous["profile"].item() if "profile" in previous else "title") in reusable_profiles):
                 if body_passages:
                     old_positions = {key.tobytes(): i for i, key in enumerate(previous["passage_hashes"])}
                     matches = {body: old_positions[key] for body, key in passage_hashes.items() if key in old_positions}

@@ -3,6 +3,12 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d2024000562 : Doc := ⟨2024000562, 2024000562, "Flanders ministerial order", "2023-11-17", false, true, false,
+  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "N", 6, 0, true, [], 0⟩ .leaf)⟩
+
+def d2024000581 : Doc := ⟨2024000581, 2024000581, "Law", "2022-07-14", false, false, false,
+  .leaf⟩
+
 def d2024000582 : Doc := ⟨2024000582, 2024000582, "Law", "2021-06-27", false, false, false,
   .leaf⟩
 
@@ -1540,11 +1546,5 @@ def d2024002016 : Doc := ⟨2024002016, 2024002016, "Royal decree", "2024-02-21"
 
 def d2024002017 : Doc := ⟨2024002017, 2024002017, "Federal ministerial decree", "2024-02-05", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
-
-def d2024002023 : Doc := ⟨2024002023, 2024002023, "Royal decree", "2024-03-03", true, true, false,
-  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)⟩
-
-def d2024002024 : Doc := ⟨2024002024, 2024002024, "Royal decree", "2024-01-24", true, true, false,
-  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
 
 end BeLaw.Refli.D

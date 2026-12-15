@@ -166,7 +166,7 @@ patch = { file = "tools/search.py", symbol = "refresh_metadata", find = 'if ruli
 
 [[declarations]]
 id = "inv:search:legislation-passages"
-rule = "Gazette legislation passage matches cite the indexed publication and return the span at the matching offset."
+rule = "Gazette and Wallex passage matches cite the indexed source and return the span at the matching offset."
 why = "A provision can be discoverable by its subject even when the publication title omits it."
 category = "behavioral"
 
@@ -176,25 +176,34 @@ symbol = "legislation_embedding_rows"
 
 [[declarations.proofs]]
 id = "proof:search:legislation-passage-scope"
-test = "tests.test_search.LegalSearch.test_gazette_legislation_passages_preserve_the_source_and_offset"
+test = "tests.test_search.LegalSearch.test_legislation_passages_preserve_the_source_and_offset"
 runner = "command"
 command_id = "python-invariant"
 timeout_secs = 30
-mutation = "Index every document body in the Gazette legislation sidecar."
-patch = { file = "tools/search_vectors.py", symbol = "legislation_embedding_rows", find = '''f"WHERE {GAZETTE_LEGISLATION} AND t.body <> ''"''', replace = '''"WHERE t.body <> ''"''' }
+mutation = "Index every document body in the legislation sidecar."
+patch = { file = "tools/search_vectors.py", symbol = "legislation_embedding_rows", find = '''f"WHERE {PASSAGE_LEGISLATION} AND t.body <> ''"''', replace = '''"WHERE t.body <> ''"''' }
+
+[[declarations.proofs]]
+id = "proof:search:wallex-legislation-passage"
+test = "tests.test_search.LegalSearch.test_legislation_passages_preserve_the_source_and_offset"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Exclude the Wallex version from legislation passage search."
+patch = { file = "tools/search_vectors.py", symbol = "legislation_embedding_rows", find = '''f"WHERE {PASSAGE_LEGISLATION} AND t.body <> ''"''', replace = '''f"WHERE {PASSAGE_LEGISLATION} AND t.body <> '' AND d.source <> 'wallex'"''' }
 
 [[declarations.proofs]]
 id = "proof:search:legislation-passage-offset"
-test = "tests.test_search.LegalSearch.test_gazette_legislation_passages_preserve_the_source_and_offset"
+test = "tests.test_search.LegalSearch.test_legislation_passages_preserve_the_source_and_offset"
 runner = "command"
 command_id = "python-invariant"
 timeout_secs = 30
-mutation = "Return the start of the act when a later Gazette passage matched."
+mutation = "Return the start of the act when a later passage matched."
 patch = { file = "tools/search.py", symbol = "search", find = "offset + 1", replace = "1" }
 
 [[declarations]]
 id = "inv:search:legislation-passage-generation"
-rule = "Gazette legislation vectors expire on changes to indexed Gazette bodies and survive unrelated index updates."
+rule = "Legislation vectors expire on changes to indexed Gazette or Wallex bodies and survive unrelated index updates."
 why = "A semantic result must describe the body it cites, and updating courts must preserve legislation recall."
 category = "behavioral"
 
@@ -212,7 +221,7 @@ test = "tests.test_search.LegalSearch.test_legislation_vectors_expire_when_index
 runner = "command"
 command_id = "python-invariant"
 timeout_secs = 30
-mutation = "Keep the old vectors when a Gazette body is appended."
+mutation = "Keep the old vectors when a legislation body is appended."
 patch = { file = "tools/search.py", symbol = "append_index", find = "next_generation if new_legislation else legislation_generation(connection)", replace = "legislation_generation(connection)" }
 
 [[declarations.proofs]]
@@ -221,13 +230,13 @@ test = "tests.test_search.LegalSearch.test_legislation_vectors_expire_when_index
 runner = "command"
 command_id = "python-invariant"
 timeout_secs = 30
-mutation = "Keep the old vectors when a Gazette body is replaced."
+mutation = "Keep the old vectors when a legislation body is replaced."
 patch = { file = "tools/search.py", symbol = "refresh_metadata", find = "if legislation_text_changed:", replace = "if False:" }
 
 [[declarations]]
 id = "inv:search:legislation-passage-query"
-rule = "Legislation semantic queries read the Gazette legislation sidecar for the current legislation generation."
-why = "The search entry point needs to use the indexed Gazette passages alongside titles."
+rule = "Legislation semantic queries read the passage sidecar for the current legislation generation."
+why = "The search entry point needs to use indexed provisions alongside titles."
 category = "behavioral"
 
 [[declarations.targets]]

@@ -19,8 +19,8 @@ DEFAULT_PUBLICATIONS = Path("data/official-publications.json")
 DEFAULT_ETAAMB = Path("data/etaamb-orders.csv.gz")
 DEFAULT_ETAAMB_SIGNED = Path("data/etaamb-signed-texts.json")
 KINDS = ("Legislation", "Ruling", "Gazette notice", "Other")
-GAZETTE_LEGISLATION = (
-    "d.kind = 'Legislation' AND (d.source IN ('etaamb', 'reflex-chrono', 'pdg-gazette', 'brussels-local-powers') "
+PASSAGE_LEGISLATION = (
+    "d.kind = 'Legislation' AND (d.source IN ('wallex', 'etaamb', 'reflex-chrono', 'pdg-gazette', 'brussels-local-powers') "
     "OR (d.source = 'refli' AND (d.url LIKE '%/mopdf/%' OR d.url LIKE '%/reflex/pdf/Mbbs/%')))"
 )
 EXACT = re.compile(r"(?:[0-9]{4}[0-9A-Z]{6}|[0-9]{4}-[0-9]{2}-[0-9]{2}/[0-9A-Z]+|[0-9]{4}/[A-Z]{1,4}/[0-9]+|"
@@ -119,7 +119,7 @@ def append_index(path, documents):
             set_ruling_generation(connection, next_generation if new_ruling else ruling_generation(connection))
             new_legislation = connection.execute(
                 "SELECT 1 FROM documents d JOIN document_text t ON d.rowid=t.rowid "
-                f"WHERE d.rowid > ? AND {GAZETTE_LEGISLATION} AND t.body <> '' LIMIT 1", (previous_end,),
+                f"WHERE d.rowid > ? AND {PASSAGE_LEGISLATION} AND t.body <> '' LIMIT 1", (previous_end,),
             ).fetchone()
             set_passage_generation(connection, "legislation_generation",
                                    next_generation if new_legislation else legislation_generation(connection))
@@ -168,7 +168,7 @@ def refresh_metadata(path, source, documents):
         for doc in documents:
             row = connection.execute(
                 "SELECT d.rowid, d.title, d.date, d.url, d.numac, d.document_type, t.body, d.kind, "
-                f"({GAZETTE_LEGISLATION}) FROM documents d JOIN document_text t ON d.rowid=t.rowid "
+                f"({PASSAGE_LEGISLATION}) FROM documents d JOIN document_text t ON d.rowid=t.rowid "
                 "WHERE source=? AND identifier=? AND language=?",
                 (source, doc.identifier, doc.language),
             ).fetchone()
@@ -348,7 +348,7 @@ def main():
         command.add_argument("--labour-dir", type=Path, help="cached Terra Laboris decision topic pages")
     for name, description in (("model", "download the pinned encoder"), ("embed", "embed the indexed titles"),
                               ("embed-rulings", "embed passages from indexed rulings"),
-                              ("embed-legislation", "embed passages from verified Gazette legislation")):
+                              ("embed-legislation", "embed passages from Wallex and verified Gazette legislation")):
         command = commands.add_parser(name, help=description)
         command.add_argument("--model-dir", type=Path, default=DEFAULT_MODEL)
         if name != "model":

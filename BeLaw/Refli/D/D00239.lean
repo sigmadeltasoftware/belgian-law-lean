@@ -3,6 +3,12 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d2002012580 : Doc := ⟨2002012580, 2002012580, "Royal decree", "2002-04-24", true, true, false,
+  .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
+
+def d2002012581 : Doc := ⟨2002012581, 2002012581, "Royal decree", "2002-04-24", true, false, false,
+  .leaf⟩
+
 def d2002012582 : Doc := ⟨2002012582, 2002012582, "Royal decree", "2002-04-23", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 3, 0, true, [], 0⟩ .leaf)⟩
 
@@ -1496,11 +1502,5 @@ def d2002013279 : Doc := ⟨2002013279, 2002013279, "Royal decree", "2002-11-11"
 
 def d2002013280 : Doc := ⟨2002013280, 2002013280, "Royal decree", "2002-11-11", true, false, false,
   .leaf⟩
-
-def d2002013281 : Doc := ⟨2002013281, 2002013281, "Royal decree", "2002-11-11", true, false, false,
-  .leaf⟩
-
-def d2002013283 : Doc := ⟨2002013283, 2002013283, "Royal decree", "2002-11-11", true, true, false,
-  .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))⟩
 
 end BeLaw.Refli.D

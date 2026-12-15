@@ -3,6 +3,9 @@ import BeLaw.Basic
 namespace BeLaw.Refli.D
 open BeLaw
 
+def d1992027017 : Doc := ⟨1992027017, 1992027017, "Wallonia government order", "1991-11-14", false, true, false,
+  .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf)) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ .leaf) ⟨"article", "9", 9, 0, true, [], 0⟩ (.node .leaf ⟨"article", "10", 10, 0, true, [], 0⟩ .leaf))⟩
+
 def d1992027021 : Doc := ⟨1992027021, 1992027021, "Brussels government order", "1991-11-21", false, false, false,
   .leaf⟩
 
@@ -326,6 +329,9 @@ def d1992027469 : Doc := ⟨1992027469, 1992027469, "Wallonia government order",
 
 def d1992027470 : Doc := ⟨1992027470, 1992027470, "Wallonia ministerial order", "1992-09-09", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "N", 4, 0, true, [], 0⟩ .leaf)⟩
+
+def d1992027474 : Doc := ⟨1992027474, 1992027474, "Wallonia government order", "1992-09-17", false, false, false,
+  .leaf⟩
 
 def d1992027503 : Doc := ⟨1992027503, 1992027503, "Wallonia government order", "1992-08-06", false, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, false, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, false, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, false, [], 0⟩ (.node (.node .leaf ⟨"article", "4", 4, 0, false, [], 0⟩ .leaf) ⟨"article", "5", 5, 0, false, [], 0⟩ .leaf)⟩
@@ -1495,12 +1501,6 @@ def d1992031283 : Doc := ⟨1992031283, 1992031283, "Brussels government order",
   .leaf⟩
 
 def d1992031284 : Doc := ⟨1992031284, 1992031284, "Brussels ordinance", "1992-07-30", false, false, false,
-  .leaf⟩
-
-def d1992031285 : Doc := ⟨1992031285, 1992031285, "Brussels government order", "1992-07-30", false, false, false,
-  .leaf⟩
-
-def d1992031286 : Doc := ⟨1992031286, 1992031286, "Brussels government order", "1992-07-30", false, false, false,
   .leaf⟩
 
 end BeLaw.Refli.D
