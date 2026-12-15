@@ -520,9 +520,11 @@ orders. The federal ministry accounts for 26, including the 1983 medical
 specialist accreditation appointments and the 1981 maximum taxi fares.
 The Flemish authorities account for 71 library and youth protection orders,
 and the French Community accounts for one youth protection appointment order.
-Search links the 98 records directly to their original Gazette pages. Four
-alternate archive records for the same Flemish library recognitions were held
-out of this reclassification pending identity reconciliation.
+Lean now records 222 article headings for these orders. The archive had stored
+only titles for the 98 records. Search now indexes French article summaries for
+all 98 and links each result to the original Gazette page. Four alternate
+archive records for the same Flemish library recognitions still need identity
+reconciliation.
 [Ministerial issuer evidence](../results/coverage/refli-ministerial-jurisdiction-evidence.csv.gz) ·
 [Signed Flemish library orders](https://www.ejustice.just.fgov.be/mopdf/1981/01/10_1.pdf#page=29) ·
 [Signed medical appointment orders](https://www.ejustice.just.fgov.be/mopdf/1983/12/23_1.pdf#page=17)
@@ -1026,9 +1028,16 @@ judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
 
-The legislation vectors cover 48,839 distinct passages from 4,788 indexed
+The legislation vectors cover 48,957 distinct passages from 4,886 indexed
 records, including 2,832 Wallex versions with searchable provisions. The file
-takes about 38 MiB. An English query about an annual flat rate for regular
+takes about 38 MiB. English semantic searches within Refli and the relevant
+adoption date ranges ranked the Flemish Braille League library order and the
+1981 taxi fare order first. The returned French excerpts name the Braille
+League and explain the two-kilometre pickup rule.
+[Braille League order](https://www.ejustice.just.fgov.be/mopdf/1981/01/10_1.pdf#page=32) ·
+[Taxi fare order](https://www.ejustice.just.fgov.be/mopdf/1981/12/02_1.pdf#page=30)
+
+An English query about an annual flat rate for regular
 telework returned the Walloon government order on ministerial offices fifth
 among Wallex records, with an excerpt from the version dated 1 January 2024.
 Title search alone missed it in the first 15 results. An English query about

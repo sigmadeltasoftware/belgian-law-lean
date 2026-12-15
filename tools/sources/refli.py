@@ -108,6 +108,7 @@ class Entry:
     articles: tuple = ()
     signed_date: str = ""
     signed_source: str = ""
+    signed_article_summaries: tuple[tuple[str, str], ...] = ()
 
     @property
     def adoption_date(self) -> str:
@@ -557,8 +558,23 @@ class Catalog:
 def read_catalog(path: Path) -> Catalog:
     with gzip.open(path, "rt", encoding="utf-8") as file:
         data = json.load(file)
-    entries = tuple(Entry(**{**row, "articles": tuple(row.get("articles", ()))}) for row in data["entries"])
-    for entry in entries:
+    entries = []
+    for row in data["entries"]:
+        fields = dict(row)
+        summaries = fields.pop("signed_article_summaries", [])
+        if not isinstance(summaries, list) or any(
+                not isinstance(pair, list) or len(pair) != 2 or not isinstance(pair[0], str)
+                or not isinstance(pair[1], str) or not pair[1].strip() or "\n" in pair[1]
+                for pair in summaries):
+            raise ValueError(f"{path}: invalid signed article summaries for {row['identifier']}")
+        entry = Entry(**{**fields, "articles": tuple(row.get("articles", ()))},
+                      signed_article_summaries=tuple((label, text) for label, text in summaries))
+        entries.append(entry)
+        if summaries:
+            labels = tuple(label for label, _ in summaries)
+            if (not entry.signed_source or not entry.signed_date
+                    or labels not in (("unique",), tuple(map(str, range(1, len(labels) + 1))))):
+                raise ValueError(f"{path}: invalid signed article summaries for {entry.identifier}")
         if not re.fullmatch(IDENTIFIER, entry.identifier) or (entry.date and
                 entry.date != date.fromisoformat(entry.date).isoformat()):
             raise ValueError(f"{path}: invalid identity for {entry.identifier}")
@@ -581,7 +597,7 @@ def read_catalog(path: Path) -> Catalog:
             raise ValueError(f"{path}: invalid signed adoption evidence for {entry.identifier}")
     if not entries or len(entries) != len({entry.sid for entry in entries}):
         raise ValueError(f"{path}: empty catalog or duplicate identifier")
-    return Catalog(data["date"], tuple(data["indexes"]), entries, data.get("archive"))
+    return Catalog(data["date"], tuple(data["indexes"]), tuple(entries), data.get("archive"))
 
 
 def read_snapshot(path: Path):

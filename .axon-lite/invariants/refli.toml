@@ -280,6 +280,38 @@ mutation = "Reject a published Chrono erratum as evidence of the corrected adopt
 patch = { file = "tools/sources/refli.py", symbol = "read_catalog", find = 're.fullmatch(CHRONO_DATED_EVIDENCE, entry.signed_source)', replace = 're.fullmatch(CHRONO_SCAN, entry.signed_source)' }
 
 [[declarations]]
+id = "inv:refli:signed-article-summaries"
+rule = "A signed Gazette summary fills an empty archive body under the existing record and links to the signed page."
+why = "A title-only record needs searchable provisions with traceable sources and a clear distinction between summaries and full text."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_catalog"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "archive_documents"
+
+[[declarations.proofs]]
+id = "proof:refli:signed-article-summaries-search"
+test = "tests.test_iterata.Archive.test_archive_uses_signed_article_summaries_for_empty_body"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Suppress the reviewed summary on an empty archive record."
+patch = { file = "tools/search_sources.py", symbol = "archive_documents", find = 'if not body and publication.signed_article_summaries:', replace = 'if False:' }
+
+[[declarations.proofs]]
+id = "proof:refli:signed-article-summaries-precedence"
+test = "tests.test_iterata.Archive.test_archive_uses_signed_article_summaries_for_empty_body"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Replace an available archive body with the reviewed summary."
+patch = { file = "tools/search_sources.py", symbol = "archive_documents", find = 'if not body and publication.signed_article_summaries:', replace = 'if publication.signed_article_summaries:' }
+
+[[declarations]]
 id = "inv:refli:archive-identity"
 rule = "A Markdown record supplies evidence only when its archive filename, declared number and federal source link identify the same publication."
 why = "A false identifier would assign another act's dossier and article labels to a citation."

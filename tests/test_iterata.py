@@ -274,6 +274,50 @@ title-fr: "Arrêté ministériel fixant le barème des crèches"
                 self.assertEqual(found["numac"], identifier)
                 self.assertEqual(search(db, original.dossier, from_date=date(1980, 4, 16)), [])
 
+    def test_archive_uses_signed_article_summaries_for_empty_body(self):
+        identifier = "1983120611"
+        markdown = """---
+url: https://www.ejustice.just.fgov.be/eli/arrete/1983/12/06/1983120611/justel
+number: 1983120611
+date: 1983-12-06
+case: 1983-12-06/11
+title-fr: "Arrêté ministériel"
+---
+"""
+        original = iterata.parse_markdown(identifier, markdown)
+        source = "https://www.ejustice.just.fgov.be/mopdf/1983/12/23_1.pdf#page=25"
+        summaries = (("1", "Nomination à la chambre francophone."),
+                     ("2", "Nomination à la chambre néerlandophone."))
+        verified = replace(original, kind="Federal ministerial decree", signed_date=original.date,
+                           signed_source=source, articles=("1", "2"), signed_article_summaries=summaries)
+        with tempfile.TemporaryDirectory() as work:
+            archive, snapshot, index = (Path(work) / name for name in ("archive.tar.gz", "refli.json.gz", "search.sqlite"))
+            archive.write_bytes(b"fixture")
+            catalog = Catalog("2026-12-15", (), (verified,))
+            write_catalog(catalog, snapshot)
+            reviewed = read_catalog(snapshot)
+            self.assertEqual(reviewed.entries[0].signed_article_summaries, summaries)
+            with patch.object(iterata, "archive_markdown", return_value=[(identifier, markdown)]):
+                merged = iterata.merge_archive(reviewed, archive, "archive", "2026-12-15")
+                row, = archive_documents(archive, merged)
+            self.assertEqual((row.identifier, row.url, row.document_type),
+                             (identifier, source, "Federal ministerial decree (article summary)"))
+            self.assertIn("Art. 2. Nomination à la chambre néerlandophone.", row.body)
+            build_index(index, [row])
+            with closing(sqlite3.connect(index)) as db:
+                found, = search(db, "néerlandophone")
+                self.assertEqual(found["numac"], identifier)
+
+            full_text = "**Article 1er.** Texte intégral."
+            with patch.object(iterata, "archive_markdown", return_value=[(identifier, markdown + full_text)]):
+                merged = iterata.merge_archive(reviewed, archive, "new-archive", "2026-12-15")
+                row, = archive_documents(archive, merged)
+            self.assertEqual((row.body, row.document_type), (full_text, "Federal ministerial decree"))
+
+            write_catalog(replace(catalog, entries=(replace(verified, signed_date="", signed_source=""),)), snapshot)
+            with self.assertRaisesRegex(ValueError, "invalid signed article summaries"):
+                read_catalog(snapshot)
+
     def test_signed_regional_order_keeps_verified_type_in_lean_and_search(self):
         identifier = "2022015360"
         text = """---
