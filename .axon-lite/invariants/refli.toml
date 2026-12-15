@@ -312,6 +312,51 @@ mutation = "Replace an available archive body with the reviewed summary."
 patch = { file = "tools/search_sources.py", symbol = "archive_documents", find = 'if not body and publication.signed_article_summaries:', replace = 'if publication.signed_article_summaries:' }
 
 [[declarations]]
+id = "inv:refli:alternate-gazette-number"
+rule = "A verified alternate Gazette number resolves to the same signed order and contributes only one result to topic searches."
+why = "Bilingual editions and duplicate catalog entries can assign more than one number to a single printed order."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_catalog"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "archive_documents"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "search"
+
+[[declarations.proofs]]
+id = "proof:refli:alternate-gazette-evidence"
+test = "tests.test_iterata.Archive.test_alternate_gazette_number_preserves_exact_lookup_and_one_topic_result"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow an alternate number whose target lacks the signed Gazette page."
+patch = { file = "tools/sources/refli.py", symbol = "read_catalog", find = 'or not re.fullmatch(GAZETTE_SCAN, target.signed_source)', replace = 'or False' }
+
+[[declarations.proofs]]
+id = "proof:refli:alternate-gazette-exact"
+test = "tests.test_iterata.Archive.test_alternate_gazette_number_preserves_exact_lookup_and_one_topic_result"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Return the empty alternate record body instead of the signed order excerpt."
+patch = { file = "tools/search.py", symbol = "search", find = '''"SELECT d.*, substr(coalesce(original_text.body, t.body), 1, 420) AS excerpt "''', replace = '''"SELECT d.*, substr(t.body, 1, 420) AS excerpt "''' }
+
+[[declarations.proofs]]
+id = "proof:refli:alternate-gazette-topic"
+test = "tests.test_iterata.Archive.test_alternate_gazette_number_preserves_exact_lookup_and_one_topic_result"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Let an alternate identifier displace a canonical topic result in the semantic title lane."
+patch = { file = "tools/search.py", symbol = "search", find = '''f"WHERE d.rowid=? AND NOT {REFLI_ALIAS}"''', replace = '''"WHERE d.rowid=?"''' }
+
+[[declarations]]
 id = "inv:refli:archive-identity"
 rule = "A Markdown record supplies evidence only when its archive filename, declared number and federal source link identify the same publication."
 why = "A false identifier would assign another act's dossier and article labels to a citation."

@@ -37,6 +37,7 @@
  "documents_with_articles": 111277,
  "wallex_historical_articles": 16995,
  "categories": {
+  "Alternate Gazette identifier": 4,
   "Brussels decree": 7,
   "Brussels gazette publication": 406,
   "Brussels government order": 4193,
@@ -70,7 +71,7 @@
   "German-speaking Community ministerial order": 108,
   "German-speaking Community order": 62,
   "Law": 8571,
-  "Ministerial order, issuer unclassified": 2454,
+  "Ministerial order, issuer unclassified": 2450,
   "Order": 4652,
   "Ordinance": 20,
   "Royal decree": 120276,

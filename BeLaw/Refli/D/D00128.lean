@@ -903,16 +903,16 @@ def d1981111205 : Doc := ⟨1981111205, 1981111205, "Flanders ministerial order"
 def d1981111206 : Doc := ⟨1981111206, 1981111206, "Flanders ministerial order", "1981-11-12", false, true, false,
   .node .leaf ⟨"article", "unique", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d1981111207 : Doc := ⟨1981111207, 1981111207, "Ministerial order, issuer unclassified", "1981-11-12", false, false, false,
+def d1981111207 : Doc := ⟨1981111207, 1981111207, "Alternate Gazette identifier", "1981-11-12", false, false, false,
   .leaf⟩
 
-def d1981111208 : Doc := ⟨1981111208, 1981111208, "Ministerial order, issuer unclassified", "1981-11-12", false, false, false,
+def d1981111208 : Doc := ⟨1981111208, 1981111208, "Alternate Gazette identifier", "1981-11-12", false, false, false,
   .leaf⟩
 
-def d1981111209 : Doc := ⟨1981111209, 1981111209, "Ministerial order, issuer unclassified", "1981-11-12", false, false, false,
+def d1981111209 : Doc := ⟨1981111209, 1981111209, "Alternate Gazette identifier", "1981-11-12", false, false, false,
   .leaf⟩
 
-def d1981111210 : Doc := ⟨1981111210, 1981111210, "Ministerial order, issuer unclassified", "1981-11-12", false, false, false,
+def d1981111210 : Doc := ⟨1981111210, 1981111210, "Alternate Gazette identifier", "1981-11-12", false, false, false,
   .leaf⟩
 
 def d1981111211 : Doc := ⟨1981111211, 1981111211, "Flanders ministerial order", "1981-11-12", false, true, false,

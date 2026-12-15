@@ -37,6 +37,7 @@ CHRONO_SCAN = CHRONO_PDF + r"\.pdf(?:#page=[1-9][0-9]*)?"
 CHRONO_DATED_EVIDENCE = CHRONO_PDF + r"e?\.pdf(?:#page=[1-9][0-9]*)?"
 GAZETTE_SCAN = (r"https://www\.ejustice\.just\.fgov\.be/mopdf/"
                 r"([0-9]{4})/([0-9]{2})/([0-9]{2})_[1-9][0-9]*\.pdf#page=[1-9][0-9]*")
+GAZETTE_ALIAS_KIND = "Alternate Gazette identifier"
 GAZETTE_HEADING = re.compile(r"^(?:Article|Artikel|Art\.)\s+([1-9][0-9]*(?:er)?)\.\s+", re.M)
 GAZETTE_SINGLE_ARTICLE = re.compile(r"^(?:Article unique|Einziger Artikel|Enig artikel)\.[ \t]+\S", re.M | re.I)
 CATEGORIES = {"constitution": "constitution", "order": "arrete", "decree": "decret", "law": "loi", "ordinance": "ordonnance"}
@@ -109,6 +110,7 @@ class Entry:
     signed_date: str = ""
     signed_source: str = ""
     signed_article_summaries: tuple[tuple[str, str], ...] = ()
+    alternate_of: str = ""
 
     @property
     def adoption_date(self) -> str:
@@ -597,6 +599,16 @@ def read_catalog(path: Path) -> Catalog:
             raise ValueError(f"{path}: invalid signed adoption evidence for {entry.identifier}")
     if not entries or len(entries) != len({entry.sid for entry in entries}):
         raise ValueError(f"{path}: empty catalog or duplicate identifier")
+    by_id = {entry.identifier: entry for entry in entries}
+    for entry in entries:
+        if not entry.alternate_of and entry.kind != GAZETTE_ALIAS_KIND:
+            continue
+        target = by_id.get(entry.alternate_of)
+        if (entry.kind != GAZETTE_ALIAS_KIND or not entry.identifier.isdecimal() or not target
+                or not target.identifier.isdecimal() or target.alternate_of or target.date != entry.date
+                or entry.dossier or entry.articles or entry.signed_source
+                or not re.fullmatch(GAZETTE_SCAN, target.signed_source)):
+            raise ValueError(f"{path}: invalid alternate Gazette identifier for {entry.identifier}")
     return Catalog(data["date"], tuple(data["indexes"]), tuple(entries), data.get("archive"))
 
 

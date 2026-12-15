@@ -318,6 +318,47 @@ title-fr: "Arrêté ministériel"
             with self.assertRaisesRegex(ValueError, "invalid signed article summaries"):
                 read_catalog(snapshot)
 
+    def test_alternate_gazette_number_preserves_exact_lookup_and_one_topic_result(self):
+        canonical, alternate = "1981111203", "1981111207"
+        source = "https://www.ejustice.just.fgov.be/mopdf/1981/12/02_1.pdf#page=34"
+        heading = "Reconnaissance de la bibliothèque de Tremelo"
+        markdown = f"""---
+url: https://www.ejustice.just.fgov.be/eli/arrete/1981/11/12/{canonical}/justel
+number: {canonical}
+date: 1981-11-12
+title-fr: {heading}
+---
+"""
+        canonical_entry = Entry(canonical, "1981-11-12", "Flanders ministerial order", "",
+                                articles=("unique",), signed_date="1981-11-12", signed_source=source,
+                                signed_article_summaries=(("unique", "Reconnaissance à temps partiel."),))
+        alias_entry = Entry(alternate, canonical_entry.date, "Alternate Gazette identifier", "",
+                            alternate_of=canonical)
+        with tempfile.TemporaryDirectory() as work:
+            archive, snapshot, index = (Path(work) / name for name in ("archive.tar.gz", "refli.json.gz", "search.sqlite"))
+            archive.write_bytes(b"fixture")
+            catalog = Catalog("2026-12-15", (), (canonical_entry, alias_entry))
+            write_catalog(replace(catalog, entries=(replace(canonical_entry, signed_date="", signed_source="",
+                                                           signed_article_summaries=()), alias_entry)), snapshot)
+            with self.assertRaisesRegex(ValueError, "invalid alternate Gazette identifier"):
+                read_catalog(snapshot)
+            write_catalog(catalog, snapshot)
+            rows = [(canonical, markdown), (alternate, markdown.replace(canonical, alternate))]
+            with patch.object(iterata, "archive_markdown", return_value=rows):
+                merged = iterata.merge_archive(read_catalog(snapshot), archive, "archive", "2026-12-15")
+                primary, alias = archive_documents(archive, merged)
+            self.assertEqual((alias.identifier, alias.numac, alias.url, alias.body), (alternate, canonical, source, ""))
+            build_index(index, (primary, alias))
+            with closing(sqlite3.connect(index)) as db:
+                found, = search(db, alternate, kind="Legislation")
+                self.assertEqual((found["identifier"], found["numac"], found["url"], found["excerpt"]),
+                                 (alternate, canonical, source, primary.body))
+                self.assertEqual([hit["identifier"] for hit in search(db, canonical)], [canonical])
+                self.assertEqual([hit["identifier"] for hit in search(db, "bibliothèque de Tremelo")], [canonical])
+                semantic = search(db, "library recognition in Tremelo", keyword=False,
+                                  semantic=lambda *_: [2, 1], limit=1)
+                self.assertEqual([hit["identifier"] for hit in semantic], [canonical])
+
     def test_signed_regional_order_keeps_verified_type_in_lean_and_search(self):
         identifier = "2022015360"
         text = """---

@@ -23,6 +23,8 @@ PASSAGE_LEGISLATION = (
     "d.kind = 'Legislation' AND (d.source IN ('wallex', 'etaamb', 'reflex-chrono', 'pdg-gazette', 'brussels-local-powers') "
     "OR (d.source = 'refli' AND (d.url LIKE '%/mopdf/%' OR d.url LIKE '%/reflex/pdf/Mbbs/%')))"
 )
+# Refli alternate numbers keep their own identifier and point at the signed order's NUMAC.
+REFLI_ALIAS = "(d.source = 'refli' AND d.numac <> '' AND d.identifier <> d.numac)"
 EXACT = re.compile(r"(?:[0-9]{4}[0-9A-Z]{6}|[0-9]{4}-[0-9]{2}-[0-9]{2}/[0-9A-Z]+|[0-9]{4}/[A-Z]{1,4}/[0-9]+|"
                    r"[0-9]+(?:/[0-9]{4})?|ECLI:[A-Z0-9:.]+|(?:REFLEX|BPL)[1-9][0-9]*|WALLEX[0-9A-F]{32}|"
                    r"[A-Z]\.[0-9]{2}\.[0-9]{4}\.[A-Z]@[0-9]{4}-[0-9]{2}-[0-9]{2})")
@@ -238,9 +240,12 @@ def search(connection, query, *, limit=10, kind=None, source=None, language=None
     where = (" AND " + " AND ".join(condition)) if condition else ""
     if lookup := exact_identifier(query):
         exact = connection.execute(
-            "SELECT d.*, substr(t.body, 1, 420) AS excerpt "
+            "SELECT d.*, substr(coalesce(original_text.body, t.body), 1, 420) AS excerpt "
             "FROM documents d JOIN document_text t ON d.rowid=t.rowid "
-            "WHERE (d.identifier=? OR d.numac=? OR d.dossier=? OR d.ecli=?)"
+            f"LEFT JOIN documents original ON {REFLI_ALIAS} AND original.source=d.source "
+            "AND original.identifier=d.numac AND original.language=d.language "
+            "LEFT JOIN document_text original_text ON original_text.rowid=original.rowid "
+            f"WHERE (d.identifier=? OR (d.numac=? AND NOT {REFLI_ALIAS}) OR d.dossier=? OR d.ecli=?)"
             + where + " ORDER BY (d.numac = ? AND t.body = ''), d.source, d.identifier LIMIT ?",
             [lookup] * 4 + filters + [lookup, limit],
         )
@@ -256,7 +261,7 @@ def search(connection, query, *, limit=10, kind=None, source=None, language=None
             rows = connection.execute(
                 "SELECT d.rowid, d.*, snippet(document_text, 1, '', '', ' … ', 32) AS excerpt "
                 "FROM document_text JOIN documents d ON document_text.rowid=d.rowid "
-                "WHERE document_text MATCH ?" + where
+                f"WHERE document_text MATCH ? AND NOT {REFLI_ALIAS}" + where
                 + " ORDER BY bm25(document_text, 7.0, 1.0), d.rowid LIMIT ?",
                 [phrase, *filters, candidates],
             )
@@ -274,7 +279,7 @@ def search(connection, query, *, limit=10, kind=None, source=None, language=None
         allowed = None
         if where:
             allowed = [row[0] for row in connection.execute(
-                "SELECT d.rowid FROM documents d WHERE " + " AND ".join(condition), filters)]
+                f"SELECT d.rowid FROM documents d WHERE NOT {REFLI_ALIAS}" + where, filters)]
         semantic_rank = semantic(query, candidates, allowed)
 
     passage_offsets = semantic_rank if isinstance(semantic_rank, dict) else {}
@@ -287,13 +292,19 @@ def search(connection, query, *, limit=10, kind=None, source=None, language=None
     for rank, rowid in enumerate(semantic_rank, 1):
         scores[rowid] += 1 / (60 + rank)
     result = []
-    for rowid, _ in scores.most_common(limit):
+    for rowid, _ in scores.most_common():
+        if len(result) >= limit:
+            break
         hit = by_id.get(rowid)
         if hit is None:
-            hit = dict(connection.execute(
+            selected = connection.execute(
                 "SELECT d.*, substr(t.body, 1, 420) AS excerpt "
-                "FROM documents d JOIN document_text t ON d.rowid=t.rowid WHERE d.rowid=?", (rowid,),
-            ).fetchone(), match="semantic")
+                "FROM documents d JOIN document_text t ON d.rowid=t.rowid "
+                f"WHERE d.rowid=? AND NOT {REFLI_ALIAS}", (rowid,),
+            ).fetchone()
+            if selected is None:
+                continue
+            hit = dict(selected, match="semantic")
         else:
             hit.pop("rowid")
             hit["match"] = "hybrid" if rowid in semantic_rank else "keyword"

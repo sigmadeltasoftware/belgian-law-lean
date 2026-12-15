@@ -407,7 +407,7 @@ publication, since citations to distinct acts may share a publication.
 | Scope | Public observation | Frozen Lex Iterata catalog |
 |---|---|---:|
 | Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 119,971 classified as royal decrees |
-| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 30,847 federal and 2,454 with issuer unclassified |
+| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 30,847 federal and 2,450 with issuer unclassified |
 | Walloon orders | Justel displayed 8,026 alongside `Besluit Waalse Gewest` | 8,660 classified as Walloon government orders |
 | Brussels orders | Justel displayed 5,453 alongside `Besluit (Brussel)` | 4,087 classified as Brussels government orders |
 | German-speaking Community | DGLex listed 966 records under `DG - Erlasse` and 626 under `DG - Dekrete`. The corresponding Justel lists ended at pages 59 and 37. | 1,931 classified as government orders and 1,094 as decrees |
@@ -522,12 +522,20 @@ The Flemish authorities account for 71 library and youth protection orders,
 and the French Community accounts for one youth protection appointment order.
 Lean now records 222 article headings for these orders. The archive had stored
 only titles for the 98 records. Search now indexes French article summaries for
-all 98 and links each result to the original Gazette page. Four alternate
-archive records for the same Flemish library recognitions still need identity
-reconciliation.
+all 98 and links each result to the original Gazette page.
 [Ministerial issuer evidence](../results/coverage/refli-ministerial-jurisdiction-evidence.csv.gz) ·
 [Signed Flemish library orders](https://www.ejustice.just.fgov.be/mopdf/1981/01/10_1.pdf#page=29) ·
 [Signed medical appointment orders](https://www.ejustice.just.fgov.be/mopdf/1983/12/23_1.pdf#page=17)
+
+Four catalog records point to the Gazette contents' group locator on printed
+page 15211. The signed bilingual orders for Tremelo, Gent, Tessenderlo and
+Machelen are on printed page 15212. The alternate numbers `1981111207` through
+`1981111210` resolve in exact search to the corresponding signed publications
+`1981111203` through `1981111206`. Topic searches return only the signed
+publications, and Lean records the four alternates as identifiers without
+duplicate article headings.
+[Signed orders](https://www.ejustice.just.fgov.be/mopdf/1981/12/02_1.pdf#page=34) ·
+[Lex.be catalog for 12 November 1981](https://lex.be/fr/database/be/bemj/1981/11/12?page=2)
 
 The four Justel figures appeared on result forms that also displayed the
 10,000-result cap. The Justel ministerial category spans authorities.

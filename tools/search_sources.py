@@ -310,6 +310,11 @@ def archive_documents(path, catalog):
         fields = dict(iterata.FRONT_FIELD.findall(opening))
         title = refli.plain(fields.get("title-fr", "").strip('"')) or identifier
         publication = entries[identifier]
+        if publication.alternate_of:
+            canonical = entries[publication.alternate_of]
+            yield SearchDocument("refli", identifier, canonical.identifier, "", canonical.adoption_date,
+                                 "Legislation", "fr", title, canonical.signed_source, "", publication.kind)
+            continue
         document_type = fields.get("type") or publication.kind
         if publication.kind in {"Royal decree", "Federal ministerial decree"} or iterata.REGIONAL_ORDER.fullmatch(publication.kind):
             document_type = publication.kind
