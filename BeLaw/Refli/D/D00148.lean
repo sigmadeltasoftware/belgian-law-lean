@@ -1447,7 +1447,7 @@ def d1986023257 : Doc := ⟨1986023257, 1986023257, "Law", "1986-03-11", false, 
 def d1986023258 : Doc := ⟨1986023258, 1986023258, "Royal decree", "1986-05-02", true, false, false,
   .leaf⟩
 
-def d1986023268 : Doc := ⟨1986023268, 1986023268, "Ministerial order, issuer unclassified", "1986-05-12", false, false, false,
+def d1986023268 : Doc := ⟨1986023268, 1986023268, "Federal ministerial decree", "1986-05-12", true, false, false,
   .leaf⟩
 
 def d1986023291 : Doc := ⟨1986023291, 1986023291, "French Community government order", "1985-10-03", false, false, false,

@@ -391,7 +391,7 @@ publication, since citations to distinct acts may share a publication.
 | Scope | Public observation | Frozen Lex Iterata catalog |
 |---|---|---:|
 | Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 119,971 classified as royal decrees |
-| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 29,828 federal and 3,545 with issuer unclassified |
+| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 30,301 federal and 3,072 with issuer unclassified |
 | Walloon orders | Justel displayed 8,026 alongside `Besluit Waalse Gewest` | 8,660 classified as Walloon government orders |
 | Brussels orders | Justel displayed 5,453 alongside `Besluit (Brussel)` | 4,087 classified as Brussels government orders |
 | German-speaking Community | DGLex listed 966 records under `DG - Erlasse` and 626 under `DG - Dekrete`. The corresponding Justel lists ended at pages 59 and 37. | 1,931 classified as government orders and 1,094 as decrees |
@@ -487,6 +487,15 @@ adoption dates identify another 67 federal ministerial decrees.
 [Ministerial issuer evidence](../results/coverage/refli-ministerial-jurisdiction-evidence.csv.gz) ·
 [Walloon order in Chrono](http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=72675&lang=fr) ·
 [Parliamentary record of the ministry transition](https://www.dekamer.be/digidoc/DPS/K2336/K23362113/K23362113.pdf#page=3)
+
+Twenty more Chrono months matched 426 federal ministerial decrees by title,
+adoption date, Gazette edition and printed page. The dated captions of the
+national education ministries identify another 47 federal decrees. The new
+ministry names took effect on 1 May 1983 and the transfer of education powers
+to the communities took effect on 1 January 1989.
+[Ministerial issuer evidence](../results/coverage/refli-ministerial-jurisdiction-evidence.csv.gz) ·
+[Parliamentary record of the ministry name change](https://www.lachambre.be/qrva/pdf/46/46-1986-87-2.pdf#page=16) ·
+[Parliament of the French Community on the transfer of education powers](https://www.pfwb.be/education)
 
 The four Justel figures appeared on result forms that also displayed the
 10,000-result cap. The Justel ministerial category spans authorities.
@@ -662,13 +671,13 @@ summaries of their signed provisions.
 [German-speaking Community study grants](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/08/20/129360.pdf#page=1) ·
 [German-speaking Community budget decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/04/26/18952.pdf#page=1)
 
-The historical inventory compares 16,726 entries from 144 available Chrono
-adoption months before 1994. The archive matches 12,160 entries by title,
+The historical inventory compares 19,007 entries from 164 available Chrono
+adoption months before 1994. The archive matches 13,872 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
-NUMAC and date for another 85. There are 3,399 entries with an archive locator
-and no confirmed title match. Another 614 have no archive locator match and
-306 lack an adoption date, published edition or printed page in the catalogue.
-The latest 12 months account for 1,392 entries and 77 of the unmatched locators.
+NUMAC and date for another 85. There are 3,785 entries with an archive locator
+and no confirmed title match. Another 706 have no archive locator match and
+376 lack an adoption date, published edition or printed page in the catalogue.
+The latest 20 months account for 2,281 entries and 111 of the unmatched locators.
 Original scans identify three additional records already in the archive,
 including the royal decree of 29 July 1988 on collective agreement 19bis.
 The original bovine tuberculosis decree and its erratum verify the
@@ -733,6 +742,17 @@ scholarships. Lean records its sole article as `unique`. Search returns German
 summaries with links to the signed Gazette pages.
 [Staffing and pay amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1981/04/16/36962.pdf#page=5) ·
 [Grants, prizes and scholarships order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/06/03/36964.pdf#page=1)
+
+Another scan review resolved 19 historical inventory entries. It added 11
+signed federal orders and the 1975 German Cultural Community Council order
+on adult education funding. The orders supply 56 article headings, including
+the sole article of the Koopal travel bursary amendment. The review also added
+four Gazette notices and linked three notices on teaching staff transfers to
+the orders already in the archive.
+[Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
+[German adult education order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/05/25/92177.pdf#page=1) ·
+[Koopal travel bursary amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1985/06/08/25972.pdf#page=1) ·
+[Farm tenancy order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/11/25/6408.pdf#page=1)
 
 The archive already contained the German-speaking Community funding decree
 `1985024614`. The signed September 1985 Gazette original supplies 11 article

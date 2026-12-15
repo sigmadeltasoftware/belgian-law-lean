@@ -25,6 +25,8 @@ HISTORICAL_MINISTRY_PERIODS = {
     "classes moyennes - agriculture": ("1995-01-01", "2001-12-31"),
     "communications": ("1939-04-16", "1991-12-31"),
     "communications - postes, telegraphes et telephones": ("1939-04-16", "1990-06-30"),
+    "education nationale": ("1983-05-01", "1988-12-31"),
+    "education nationale - enseignement": ("1983-05-01", "1988-12-31"),
     "interieur - fonction publique": ("1984-06-25", "1994-09-18"),
     "travaux publics": ("1884-06-16", "1991-12-31"),
     "prevoyance sociale": ("1959-01-27", "1995-09-30"),

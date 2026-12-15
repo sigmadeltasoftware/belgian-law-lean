@@ -130,6 +130,18 @@ title-fr: "Arrêté ministériel fixant les critères (1)"
                 successor = transitional_order.replace("1991/12/31", "1992/01/01").replace("1991-12-31", "1992-01-01")
                 self.assertEqual(iterata.parse_markdown(identifier, successor).kind, "Ministerial order, issuer unclassified")
 
+        for caption in ("Éducation nationale", "Éducation nationale - Enseignement"):
+            for adoption, expected in (
+                    ("1983-04-30", "Ministerial order, issuer unclassified"),
+                    ("1983-05-01", "Federal ministerial decree"),
+                    ("1988-12-31", "Federal ministerial decree"),
+                    ("1989-01-01", "Ministerial order, issuer unclassified")):
+                with self.subTest(caption=caption, adoption=adoption):
+                    order = (archive_record.replace("1987/02/04", adoption.replace("-", "/"))
+                             .replace("1987-02-04", adoption)
+                             .replace("Santé Publique et Famille", caption))
+                    self.assertEqual(iterata.parse_markdown(identifier, order).kind, expected)
+
     def test_pre_reform_ministerial_order_requires_original_dated_eli(self):
         identifier = "1969122001"
         original = """---
