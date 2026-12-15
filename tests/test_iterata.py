@@ -121,6 +121,15 @@ title-fr: "Arrêté ministériel fixant les critères (1)"
         self.assertEqual(iterata.parse_markdown(identifier, foreign_affairs.replace(
             "1987/02/04", "1999/02/04")).kind, "Ministerial order, issuer unclassified")
 
+        for caption in ("Communications", "Travaux publics"):
+            with self.subTest(caption=caption):
+                transitional_order = (archive_record.replace("1987/02/04", "1991/12/31")
+                                      .replace("1987-02-04", "1991-12-31")
+                                      .replace("Santé Publique et Famille", caption))
+                self.assertEqual(iterata.parse_markdown(identifier, transitional_order).kind, "Federal ministerial decree")
+                successor = transitional_order.replace("1991/12/31", "1992/01/01").replace("1991-12-31", "1992-01-01")
+                self.assertEqual(iterata.parse_markdown(identifier, successor).kind, "Ministerial order, issuer unclassified")
+
     def test_pre_reform_ministerial_order_requires_original_dated_eli(self):
         identifier = "1969122001"
         original = """---

@@ -391,7 +391,7 @@ publication, since citations to distinct acts may share a publication.
 | Scope | Public observation | Frozen Lex Iterata catalog |
 |---|---|---:|
 | Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 119,971 classified as royal decrees |
-| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 29,449 federal and 3,925 with issuer unclassified |
+| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 29,828 federal and 3,545 with issuer unclassified |
 | Walloon orders | Justel displayed 8,026 alongside `Besluit Waalse Gewest` | 8,660 classified as Walloon government orders |
 | Brussels orders | Justel displayed 5,453 alongside `Besluit (Brussel)` | 4,087 classified as Brussels government orders |
 | German-speaking Community | DGLex listed 966 records under `DG - Erlasse` and 626 under `DG - Dekrete`. The corresponding Justel lists ended at pages 59 and 37. | 1,931 classified as government orders and 1,094 as decrees |
@@ -478,6 +478,15 @@ by publication number, adoption date and the named regional authority.
 [Ministerial issuer evidence](../results/coverage/refli-ministerial-jurisdiction-evidence.csv.gz) ·
 [Parliamentary record of Interior and Public Service](https://www.lachambre.be/doc/flwb/pdf/digidoc/DPS/K2032/K20323626/K20323626.pdf#page=3) ·
 [Senate history of Development Cooperation](https://www.senate.be/www/?MIcolObj=pdf&MInamObj=pdfid&MItabObj=pdf&MItypeObj=application%2Fpdf&MIvalObj=16780652#page=4)
+
+Twelve more Chrono months matched 312 federal ministerial decrees and one
+Walloon ministerial order by full title, adoption date, Gazette edition and
+printed page. The Chamber’s budget records the transition of Communications
+and Public Works through 31 December 1991. The archived ministry captions and
+adoption dates identify another 67 federal ministerial decrees.
+[Ministerial issuer evidence](../results/coverage/refli-ministerial-jurisdiction-evidence.csv.gz) ·
+[Walloon order in Chrono](http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=72675&lang=fr) ·
+[Parliamentary record of the ministry transition](https://www.dekamer.be/digidoc/DPS/K2336/K23362113/K23362113.pdf#page=3)
 
 The four Justel figures appeared on result forms that also displayed the
 10,000-result cap. The Justel ministerial category spans authorities.
@@ -653,13 +662,13 @@ summaries of their signed provisions.
 [German-speaking Community study grants](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/08/20/129360.pdf#page=1) ·
 [German-speaking Community budget decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/04/26/18952.pdf#page=1)
 
-The historical inventory compares 15,334 entries from 132 available Chrono
-adoption months before 1994. The archive matches 11,080 entries by title,
+The historical inventory compares 16,726 entries from 144 available Chrono
+adoption months before 1994. The archive matches 12,160 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
-NUMAC and date for another 85. There are 3,197 entries with an archive locator
-and no confirmed title match. Another 561 have no archive locator match and
-275 lack an adoption date, published edition or printed page in the catalogue.
-The 16 added months account for 2,217 entries and 115 of the unmatched locators.
+NUMAC and date for another 85. There are 3,399 entries with an archive locator
+and no confirmed title match. Another 614 have no archive locator match and
+306 lack an adoption date, published edition or printed page in the catalogue.
+The latest 12 months account for 1,392 entries and 77 of the unmatched locators.
 Original scans identify three additional records already in the archive,
 including the royal decree of 29 July 1988 on collective agreement 19bis.
 The original bovine tuberculosis decree and its erratum verify the
@@ -704,6 +713,17 @@ closing pages. Its intervening pages still need verification.
 [Lower-secondary order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/16/12861.pdf#page=1) ·
 [Continuation and start of the general education order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/16/12862.pdf#page=2) ·
 [Upper-secondary technical, vocational and arts order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/16/12863.pdf#page=1)
+
+A review of 24 unmatched Chrono entries recovered 16 signed Walloon orders,
+three Gazette notices and links to five existing archive records. The signed
+Walloon orders supply 56 article headings. Four existing records gained
+35 more headings. Nine of the signed orders also have Wallex versions, which
+are identified in the inventory. The forest district orders for Neufchâteau,
+Namur and Saint-Hubert use their printed Gazette numbers.
+[Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
+[Neufchâteau order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/12/11/2230.pdf#page=1) ·
+[Namur order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/12/11/2231.pdf#page=1) ·
+[Saint-Hubert order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/12/11/2232.pdf#page=1)
 
 The original Gazette scans also verify two German Cultural Community Council
 orders of 20 December 1976. Order `1981000575` amends the staffing and pay

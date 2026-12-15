@@ -1383,7 +1383,7 @@ def d1991121950 : Doc := ⟨1991121950, 1991121950, "Wallonia government order",
 def d1991121951 : Doc := ⟨1991121951, 1991121951, "Ministerial order, issuer unclassified", "1991-12-19", false, false, false,
   .leaf⟩
 
-def d1991122450 : Doc := ⟨1991122450, 1991122450, "Ministerial order, issuer unclassified", "1991-12-24", false, false, false,
+def d1991122450 : Doc := ⟨1991122450, 1991122450, "Federal ministerial decree", "1991-12-24", true, false, false,
   .leaf⟩
 
 def d1991122451 : Doc := ⟨1991122451, 1991122451, "Order", "1991-12-24", false, true, false,
