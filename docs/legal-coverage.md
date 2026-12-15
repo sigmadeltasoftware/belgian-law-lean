@@ -642,12 +642,12 @@ summaries of their signed provisions.
 [German-speaking Community study grants](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/08/20/129360.pdf#page=1) ·
 [German-speaking Community budget decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/04/26/18952.pdf#page=1)
 
-The historical inventory compares 12,142 entries from 106 available Chrono
-adoption months before 1994. The archive matches 8,622 entries by title,
+The historical inventory compares 13,117 entries from 116 available Chrono
+adoption months before 1994. The archive matches 9,370 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
-NUMAC and date for another 85. There are 2,705 entries with an archive locator
-and no confirmed title match. Another 429 have no archive locator match and
-190 lack an adoption date, published edition or printed page in the catalogue.
+NUMAC and date for another 85. There are 2,865 entries with an archive locator
+and no confirmed title match. Another 452 have no archive locator match and
+221 lack an adoption date, published edition or printed page in the catalogue.
 Original scans identify three additional records already in the archive,
 including the royal decree of 29 July 1988 on collective agreement 19bis.
 The original bovine tuberculosis decree and its erratum also verify the
@@ -657,6 +657,20 @@ date, while the signature and the erratum give 12 July 1989.
 [Collective agreement decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/09/08/19833.pdf#page=1) ·
 [Bovine tuberculosis decree and signature](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/08/08/17571.pdf#page=1) ·
 [Published erratum](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/09/19/17571e.pdf#page=1)
+
+Ten further Chrono months added 975 entries to the comparison. The signed
+Gazette texts recovered a national ministerial delegation for hospital
+construction and an order of the German Cultural Community Council setting
+its staff establishment and pay. The two originals supply 11 article headings.
+Three further Gazette notices cover the Royal Institute for Cultural Heritage,
+Sabena and pedagogical inspection in French- and German-language social
+promotion education. The five publications use Council of State identifiers.
+Four other scans match existing publications despite a different archived locator.
+The Flemish childcare-fee order `1980013100` was signed on 31 January 1980.
+The frozen archive uses its 16 April publication date as the act date.
+[Hospital construction delegation](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1973/11/24/39873.pdf#page=1) ·
+[German Cultural Community Council staffing order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1981/04/16/35448.pdf#page=1) ·
+[Childcare-fee order and signature](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1980/04/16/70139.pdf#page=1)
 
 Five historical federal publications absent from the archive match the Gazette
 numbers and editions identified by Chrono. They include the two Council of
@@ -814,7 +828,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,020 rows, including 41,365 ruling records. Its semantic
+The local index has 434,025 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned

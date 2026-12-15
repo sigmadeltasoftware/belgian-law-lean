@@ -299,6 +299,12 @@ class Coverage(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "publication identity"):
                     list(refli.read_official_publications(path))
 
+            notice = row | {"kind": "Gazette notice", "articles": [], "summary": True,
+                            "body": "Le Moniteur annonce la nomination des membres de la commission."}
+            path.write_text(json.dumps([notice]))
+            found, = official_documents(path)
+            self.assertEqual(found.document_type, "Gazette notice (publication summary)")
+
     def test_chrono_scan_preserves_a_verified_numac_and_unnumbered_text(self):
         import json
         from pathlib import Path

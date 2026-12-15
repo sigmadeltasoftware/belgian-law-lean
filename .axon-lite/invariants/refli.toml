@@ -676,6 +676,25 @@ mutation = "Ignore the verified federal issuing authority on orders outside the 
 patch = { file = "tools/sources/refli.py", symbol = "Entry.document", find = 'or self.authority == "Autorité fédérale"', replace = 'or False' }
 
 [[declarations]]
+id = "inv:refli:chrono-summary-kind"
+rule = "A Chrono record without a verified NUMAC uses the article summary label only when the scan supplies article headings."
+why = "A printed notice can verify a publication while supplying only an account of the underlying decision."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "official_documents"
+
+[[declarations.proofs]]
+id = "proof:refli:chrono-summary-kind"
+test = "tests.test_refli.Coverage.test_signed_chrono_scan_has_an_independent_identity"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Label every local-identifier publication as an article summary."
+patch = { file = "tools/search_sources.py", symbol = "official_documents", find = 'if not numac and entry.articles:', replace = 'if not numac:' }
+
+[[declarations]]
 id = "inv:refli:journal-edition"
 rule = "A mirror's printed Gazette entry keeps the same publication date and identifier as its original publication link."
 why = "A number from a nearby edition cannot identify a missing act."

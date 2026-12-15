@@ -67,7 +67,7 @@ def official_documents(path):
         if re.fullmatch(refli.BRUSSELS_LOCAL_IDENTIFIER, entry.identifier):
             source, numac = "brussels-local-powers", ""
         document_type = entry.kind
-        if not numac:
+        if not numac and entry.articles:
             document_type += " (article summary)"
         elif row.summary:
             document_type += " (publication summary)"
