@@ -320,12 +320,15 @@ Ten of those NUMACs were missing from search. Eight signed pages establish an
 adoption date consistent with their publication and supply 22 article headings.
 The Géromont and Larbois nature-reserve extracts preserve the nonconsecutive
 article numbers printed in the Gazette. NUMACs `2009024314` and `2023044602`
-still show publication dates before the signed dates and remain unresolved.
+still show publication dates before the signed dates in the printed Gazette
+and remain unresolved.
 Search now has 60,836 Etaamb records, including the available Dutch titles in
 the March 2024 input. Search holds signed operative passages for 1,843
 publications and Lean holds 6,598 headings from those Gazette editions.
 [Géromont extract](https://etaamb.openjustice.be/fr/arrete-du-gouvernement-wallon-du-14-decembre-2024_n2024002800.html) ·
-[Larbois extract in Wallex](https://wallex.wallonie.be/contents/djas/103/103195.html)
+[Larbois extract in Wallex](https://wallex.wallonie.be/contents/djas/103/103195.html) ·
+[Printed edition of 22 September 2009](https://www.ejustice.just.fgov.be/mopdf/2009/09/22_1.pdf#page=70) ·
+[Printed edition of 1 September 2023](https://www.ejustice.just.fgov.be/mopdf/2023/09/01_1.pdf#page=59)
 
 [1997–98 day audit](../results/coverage/etaamb-1997-06_1998-05-days.csv) ·
 [1998–2000 day audit](../results/coverage/etaamb-1998-06_2000-09-days.csv) ·
@@ -354,14 +357,18 @@ publications and Lean holds 6,598 headings from those Gazette editions.
 
 Refli's dated Gazette tables of contents cover those 253 editions and 15 more
 through 14 December 2026. Their 12,281 listing entries yielded 3,065 records
-in the selected categories. The comparison added 647 dated publications,
-including 235 royal decrees, 220 federal ministerial decrees, 130 Walloon
+in the selected categories. The comparison added 648 dated publications,
+including 235 royal decrees, 221 federal ministerial decrees, 130 Walloon
 government orders and 62 Brussels government orders. A further 2,413
-matches were already indexed. Three records lack a confirmed adoption date or
-printed page. Two share an existing Gazette number whose indexed date differs
-or is missing. Each new record preserves the issue date,
-issue number, printed page and link to the original publication.
+matches were already indexed. The printed notice gives 18 July 2025 as the
+adoption date of the appointment at the Théâtre royal de la Monnaie. In the
+1 July 2026 issue, two royal decrees have signatures dated 4 July and 20 November
+2026. Their dates remain unresolved. Two other entries share existing Gazette
+numbers whose indexed dates differ or are missing. Each new record preserves
+the issue date, issue number, printed page and link to the original publication.
 [Example Gazette table of contents](https://refli.be/fr/lex/journal/2026/12/14) ·
+[Printed appointment notice](https://www.ejustice.just.fgov.be/mopdf/2025/07/28_2.pdf#page=53) ·
+[Printed royal decrees with conflicting dates](https://www.ejustice.just.fgov.be/mopdf/2026/07/01_1.pdf#page=151) ·
 [Refli edition audit](../results/coverage/refli-journal-days.csv) ·
 [Refli publication comparison](../results/coverage/refli-journal-comparison.csv.gz)
 
@@ -682,7 +689,7 @@ The historical inventory compares 22,757 entries from 205 available Chrono
 adoption months before 1994. The archive matches 16,808 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,365 entries with an archive locator
-and no confirmed title match. Another 814 have no archive locator match and
+and no confirmed title match. Another 797 have no archive locator match and
 457 lack an adoption date, published edition or printed page in the catalogue.
 The latest 18 historical months added 1,537 entries. The federal issuer label in
 those lists and three 1997 lists established the issuer of 131 existing
@@ -706,6 +713,15 @@ existing federal ministerial decree, `1977121315`.
 [Grouped Walloon planning notices](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/05/09/2734.pdf#page=1) ·
 [Signed Walloon order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/12/05/2784.pdf#page=1) ·
 [German translation and publication reference](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1978/05/18/32025.pdf#page=1)
+
+Another 17 historical entries now have Gazette evidence. Eleven federal
+decrees and three Walloon orders contribute 52 article headings. The three
+Walloon orders have matching Wallex records. Three notices cover the number
+of notaries in Hasselt, delegation to sign and certify Council of State
+filings, and delegation on conscientious objector status.
+[Federal order on the taxation basis](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/11/27/11531.pdf#page=1) ·
+[Federal order on the Royal Museums of Art and History](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/10/14/11220.pdf#page=1) ·
+[Walloon quality-label control laboratories](https://wallex.wallonie.be/contents/acts/2/2503/1.html)
 
 Eleven more Gazette notices supply evidence for 12 catalogue entries. The
 printed notices for two orders on 31 March 1981 share the same pages and
@@ -758,12 +774,11 @@ adoption date still needs independent confirmation.
 The 16 June 1990 Gazette identifies three German-speaking Community orders
 of 25 April 1990 on examinations for lower and upper secondary education.
 Lean and search give the three examination boards separate Chrono identifiers.
-The lower-secondary and upper-secondary technical, vocational and arts orders
-supply 50 article headings and German summaries. The upper-secondary general
-education order has a searchable German summary based on the opening and signed
-closing pages. Its intervening pages still need verification.
+The orders supply 79 article headings with German summaries. The full Gazette
+edition verifies all 29 articles of the upper-secondary general education
+order, including exam eligibility, anonymity, and passing thresholds.
 [Lower-secondary order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/16/12861.pdf#page=1) ·
-[Continuation and start of the general education order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/16/12862.pdf#page=2) ·
+[General education order in the full printed edition](https://www.ejustice.just.fgov.be/mopdf/1990/06/16_1.pdf#page=38) ·
 [Upper-secondary technical, vocational and arts order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1990/06/16/12863.pdf#page=1)
 
 A review of 24 unmatched Chrono entries recovered 16 signed Walloon orders,
@@ -970,7 +985,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,102 rows, including 41,365 ruling records. Its semantic
+The local index has 434,120 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
@@ -980,7 +995,7 @@ judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
 
-The legislation vectors cover 48,769 distinct passages from 4,765 indexed
+The legislation vectors cover 48,792 distinct passages from 4,779 indexed
 records, including 2,832 Wallex versions with searchable provisions. The file
 takes about 38 MiB. An English query about an annual flat rate for regular
 telework returned the Walloon government order on ministerial offices fifth
@@ -989,9 +1004,13 @@ Title search alone missed it in the first 15 results. An English query about
 recognition and funding for adult education organisations in the German-speaking Community returned
 the 1975 Council order second within refLex Chrono, with a German excerpt
 from Articles 4 to 6. Title search alone missed the order in the first 15
-results for that query.
+results for that query. An English search about passing the final exam group
+for the general upper-secondary certificate returned the 1990 German-speaking
+Community order second among refLex Chrono legislation, with the thresholds
+from Article 27. The keyword query returned two results and missed the order.
 [Wallex version of the ministerial offices order](https://wallex.wallonie.be/eli/arrete/2019/09/14/2019030867/2024/01/01) ·
-[Signed adult education order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/05/25/92177.pdf#page=1)
+[Signed adult education order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/05/25/92177.pdf#page=1) ·
+[Article 27 in the printed Gazette](https://www.ejustice.just.fgov.be/mopdf/1990/06/16_1.pdf#page=42)
 
 The Gallilex input contributes 27,765 cards, of which 13,691 have searchable
 keywords, expressions or themes. The excerpts for those cards show the
