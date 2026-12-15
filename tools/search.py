@@ -4,6 +4,7 @@ from collections import Counter
 from contextlib import closing
 from itertools import chain
 from dataclasses import astuple, dataclass
+from datetime import date
 import json
 from pathlib import Path
 import re
@@ -193,8 +194,8 @@ def exact_identifier(query):
     return lookup if EXACT.fullmatch(lookup) else None
 
 
-def search(connection, query, *, limit=10, kind=None, source=None, language=None, semantic=None,
-           keyword=True):
+def search(connection, query, *, limit=10, kind=None, source=None, language=None, from_date=None, to_date=None,
+           semantic=None, keyword=True):
     """Resolve identifiers exactly, and fuse keyword and semantic ranks for free text."""
     connection.row_factory = sqlite3.Row
     condition, filters = [], []
@@ -202,6 +203,12 @@ def search(connection, query, *, limit=10, kind=None, source=None, language=None
         if value is not None:
             condition.append(f"d.{field} = ?")
             filters.append(value)
+    if from_date or to_date:
+        start, end = from_date or date.min, to_date or date.max
+        if start > end:
+            raise ValueError("start date must be on or before the end date")
+        condition.append("d.date BETWEEN ? AND ?")
+        filters.extend((start.isoformat(), end.isoformat()))
     where = (" AND " + " AND ".join(condition)) if condition else ""
     if lookup := exact_identifier(query):
         exact = connection.execute(
@@ -327,6 +334,10 @@ def main():
                                            "constitutional-court", "court-of-cassation", "brussels-court-of-appeal",
                                            "council-of-state", "unia", "terra-laboris"))
     query.add_argument("--language", choices=("fr", "nl", "en", "de"))
+    query.add_argument("--from-date", type=date.fromisoformat, metavar="YYYY-MM-DD",
+                       help="include acts adopted or rulings decided on or after this date")
+    query.add_argument("--to-date", type=date.fromisoformat, metavar="YYYY-MM-DD",
+                       help="include acts adopted or rulings decided on or before this date")
     query.add_argument("--mode", choices=("auto", "hybrid", "semantic", "keyword"), default="auto")
     query.add_argument("--model-dir", type=Path, default=DEFAULT_MODEL)
     commands.add_parser("status", help="show indexed sources and vector availability")
@@ -399,7 +410,8 @@ def open_index(args):
                     raise
                 print(f"search: keyword search only ({error})", file=sys.stderr)
         return search(connection, args.query, limit=args.limit, kind=args.kind, source=args.source,
-                      language=args.language, semantic=semantic, keyword=args.mode != "semantic")
+                      language=args.language, from_date=getattr(args, "from_date", None),
+                      to_date=getattr(args, "to_date", None), semantic=semantic, keyword=args.mode != "semantic")
 
 
 if __name__ == "__main__":

@@ -4,12 +4,39 @@ import tempfile
 import unittest
 from contextlib import closing
 from dataclasses import replace
+from datetime import date
 from pathlib import Path
 
 from tools.search import SearchDocument, build_index, search
 
 
 class LegalSearch(unittest.TestCase):
+    def test_date_bounds_filter_exact_keyword_and_semantic_candidates(self):
+        target = SearchDocument("pdg-gazette", "2026003073", "2026003073", "", "2026-04-09",
+                                "Legislation", "de", "Beirat für Gesundheit", "https://example.test/3073", "")
+        earlier = replace(target, identifier="2026002043", numac="2026002043", date="2026-02-26")
+        later = replace(target, identifier="2026004501", numac="2026004501", date="2026-05-01")
+        undated = replace(target, identifier="2026005410", numac="2026005410", date="")
+        bounds = dict(from_date=date(2026, 4, 9), to_date=date(2026, 4, 9))
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "search.sqlite"
+            build_index(path, [earlier, target, later, undated])
+            with closing(sqlite3.connect(path)) as db:
+                self.assertEqual([hit["numac"] for hit in search(db, target.numac, **bounds)], [target.numac])
+                self.assertEqual(search(db, earlier.numac, **bounds), [])
+                self.assertEqual(search(db, undated.numac, to_date=date(2026, 4, 9)), [])
+                self.assertEqual([hit["numac"] for hit in search(db, "Beirat Gesundheit", **bounds)], [target.numac])
+
+                def rank(query, limit, allowed):
+                    self.assertEqual(query, "health advisory board")
+                    self.assertEqual(allowed, [2])
+                    return allowed
+
+                results = search(db, "health advisory board", semantic=rank, keyword=False, **bounds)
+                self.assertEqual([hit["numac"] for hit in results], [target.numac])
+                with self.assertRaisesRegex(ValueError, "start date must be on or before the end date"):
+                    search(db, "Beirat", from_date=date(2026, 5, 1), to_date=date(2026, 4, 9))
+
     def test_ruling_text_vectors_keep_the_document_identity(self):
         from tools.search_vectors import merge_semantic_ranks, ruling_embedding_rows
 

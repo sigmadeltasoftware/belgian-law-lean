@@ -386,6 +386,29 @@ mutation = "Ignore an inconsistent long-form release link."
 patch = { file = "tools/search_sources.py", symbol = "court_press_documents", find = 'row["filePath"] != expected_path', replace = "False" }
 
 [[declarations]]
+id = "inv:search:inclusive-date-bounds"
+rule = "Inclusive adoption or decision date bounds constrain exact matches, keyword candidates and semantic candidates."
+why = "AI search queries can express the legal topic in text and put the time period in a separate filter before ranking."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "search"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "open_index"
+
+[[declarations.proofs]]
+id = "proof:search:inclusive-date-bounds"
+test = "tests.test_search.LegalSearch.test_date_bounds_filter_exact_keyword_and_semantic_candidates"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Exclude both endpoints by using strict date bounds."
+patch = { file = "tools/search.py", symbol = "search", find = '"d.date BETWEEN ? AND ?"', replace = '"(d.date > ? AND d.date < ?)"' }
+
+[[declarations]]
 id = "inv:search:partial-keyword-weight"
 rule = "Partial keyword matches contribute less to hybrid ranking than complete keyword matches, and remain discoverable in keyword mode."
 why = "A weak literal overlap must not drown out strong translated results."

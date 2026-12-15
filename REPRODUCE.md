@@ -489,6 +489,8 @@ cache/search-venv/bin/python -m tools.search embed-rulings
 cache/search-venv/bin/python -m tools.search status
 cache/search-venv/bin/python -m tools.search query "energy contract cancellation" --limit 5
 cache/search-venv/bin/python -m tools.search query "ECLI:BE:GHCC:2025:ARR.031" --kind Ruling
+cache/search-venv/bin/python -m tools.search query "changing the members of the health advisory board" \
+  --source pdg-gazette --from-date 2026-04-01 --to-date 2026-04-30
 ```
 
 Search uses Markdown body text from Justel and Lex Iterata, Codex titles and headings,
@@ -514,6 +516,9 @@ In hybrid mode, matches to only some query terms receive
 less weight than complete keyword matches. Use `--source`, `--language`
 or `--kind Ruling` to narrow results.
 `--mode keyword` and `--mode semantic` select one ranking method.
+Pass `--from-date`, `--to-date` or both to restrict all search modes to records
+with an adoption or decision date in the inclusive range. Date bounds exclude
+undated records. Leave the date out of the topic text when using these bounds.
 
 Gallilex cards use local record numbers. Search also supports exact Gazette
 number lookup for cards whose normalized title, promulgation date, publication
