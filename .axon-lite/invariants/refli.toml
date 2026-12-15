@@ -186,13 +186,13 @@ patch = { file = "tools/sources/iterata.py", symbol = "historical_ministerial_or
 
 [[declarations]]
 id = "inv:refli:pre-reform-ministerial-order"
-rule = "Verified pre-reform ELI and publication dates can identify national ministerial orders outside the parallel wartime Gazettes when the issuer is absent."
-why = "The wartime publications name distinct issuing authorities and require separate evidence."
+rule = "Verified ELI and publication dates can identify national ministerial orders before preparatory regionalisation, outside parallel wartime Gazettes."
+why = "National ministers retained executive authority during the first cultural reform. Preparatory regional institutions and parallel wartime publications require separate authority evidence."
 category = "behavioral"
 
 [[declarations.targets]]
 file = "tools/sources/iterata.py"
-symbol = "pre_reform_ministerial_order"
+symbol = "national_ministerial_order_before_regionalisation"
 
 [[declarations.targets]]
 file = "tools/sources/iterata.py"
@@ -204,8 +204,8 @@ test = "tests.test_iterata.Archive.test_pre_reform_ministerial_order_requires_or
 runner = "command"
 command_id = "python-invariant"
 timeout_secs = 30
-mutation = "Allow the rule to infer an issuer for an order published after the pre-reform period."
-patch = { file = "tools/sources/iterata.py", symbol = "pre_reform_ministerial_order", find = 'act_date <= published < "1970-01-01"', replace = 'act_date <= published' }
+mutation = "Allow the rule to infer an issuer for an order published after the start of preparatory regionalisation."
+patch = { file = "tools/sources/iterata.py", symbol = "national_ministerial_order_before_regionalisation", find = 'act_date <= published < "1974-08-01"', replace = 'act_date <= published' }
 
 [[declarations.proofs]]
 id = "proof:refli:parallel-wartime-gazettes"
@@ -214,7 +214,7 @@ runner = "command"
 command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Allow the rule to infer an issuer when the exile government and the occupied administration published parallel Gazettes."
-patch = { file = "tools/sources/iterata.py", symbol = "pre_reform_ministerial_order", find = '"1940-06-07" <= published <= "1944-09-03"', replace = "False" }
+patch = { file = "tools/sources/iterata.py", symbol = "national_ministerial_order_before_regionalisation", find = '"1940-06-07" <= published <= "1944-09-03"', replace = "False" }
 
 [[declarations]]
 id = "inv:refli:archive-identity"

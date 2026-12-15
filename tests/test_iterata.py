@@ -108,8 +108,16 @@ title-fr: "Arrêté ministériel fixant les tarifs"
 """
         unclassified = "Ministerial order, issuer unclassified"
         self.assertEqual(iterata.parse_markdown(identifier, original).kind, "Federal ministerial decree")
+        later_identifier = "1974072001"
+        before_regionalisation = (original.replace(identifier, later_identifier)
+                                  .replace("1969/12/20", "1974/07/20")
+                                  .replace("1969-12-20", "1974-07-20")
+                                  .replace("1969-12-29", "1974-07-31"))
+        entry = iterata.parse_markdown(later_identifier, before_regionalisation)
+        self.assertEqual(entry.kind, "Federal ministerial decree")
+        after_cutoff = before_regionalisation.replace("1974-07-31", "1974-08-01")
+        self.assertEqual(iterata.parse_markdown(later_identifier, after_cutoff).kind, unclassified)
         for changed in (
-                original.replace("1969-12-29", "1970-01-01"),
                 original.replace("1969-12-29", "1969-12-19"),
                 original.replace("date: 1969-12-20", "date: 1969-12-19"),
                 original.replace("1969-12-29", "1969-02-31"),

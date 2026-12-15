@@ -391,7 +391,7 @@ publication, since citations to distinct acts may share a publication.
 | Scope | Public observation | Frozen Lex Iterata catalog |
 |---|---|---:|
 | Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 119,971 classified as royal decrees |
-| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 26,825 federal and 6,566 with issuer unclassified |
+| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 28,726 federal and 4,665 with issuer unclassified |
 | Walloon orders | Justel displayed 8,026 alongside `Besluit Waalse Gewest` | 8,660 classified as Walloon government orders |
 | Brussels orders | Justel displayed 5,453 alongside `Besluit (Brussel)` | 4,087 classified as Brussels government orders |
 | German-speaking Community | DGLex listed 966 records under `DG - Erlasse` and 626 under `DG - Dekrete`. The corresponding Justel lists ended at pages 59 and 37. | 1,931 classified as government orders and 1,094 as decrees |
@@ -446,6 +446,20 @@ Gazettes. The audit records the evidence for each match.
 [Ministerial issuer evidence](../results/coverage/refli-ministerial-jurisdiction-evidence.csv.gz) ·
 [Belgian Senate on the unitary state and the first reform](https://www.senate.be/english/ParlRelationEN.html) ·
 [CegeSoma inventory of the parallel wartime Gazettes](https://www.cegesoma.be/docs/media/Acquisit_Projets/SourcesSGM_fr.pdf#page=23)
+
+The same identity checks verified 1,901 additional national ministerial orders
+adopted in 1970–74 and published by 31 July 1974. The cultural councils had
+legislative powers while national ministers retained executive authority.
+The law of 1 August 1974 established preparatory regional institutions. For
+later orders, the catalog uses separate evidence of the issuing authority.
+The Council of State's Chrono catalogue independently confirms 71 classifications
+from January 1971, June 1972, November 1973 and June 1974 by exact title,
+adoption date, publication date and printed page.
+[Example Chrono record](http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=100058&lang=fr) ·
+[Ministerial issuer evidence](../results/coverage/refli-ministerial-jurisdiction-evidence.csv.gz) ·
+[Parliamentary record of executive authority after 1970](https://www.dekamer.be/digidoc/DPS/K2024/K20240256/K20240256.PDF#page=6) ·
+[Parliament of the German-speaking Community on its early executive](https://pdg.be/PortalData/34/Resources/dokumente/diverses/Definitief_Dossier_DG.pdf#page=55) ·
+[Walloon institutional history of the 1974 law](https://www.parlement-wallonie.be/media/doc/pdf/historique/historique.pdf#page=3)
 
 The four Justel figures appeared on result forms that also displayed the
 10,000-result cap. The Justel ministerial category spans authorities.

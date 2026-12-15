@@ -9,7 +9,7 @@ def d1974071004 : Doc := ⟨1974071004, 1974071004, "Royal decree", "1974-07-10"
 def d1974071005 : Doc := ⟨1974071005, 1974071005, "Royal decree", "1974-07-10", true, false, false,
   .leaf⟩
 
-def d1974071006 : Doc := ⟨1974071006, 1974071006, "Ministerial order, issuer unclassified", "1974-07-10", false, false, false,
+def d1974071006 : Doc := ⟨1974071006, 1974071006, "Federal ministerial decree", "1974-07-10", true, false, false,
   .leaf⟩
 
 def d1974071007 : Doc := ⟨1974071007, 1974071007, "Royal decree", "1974-07-10", true, false, false,
@@ -36,7 +36,7 @@ def d1974071103 : Doc := ⟨1974071103, 1974071103, "Royal decree", "1974-07-11"
 def d1974071104 : Doc := ⟨1974071104, 1974071104, "Royal decree", "1974-07-11", true, false, false,
   .leaf⟩
 
-def d1974071105 : Doc := ⟨1974071105, 1974071105, "Ministerial order, issuer unclassified", "1974-07-11", false, false, false,
+def d1974071105 : Doc := ⟨1974071105, 1974071105, "Federal ministerial decree", "1974-07-11", true, false, false,
   .leaf⟩
 
 def d1974071106 : Doc := ⟨1974071106, 1974071106, "Royal decree", "1974-07-11", true, false, false,
@@ -81,7 +81,7 @@ def d1974071205 : Doc := ⟨1974071205, 1974071205, "Law", "1974-07-12", false, 
 def d1974071206 : Doc := ⟨1974071206, 1974071206, "Royal decree", "1974-07-12", true, false, false,
   .leaf⟩
 
-def d1974071207 : Doc := ⟨1974071207, 1974071207, "Ministerial order, issuer unclassified", "1974-07-12", false, false, false,
+def d1974071207 : Doc := ⟨1974071207, 1974071207, "Federal ministerial decree", "1974-07-12", true, false, false,
   .leaf⟩
 
 def d1974071208 : Doc := ⟨1974071208, 1974071208, "Ministerial order, issuer unclassified", "1974-07-12", false, false, false,
@@ -267,7 +267,7 @@ def d1974072204 : Doc := ⟨1974072204, 1974072204, "Royal decree", "1974-07-22"
 def d1974072206 : Doc := ⟨1974072206, 1974072206, "Royal decree", "1974-07-22", true, false, false,
   .leaf⟩
 
-def d1974072207 : Doc := ⟨1974072207, 1974072207, "Ministerial order, issuer unclassified", "1974-07-22", false, false, false,
+def d1974072207 : Doc := ⟨1974072207, 1974072207, "Federal ministerial decree", "1974-07-22", true, false, false,
   .leaf⟩
 
 def d1974072208 : Doc := ⟨1974072208, 1974072208, "Royal decree", "1974-07-22", true, false, false,
@@ -327,10 +327,10 @@ def d1974072409 : Doc := ⟨1974072409, 1974072409, "Royal decree", "1974-07-24"
 def d1974072410 : Doc := ⟨1974072410, 1974072410, "Royal decree", "1974-07-24", true, false, false,
   .leaf⟩
 
-def d1974072411 : Doc := ⟨1974072411, 1974072411, "Ministerial order, issuer unclassified", "1974-07-24", false, false, false,
+def d1974072411 : Doc := ⟨1974072411, 1974072411, "Federal ministerial decree", "1974-07-24", true, false, false,
   .leaf⟩
 
-def d1974072412 : Doc := ⟨1974072412, 1974072412, "Ministerial order, issuer unclassified", "1974-07-24", false, false, false,
+def d1974072412 : Doc := ⟨1974072412, 1974072412, "Federal ministerial decree", "1974-07-24", true, false, false,
   .leaf⟩
 
 def d1974072413 : Doc := ⟨1974072413, 1974072413, "Ministerial order, issuer unclassified", "1974-07-24", false, false, false,

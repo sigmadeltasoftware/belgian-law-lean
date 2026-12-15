@@ -46,12 +46,12 @@ def historical_ministerial_order(authority, act_date, title):
     return bool(period and period[0] <= act_date <= period[1] and not GAZETTE_SUPPLEMENT.search(folded(title)))
 
 
-def pre_reform_ministerial_order(fields, act_date, title, authority):
+def national_ministerial_order_before_regionalisation(fields, act_date, title, authority):
     published = fields.get("publication", "")
     # The Belgian government in exile and the occupied administration issued parallel Gazettes.
     if (authority.strip() or fields.get("date") != act_date
             or "1940-06-07" <= published <= "1944-09-03"
-            or not act_date <= published < "1970-01-01"
+            or not act_date <= published < "1974-08-01"
             or GAZETTE_SUPPLEMENT.search(folded(title))):
         return False
     try:
@@ -128,7 +128,7 @@ def parse_markdown(identifier: str, text: str) -> Entry | None:
     kind = classify_entry(category, title, authority)
     if kind == "Ministerial order, issuer unclassified":
         if (historical_ministerial_order(authority, act_date, title)
-                or eli and pre_reform_ministerial_order(fields, act_date, title, authority)):
+                or eli and national_ministerial_order_before_regionalisation(fields, act_date, title, authority)):
             kind = "Federal ministerial decree"
     if not eli and kind == "Gazette publication":
         kind = federal_gazette_order(fields, query, act_date, title, authority) or kind
