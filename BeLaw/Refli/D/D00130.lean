@@ -228,7 +228,7 @@ def d1982000812 : Doc := ⟨1982000812, 1982000812, "Federal ministerial decree"
 def d1982000813 : Doc := ⟨1982000813, 1982000813, "Federal ministerial decree", "1982-06-03", true, false, false,
   .leaf⟩
 
-def d1982000814 : Doc := ⟨1982000814, 1982000814, "Ministerial order, issuer unclassified", "1982-06-04", false, false, false,
+def d1982000814 : Doc := ⟨1982000814, 1982000814, "Federal ministerial decree", "1982-06-04", true, false, false,
   .leaf⟩
 
 def d1982000815 : Doc := ⟨1982000815, 1982000815, "Federal ministerial decree", "1982-02-19", true, false, false,

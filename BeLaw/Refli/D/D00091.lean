@@ -1348,10 +1348,10 @@ def d1974070116 : Doc := ⟨1974070116, 1974070116, "Royal decree", "1974-07-01"
 def d1974070118 : Doc := ⟨1974070118, 1974070118, "Ministerial order, issuer unclassified", "1974-07-01", false, false, false,
   .leaf⟩
 
-def d1974070119 : Doc := ⟨1974070119, 1974070119, "Ministerial order, issuer unclassified", "1974-07-01", false, false, false,
+def d1974070119 : Doc := ⟨1974070119, 1974070119, "Federal ministerial decree", "1974-07-01", true, false, false,
   .leaf⟩
 
-def d1974070121 : Doc := ⟨1974070121, 1974070121, "Ministerial order, issuer unclassified", "1974-07-01", false, false, false,
+def d1974070121 : Doc := ⟨1974070121, 1974070121, "Federal ministerial decree", "1974-07-01", true, false, false,
   .leaf⟩
 
 def d1974070201 : Doc := ⟨1974070201, 1974070201, "Royal decree", "1974-07-02", true, false, false,
@@ -1378,7 +1378,7 @@ def d1974070208 : Doc := ⟨1974070208, 1974070208, "Royal decree", "1974-07-02"
 def d1974070209 : Doc := ⟨1974070209, 1974070209, "Royal decree", "1974-07-02", true, false, false,
   .leaf⟩
 
-def d1974070210 : Doc := ⟨1974070210, 1974070210, "Ministerial order, issuer unclassified", "1974-07-02", false, false, false,
+def d1974070210 : Doc := ⟨1974070210, 1974070210, "Federal ministerial decree", "1974-07-02", true, false, false,
   .leaf⟩
 
 def d1974070211 : Doc := ⟨1974070211, 1974070211, "Royal decree", "1974-07-02", true, false, false,
@@ -1438,10 +1438,10 @@ def d1974070504 : Doc := ⟨1974070504, 1974070504, "Royal decree", "1974-07-05"
 def d1974070505 : Doc := ⟨1974070505, 1974070505, "Royal decree", "1974-07-05", true, false, false,
   .leaf⟩
 
-def d1974070506 : Doc := ⟨1974070506, 1974070506, "Ministerial order, issuer unclassified", "1974-07-05", false, false, false,
+def d1974070506 : Doc := ⟨1974070506, 1974070506, "Federal ministerial decree", "1974-07-05", true, false, false,
   .leaf⟩
 
-def d1974070508 : Doc := ⟨1974070508, 1974070508, "Ministerial order, issuer unclassified", "1974-07-05", false, false, false,
+def d1974070508 : Doc := ⟨1974070508, 1974070508, "Federal ministerial decree", "1974-07-05", true, false, false,
   .leaf⟩
 
 def d1974070801 : Doc := ⟨1974070801, 1974070801, "Royal decree", "1974-07-08", true, false, false,
@@ -1471,7 +1471,7 @@ def d1974070808 : Doc := ⟨1974070808, 1974070808, "Royal decree", "1974-07-08"
 def d1974070809 : Doc := ⟨1974070809, 1974070809, "Royal decree", "1974-07-08", true, false, false,
   .leaf⟩
 
-def d1974070810 : Doc := ⟨1974070810, 1974070810, "Ministerial order, issuer unclassified", "1974-07-08", false, false, false,
+def d1974070810 : Doc := ⟨1974070810, 1974070810, "Federal ministerial decree", "1974-07-08", true, false, false,
   .leaf⟩
 
 def d1974070812 : Doc := ⟨1974070812, 1974070812, "Royal decree", "1974-07-08", true, false, false,
@@ -1495,7 +1495,7 @@ def d1974070905 : Doc := ⟨1974070905, 1974070905, "Federal ministerial decree"
 def d1974070906 : Doc := ⟨1974070906, 1974070906, "Federal ministerial decree", "1974-07-09", true, false, false,
   .leaf⟩
 
-def d1974070907 : Doc := ⟨1974070907, 1974070907, "Ministerial order, issuer unclassified", "1974-07-09", false, true, false,
+def d1974070907 : Doc := ⟨1974070907, 1974070907, "Federal ministerial decree", "1974-07-09", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ (.node .leaf ⟨"article", "3", 3, 0, true, [], 0⟩ .leaf)) ⟨"article", "4", 4, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "5", 5, 0, true, [], 0⟩ .leaf) ⟨"article", "6", 6, 0, true, [], 0⟩ (.node .leaf ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf))) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf) ⟨"article", "10", 10, 0, true, [], 0⟩ (.node .leaf ⟨"article", "11", 11, 0, true, [], 0⟩ .leaf)) ⟨"article", "12", 12, 0, true, [], 0⟩ (.node (.node .leaf ⟨"article", "13", 13, 0, true, [], 0⟩ .leaf) ⟨"article", "14", 14, 0, true, [], 0⟩ .leaf))⟩
 
 def d1974071001 : Doc := ⟨1974071001, 1974071001, "Royal decree", "1974-07-10", true, false, false,

@@ -391,7 +391,7 @@ publication, since citations to distinct acts may share a publication.
 | Scope | Public observation | Frozen Lex Iterata catalog |
 |---|---|---:|
 | Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 119,971 classified as royal decrees |
-| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 30,301 federal and 3,072 with issuer unclassified |
+| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 30,650 federal and 2,723 with issuer unclassified |
 | Walloon orders | Justel displayed 8,026 alongside `Besluit Waalse Gewest` | 8,660 classified as Walloon government orders |
 | Brussels orders | Justel displayed 5,453 alongside `Besluit (Brussel)` | 4,087 classified as Brussels government orders |
 | German-speaking Community | DGLex listed 966 records under `DG - Erlasse` and 626 under `DG - Dekrete`. The corresponding Justel lists ended at pages 59 and 37. | 1,931 classified as government orders and 1,094 as decrees |
@@ -671,19 +671,22 @@ summaries of their signed provisions.
 [German-speaking Community study grants](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/08/20/129360.pdf#page=1) ·
 [German-speaking Community budget decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/04/26/18952.pdf#page=1)
 
-The historical inventory compares 19,007 entries from 164 available Chrono
-adoption months before 1994. The archive matches 13,872 entries by title,
+The historical inventory compares 21,220 entries from 187 available Chrono
+adoption months before 1994. The archive matches 15,604 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
-NUMAC and date for another 85. There are 3,785 entries with an archive locator
-and no confirmed title match. Another 706 have no archive locator match and
-376 lack an adoption date, published edition or printed page in the catalogue.
-The latest 20 months account for 2,281 entries and 111 of the unmatched locators.
+NUMAC and date for another 85. There are 4,128 entries with an archive locator
+and no confirmed title match. Another 784 have no archive locator match and
+430 lack an adoption date, published edition or printed page in the catalogue.
+The latest 23 months added 2,213 entries. The federal issuer label in the
+Chrono monthly lists and an exact publication match established the issuer
+of 349 more existing ministerial decrees.
 Original scans identify three additional records already in the archive,
 including the royal decree of 29 July 1988 on collective agreement 19bis.
 The original bovine tuberculosis decree and its erratum verify the
 publication identity of `1989016107` and its adoption on 12 July 1989.
 The archived Justel dossier uses 17 July 1989 and still resolves in exact search.
-[Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz)
+[Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
+[Ministerial issuer evidence](../results/coverage/refli-ministerial-jurisdiction-evidence.csv.gz)
 [Collective agreement decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/09/08/19833.pdf#page=1) ·
 [Bovine tuberculosis decree and signature](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/08/08/17571.pdf#page=1) ·
 [Published erratum](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/09/19/17571e.pdf#page=1)
@@ -753,6 +756,15 @@ the orders already in the archive.
 [German adult education order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/05/25/92177.pdf#page=1) ·
 [Koopal travel bursary amendment](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1985/06/08/25972.pdf#page=1) ·
 [Farm tenancy order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1992/11/25/6408.pdf#page=1)
+
+Four signed Walloon orders from 1987 to 1993 add 25 article headings. The
+Gazette scans match existing Wallex records on the adoption date, publication
+date, printed page and numbered provisions. The new Gazette records use refLex
+identifiers. The inventory records each corresponding Wallex identifier.
+[Planning schemes](https://wallex.wallonie.be/contents/acts/9/9831/1.html) ·
+[Home energy loans](https://wallex.wallonie.be/contents/acts/6/6682/1.html?doc=27377&rev=28734-19264) ·
+[1988–1989 hunting season](https://wallex.wallonie.be/contents/acts/9/9697/1.html) ·
+[First exceptional heritage list](https://wallex.wallonie.be/contents/acts/11/11451/1.html)
 
 The archive already contained the German-speaking Community funding decree
 `1985024614`. The signed September 1985 Gazette original supplies 11 article
@@ -906,7 +918,7 @@ own Wallex record.
 [Philippeville and Couvin](https://wallex.wallonie.be/eli/arrete/1997/12/11/1998027055/1998/02/16-1) ·
 [Beauraing and Gedinne](https://wallex.wallonie.be/eli/arrete/1997/12/11/1998027055/1998/02/16-2)
 
-## Local ruling search
+## Local legislation and ruling search
 
 | Source | Distinct ruling records | Search rows |
 |---|---:|---:|
@@ -918,7 +930,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,028 rows, including 41,365 ruling records. Its semantic
+The local index has 434,069 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
@@ -927,6 +939,14 @@ when the waste was loaded. An English query about wind turbine noise returned
 judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
+
+The Gazette legislation vectors cover 5,615 distinct passages from 1,914
+indexed publication records. An English query about recognition and funding
+for adult education organisations in the German-speaking Community returned
+the 1975 Council order second within refLex Chrono, with a German excerpt
+from Articles 4 to 6. Title search alone missed the order in the first 15
+results for that query. The Gazette passage file takes about 4.4 MiB.
+[Signed adult education order](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/05/25/92177.pdf#page=1)
 
 The Gallilex input contributes 27,765 cards, of which 13,691 have searchable
 keywords, expressions or themes. The excerpts for those cards show the

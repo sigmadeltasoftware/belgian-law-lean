@@ -101,6 +101,72 @@ class LegalSearch(unittest.TestCase):
                 refresh_metadata(path, ruling.source, [replace(ruling, body="Gewijzigde samenvatting.")])
                 self.assertNotEqual(ruling_generation(db), appended)
 
+    def test_gazette_legislation_passages_preserve_the_source_and_offset(self):
+        from tools.search_vectors import legislation_embedding_rows
+
+        provision = "L’association doit disposer d’une assurance en responsabilité civile."
+        target = SearchDocument("reflex-chrono", "REFLEX92177", "", "", "1975-11-17", "Legislation",
+                                "fr", "Éducation permanente", "https://example.test/gazette", "Introduction. " * 100 + provision)
+        ruling = replace(target, identifier="ruling", kind="Ruling")
+        other = replace(target, source="justel", identifier="duplicate")
+        empty = replace(target, identifier="metadata", body="")
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "search.sqlite"
+            build_index(path, [ruling, target, other, empty])
+            with closing(sqlite3.connect(path)) as db:
+                rows = list(legislation_embedding_rows(db))
+                self.assertEqual({rowid for _, rowid, _ in rows}, {2})
+                text, rowid, offset = next(row for row in rows if provision in row[0])
+                self.assertGreater(offset, 0)
+                self.assertEqual(target.body[offset:offset + len(text)], text)
+                hit, = search(db, "civil liability coverage", keyword=False,
+                              semantic=lambda _, limit, allowed: {rowid: offset})
+                self.assertEqual((hit["identifier"], hit["url"], hit["excerpt"]), (target.identifier, target.url, text))
+
+    def test_legislation_vectors_expire_when_indexed_legislation_text_changes(self):
+        from tools.search import append_index, legislation_generation, refresh_metadata, ruling_generation
+
+        law = SearchDocument("etaamb", "2025000123", "2025000123", "", "2025-03-01", "Legislation", "fr",
+                             "Arrêté ministériel", "https://example.test/gazette", "Texte signé.")
+        ruling = replace(law, source="court-of-cassation", identifier="case", kind="Ruling")
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "search.sqlite"
+            build_index(path, [law])
+            with closing(sqlite3.connect(path)) as db:
+                original = legislation_generation(db)
+                append_index(path, [ruling, replace(law, identifier="empty", body="")])
+                self.assertEqual(legislation_generation(db), original)
+                original_ruling = ruling_generation(db)
+                append_index(path, [replace(law, identifier="second")])
+                appended = legislation_generation(db)
+                self.assertNotEqual(appended, original)
+                refresh_metadata(path, law.source, [replace(law, document_type="Arrêté")])
+                self.assertEqual(legislation_generation(db), appended)
+                refresh_metadata(path, law.source, [replace(law, body="Texte corrigé.")])
+                self.assertNotEqual(legislation_generation(db), appended)
+                self.assertEqual(ruling_generation(db), original_ruling)
+
+    def test_legislation_semantic_query_uses_the_current_passage_sidecar(self):
+        from argparse import Namespace
+        from unittest.mock import patch
+        from tools.search import legislation_generation, open_index
+
+        target = SearchDocument("etaamb", "2025000123", "2025000123", "", "2025-03-01", "Legislation", "fr",
+                                "Arrêté ministériel", "https://example.test/gazette", "Texte signé.")
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "search.sqlite"
+            build_index(path, [target])
+            with closing(sqlite3.connect(path)) as db:
+                generation = legislation_generation(db)
+            args = Namespace(db=path, command="query", query="civil liability coverage", kind="Legislation",
+                             source=None, language=None, limit=1, mode="semantic", model_dir=Path(work))
+            with patch("tools.search_vectors.semantic_search", return_value=lambda *_: {1: 0}) as rank:
+                hit, = open_index(args)
+            self.assertEqual(hit["identifier"], target.identifier)
+            self.assertEqual(rank.call_args.kwargs["legislation_path"], path.with_suffix(".legislation.npz"))
+            self.assertEqual(rank.call_args.kwargs["legislation_generation"], generation)
+            self.assertIsNone(rank.call_args.kwargs["ruling_path"])
+
     def test_codex_refresh_removes_the_disproved_number_and_keeps_title_vectors(self):
         from tools.search import refresh_codex
         from tools.sources.codex import GazetteLink

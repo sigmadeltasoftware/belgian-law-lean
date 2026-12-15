@@ -15476,5 +15476,102 @@
     "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=3258&lang=fr",
     "catalog_sha256": "c2b0b945134d8569aec6b4b5e5bc47300b47175dc7130a403811c15012a4fabd",
     "gazette_sha256": "1a8d6ab90c5276de84f0b3ab781fd85e64c8551e83c3638695cb6dd5ac709bf7"
+  },
+  {
+    "identifier": "REFLEX22094",
+    "date": "1987-11-12",
+    "kind": "Wallonia government order",
+    "authority": "Région wallonne",
+    "title": "Arrêté de l'Exécutif régional wallon complétant, en ce qui concerne les schémas directeurs, le Code wallon de l'Aménagement du Territoire et de l'Urbanisme",
+    "language": "fr",
+    "articles": [
+      "1",
+      "2",
+      "3"
+    ],
+    "summary": true,
+    "body": "Art. 1. Une nouvelle section du code wallon précise le contenu des schémas directeurs. Le plan de destination en fixe le périmètre et les zones, avec un rapport motivant le choix des activités. Le collège communal et le fonctionnaire délégué doivent motiver tout écart et recueillir l’avis de la commission consultative d’aménagement du territoire. Le conseil communal désigne les auteurs des projets avec l’approbation de l’Exécutif ou de son délégué.\nArt. 2. L’annexe de l’arrêté devient l’annexe 45 du code. Elle présente la nomenclature graphique du zonage et les indications pour la mise en œuvre du schéma.\nArt. 3. Le ministre wallon de l’Aménagement du Territoire, de l’Eau et de la Vie rurale est chargé de l’exécution.",
+    "gazette_date": "1988-03-02",
+    "gazette_page": 2987,
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/03/02/22094.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=22094&lang=fr",
+    "catalog_sha256": "be1bb32c504fc6f1493fbb275ee327d06fd7d08e2e17c7c33f717d9845259ba1",
+    "gazette_sha256": "3a3d036384c3874c48a821021c2dd31ad538df4d7f5f3fa68aff1baa81c5d139"
+  },
+  {
+    "identifier": "REFLEX24087",
+    "date": "1988-01-14",
+    "kind": "Wallonia government order",
+    "authority": "Région wallonne",
+    "title": "Arrêté de l'Exécutif régional wallon relatif à l'octroi aux particuliers de subventions-intérêts en matière d'investissements économiseurs d'énergie dans les logements",
+    "language": "fr",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "summary": true,
+    "body": "Art. 1. Le texte définit notamment le demandeur, le logement wallon, l’organisme de crédit conventionné, le guichet de l’énergie et le diagnostic thermique. Le demandeur doit avoir un bail ou un droit réel sur le logement concerné.\nArt. 2. La Région peut financer trois ans de prêt à taux nul sur les premiers 50 000 francs des travaux d’économie d’énergie approuvés.\nArt. 3. L’octroi passe par un prêteur conventionné, avec un prêt d’au moins 50 000 francs remboursable sur trente-six mois et un document du guichet de l’énergie validé par l’administration.\nArt. 4. Le demandeur remet un relevé de consommation et un projet établi à partir du diagnostic. Les interventions sont évaluées selon le critère économique annexé ou selon l’économie globale attendue. Le programme limite l’aide aux premiers dossiers approuvés dans le délai fixé.\nArt. 5. La subvention est accordée une fois par logement. Elle ne se cumule pas avec les primes de réhabilitation pour les mêmes travaux.\nArt. 6. Le bénéficiaire exécute les travaux approuvés, justifie les factures dans les six mois et accepte des contrôles pendant un an. Une annexe distingue les interventions que le bénéficiaire peut réaliser lui-même de celles qui exigent un entrepreneur enregistré.\nArt. 7. Le défaut de coopération au contrôle ou certaines pratiques frauduleuses entraînent le remboursement de l’aide.\nArt. 8. L’arrêté prend effet lors de sa publication.\nArt. 9. Le ministre-président chargé de la politique énergétique exécute l’arrêté.",
+    "gazette_date": "1988-02-18",
+    "gazette_page": 2378,
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/02/18/24087.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=24087&lang=fr",
+    "catalog_sha256": "3c8a573df9d96f67f570a6371c5ce8079444a5a985a8ea2da003a2bba56ae768",
+    "gazette_sha256": "ef875a52177d98ab153f3e4339b2e402af95abca8b1cbe584644c6559439b506"
+  },
+  {
+    "identifier": "REFLEX75723",
+    "date": "1988-06-09",
+    "kind": "Wallonia government order",
+    "authority": "Région wallonne",
+    "title": "Arrêté de l'Exécutif fixant l'ouverture et la fermeture de la chasse pour la saison 1988-1989 dans la Région wallonne",
+    "language": "fr",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "summary": true,
+    "body": "Art. 1. La saison court du 1er juillet 1988 au 30 juin 1989. Le texte détaille les périodes de chasse par espèce et par mode de chasse.\nArt. 2. La chasse reste fermée pour les espèces et catégories énumérées, sous réserve des exceptions prévues par l’arrêté.\nArt. 3. L’usage des chiens est réglementé pour la chasse et la recherche du gibier blessé.\nArt. 4. Des mesures particulières s’appliquent aux dégâts causés par le lapin sauvage et à la régulation de cette espèce.\nArt. 5. Le texte encadre la régulation de certaines autres espèces pour protéger les cultures, le bétail, les forêts et la faune.\nArt. 6. Des restrictions de commerce et de transport concernent certains gibiers. Un certificat annexé atteste la provenance du cerf dans les cas prévus.\nArt. 7. Le texte limite la chasse en présence de neige et dans les champs couverts de cultures mûres.\nArt. 8. Les nids, terriers et abris de certaines espèces doivent être préservés.\nArt. 9. Les gouverneurs des provinces wallonnes exécutent l’arrêté.",
+    "gazette_date": "1988-06-22",
+    "gazette_page": 9031,
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/06/22/75723.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=75723&lang=fr",
+    "catalog_sha256": "5c0235275b959fc94f637f60a1ef04d9fa86cda89c41aa653a7c1f855f7187de",
+    "gazette_sha256": "3c7d43b69b89b6ef6850ddac636507776dbd63be2812d4719798e1e6890381da"
+  },
+  {
+    "identifier": "REFLEX1721",
+    "date": "1993-07-29",
+    "kind": "Wallonia government order",
+    "authority": "Région wallonne",
+    "title": "Arrêté du Gouvernement wallon déterminant la liste du patrimoine immobilier exceptionnel de la Région wallonne",
+    "language": "fr",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "summary": true,
+    "body": "Art. 1. Le Gouvernement arrête la première liste wallonne du patrimoine immobilier exceptionnel après avis de la commission des monuments, sites et fouilles. L’annexe fait partie de l’arrêté. Elle regroupe les biens par province et cite notamment le champ de bataille de Waterloo, la cathédrale Notre-Dame de Tournai et le site néolithique de Spiennes.\nArt. 2. La liste est renouvelée tous les trois ans.\nArt. 3. L’arrêté prend effet le jour de sa publication au Moniteur belge.\nArt. 4. Le ministre chargé des monuments et sites assure l’exécution.",
+    "gazette_date": "1993-10-13",
+    "gazette_page": 22502,
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1993/10/13/1721.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=1721&lang=fr",
+    "catalog_sha256": "74127da7626bf8c795624303bbf557463eda526ab4eea112631a004c14b10f39",
+    "gazette_sha256": "cdd49645acb20847f47752b89e346f8609a2be25a61c3747ee4a8b92e5e077a3"
   }
 ]

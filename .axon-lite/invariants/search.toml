@@ -165,6 +165,85 @@ mutation = "Reuse ruling vectors when a ruling's indexed text has been replaced.
 patch = { file = "tools/search.py", symbol = "refresh_metadata", find = 'if ruling_text_changed:', replace = 'if False:' }
 
 [[declarations]]
+id = "inv:search:legislation-passages"
+rule = "Gazette legislation passage matches cite the indexed publication and return the span at the matching offset."
+why = "A provision can be discoverable by its subject even when the publication title omits it."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search_vectors.py"
+symbol = "legislation_embedding_rows"
+
+[[declarations.proofs]]
+id = "proof:search:legislation-passage-scope"
+test = "tests.test_search.LegalSearch.test_gazette_legislation_passages_preserve_the_source_and_offset"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Index every document body in the Gazette legislation sidecar."
+patch = { file = "tools/search_vectors.py", symbol = "legislation_embedding_rows", find = '''f"WHERE {GAZETTE_LEGISLATION} AND t.body <> ''"''', replace = '''"WHERE t.body <> ''"''' }
+
+[[declarations.proofs]]
+id = "proof:search:legislation-passage-offset"
+test = "tests.test_search.LegalSearch.test_gazette_legislation_passages_preserve_the_source_and_offset"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Return the start of the act when a later Gazette passage matched."
+patch = { file = "tools/search.py", symbol = "search", find = "offset + 1", replace = "1" }
+
+[[declarations]]
+id = "inv:search:legislation-passage-generation"
+rule = "Gazette legislation vectors expire on changes to indexed Gazette bodies and survive unrelated index updates."
+why = "A semantic result must describe the body it cites, and updating courts must preserve legislation recall."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "append_index"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "refresh_metadata"
+
+[[declarations.proofs]]
+id = "proof:search:legislation-vector-insertion"
+test = "tests.test_search.LegalSearch.test_legislation_vectors_expire_when_indexed_legislation_text_changes"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Keep the old vectors when a Gazette body is appended."
+patch = { file = "tools/search.py", symbol = "append_index", find = "next_generation if new_legislation else legislation_generation(connection)", replace = "legislation_generation(connection)" }
+
+[[declarations.proofs]]
+id = "proof:search:legislation-vector-refresh"
+test = "tests.test_search.LegalSearch.test_legislation_vectors_expire_when_indexed_legislation_text_changes"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Keep the old vectors when a Gazette body is replaced."
+patch = { file = "tools/search.py", symbol = "refresh_metadata", find = "if legislation_text_changed:", replace = "if False:" }
+
+[[declarations]]
+id = "inv:search:legislation-passage-query"
+rule = "Legislation semantic queries read the Gazette legislation sidecar for the current legislation generation."
+why = "The search entry point needs to use the indexed Gazette passages alongside titles."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/search.py"
+symbol = "open_index"
+
+[[declarations.proofs]]
+id = "proof:search:legislation-passage-query"
+test = "tests.test_search.LegalSearch.test_legislation_semantic_query_uses_the_current_passage_sidecar"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Skip the Gazette legislation sidecar when running a semantic query."
+patch = { file = "tools/search.py", symbol = "open_index", find = "legislation_path=legislation_path,", replace = "legislation_path=None," }
+
+[[declarations]]
 id = "inv:search:tradcas-identity"
 rule = "A court abstract is grouped under its dated docket heading and attributed only to an ECLI that confirms the printed date."
 why = "An incorrect ECLI could let a search hit cite another decision."

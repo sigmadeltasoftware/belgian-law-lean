@@ -481,7 +481,7 @@ python3 -m tools.search build \
 The SQLite index supports exact identifiers and BM25 keyword search immediately.
 For hybrid topic search, use a Python environment that supports ONNX Runtime,
 download the checksum-pinned multilingual E5 model, and build the title and
-ruling passage vectors.
+passage vectors.
 
 ```sh
 uv venv --python 3.13 cache/search-venv
@@ -489,9 +489,13 @@ uv pip install --python cache/search-venv/bin/python -r tools/requirements-searc
 cache/search-venv/bin/python -m tools.search model
 cache/search-venv/bin/python -m tools.search embed
 cache/search-venv/bin/python -m tools.search embed-rulings
+cache/search-venv/bin/python -m tools.search embed-legislation
 cache/search-venv/bin/python -m tools.search status
 cache/search-venv/bin/python -m tools.search query "energy contract cancellation" --limit 5
 cache/search-venv/bin/python -m tools.search query "ECLI:BE:GHCC:2025:ARR.031" --kind Ruling
+cache/search-venv/bin/python -m tools.search query \
+  "recognition and funding for adult education organisations in the German-speaking Community" \
+  --mode semantic --kind Legislation --source reflex-chrono
 cache/search-venv/bin/python -m tools.search query "changing the members of the health advisory board" \
   --source pdg-gazette --from-date 2026-04-01 --to-date 2026-04-30
 ```
@@ -510,11 +514,13 @@ structured dockets can be looked up directly, for example `2024/AM/337`.
 `2015/AB/1.021` and `2015/AB/1021` resolve to the same docket.
 
 Keyword search covers the indexed text. Embedding search ranks titles and overlapping
-passages from the available body of each ruling across languages. Results can give the
-matching passage, even when it appears deep in the reasons or disposition. After
-appending records, rerun `embed` for the title vectors. Rerun `embed-rulings` when adding
-rulings with body text or changing an indexed ruling's text. Legislation imports keep
-the ruling vectors current. Both commands reuse verified existing vectors.
+passages across languages. Passage search covers available ruling text, summaries and
+abstracts, plus the indexed text or summaries of verified Gazette acts from Etaamb,
+refLex Chrono, the German-speaking Community and Brussels Local Powers, and Lex Iterata
+records with a direct Gazette scan link. Results include the matching excerpt and its
+source link. After appending records, rerun `embed` for the title vectors. Rerun
+`embed-rulings` or `embed-legislation` after adding or editing searchable text in the
+corresponding corpus. The commands reuse verified existing vectors.
 In hybrid mode, matches to only some query terms receive
 less weight than complete keyword matches. Use `--source`, `--language`
 or `--kind Ruling` to narrow results.

@@ -19,6 +19,10 @@ DEFAULT_PUBLICATIONS = Path("data/official-publications.json")
 DEFAULT_ETAAMB = Path("data/etaamb-orders.csv.gz")
 DEFAULT_ETAAMB_SIGNED = Path("data/etaamb-signed-texts.json")
 KINDS = ("Legislation", "Ruling", "Gazette notice", "Other")
+GAZETTE_LEGISLATION = (
+    "d.kind = 'Legislation' AND (d.source IN ('etaamb', 'reflex-chrono', 'pdg-gazette', 'brussels-local-powers') "
+    "OR (d.source = 'refli' AND (d.url LIKE '%/mopdf/%' OR d.url LIKE '%/reflex/pdf/Mbbs/%')))"
+)
 EXACT = re.compile(r"(?:[0-9]{4}[0-9A-Z]{6}|[0-9]{4}-[0-9]{2}-[0-9]{2}/[0-9A-Z]+|[0-9]{4}/[A-Z]{1,4}/[0-9]+|"
                    r"[0-9]+(?:/[0-9]{4})?|ECLI:[A-Z0-9:.]+|(?:REFLEX|BPL)[1-9][0-9]*|WALLEX[0-9A-F]{32}|"
                    r"[A-Z]\.[0-9]{2}\.[0-9]{4}\.[A-Z]@[0-9]{4}-[0-9]{2}-[0-9]{2})")
@@ -113,22 +117,40 @@ def append_index(path, documents):
                 "WHERE d.rowid > ? AND d.kind='Ruling' AND t.body <> '' LIMIT 1", (previous_end,),
             ).fetchone()
             set_ruling_generation(connection, next_generation if new_ruling else ruling_generation(connection))
+            new_legislation = connection.execute(
+                "SELECT 1 FROM documents d JOIN document_text t ON d.rowid=t.rowid "
+                f"WHERE d.rowid > ? AND {GAZETTE_LEGISLATION} AND t.body <> '' LIMIT 1", (previous_end,),
+            ).fetchone()
+            set_passage_generation(connection, "legislation_generation",
+                                   next_generation if new_legislation else legislation_generation(connection))
             connection.execute("INSERT INTO metadata VALUES (?, ?)", (f"append:{generation}", str(previous_end)))
             connection.execute("UPDATE metadata SET value=? WHERE name='generation'", (next_generation,))
     return dict(counts)
 
 
-def ruling_generation(connection):
+def passage_generation(connection, key):
     return connection.execute(
-        "SELECT value FROM metadata WHERE name IN ('generation', 'ruling_generation') ORDER BY name DESC LIMIT 1"
+        "SELECT value FROM metadata WHERE name IN ('generation', ?) ORDER BY name = ? DESC LIMIT 1", (key, key),
     ).fetchone()[0]
 
 
-def set_ruling_generation(connection, generation):
+def ruling_generation(connection):
+    return passage_generation(connection, "ruling_generation")
+
+
+def legislation_generation(connection):
+    return passage_generation(connection, "legislation_generation")
+
+
+def set_passage_generation(connection, key, generation):
     connection.execute(
-        "INSERT INTO metadata VALUES ('ruling_generation', ?) ON CONFLICT(name) DO UPDATE SET value=excluded.value",
-        (generation,),
+        "INSERT INTO metadata VALUES (?, ?) ON CONFLICT(name) DO UPDATE SET value=excluded.value",
+        (key, generation),
     )
+
+
+def set_ruling_generation(connection, generation):
+    set_passage_generation(connection, "ruling_generation", generation)
 
 
 def refresh_gallilex(path, documents):
@@ -140,12 +162,13 @@ def refresh_metadata(path, source, documents):
     """Update text and publication metadata while preserving each row's title vector."""
     updated = 0
     ruling_text_changed = False
+    legislation_text_changed = False
     with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=rw", uri=True)) as connection, connection:
         connection.execute("BEGIN IMMEDIATE")
         for doc in documents:
             row = connection.execute(
-                "SELECT d.rowid, d.title, d.date, d.url, d.numac, d.document_type, t.body, d.kind "
-                "FROM documents d JOIN document_text t ON d.rowid=t.rowid "
+                "SELECT d.rowid, d.title, d.date, d.url, d.numac, d.document_type, t.body, d.kind, "
+                f"({GAZETTE_LEGISLATION}) FROM documents d JOIN document_text t ON d.rowid=t.rowid "
                 "WHERE source=? AND identifier=? AND language=?",
                 (source, doc.identifier, doc.language),
             ).fetchone()
@@ -156,9 +179,12 @@ def refresh_metadata(path, source, documents):
                                    (doc.numac, doc.document_type, row[0]))
                 connection.execute("UPDATE document_text SET body=? WHERE rowid=?", (doc.body, row[0]))
                 ruling_text_changed |= row[7] == "Ruling" and row[6] != doc.body
+                legislation_text_changed |= bool(row[8]) and row[6] != doc.body
                 updated += 1
         if ruling_text_changed:
             set_ruling_generation(connection, uuid4().hex)
+        if legislation_text_changed:
+            set_passage_generation(connection, "legislation_generation", uuid4().hex)
     return {source: updated}
 
 
@@ -321,7 +347,8 @@ def main():
         command.add_argument("--unia-dir", type=Path, help="cached Unia case-law catalog pages")
         command.add_argument("--labour-dir", type=Path, help="cached Terra Laboris decision topic pages")
     for name, description in (("model", "download the pinned encoder"), ("embed", "embed the indexed titles"),
-                              ("embed-rulings", "embed passages from indexed rulings")):
+                              ("embed-rulings", "embed passages from indexed rulings"),
+                              ("embed-legislation", "embed passages from verified Gazette legislation")):
         command = commands.add_parser(name, help=description)
         command.add_argument("--model-dir", type=Path, default=DEFAULT_MODEL)
         if name != "model":
@@ -389,22 +416,29 @@ def open_index(args):
                     "rulings": connection.execute("SELECT count(*) FROM documents WHERE kind='Ruling'").fetchone()[0],
                     "with_body": connection.execute("SELECT count(*) FROM document_text WHERE body != ''").fetchone()[0],
                     "vector_file": str(args.db.with_suffix(".npz")),
-                    "ruling_vector_file": str(args.db.with_suffix(".rulings.npz"))}
-        if args.command in ("embed", "embed-rulings"):
+                    "ruling_vector_file": str(args.db.with_suffix(".rulings.npz")),
+                    "legislation_vector_file": str(args.db.with_suffix(".legislation.npz"))}
+        if args.command in ("embed", "embed-rulings", "embed-legislation"):
             from tools.search_vectors import embed_index
-            rulings = args.command == "embed-rulings"
-            path = args.db.with_suffix(".rulings.npz" if rulings else ".npz")
-            vectors_generation = ruling_generation(connection) if rulings else generation
-            return embed_index(connection, vectors_generation, path, args.model_dir, args.threads, rulings=rulings)
+            if args.command == "embed-rulings":
+                return embed_index(connection, ruling_generation(connection), args.db.with_suffix(".rulings.npz"),
+                                   args.model_dir, args.threads, rulings=True)
+            if args.command == "embed-legislation":
+                return embed_index(connection, legislation_generation(connection), args.db.with_suffix(".legislation.npz"),
+                                   args.model_dir, args.threads, legislation=True)
+            return embed_index(connection, generation, args.db.with_suffix(".npz"), args.model_dir, args.threads)
         semantic = None
         vector_path = args.db.with_suffix(".npz")
         use_vectors = args.mode in ("hybrid", "semantic") or (args.mode == "auto" and vector_path.exists())
         if exact_identifier(args.query) is None and use_vectors:
             from tools.search_vectors import semantic_search
             try:
-                ruling_path = args.db.with_suffix(".rulings.npz") if args.kind != "Legislation" else None
+                ruling_path = args.db.with_suffix(".rulings.npz") if args.kind in (None, "Ruling") else None
+                legislation_path = args.db.with_suffix(".legislation.npz") if args.kind in (None, "Legislation") else None
                 semantic = semantic_search(vector_path, generation, args.model_dir, ruling_path=ruling_path,
-                                           ruling_generation=ruling_generation(connection) if ruling_path else None)
+                                           ruling_generation=ruling_generation(connection) if ruling_path else None,
+                                           legislation_path=legislation_path,
+                                           legislation_generation=legislation_generation(connection) if legislation_path else None)
             except (OSError, ValueError, ImportError) as error:
                 if args.mode != "auto":
                     raise
