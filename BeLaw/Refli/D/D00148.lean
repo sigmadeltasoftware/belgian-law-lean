@@ -210,7 +210,7 @@ def d1986015127 : Doc := ⟨1986015127, 1986015127, "Law", "1986-02-14", false, 
 def d1986015128 : Doc := ⟨1986015128, 1986015128, "Law", "1985-12-23", false, false, false,
   .leaf⟩
 
-def d1986015140 : Doc := ⟨1986015140, 1986015140, "Ministerial order, issuer unclassified", "1986-05-05", false, false, false,
+def d1986015140 : Doc := ⟨1986015140, 1986015140, "Federal ministerial decree", "1986-05-05", true, false, false,
   .leaf⟩
 
 def d1986015142 : Doc := ⟨1986015142, 1986015142, "Royal decree", "1986-06-13", true, false, false,
@@ -1456,19 +1456,19 @@ def d1986023268 : Doc := ⟨1986023268, 1986023268, "Federal ministerial decree"
 def d1986023291 : Doc := ⟨1986023291, 1986023291, "French Community government order", "1985-10-03", false, false, false,
   .leaf⟩
 
-def d1986023321 : Doc := ⟨1986023321, 1986023321, "Ministerial order, issuer unclassified", "1986-05-23", false, false, false,
+def d1986023321 : Doc := ⟨1986023321, 1986023321, "Federal ministerial decree", "1986-05-23", true, false, false,
   .leaf⟩
 
-def d1986023322 : Doc := ⟨1986023322, 1986023322, "Ministerial order, issuer unclassified", "1986-05-23", false, false, false,
+def d1986023322 : Doc := ⟨1986023322, 1986023322, "Federal ministerial decree", "1986-05-23", true, false, false,
   .leaf⟩
 
-def d1986023323 : Doc := ⟨1986023323, 1986023323, "Ministerial order, issuer unclassified", "1986-05-23", false, false, false,
+def d1986023323 : Doc := ⟨1986023323, 1986023323, "Federal ministerial decree", "1986-05-23", true, false, false,
   .leaf⟩
 
-def d1986023324 : Doc := ⟨1986023324, 1986023324, "Ministerial order, issuer unclassified", "1986-05-23", false, false, false,
+def d1986023324 : Doc := ⟨1986023324, 1986023324, "Federal ministerial decree", "1986-05-23", true, false, false,
   .leaf⟩
 
-def d1986023325 : Doc := ⟨1986023325, 1986023325, "Ministerial order, issuer unclassified", "1986-05-23", false, false, false,
+def d1986023325 : Doc := ⟨1986023325, 1986023325, "Federal ministerial decree", "1986-05-23", true, false, false,
   .leaf⟩
 
 def d1986023339 : Doc := ⟨1986023339, 1986023339, "Federal ministerial decree", "1986-06-23", true, true, false,

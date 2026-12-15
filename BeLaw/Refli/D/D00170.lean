@@ -972,13 +972,13 @@ def d1991011435 : Doc := ⟨1991011435, 1991011435, "Federal ministerial decree"
 def d1991011447 : Doc := ⟨1991011447, 1991011447, "Royal decree", "1991-11-15", true, false, false,
   .leaf⟩
 
-def d1991011450 : Doc := ⟨1991011450, 1991011450, "Ministerial order, issuer unclassified", "1991-11-25", false, true, false,
+def d1991011450 : Doc := ⟨1991011450, 1991011450, "Federal ministerial decree", "1991-11-25", true, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
-def d1991011451 : Doc := ⟨1991011451, 1991011451, "Ministerial order, issuer unclassified", "1991-11-25", false, false, false,
+def d1991011451 : Doc := ⟨1991011451, 1991011451, "Federal ministerial decree", "1991-11-25", true, false, false,
   .leaf⟩
 
-def d1991011452 : Doc := ⟨1991011452, 1991011452, "Ministerial order, issuer unclassified", "1991-11-25", false, true, false,
+def d1991011452 : Doc := ⟨1991011452, 1991011452, "Federal ministerial decree", "1991-11-25", true, true, false,
   .node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf⟩
 
 def d1991011455 : Doc := ⟨1991011455, 1991011455, "Federal ministerial decree", "1991-11-12", true, true, false,

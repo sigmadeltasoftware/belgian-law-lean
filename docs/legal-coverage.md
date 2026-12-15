@@ -407,7 +407,7 @@ publication, since citations to distinct acts may share a publication.
 | Scope | Public observation | Frozen Lex Iterata catalog |
 |---|---|---:|
 | Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 119,971 classified as royal decrees |
-| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 30,781 federal and 2,592 with issuer unclassified |
+| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 30,847 federal and 2,454 with issuer unclassified |
 | Walloon orders | Justel displayed 8,026 alongside `Besluit Waalse Gewest` | 8,660 classified as Walloon government orders |
 | Brussels orders | Justel displayed 5,453 alongside `Besluit (Brussel)` | 4,087 classified as Brussels government orders |
 | German-speaking Community | DGLex listed 966 records under `DG - Erlasse` and 626 under `DG - Dekrete`. The corresponding Justel lists ended at pages 59 and 37. | 1,931 classified as government orders and 1,094 as decrees |
@@ -513,6 +513,20 @@ to the communities took effect on 1 January 1989.
 [Parliamentary record of the ministry name change](https://www.lachambre.be/qrva/pdf/46/46-1986-87-2.pdf#page=16) ·
 [Parliament of the French Community on the transfer of education powers](https://www.pfwb.be/education)
 
+The next 18 refLex Chrono months verified another 40 federal ministerial
+orders by full title, adoption date, Gazette edition and printed page. Signed
+Gazette pages independently verified the issuing authority for 98 further
+orders. The federal ministry accounts for 26, including the 1983 medical
+specialist accreditation appointments and the 1981 maximum taxi fares.
+The Flemish authorities account for 71 library and youth protection orders,
+and the French Community accounts for one youth protection appointment order.
+Search links the 98 records directly to their original Gazette pages. Four
+alternate archive records for the same Flemish library recognitions were held
+out of this reclassification pending identity reconciliation.
+[Ministerial issuer evidence](../results/coverage/refli-ministerial-jurisdiction-evidence.csv.gz) ·
+[Signed Flemish library orders](https://www.ejustice.just.fgov.be/mopdf/1981/01/10_1.pdf#page=29) ·
+[Signed medical appointment orders](https://www.ejustice.just.fgov.be/mopdf/1983/12/23_1.pdf#page=17)
+
 The four Justel figures appeared on result forms that also displayed the
 10,000-result cap. The Justel ministerial category spans authorities.
 Lex Iterata classifications depend on the title and issuing authority. Local
@@ -557,6 +571,19 @@ to the catalogue link or adoption year verified against the Gazette records.
 [Publisher catalogue](https://pouvoirs-locaux.brussels/legislation-reglementation?ty=36) ·
 [Catalogue comparison](../results/coverage/brussels-local-powers-orders.csv) ·
 [Signed municipal investment order](https://pouvoirs-locaux.brussels/sites/default/files/legislation_pdf/260709_TY0901_TO071_IN0200_3.pdf)
+
+The 2 March 2026 Gazette verifies 32 numbered articles across five Brussels
+acts allocating portfolios to ministers, state secretaries and members of the
+Common Community Commission's Joint College. Search links the existing NUMACs
+to the signed pages and indexes their archived provisions for semantic search.
+An English query about municipal clean-up funding returned the Secretary of
+State's delegation order first among Refli legislation dated 16–19 February
+2026, with the French passage on the special municipal credit.
+For `2026001404`, the French signature and both headings give 19 February 2026.
+The Dutch signature prints the year 2016.
+[Brussels ministers' portfolios](https://www.ejustice.just.fgov.be/mopdf/2026/03/02_1.pdf#page=236) ·
+[Secretary of State's delegation](https://www.ejustice.just.fgov.be/mopdf/2026/03/02_1.pdf#page=242) ·
+[Joint College order and signatures](https://www.ejustice.just.fgov.be/mopdf/2026/03/02_1.pdf#page=245)
 
 The order transferring roads in Jette had a generic Gazette heading. Its opening
 and signatures establish that the Brussels government adopted it. The frozen
@@ -687,12 +714,14 @@ summaries of their signed provisions.
 [German-speaking Community study grants](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/08/20/129360.pdf#page=1) ·
 [German-speaking Community budget decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/04/26/18952.pdf#page=1)
 
-The historical inventory compares 22,757 entries from 205 available Chrono
-adoption months before 1994. The archive matches 16,808 entries by title,
+The historical inventory compares 23,873 entries from 216 available Chrono
+adoption months before 1994. The archive matches 17,608 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
-NUMAC and date for another 85. There are 4,365 entries with an archive locator
-and no confirmed title match. Another 797 have no archive locator match and
-457 lack an adoption date, published edition or printed page in the catalogue.
+NUMAC and date for another 85. There are 4,618 entries with an archive locator
+and no confirmed title match. Another 847 have no archive locator match and
+469 lack an adoption date, published edition or printed page in the catalogue.
+The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
+matches and 50 entries for which the archive has no matching locator.
 The latest 18 historical months added 1,537 entries. The federal issuer label in
 those lists and three 1997 lists established the issuer of 131 existing
 ministerial decrees with exact publication matches.
@@ -997,7 +1026,7 @@ judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
 
-The legislation vectors cover 48,796 distinct passages from 4,783 indexed
+The legislation vectors cover 48,839 distinct passages from 4,788 indexed
 records, including 2,832 Wallex versions with searchable provisions. The file
 takes about 38 MiB. An English query about an annual flat rate for regular
 telework returned the Walloon government order on ministerial offices fifth

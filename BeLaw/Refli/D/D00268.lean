@@ -243,7 +243,7 @@ def d2006014019 : Doc := ⟨2006014019, 2006014019, "Federal ministerial decree"
 def d2006014020 : Doc := ⟨2006014020, 2006014020, "Federal ministerial decree", "2006-01-30", true, true, false,
   .node (.node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)) ⟨"article", "5", 5, 0, true, [], 0⟩ (.node (.node (.node .leaf ⟨"article", "6", 6, 0, true, [], 0⟩ .leaf) ⟨"article", "7", 7, 0, true, [], 0⟩ .leaf) ⟨"article", "8", 8, 0, true, [], 0⟩ (.node .leaf ⟨"article", "9", 9, 0, true, [], 0⟩ .leaf))⟩
 
-def d2006014021 : Doc := ⟨2006014021, 2006014021, "Ministerial order, issuer unclassified", "2006-01-30", false, false, false,
+def d2006014021 : Doc := ⟨2006014021, 2006014021, "Federal ministerial decree", "2006-01-30", true, false, false,
   .leaf⟩
 
 def d2006014023 : Doc := ⟨2006014023, 2006014023, "Federal ministerial decree", "2006-01-24", true, true, false,

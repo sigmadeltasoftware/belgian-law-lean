@@ -294,7 +294,7 @@ def d1998021006 : Doc := ⟨1998021006, 1998021006, "Royal decree", "1997-12-18"
 def d1998021016 : Doc := ⟨1998021016, 1998021016, "Royal decree", "1997-12-16", true, true, false,
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
-def d1998021029 : Doc := ⟨1998021029, 1998021029, "Ministerial order, issuer unclassified", "1998-01-14", false, false, false,
+def d1998021029 : Doc := ⟨1998021029, 1998021029, "Federal ministerial decree", "1998-01-14", true, false, false,
   .leaf⟩
 
 def d1998021031 : Doc := ⟨1998021031, 1998021031, "Royal decree", "1998-01-09", true, true, false,
