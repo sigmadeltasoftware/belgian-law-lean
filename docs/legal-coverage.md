@@ -391,7 +391,7 @@ publication, since citations to distinct acts may share a publication.
 | Scope | Public observation | Frozen Lex Iterata catalog |
 |---|---|---:|
 | Royal decrees | Justel displayed 101,339 alongside `Koninklijk besluit` | 119,971 classified as royal decrees |
-| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 28,726 federal and 4,665 with issuer unclassified |
+| Ministerial decrees | Justel displayed 40,832 alongside `Ministerieel besluit` | 28,883 federal and 4,507 with issuer unclassified |
 | Walloon orders | Justel displayed 8,026 alongside `Besluit Waalse Gewest` | 8,660 classified as Walloon government orders |
 | Brussels orders | Justel displayed 5,453 alongside `Besluit (Brussel)` | 4,087 classified as Brussels government orders |
 | German-speaking Community | DGLex listed 966 records under `DG - Erlasse` and 626 under `DG - Dekrete`. The corresponding Justel lists ended at pages 59 and 37. | 1,931 classified as government orders and 1,094 as decrees |
@@ -460,6 +460,13 @@ adoption date, publication date and printed page.
 [Parliamentary record of executive authority after 1970](https://www.dekamer.be/digidoc/DPS/K2024/K20240256/K20240256.PDF#page=6) ·
 [Parliament of the German-speaking Community on its early executive](https://pdg.be/PortalData/34/Resources/dokumente/diverses/Definitief_Dossier_DG.pdf#page=55) ·
 [Walloon institutional history of the 1974 law](https://www.parlement-wallonie.be/media/doc/pdf/historique/historique.pdf#page=3)
+
+The Chrono catalog independently identifies the authority of 158 further
+orders whose Gazette edition, printed page, adoption date and full title
+match a single archived publication. It identifies 157 as federal
+ministerial decrees and `1980010711` as a French Community ministerial order.
+[Ministerial issuer evidence](../results/coverage/refli-ministerial-jurisdiction-evidence.csv.gz) ·
+[French Community order in Chrono](http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=70022&lang=fr)
 
 The four Justel figures appeared on result forms that also displayed the
 10,000-result cap. The Justel ministerial category spans authorities.
