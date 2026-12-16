@@ -728,7 +728,7 @@ The historical inventory compares 23,873 entries from 216 available Chrono
 adoption months before 1994. The archive matches 17,608 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,618 entries with an archive locator
-and no confirmed title match. Another 72 have no verified match or recovered
+and no confirmed title match. Another 48 have no verified match or recovered
 Gazette publication. The catalogue lacks an adoption date, published edition
 or printed page for 469 entries.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
@@ -750,8 +750,8 @@ A locator comparison with Wallex identified 109 additional Chrono entries in
 the existing search index. Each pairs the adoption date, Gazette edition and
 printed page with either the complete title or identifying details in the
 Wallex text. Thirty-three match by title and 76 by text. The inventory records
-the exact Wallex lookup key for each. The 72 unmatched entries include 33
-royal decrees, 28 federal ministerial decrees and 11 Walloon orders.
+the exact Wallex lookup key for each. The 48 unmatched entries include 31
+royal decrees, 17 federal ministerial decrees and 0 Walloon orders.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
 [Wallex scope](https://wallex.wallonie.be/home/que-contient-wallex.html)
 
@@ -1398,6 +1398,17 @@ prints paid educational leave and resignations.
 [Customs office reattachment decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/06/15/17161.pdf#page=1) ·
 [War damage coefficient](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1988/05/04/19592.pdf#page=1)
 
+Twenty-four 1989–1993 entries were imported after page verification: the
+33-page signed decree on war invalid pension rates, the special education
+advisory commissions, eleven Walloon executive and government orders on
+sector plan sheets, plan revisions and the Walloon Brabant employment
+committee rules, two Council of State signature delegations, the Saint-Vith
+customs communes, the promotion grade list amendment, two mine workers'
+delegate scales, four steam appliance derogations and the Brasschaat
+communal accounting date.
+[War invalid pension rates](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/07/29/19063.pdf#page=1) ·
+[Brabant wallon employment committee rules](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1994/03/17/1784.pdf#page=1)
+
 
 A further 30 Chrono entries were checked against original Gazette pages. Six
 signed orders supply 23 article headings and summaries. Sixteen records have
@@ -1691,7 +1702,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,499 rows, including 41,365 ruling records. Its semantic
+The local index has 434,523 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
@@ -1701,8 +1712,8 @@ judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
 
-The legislation and reviewed Gazette notice vectors cover 49,346 distinct
-passages from 5,273 indexed records, including 2,832 Wallex versions. An English
+The legislation and reviewed Gazette notice vectors cover 49,369 distinct
+passages from 5,297 indexed records, including 2,832 Wallex versions. An English
 semantic query about inland-vessel seaworthiness certificates ranked the 1991
 licence notice first among French Chrono notices and returned the certificate
 requirement. [Inland navigation licence notice](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/11/09/5048.pdf#page=1)
