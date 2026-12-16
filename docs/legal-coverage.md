@@ -725,12 +725,21 @@ summaries of their signed provisions.
 [German-speaking Community budget decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/04/26/18952.pdf#page=1)
 
 The historical inventory compares 23,873 entries from 216 available Chrono
-adoption months before 1994. The archive matches 17,608 entries by title,
-adoption date, Gazette edition and page. The catalogue itself supplies a matching
-NUMAC and date for another 85. There are 4,618 entries with an archive locator
-and no confirmed title match. No entry now lacks a verified match, a recorded page conflict or a
-recorded missing source. The catalogue lacks an adoption date, published edition
-or printed page for 469 entries.
+adoption months before 1994. The archive matches 19,604 entries by title,
+adoption date, Gazette edition and page; 3,879 of these title matches were
+added by comparing each Chrono title with the archived Dutch and French titles
+of the single record at the same adoption date, edition and page, including
+the bracketed new titles that Justel prepends. A further 1,883 entries share
+the locator and reach a title similarity of at least 0.75, at least 0.15 above
+any other record on the page; they are marked `archive-locator-and-similar-title`
+and carry the measured similarity. The catalogue itself supplies a matching
+NUMAC and date for another 85. Of the 701 entries that began unmatched, 395
+are imported, 279 are `source-pdf-conflict` and 27 are `source-pdf-missing`.
+739 entries keep an archive locator without a title match, 450 keep an
+incomplete catalogue locator (442 have archive records on the adoption date
+with a different title and 8 have none), and 35 keep two candidate identifiers
+whose titles are identical duplicates. Every kept exception records the
+compared candidates and scores in its evidence field.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
 matches and 50 entries for which the archive has no matching locator.
 The latest 18 historical months added 1,537 entries. The federal issuer label in
