@@ -728,7 +728,7 @@ The historical inventory compares 23,873 entries from 216 available Chrono
 adoption months before 1994. The archive matches 17,608 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,618 entries with an archive locator
-and no confirmed title match. Another 169 have no verified match or recovered
+and no confirmed title match. Another 146 have no verified match or recovered
 Gazette publication. The catalogue lacks an adoption date, published edition
 or printed page for 469 entries.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
@@ -750,8 +750,8 @@ A locator comparison with Wallex identified 109 additional Chrono entries in
 the existing search index. Each pairs the adoption date, Gazette edition and
 printed page with either the complete title or identifying details in the
 Wallex text. Thirty-three match by title and 76 by text. The inventory records
-the exact Wallex lookup key for each. The 169 unmatched entries include 75
-royal decrees, 78 federal ministerial decrees and 16 Walloon orders.
+the exact Wallex lookup key for each. The 146 unmatched entries include 64
+royal decrees, 66 federal ministerial decrees and 16 Walloon orders.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
 [Wallex scope](https://wallex.wallonie.be/home/que-contient-wallex.html)
 
@@ -1326,6 +1326,33 @@ page.
 [Sud-Luxembourg sector plan](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1979/08/31/31428.pdf#page=1) ·
 [Charleroi warehouse regulation](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1979/09/06/75629.pdf#page=1)
 
+Nineteen 1980 entries were imported after page verification: the urban
+transport company loans, the Dutch-language teaching titles, the Tamines port
+limits, three savings fund staff statute modifications, the marine
+administration staff framework, two mine workers' delegate scales, the
+artisan credit and agricultural credit ceilings, the Antwerp conservatory
+staff framework, the special-education enrolment report, the prison general
+instructions, the fruit variety list, the Limburgs Maasland sector plan, two
+inspector aptitude tests and the water and forests supervision fees. For the
+prison instructions the card scan prints the decree on page 12820 rather than
+the catalogue's page 12829; the record carries the verified page.
+[Limburgs Maasland sector plan](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1980/11/15/33050.pdf#page=1) ·
+[Prison general instructions](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1980/11/06/32679.pdf#page=1)
+
+Twenty-three 1981–1982 entries were imported after page verification: three
+mine workers' delegate scales, three customs territorial and organisational
+orders, the agricultural credit institute staff framework, the artistic
+inspection staff framework, the Antwerp fine arts museum staff framework, the
+Wavre-Jodoigne-Perwez substitution, Beauraing-Gedinne and Nivelles sector
+plans, the partial Antwerp sector plan, the Rumst ferry abolition, the Ghent
+technology research tariffs, two explosives classifications, the conservatory
+organic rules and diploma equivalence amendments, the consultants' inventory
+form, the King Baudouin Foundation statute changes, the urban transport
+general conditions, the school socio-cultural commission and the electrical
+installations regulation.
+[Nivelles sector plan](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1982/05/06/31270.pdf#page=1) ·
+[Electrical installations regulation](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1982/07/14/29044.pdf#page=1)
+
 
 A further 30 Chrono entries were checked against original Gazette pages. Six
 signed orders supply 23 article headings and summaries. Sixteen records have
@@ -1619,7 +1646,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,407 rows, including 41,365 ruling records. Its semantic
+The local index has 434,430 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
@@ -1629,8 +1656,8 @@ judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
 
-The legislation and reviewed Gazette notice vectors cover 49,255 distinct
-passages from 5,181 indexed records, including 2,832 Wallex versions. An English
+The legislation and reviewed Gazette notice vectors cover 49,278 distinct
+passages from 5,204 indexed records, including 2,832 Wallex versions. An English
 semantic query about inland-vessel seaworthiness certificates ranked the 1991
 licence notice first among French Chrono notices and returned the certificate
 requirement. [Inland navigation licence notice](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/11/09/5048.pdf#page=1)
