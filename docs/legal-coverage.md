@@ -728,7 +728,7 @@ The historical inventory compares 23,873 entries from 216 available Chrono
 adoption months before 1994. The archive matches 17,608 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,618 entries with an archive locator
-and no confirmed title match. Another 36 have no verified match or recovered
+and no confirmed title match. Another 0 have no verified match or recovered
 Gazette publication. The catalogue lacks an adoption date, published edition
 or printed page for 469 entries.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
@@ -750,8 +750,8 @@ A locator comparison with Wallex identified 109 additional Chrono entries in
 the existing search index. Each pairs the adoption date, Gazette edition and
 printed page with either the complete title or identifying details in the
 Wallex text. Thirty-three match by title and 76 by text. The inventory records
-the exact Wallex lookup key for each. The 36 unmatched entries include 25
-royal decrees, 11 federal ministerial decrees and 0 Walloon orders.
+the exact Wallex lookup key for each. The 0 unmatched entries include 0
+royal decrees, 0 federal ministerial decrees and 0 Walloon orders.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
 [Wallex scope](https://wallex.wallonie.be/home/que-contient-wallex.html)
 
@@ -1420,6 +1420,21 @@ print national orders and a museums decree.
 [Kortrijk sector plan](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/11/26/34986.pdf#page=1) ·
 [Monuments and sites register](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/12/21/129390.pdf#page=1)
 
+The last 36 unmatched entries had no Council of State scan. Fifteen were
+recovered from the official Gazette on `ejustice.just.fgov.be`: fourteen
+editions named by the catalogue were downloaded, the printed page was located
+by OCR and verified against the adoption date, and the Gazette PDF, card and
+checksums are pinned. The catalogue's 1880 edition for the 21 October 1980
+agriculture decree is a typographical error; the verified edition is
+29 November 1980, page 13588. One further entry, the Gembloux agronomic
+faculty statute amendment, was verified on its Council of State card page.
+Twenty-one entries are recorded as `source-pdf-missing`: twenty have no card
+scan and no Gazette issue on the catalogue date, and the page for the 1985
+coal-mine delegate scale prints the scale without the adoption date. With the
+six earlier HTTP 404 cards, no entry remains `unmatched-archive-locator`.
+[1935 Ghent veterinary school decree](https://www.ejustice.just.fgov.be/mopdf/1935/04/21_1.pdf#page=12) ·
+[1980 agriculture execution decree](https://www.ejustice.just.fgov.be/mopdf/1980/11/29_1.pdf#page=16)
+
 
 A further 30 Chrono entries were checked against original Gazette pages. Six
 signed orders supply 23 article headings and summaries. Sixteen records have
@@ -1713,7 +1728,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,533 rows, including 41,365 ruling records. Its semantic
+The local index has 434,548 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
@@ -1723,8 +1738,8 @@ judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
 
-The legislation and reviewed Gazette notice vectors cover 49,379 distinct
-passages from 5,307 indexed records, including 2,832 Wallex versions. An English
+The legislation and reviewed Gazette notice vectors cover 49,394 distinct
+passages from 5,322 indexed records, including 2,832 Wallex versions. An English
 semantic query about inland-vessel seaworthiness certificates ranked the 1991
 licence notice first among French Chrono notices and returned the certificate
 requirement. [Inland navigation licence notice](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/11/09/5048.pdf#page=1)
