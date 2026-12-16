@@ -962,6 +962,15 @@ def d200182112046735119 : Doc := ⟨200182112046735119, 0, "Gazette notice", "19
 def d200182112046735186 : Doc := ⟨200182112046735186, 0, "Gazette notice", "1976-07-02", false, false, false,
   .leaf⟩
 
+def d200182112046772805 : Doc := ⟨200182112046772805, 0, "Gazette notice", "1975-08-06", false, false, false,
+  .leaf⟩
+
+def d200182112046772806 : Doc := ⟨200182112046772806, 0, "Gazette notice", "1975-08-06", false, false, false,
+  .leaf⟩
+
+def d200182112046772807 : Doc := ⟨200182112046772807, 0, "Gazette notice", "1975-08-06", false, false, false,
+  .leaf⟩
+
 def d200182112046911368 : Doc := ⟨200182112046911368, 0, "Gazette notice", "1974-06-19", true, false, false,
   .leaf⟩
 
@@ -1029,6 +1038,12 @@ def d200182112055170848 : Doc := ⟨200182112055170848, 0, "Gazette notice", "19
   .leaf⟩
 
 def d200182112055170851 : Doc := ⟨200182112055170851, 0, "Gazette notice", "1976-07-20", false, false, false,
+  .leaf⟩
+
+def d200182112056625075 : Doc := ⟨200182112056625075, 0, "Gazette notice", "1975-08-06", false, false, false,
+  .leaf⟩
+
+def d200182112056625104 : Doc := ⟨200182112056625104, 0, "Gazette notice", "1975-08-06", false, false, false,
   .leaf⟩
 
 def d200182112056663955 : Doc := ⟨200182112056663955, 0, "German-speaking Community order", "1975-11-17", false, true, false,
