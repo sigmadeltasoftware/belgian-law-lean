@@ -728,7 +728,7 @@ The historical inventory compares 23,873 entries from 216 available Chrono
 adoption months before 1994. The archive matches 17,608 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,618 entries with an archive locator
-and no confirmed title match. Another 684 have no verified match or recovered
+and no confirmed title match. Another 679 have no verified match or recovered
 Gazette publication. The catalogue lacks an adoption date, published edition
 or printed page for 469 entries.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
@@ -750,8 +750,8 @@ A locator comparison with Wallex identified 109 additional Chrono entries in
 the existing search index. Each pairs the adoption date, Gazette edition and
 printed page with either the complete title or identifying details in the
 Wallex text. Thirty-three match by title and 76 by text. The inventory records
-the exact Wallex lookup key for each. The 684 unmatched entries include 25
-Walloon orders and 659 federal decrees.
+the exact Wallex lookup key for each. The 679 unmatched entries include 25
+Walloon orders and 654 federal decrees.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
 [Wallex scope](https://wallex.wallonie.be/home/que-contient-wallex.html)
 
@@ -831,6 +831,12 @@ and Inland Navigation Administration; three amend the royal decree of 22 June
 1967 for pilots at the Belgian coastal stations. Each is indexed as a Gazette
 notice under its Chrono identifier.
 [Pilotage personnel notices](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1976/11/24/34653.pdf#page=1)
+
+The 13 September 1988 Gazette prints five notices extending for an indefinite
+period the transport concessions and authorisations of the intercommunal
+transport companies of Antwerp, Ghent, Liège, Charleroi and the Verviers
+agglomeration. Each is indexed as a Gazette notice under its Chrono identifier.
+[Transport concession notices](https://www.ejustice.just.fgov.be/mopdf/1988/09/13_1.pdf#page=21)
 
 A further 30 Chrono entries were checked against original Gazette pages. Six
 signed orders supply 23 article headings and summaries. Sixteen records have
@@ -1124,7 +1130,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,169 rows, including 41,365 ruling records. Its semantic
+The local index has 434,174 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
