@@ -750,8 +750,9 @@ A locator comparison with Wallex identified 109 additional Chrono entries in
 the existing search index. Each pairs the adoption date, Gazette edition and
 printed page with either the complete title or identifying details in the
 Wallex text. Thirty-three match by title and 76 by text. The inventory records
-the exact Wallex lookup key for each. The 665 unmatched entries include 25
-Walloon orders and 640 federal decrees.
+the exact Wallex lookup key for each. The 665 unmatched entries include 335
+royal decrees, 305 federal ministerial decrees, 24 Walloon orders and one
+Walloon ministerial order.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
 [Wallex scope](https://wallex.wallonie.be/home/que-contient-wallex.html)
 
