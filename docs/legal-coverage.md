@@ -728,7 +728,7 @@ The historical inventory compares 23,873 entries from 216 available Chrono
 adoption months before 1994. The archive matches 17,608 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,618 entries with an archive locator
-and no confirmed title match. Another 476 have no verified match or recovered
+and no confirmed title match. Another 466 have no verified match or recovered
 Gazette publication. The catalogue lacks an adoption date, published edition
 or printed page for 469 entries.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
@@ -750,8 +750,8 @@ A locator comparison with Wallex identified 109 additional Chrono entries in
 the existing search index. Each pairs the adoption date, Gazette edition and
 printed page with either the complete title or identifying details in the
 Wallex text. Thirty-three match by title and 76 by text. The inventory records
-the exact Wallex lookup key for each. The 476 unmatched entries include 221
-royal decrees, 230 federal ministerial decrees, 24 Walloon orders and one
+the exact Wallex lookup key for each. The 466 unmatched entries include 214
+royal decrees, 227 federal ministerial decrees, 24 Walloon orders and one
 Walloon ministerial order.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
 [Wallex scope](https://wallex.wallonie.be/home/que-contient-wallex.html)
@@ -1114,6 +1114,13 @@ the linked file is not a PDF.
 [Dinant-Ciney-Rochefort sector plan](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1979/06/21/31737.pdf#page=1) ·
 [Verviers-Eupen sector plan](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1979/06/23/30915.pdf#page=1)
 
+The 1979 modification of the staff framework of the administration attached to
+the Higher Control Committee was imported after page verification. Nine other
+1979–1980 entries were recorded as `source-pdf-conflict` because their card
+pages print medals, intercommunal loans, collective agreements, expropriations
+or subscription pages rather than the described acts.
+[Higher Control Committee staff framework](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1979/11/14/71674.pdf#page=1)
+
 A further 30 Chrono entries were checked against original Gazette pages. Six
 signed orders supply 23 article headings and summaries. Sixteen records have
 searchable Gazette notices, including an excerpt on inland-vessel licence
@@ -1406,7 +1413,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,267 rows, including 41,365 ruling records. Its semantic
+The local index has 434,268 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
@@ -1416,8 +1423,8 @@ judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
 
-The legislation and reviewed Gazette notice vectors cover 49,115 distinct
-passages from 5,041 indexed records, including 2,832 Wallex versions. An English
+The legislation and reviewed Gazette notice vectors cover 49,116 distinct
+passages from 5,042 indexed records, including 2,832 Wallex versions. An English
 semantic query about inland-vessel seaworthiness certificates ranked the 1991
 licence notice first among French Chrono notices and returned the certificate
 requirement. [Inland navigation licence notice](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/11/09/5048.pdf#page=1)

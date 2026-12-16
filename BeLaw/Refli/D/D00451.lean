@@ -1214,6 +1214,9 @@ def d200182112051903533 : Doc := ⟨200182112051903533, 0, "Gazette notice", "19
 def d200182112051907490 : Doc := ⟨200182112051907490, 0, "Royal decree", "1981-04-23", true, false, false,
   .leaf⟩
 
+def d200182112053264544 : Doc := ⟨200182112053264544, 0, "Royal decree", "1979-10-23", true, false, false,
+  .leaf⟩
+
 def d200182112053307166 : Doc := ⟨200182112053307166, 0, "Gazette notice", "1988-08-18", false, false, false,
   .leaf⟩
 
