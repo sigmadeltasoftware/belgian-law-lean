@@ -1325,6 +1325,8 @@ higher-education examination fees. Three entries were recorded as
 page.
 [Sud-Luxembourg sector plan](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1979/08/31/31428.pdf#page=1) ·
 [Charleroi warehouse regulation](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1979/09/06/75629.pdf#page=1)
+
+
 A further 30 Chrono entries were checked against original Gazette pages. Six
 signed orders supply 23 article headings and summaries. Sixteen records have
 searchable Gazette notices, including an excerpt on inland-vessel licence
@@ -1695,4 +1697,3 @@ from its own site. Juportal's robots file disallows general crawlers. Its
 broader ruling collection remains outside this snapshot.
 [Council of State access conditions](https://conseildetat.be/fr/accessibilite-numerique/) ·
 [Juportal robots file](https://juportal.be/robots.txt)
-
