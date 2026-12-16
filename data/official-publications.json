@@ -18426,5 +18426,22 @@
     "language": "fr",
     "summary": true,
     "body": "Création d'un bureau-annexe des postes et modification du cadre des postes."
+  },
+  {
+    "identifier": "REFLEX39052",
+    "date": "1974-06-29",
+    "kind": "Federal ministerial decree",
+    "authority": "Ministère des Communications",
+    "title": "Arrêté ministériel du 29 juin 1974 modifiant l'arrêté ministériel du 24 juillet 1973 relatif à l'exécution des articles 8, alinéa 3, 10, 15, 16, 17 et 18 de l'arrêté royal du 12 mars 1973 portant des mesures temporaires en faveur de certains agents des administrations de l'Etat",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1974/08/06/39052.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=39052&lang=fr",
+    "catalog_sha256": "17124d72d8580a21fd6a4ab514ace2961f1a385a3854c7a63cc648d43043089b",
+    "gazette_sha256": "27b326ffe0080eef6e9f5eb67a97485679e0103d510323c462f68e5ce70de4a4",
+    "gazette_date": "1974-08-06",
+    "gazette_page": 9971,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Par arrêté ministériel du 29 juin 1974, l'arrêté ministériel du 24 juillet 1973 relatif à l'exécution des articles 8, alinéa 3, 10, 15, 16, 17 et 18 de l'arrêté royal du 12 mars 1973 portant des mesures temporaires en faveur de certains agents des administrations de l'Etat est modifié."
   }
 ]
