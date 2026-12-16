@@ -350,9 +350,9 @@ cache/search-venv/bin/python -m tools.search query "privacy limits on passenger 
 
 ## Reproduce
 
-`tools/run-all.sh` runs the full pipeline. The Codex cache holds 121,616 replies. Each one
+`tools/run-all.sh` runs the full pipeline. The Codex cache holds 121,617 replies. Each one
 is one request, at one request for each second. The recorded clean build before the
-Lex Iterata supplement took 363 seconds.
+Lex Iterata supplement took 664 seconds.
 Details: [REPRODUCE.md](REPRODUCE.md).
 
 ## Related work

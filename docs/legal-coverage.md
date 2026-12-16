@@ -1725,6 +1725,33 @@ own Wallex record.
 [Philippeville and Couvin](https://wallex.wallonie.be/eli/arrete/1997/12/11/1998027055/1998/02/16-1) ·
 [Beauraing and Gedinne](https://wallex.wallonie.be/eli/arrete/1997/12/11/1998027055/1998/02/16-2)
 
+## Nationwide baseline
+
+Inventory date: 16 December 2026. The baseline compares each legislator's
+authoritative record-level inventory with the local holdings in search and
+Lean. Where a publisher offers no record-level inventory, the table says so
+instead of a count.
+
+| Legislator or collection | Authoritative record-level inventory | Local holdings | Exceptions |
+|---|---|---|---|
+| Federal consolidated acts | Justel copy of 9 December 2026 | 19,844 acts in Lean and search | Justel publishes no uncapped record list |
+| Federal, regional and community orders | Lex Iterata catalog of 14 December 2026 | 243,419 Gazette numbers in search, of which 242,031 dated; 1,932 government orders and 1,094 decrees of the German-speaking Community | 1,384 without an adoption date; 739, 450 and 35 historical Chrono exceptions below |
+| Gazette publications since June 1997 | Etaamb calendar, 6,936 dates to December 2024 and 143 later dates | 60,836 records: 21,250 dated acts and 39,334 distinct undated publications | 253 editions unverified; 174 listings with conflicting dates |
+| Flanders | Vlaamse Codex open data of 9 December 2026 | all 40,010 document ids in Lean and search | none in the index count |
+| French Community | Gallilex card index of 10 December 2026 | 42,585 ids indexed, 27,765 with data | 14,820 cards without structure |
+| Wallonia | Wallex frozen listing of 14 December 2026 | 7,714 listings in search; 2,102 numbers with 2,835 versions; 731 documents in Lean | versions counted per number |
+| Brussels-Capital | No single record-level list. Publisher catalogues: 153 Environment orders, 86 local-powers orders | 4,181 government orders, 1,999 ordinances, 1,719 orders, 921 ministerial orders and 381 decrees in search | Justel list capped at 10,000 |
+| German-speaking Community | DGLex public counts: 966 orders and 626 decrees | 1,932 government orders and 1,094 decrees in search | DGLex counts cover coordinated texts only |
+
+Translations are separate publications with their own Gazette number; Refli
+holds one row per number, so a German translation never doubles a record.
+Wallex versions share one number and are counted per version only in search.
+Grouped notices share one publication; the inventory counts the publication
+once and links each described act to it. The historical Chrono queue covers
+23,873 entries from 216 adoption months before 1994 and cannot establish the
+national total; its kept exceptions are 739 locator-only entries whose archived
+title differs, 450 incomplete locators and 35 duplicate-identity entries.
+
 ## Local legislation and ruling search
 
 | Source | Distinct ruling records | Search rows |
