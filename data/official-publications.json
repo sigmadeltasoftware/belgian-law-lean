@@ -20092,5 +20092,39 @@
     "language": "fr",
     "summary": true,
     "body": "Par arrêté ministériel du 10 juin 1976, le barème des délégués-ouvriers à l'inspection des mines et carrières est fixé à partir du 1er juin 1976."
+  },
+  {
+    "identifier": "REFLEX36384",
+    "date": "1976-08-13",
+    "kind": "Royal decree",
+    "authority": "Ministère de la Défense nationale",
+    "title": "NOUVEL INTITULE [Arrêté royal du 13 août 1976 fixant les échelles de traitements de certains grades du personnel enseignant civil du Ministère de la Défense] Arrêté royal du 13 août 1976 fixant les échelles de traitements de certains grades du personnel enseignant civil du Ministère de la Défense nationale",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1976/10/06/36384.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=36384&lang=fr",
+    "catalog_sha256": "84ce16c359a04ee87af0c3c218d2c6c5d7eb5ff88fab97f225e11042c05e5993",
+    "gazette_sha256": "c706fdc7113af68840de899cc080aea0fc11246ae0225844bb971513211a447a",
+    "gazette_date": "1976-10-06",
+    "gazette_page": 12748,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Par arrêté royal du 13 août 1976, les échelles de traitement de certains grades du personnel enseignant civil du Ministère de la Défense nationale sont fixées."
+  },
+  {
+    "identifier": "REFLEX128509",
+    "date": "1976-09-28",
+    "kind": "Royal decree",
+    "authority": "Ministère de l'Emploi et du Travail",
+    "title": "NOUVEL INTITULE [Arrêté royal du 28 septembre 1976 fixant, pour les entreprises de taxis ressortissant à la Commission paritaire du transport et de la logistique, le montant de la rémunération afférente aux jours fériés] Arrêté royal du 28 septembre 1976 fixant, pour les entreprises de taxis ressortissant à la Commission paritaire du transport, le montant de la rémunération afférente aux jours fériés",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1976/10/22/128509.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=128509&lang=fr",
+    "catalog_sha256": "f3925d029aee9ef4e0984403f5c776b055303dca982fd73382a2dbd2ab74a20d",
+    "gazette_sha256": "7920cdfff3aef4ecec4da942371c63b40e51a8916b559471593fe774fb11c750",
+    "gazette_date": "1976-10-22",
+    "gazette_page": 13690,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Par arrêté royal du 28 septembre 1976, les salaires minimums des ouvriers et ouvrières visés à l'article 1er sont fixés pour une durée hebdomadaire de travail de quarante heures."
   }
 ]

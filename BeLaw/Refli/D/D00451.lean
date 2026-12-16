@@ -1232,6 +1232,9 @@ def d200182112046772920 : Doc := ⟨200182112046772920, 0, "Federal ministerial 
 def d200182112046775291 : Doc := ⟨200182112046775291, 0, "Royal decree", "1976-07-28", true, false, false,
   .leaf⟩
 
+def d200182112046775508 : Doc := ⟨200182112046775508, 0, "Royal decree", "1976-08-13", true, false, false,
+  .leaf⟩
+
 def d200182112046776773 : Doc := ⟨200182112046776773, 0, "Federal ministerial decree", "1976-09-15", true, false, false,
   .leaf⟩
 
@@ -1509,6 +1512,9 @@ def d3706556033554577452 : Doc := ⟨3706556033554577452, 0, "Brussels governmen
   .node (.node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf) ⟨"article", "3", 3, 0, true, [], 0⟩ (.node .leaf ⟨"article", "4", 4, 0, true, [], 0⟩ .leaf)⟩
 
 def d3706556033554673469 : Doc := ⟨3706556033554673469, 0, "Royal decree", "1976-03-29", true, false, false,
+  .leaf⟩
+
+def d3706556033556496729 : Doc := ⟨3706556033556496729, 0, "Royal decree", "1976-09-28", true, false, false,
   .leaf⟩
 
 def d3706556033556541000 : Doc := ⟨3706556033556541000, 0, "German-speaking Community government order", "1988-06-16", false, true, false,
