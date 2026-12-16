@@ -977,10 +977,16 @@ def d200182112046732599 : Doc := ⟨200182112046732599, 0, "Gazette notice", "19
 def d200182112046733787 : Doc := ⟨200182112046733787, 0, "Gazette notice", "1975-04-22", false, false, false,
   .leaf⟩
 
+def d200182112046733819 : Doc := ⟨200182112046733819, 0, "Gazette notice", "1975-04-25", false, false, false,
+  .leaf⟩
+
 def d200182112046735119 : Doc := ⟨200182112046735119, 0, "Gazette notice", "1976-07-01", false, false, false,
   .leaf⟩
 
 def d200182112046735186 : Doc := ⟨200182112046735186, 0, "Gazette notice", "1976-07-02", false, false, false,
+  .leaf⟩
+
+def d200182112046735192 : Doc := ⟨200182112046735192, 0, "Gazette notice", "1975-05-21", false, false, false,
   .leaf⟩
 
 def d200182112046772805 : Doc := ⟨200182112046772805, 0, "Gazette notice", "1975-08-06", false, false, false,
@@ -1077,6 +1083,9 @@ def d200182112055170851 : Doc := ⟨200182112055170851, 0, "Gazette notice", "19
   .leaf⟩
 
 def d200182112055179964 : Doc := ⟨200182112055179964, 0, "Gazette notice", "1982-10-29", false, false, false,
+  .leaf⟩
+
+def d200182112056618667 : Doc := ⟨200182112056618667, 0, "Gazette notice", "1975-05-09", false, false, false,
   .leaf⟩
 
 def d200182112056621223 : Doc := ⟨200182112056621223, 0, "Gazette notice", "1975-04-25", false, false, false,
