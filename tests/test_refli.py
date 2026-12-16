@@ -358,6 +358,48 @@ class Coverage(unittest.TestCase):
             found, = official_documents(path)
             self.assertEqual(found.document_type, "Gazette notice (publication summary)")
 
+    def test_chrono_gazette_fallback_requires_the_same_catalogue_record(self):
+        import json
+        from pathlib import Path
+        import tempfile
+        from tools.search_sources import official_documents
+
+        row = {"identifier": "REFLEX54872", "date": "1935-02-02", "articles": ["1", "2"],
+               "kind": "Federal ministerial decree", "authority": "Ministère des Finances",
+               "title": "Arrêté ministériel du 2 février 1935 fixant les dates de mise en vigueur du payement des pensions",
+               "url": "https://www.ejustice.just.fgov.be/mopdf/1935/02/09_1.pdf#page=13",
+               "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=54872&lang=fr",
+               "catalog_sha256": "a" * 64, "gazette_sha256": "b" * 64,
+               "gazette_date": "1935-02-09", "gazette_page": 751, "language": "fr", "summary": True,
+               "body": "Art. 1. Les dispositions relatives au paiement des pensions sont exécutoires le 1er avril 1935.\n"
+                       "Art. 2. Le Directeur général de la Trésorerie est chargé de l'exécution du présent arrêté."}
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "publications.json"
+            path.write_text(json.dumps([row]))
+            record, = refli.read_official_publications(path)
+            self.assertEqual([node.label for node in record.entry.document().nodes], ["1", "2"])
+            found, = official_documents(path)
+            self.assertEqual((found.identifier, found.numac, found.source), ("REFLEX54872", "", "reflex-chrono"))
+            self.assertEqual((found.url, found.document_type),
+                             (row["url"], "Federal ministerial decree (article summary)"))
+            for change in ({"catalog_source": row["catalog_source"].replace("54872", "54873")},
+                           {"gazette_date": "1935-02-10"},
+                           {"url": row["url"].replace("09_1", "10_1")},
+                           {"gazette_page": 0},
+                           {"catalog_sha256": "bad-digest"},
+                           {"gazette_sha256": "bad-digest"},
+                           {"articles": ["1", "3"]},
+                           {"article_source": "https://example.test/unrelated"}):
+                path.write_text(json.dumps([row | change]))
+                with self.assertRaisesRegex(ValueError, "publication identity"):
+                    list(refli.read_official_publications(path))
+
+            notice = row | {"articles": [], "summary": True,
+                            "body": "Le Moniteur annonce les dates de mise en vigueur du paiement des pensions."}
+            path.write_text(json.dumps([notice]))
+            found, = official_documents(path)
+            self.assertEqual(found.document_type, "Federal ministerial decree (publication summary)")
+
     def test_chrono_search_indexes_german_article_headings_in_their_language(self):
         import json
         from pathlib import Path

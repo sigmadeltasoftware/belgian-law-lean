@@ -1226,3 +1226,35 @@ command_id = "python-invariant"
 timeout_secs = 30
 mutation = "Drop reviewed article summaries from the indexed German publication."
 patch = { file = "tools/search_sources.py", symbol = "pdg_gazette_documents", find = 'publication.url, publication.body, document_type', replace = 'publication.url, "", document_type' }
+
+[[declarations]]
+id = "inv:refli:chrono-gazette-fallback"
+rule = "A Chrono record without a Council of State PDF must bind its official Gazette scan to the same catalogue record, edition and printed page."
+why = "The Council of State PDF can be absent or defective while the official Gazette preserves the act; the article headings must still be consecutive and verified."
+category = "behavioral"
+
+[[declarations.targets]]
+file = "tools/sources/refli.py"
+symbol = "read_official_publications"
+
+[[declarations.targets]]
+file = "tools/search_sources.py"
+symbol = "official_documents"
+
+[[declarations.proofs]]
+id = "proof:refli:chrono-gazette-fallback-identity"
+test = "tests.test_refli.Coverage.test_chrono_gazette_fallback_requires_the_same_catalogue_record"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow the official Gazette scan to belong to another Council of State record."
+patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'invalid_url = (row.get("catalog_source") != catalog', replace = 'invalid_url = (False' }
+
+[[declarations.proofs]]
+id = "proof:refli:chrono-gazette-fallback-edition"
+test = "tests.test_refli.Coverage.test_chrono_gazette_fallback_requires_the_same_catalogue_record"
+runner = "command"
+command_id = "python-invariant"
+timeout_secs = 30
+mutation = "Allow the official Gazette scan to name a different edition from the stated publication date."
+patch = { file = "tools/sources/refli.py", symbol = "read_official_publications", find = 'or row.get("gazette_date") != gazette_day', replace = 'or False' }

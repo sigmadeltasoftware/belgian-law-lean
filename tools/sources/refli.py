@@ -219,7 +219,19 @@ def read_official_publications(path: Path):
                               or headings != tuple(map(str, range(1, len(headings) + 1))))
         elif "gazette_source" in row or chrono:
             if chrono:
-                invalid_url = not chrono_scan or Path(url.path).stem != chrono[1]
+                if chrono_scan:
+                    invalid_url = Path(url.path).stem != chrono[1]
+                elif gazette_scan:
+                    catalog = ("http://reflex.raadvst-consetat.be/reflex/index.reflex"
+                               f"?docid={chrono[1]}&lang=fr")
+                    invalid_url = (row.get("catalog_source") != catalog
+                                   or row.get("gazette_date") != gazette_day
+                                   or type(row.get("gazette_page")) is not int
+                                   or row["gazette_page"] < 1
+                                   or not re.fullmatch(r"[a-f0-9]{64}", row.get("catalog_sha256", ""))
+                                   or not re.fullmatch(r"[a-f0-9]{64}", row.get("gazette_sha256", "")))
+                else:
+                    invalid_url = True
             if chrono_scan:
                 scan_path = urlsplit(pdf).path
                 edition = "-".join(scan_path.split("/")[-4:-1])
@@ -230,6 +242,8 @@ def read_official_publications(path: Path):
                                 or not re.fullmatch(r"[a-f0-9]{64}", row.get("catalog_sha256", ""))
                                 or (chrono and "gazette_source" in row)
                                 or (not chrono and params.get("pd") != [edition]))
+            elif gazette_scan and chrono:
+                invalid_scan = False
             else:
                 invalid_scan = (not gazette_day or params.get("pd") != [gazette_day] or adopted > gazette_day
                                 or "catalog_source" in row or "catalog_sha256" in row)
@@ -240,7 +254,8 @@ def read_official_publications(path: Path):
                 consecutive = ("unique",)
             invalid_source = (invalid_scan
                               or not re.fullmatch(r"[a-f0-9]{64}", row.get("gazette_sha256", ""))
-                              or (not headings and not (chrono_scan and summary and body.strip()))
+                              or (not headings and not ((chrono_scan or (chrono and gazette_scan))
+                                                        and summary and body.strip()))
                               or headings != consecutive or labels != headings or "article_source" in row)
         elif "article_source" in row:
             article_source = urlsplit(row["article_source"])
