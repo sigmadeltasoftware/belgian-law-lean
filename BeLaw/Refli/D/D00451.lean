@@ -947,6 +947,9 @@ def d200182112046921919 : Doc := ⟨200182112046921919, 0, "Federal ministerial 
 def d200182112048221696 : Doc := ⟨200182112048221696, 0, "Gazette notice", "1970-06-08", true, false, false,
   .leaf⟩
 
+def d200182112048322681 : Doc := ⟨200182112048322681, 0, "Gazette notice", "1967-10-02", false, false, false,
+  .leaf⟩
+
 def d200182112048322970 : Doc := ⟨200182112048322970, 0, "Gazette notice", "1967-10-27", true, false, false,
   .leaf⟩
 
