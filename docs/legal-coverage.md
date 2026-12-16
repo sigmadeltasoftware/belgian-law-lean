@@ -728,7 +728,7 @@ The historical inventory compares 23,873 entries from 216 available Chrono
 adoption months before 1994. The archive matches 17,608 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,618 entries with an archive locator
-and no confirmed title match. Another 627 have no verified match or recovered
+and no confirmed title match. Another 626 have no verified match or recovered
 Gazette publication. The catalogue lacks an adoption date, published edition
 or printed page for 469 entries.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
@@ -750,8 +750,8 @@ A locator comparison with Wallex identified 109 additional Chrono entries in
 the existing search index. Each pairs the adoption date, Gazette edition and
 printed page with either the complete title or identifying details in the
 Wallex text. Thirty-three match by title and 76 by text. The inventory records
-the exact Wallex lookup key for each. The 627 unmatched entries include 316
-royal decrees, 286 federal ministerial decrees, 24 Walloon orders and one
+the exact Wallex lookup key for each. The 626 unmatched entries include 316
+royal decrees, 285 federal ministerial decrees, 24 Walloon orders and one
 Walloon ministerial order.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
 [Wallex scope](https://wallex.wallonie.be/home/que-contient-wallex.html)
@@ -980,6 +980,14 @@ Arts of La Cambre at the third level of higher art education. The La Cambre
 record is a Gazette notice.
 [Autonomous port of Liège](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1980/06/18/31650.pdf#page=1) ·
 [La Cambre classification](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1980/06/18/31313.pdf#page=1)
+
+The 7 October 1980 Gazette prints the special prescriptions for operations
+involving explosives in the port of Zeebrugge, annexed to the order of the
+head of the explosives service of 23 September 1980 made under article 72 of
+the royal decree of 23 September 1958 on the general explosives regulation.
+They limit the quantities admitted at each quay and fix the mooring conditions
+for ships. The set is indexed as a publication summary without article headings.
+[Zeebrugge explosives prescriptions](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1980/10/07/33156.pdf#page=1)
 
 A further 30 Chrono entries were checked against original Gazette pages. Six
 signed orders supply 23 article headings and summaries. Sixteen records have
@@ -1273,7 +1281,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,226 rows, including 41,365 ruling records. Its semantic
+The local index has 434,227 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
@@ -1283,8 +1291,8 @@ judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
 
-The legislation and reviewed Gazette notice vectors cover 49,074 distinct
-passages from 5,000 indexed records, including 2,832 Wallex versions. An English
+The legislation and reviewed Gazette notice vectors cover 49,075 distinct
+passages from 5,001 indexed records, including 2,832 Wallex versions. An English
 semantic query about inland-vessel seaworthiness certificates ranked the 1991
 licence notice first among French Chrono notices and returned the certificate
 requirement. [Inland navigation licence notice](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/11/09/5048.pdf#page=1)
