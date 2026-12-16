@@ -1109,13 +1109,22 @@ def d200182112046637986 : Doc := ⟨200182112046637986, 0, "Royal decree", "1979
 def d200182112046643241 : Doc := ⟨200182112046643241, 0, "Gazette notice", "1977-01-11", false, false, false,
   .leaf⟩
 
+def d200182112046678089 : Doc := ⟨200182112046678089, 0, "Royal decree", "1977-01-26", true, false, false,
+  .leaf⟩
+
 def d200182112046680795 : Doc := ⟨200182112046680795, 0, "Gazette notice", "1977-03-01", false, false, false,
   .leaf⟩
 
 def d200182112046681983 : Doc := ⟨200182112046681983, 0, "Royal decree", "1977-03-07", true, false, false,
   .leaf⟩
 
+def d200182112046682123 : Doc := ⟨200182112046682123, 0, "Royal decree", "1977-03-16", true, false, false,
+  .leaf⟩
+
 def d200182112046682192 : Doc := ⟨200182112046682192, 0, "Gazette notice", "1977-03-20", false, false, false,
+  .leaf⟩
+
+def d200182112046682193 : Doc := ⟨200182112046682193, 0, "Royal decree", "1977-03-21", true, false, false,
   .leaf⟩
 
 def d200182112046683344 : Doc := ⟨200182112046683344, 0, "Royal decree", "1977-04-01", true, false, false,
@@ -1251,6 +1260,9 @@ def d200182112046779148 : Doc := ⟨200182112046779148, 0, "Gazette notice", "19
   .leaf⟩
 
 def d200182112046779323 : Doc := ⟨200182112046779323, 0, "Royal decree", "1976-10-21", true, false, false,
+  .leaf⟩
+
+def d200182112046783035 : Doc := ⟨200182112046783035, 0, "Royal decree", "1976-12-06", true, false, false,
   .leaf⟩
 
 def d200182112046783103 : Doc := ⟨200182112046783103, 0, "Federal ministerial decree", "1976-12-10", true, false, false,
@@ -1415,11 +1427,17 @@ def d200182112053587286 : Doc := ⟨200182112053587286, 0, "Gazette notice", "19
 def d200182112053587289 : Doc := ⟨200182112053587289, 0, "Gazette notice", "1978-02-14", false, false, false,
   .leaf⟩
 
+def d200182112054892145 : Doc := ⟨200182112054892145, 0, "Federal ministerial decree", "1977-02-28", true, false, false,
+  .leaf⟩
+
 def d200182112054895961 : Doc := ⟨200182112054895961, 0, "Gazette notice", "1977-04-04", false, false, false,
   .leaf⟩
 
 def d200182112054896172 : Doc := ⟨200182112054896172, 0, "Federal ministerial decree", "1977-04-14", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
+
+def d200182112054937571 : Doc := ⟨200182112054937571, 0, "Federal ministerial decree", "1977-05-13", true, false, false,
+  .leaf⟩
 
 def d200182112054939016 : Doc := ⟨200182112054939016, 0, "Federal ministerial decree", "1977-06-02", true, false, false,
   .leaf⟩
