@@ -728,7 +728,7 @@ The historical inventory compares 23,873 entries from 216 available Chrono
 adoption months before 1994. The archive matches 17,608 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,618 entries with an archive locator
-and no confirmed title match. Another 229 have no verified match or recovered
+and no confirmed title match. Another 208 have no verified match or recovered
 Gazette publication. The catalogue lacks an adoption date, published edition
 or printed page for 469 entries.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
@@ -750,8 +750,8 @@ A locator comparison with Wallex identified 109 additional Chrono entries in
 the existing search index. Each pairs the adoption date, Gazette edition and
 printed page with either the complete title or identifying details in the
 Wallex text. Thirty-three match by title and 76 by text. The inventory records
-the exact Wallex lookup key for each. The 229 unmatched entries include 106
-royal decrees, 107 federal ministerial decrees and 16 Walloon orders.
+the exact Wallex lookup key for each. The 208 unmatched entries include 97
+royal decrees, 95 federal ministerial decrees and 16 Walloon orders.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
 [Wallex scope](https://wallex.wallonie.be/home/que-contient-wallex.html)
 
@@ -1297,6 +1297,21 @@ African cadre pensions and military pension nominations.
 [Maritime teaching titles](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1978/02/04/34998.pdf#page=1) ·
 [Public warehouse regulation](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1978/05/25/79285.pdf#page=1)
 
+Fifteen further entries were imported after page verification: the Marine
+Administration uniform allowance, the teaching pay commission, the slum
+clearance measures, two Insurance Control Office regulations, the road fund
+consultation body, the telegraph staff framework amendment, the
+Diksmuide-Torhout sector plan, two ministry rule amendments, the customs
+office opening hours, the Flemish Interuniversity Council rules, the education
+public-procurement delegations, the military welfare office chairman's statute,
+the maritime uniform allowance and the Port des Ardennes state land limits.
+Five other entries were recorded as `source-pdf-conflict` because their card
+pages print nominations, travel expenses or a ship-measurement convention, and
+one was recorded as `source-pdf-missing` because the card's document link
+returns an HTTP 404 page.
+[Diksmuide-Torhout sector plan](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1979/03/29/31001.pdf#page=1) ·
+[Slum clearance measures](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1978/12/16/78009.pdf#page=1)
+
 A further 30 Chrono entries were checked against original Gazette pages. Six
 signed orders supply 23 article headings and summaries. Sixteen records have
 searchable Gazette notices, including an excerpt on inland-vessel licence
@@ -1589,7 +1604,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,356 rows, including 41,365 ruling records. Its semantic
+The local index has 434,371 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
@@ -1599,8 +1614,8 @@ judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
 
-The legislation and reviewed Gazette notice vectors cover 49,204 distinct
-passages from 5,130 indexed records, including 2,832 Wallex versions. An English
+The legislation and reviewed Gazette notice vectors cover 49,219 distinct
+passages from 5,145 indexed records, including 2,832 Wallex versions. An English
 semantic query about inland-vessel seaworthiness certificates ranked the 1991
 licence notice first among French Chrono notices and returned the certificate
 requirement. [Inland navigation licence notice](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/11/09/5048.pdf#page=1)
