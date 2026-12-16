@@ -728,7 +728,7 @@ The historical inventory compares 23,873 entries from 216 available Chrono
 adoption months before 1994. The archive matches 17,608 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,618 entries with an archive locator
-and no confirmed title match. Another 654 have no verified match or recovered
+and no confirmed title match. Another 652 have no verified match or recovered
 Gazette publication. The catalogue lacks an adoption date, published edition
 or printed page for 469 entries.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
@@ -750,7 +750,7 @@ A locator comparison with Wallex identified 109 additional Chrono entries in
 the existing search index. Each pairs the adoption date, Gazette edition and
 printed page with either the complete title or identifying details in the
 Wallex text. Thirty-three match by title and 76 by text. The inventory records
-the exact Wallex lookup key for each. The 654 unmatched entries include 324
+the exact Wallex lookup key for each. The 652 unmatched entries include 322
 royal decrees, 305 federal ministerial decrees, 24 Walloon orders and one
 Walloon ministerial order.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
@@ -894,6 +894,12 @@ allowance for deck officers commanding ships together with supplementary pay,
 and the allowance for exercising higher functions. Each is indexed as a Gazette
 notice under its Chrono identifier.
 [Maritime pilot allowance notices](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1975/05/30/91434.pdf#page=1)
+
+The 23 June 1977 Gazette prints two further maritime allocation notices: the
+allowance for certain foremen maintaining the ships of the Régie des Transports
+maritimes, and the night-work allowance for staff of the Administration des
+Transports. Each is indexed as a Gazette notice under its Chrono identifier.
+[Maritime allocation notices](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/06/23/33961.pdf#page=1)
 
 A further 30 Chrono entries were checked against original Gazette pages. Six
 signed orders supply 23 article headings and summaries. Sixteen records have
@@ -1187,7 +1193,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,199 rows, including 41,365 ruling records. Its semantic
+The local index has 434,201 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
@@ -1197,8 +1203,8 @@ judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
 
-The legislation and reviewed Gazette notice vectors cover 49,048 distinct
-passages from 4,973 indexed records, including 2,832 Wallex versions. An English
+The legislation and reviewed Gazette notice vectors cover 49,050 distinct
+passages from 4,975 indexed records, including 2,832 Wallex versions. An English
 semantic query about inland-vessel seaworthiness certificates ranked the 1991
 licence notice first among French Chrono notices and returned the certificate
 requirement. [Inland navigation licence notice](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/11/09/5048.pdf#page=1)

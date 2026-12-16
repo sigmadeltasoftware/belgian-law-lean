@@ -965,6 +965,12 @@ def d200182112046496619 : Doc := ⟨200182112046496619, 0, "Gazette notice", "19
 def d200182112046587553 : Doc := ⟨200182112046587553, 0, "Gazette notice", "1980-06-02", true, false, false,
   .leaf⟩
 
+def d200182112046643241 : Doc := ⟨200182112046643241, 0, "Gazette notice", "1977-01-11", false, false, false,
+  .leaf⟩
+
+def d200182112046682192 : Doc := ⟨200182112046682192, 0, "Gazette notice", "1977-03-20", false, false, false,
+  .leaf⟩
+
 def d200182112046685975 : Doc := ⟨200182112046685975, 0, "Gazette notice", "1976-04-26", false, false, false,
   .leaf⟩
 

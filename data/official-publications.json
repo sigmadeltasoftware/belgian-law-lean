@@ -17862,5 +17862,39 @@
     "language": "fr",
     "summary": true,
     "body": "Le montant de l'allocation pour l'exercice de fonctions supérieures allouée au personnel navigant de la Régie des Transports maritimes est fixé par l'arrêté royal du 11 avril 1975, entrant en vigueur le 1er novembre 1971."
+  },
+  {
+    "identifier": "REFLEX33961",
+    "date": "1977-01-11",
+    "kind": "Gazette notice",
+    "authority": "Régie des transports maritimes",
+    "title": "Arrêté royal du 11 janvier 1977 - Régie des Transport maritimes - Allocation",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/06/23/33961.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=33961&lang=fr",
+    "catalog_sha256": "f08ed546bce3c9d3225701f98dff24a01bc8b582bfa01ce44b612d96f1bd097b",
+    "gazette_sha256": "f1eda0894691f570cc365b764944250becd6af5e6eeef08caef614a2dae6cf43",
+    "gazette_date": "1977-06-23",
+    "gazette_page": 8330,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Un arrêté royal du 11 janvier 1977, produisant ses effets au 1er janvier 1975, fixe le montant de l'allocation allouée à certains chefs de brigade pour l'entretien des navires de la Régie des Transports maritimes."
+  },
+  {
+    "identifier": "REFLEX34380",
+    "date": "1977-03-20",
+    "kind": "Gazette notice",
+    "authority": "Administration des Transports",
+    "title": "Arrêté ministériel du 20 mars 1977 - Administration des Transports - Allocation",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/06/23/34380.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=34380&lang=fr",
+    "catalog_sha256": "abba79712daa7c13618c0ad08979d28e3edda23ba4522a359682470d8ac42cb1",
+    "gazette_sha256": "7594b2347ad8439b87c846216e620f5170925f5dee4c1dd08a9f8da654af77b1",
+    "gazette_date": "1977-06-23",
+    "gazette_page": 8330,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Par arrêté ministériel du 20 mars 1977, qui produit ses effets le 1er janvier 1975, une allocation pour prestations nocturnes est accordée aux agents de l'Administration des Transports."
   }
 ]
