@@ -728,7 +728,7 @@ The historical inventory compares 23,873 entries from 216 available Chrono
 adoption months before 1994. The archive matches 17,608 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,618 entries with an archive locator
-and no confirmed title match. Another 521 have no verified match or recovered
+and no confirmed title match. Another 509 have no verified match or recovered
 Gazette publication. The catalogue lacks an adoption date, published edition
 or printed page for 469 entries.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
@@ -750,8 +750,8 @@ A locator comparison with Wallex identified 109 additional Chrono entries in
 the existing search index. Each pairs the adoption date, Gazette edition and
 printed page with either the complete title or identifying details in the
 Wallex text. Thirty-three match by title and 76 by text. The inventory records
-the exact Wallex lookup key for each. The 521 unmatched entries include 250
-royal decrees, 246 federal ministerial decrees, 24 Walloon orders and one
+the exact Wallex lookup key for each. The 509 unmatched entries include 241
+royal decrees, 243 federal ministerial decrees, 24 Walloon orders and one
 Walloon ministerial order.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
 [Wallex scope](https://wallex.wallonie.be/home/que-contient-wallex.html)
@@ -1082,6 +1082,12 @@ Turnhout sector plan. Eight other 1977 entries were recorded as
 committee replacements, national orders or consular appointments.
 [Artists' resale right](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/10/12/34687.pdf#page=1) ·
 [Turnhout sector plan](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/10/22/34968.pdf#page=1)
+
+Twelve 1978 entries were checked against their card pages and all twelve were
+recorded as `source-pdf-conflict`: the pages print VAT sums, national orders,
+committee lists, public sales, consular notices or other acts rather than the
+described decrees. None could be imported from the card PDF.
+[1978 page 3078](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1978/03/18/35202.pdf#page=1)
 
 A further 30 Chrono entries were checked against original Gazette pages. Six
 signed orders supply 23 article headings and summaries. Sixteen records have
