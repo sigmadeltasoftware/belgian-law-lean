@@ -17998,5 +17998,39 @@
     "language": "fr",
     "summary": true,
     "body": "Délègue au directeur général et au directeur d'administration de la Direction générale de l'enseignement spécial, de l'enseignement par correspondance et de l'enseignement de promotion sociale le remboursement des frais de transport individuels résultant de l'application de l'article 11, § 1er, de l'arrêté royal du 7 février 1974."
+  },
+  {
+    "identifier": "REFLEX29019",
+    "date": "1982-06-25",
+    "kind": "Royal decree",
+    "authority": "Ministère des Finances",
+    "title": "Arrêté royal du 25 juin 1982 fixant les cadres linguistiques de la Loterie nationale",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1982/11/10_1.pdf#page=107",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=29019&lang=fr",
+    "catalog_sha256": "780e903a20450ae6a65a5c9c1ff223b64b2e53a2d38872a70d5a98b7b4fc866f",
+    "gazette_sha256": "9a77d1e653489b605506196ab76b85d8530b1b42139a33fafd69955dd3df9d3c",
+    "gazette_date": "1982-11-10",
+    "gazette_page": 13211,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Fixe les grades linguistiques du personnel de la Loterie nationale pour l'application de l'article 43 des lois sur l'emploi des langues en matière administrative coordonnées le 18 juillet 1966. Le décret répartit les grades de la hiérarchie entre les cadres néerlandais, français et bilingue."
+  },
+  {
+    "identifier": "REFLEX29291",
+    "date": "1982-10-20",
+    "kind": "Royal decree",
+    "authority": "Ministère des Finances",
+    "title": "Arrêté royal du 20 octobre 1982 fixant les cadres linguistiques de la Loterie nationale",
+    "url": "https://www.ejustice.just.fgov.be/mopdf/1982/11/10_1.pdf#page=108",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=29291&lang=fr",
+    "catalog_sha256": "4630b60d52b5098bd6024c2f59043bf78aa4481b0fe63caea3722fb1145c37a8",
+    "gazette_sha256": "9a77d1e653489b605506196ab76b85d8530b1b42139a33fafd69955dd3df9d3c",
+    "gazette_date": "1982-11-10",
+    "gazette_page": 13212,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Fixe les cadres linguistiques de la Loterie nationale. Le décret détermine, pour chaque grade de la hiérarchie, le nombre d'emplois réservés aux cadres néerlandais, français et bilingue, ainsi qu'au personnel engagé sous contrat."
   }
 ]
