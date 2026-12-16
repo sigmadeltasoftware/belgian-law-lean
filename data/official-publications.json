@@ -19786,5 +19786,22 @@
     "language": "fr",
     "summary": true,
     "body": "Par arrêté ministériel du 13 février 1990, le barème des délégués-ouvriers à l'inspection des minières et des carrières est fixé."
+  },
+  {
+    "identifier": "REFLEX12011",
+    "date": "1991-07-17",
+    "kind": "Federal ministerial decree",
+    "authority": "Ministère des Affaires économiques",
+    "title": "Arrêté ministériel du 17 juillet 1991 - Règlement général sur les installations électriques",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/10/10/12011.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=12011&lang=fr",
+    "catalog_sha256": "81f8fbf4e88291d53332756102e899ddb9df998e52ed93c5f4c36482b8c5bc35",
+    "gazette_sha256": "44dd485c78dc274b999a444c167aefe034bded88c4928ae586ec570bc3a6cf08",
+    "gazette_date": "1991-10-10",
+    "gazette_page": 22444,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Par arrêté ministériel du 17 juillet 1991, pris en application de l'article 155.04.g du Règlement général sur les installations électriques, les méthodes de calcul des éléments constitutifs des pylônes métalliques en treillis des lignes à haute tension de 2e catégorie sont fixées."
   }
 ]
