@@ -18083,5 +18083,42 @@
     "language": "fr",
     "summary": true,
     "body": "Un arrêté ministériel du 9 mai 1977, produisant ses effets le 1er janvier 1975, modifie l'arrêté ministériel du 4 août 1955, pris en exécution de l'arrêté royal du 3 août 1955 déterminant les conditions de travail et le régime des rétributions du personnel spécial de pilotage de l'Administration de la Marine et de la Navigation intérieure."
+  },
+  {
+    "identifier": "REFLEX80564",
+    "date": "1977-04-14",
+    "kind": "Federal ministerial decree",
+    "authority": "Ministère des Communications",
+    "title": "Arrêté ministériel du 14 avril 1977 modifiant l'arrêté ministériel du 12 janvier 1970 portant réglementation du service postal",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/05/12/80564.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=80564&lang=fr",
+    "catalog_sha256": "10988c2b3cce803b525b586b98c3ccbac446ffcc6c237c686dbb72a30168c35f",
+    "gazette_sha256": "a2fdeff47a739dfe80f66a69e605728def84667287f1a20eb1abb0b9ec558bb9",
+    "gazette_date": "1977-05-12",
+    "gazette_page": 6483,
+    "articles": [
+      "1",
+      "2"
+    ],
+    "language": "fr",
+    "summary": true,
+    "body": "Art. 1. Remplace l'article 19, alinéa 4, de l'arrêté ministériel du 12 janvier 1970 portant réglementation du service postal par une disposition exigeant, pour les machines à affranchir du type à prépaiement décrit à l'article 16, une provision suffisante pour couvrir le montant mensuel moyen des affranchissements calculé sur la consommation des six derniers mois, établie par sommes rondes de 1 000 F et non productive d'intérêts.\nArt. 2. Remplace l'article 27 du même arrêté ministériel par une nouvelle disposition."
+  },
+  {
+    "identifier": "REFLEX34440",
+    "date": "1977-04-01",
+    "kind": "Royal decree",
+    "authority": "Ministère de la Culture française",
+    "title": "Arrêté royal du 1er avril 1977 fixant la situation des crédits reportés de l'année 1975 du budget des Affaires culturelles de la Communauté culturelle française. - Secteur Communications (dépenses de capital)",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/05/12/34440.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=34440&lang=fr",
+    "catalog_sha256": "f10facadf4f453c989cd3a18f70fec217082eeb7fcf62578c217df5c2d35ef16",
+    "gazette_sha256": "ba433a086af8077fa644f4379afdf1bca652b888764b49a10aeb192245c7a84b",
+    "gazette_date": "1977-05-12",
+    "gazette_page": 6484,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Fixe la situation des crédits reportés de l'année 1975 du budget des Affaires culturelles. Le décret détermine les crédits d'engagement et d'ordonnancement disponibles au 31 décembre 1975 et les reporte conformément au tableau annexé."
   }
 ]
