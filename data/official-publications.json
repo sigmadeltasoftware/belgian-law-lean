@@ -18290,5 +18290,39 @@
     "language": "fr",
     "summary": true,
     "body": "Détermine les formules types prévues par l'arrêté royal du 27 juillet 1979 fixant le statut des membres du personnel technique des centres psycho-médico-sociaux de l'Etat, des centres psycho-médico-sociaux spécialisés de l'Etat, des centres de formation de l'Etat et des services d'inspection chargés de la surveillance de ces centres, ainsi que les rapports d'inspection des membres stagiaires et définitifs du personnel technique."
+  },
+  {
+    "identifier": "REFLEX31650",
+    "date": "1980-05-16",
+    "kind": "Royal decree",
+    "authority": "Ministère des Travaux publics",
+    "title": "Arrêté royal du 16 mai 1980 - Port autonome de Liège - Communes faisant partie de la région liégeoise",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1980/06/18/31650.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=31650&lang=fr",
+    "catalog_sha256": "a430a01f1346798e0f2746528762ab6cf3b7b9ab0b7ca7cd3011b8f6c5d57994",
+    "gazette_sha256": "3440995dee696b2b7e083c5a53dc0918e4255f8df551025d14f5fe46ab03c28f",
+    "gazette_date": "1980-06-18",
+    "gazette_page": 7471,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Fixe, par arrêté royal du 16 mai 1980, la liste des communes qui font partie du Port autonome de Liège au sens de la loi du 12 mai 1965 sur l'organisation des ports autonomes."
+  },
+  {
+    "identifier": "REFLEX31313",
+    "date": "1980-04-04",
+    "kind": "Gazette notice",
+    "authority": "Ministère de la Communauté française",
+    "title": "Arrêté royal du 4 avril 1980 - Ecole nationale supérieure des arts visuels de La Cambre - Classement",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1980/06/18/31313.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=31313&lang=fr",
+    "catalog_sha256": "4093fb48e1d376d79830ae91a7c894a039f4fbe447d9fb6107acfa2b465e8c74",
+    "gazette_sha256": "b8d6875bb3e9ddd36fc206fde405cc692de7753d5acd8a5d460d83ec8fccc6b7",
+    "gazette_date": "1980-06-18",
+    "gazette_page": 7492,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Par arrêté royal du 4 avril 1980, l'enseignement dispensé à l'Ecole nationale supérieure des arts plastiques et visuels de l'Etat de La Cambre est classé au 3e degré de l'enseignement artistique supérieur."
   }
 ]
