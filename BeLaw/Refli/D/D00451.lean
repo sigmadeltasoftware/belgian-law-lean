@@ -1502,6 +1502,9 @@ def d200182112046643241 : Doc := ⟨200182112046643241, 0, "Gazette notice", "19
 def d200182112046678089 : Doc := ⟨200182112046678089, 0, "Royal decree", "1977-01-26", true, false, false,
   .leaf⟩
 
+def d200182112046679642 : Doc := ⟨200182112046679642, 0, "Federal ministerial decree", "1977-02-22", true, false, false,
+  .leaf⟩
+
 def d200182112046680795 : Doc := ⟨200182112046680795, 0, "Gazette notice", "1977-03-01", false, false, false,
   .leaf⟩
 
@@ -1556,13 +1559,25 @@ def d200182112046686087 : Doc := ⟨200182112046686087, 0, "Royal decree", "1977
 def d200182112046687166 : Doc := ⟨200182112046687166, 0, "Royal decree", "1977-06-01", true, false, false,
   .leaf⟩
 
+def d200182112046687342 : Doc := ⟨200182112046687342, 0, "Royal decree", "1977-06-03", true, false, false,
+  .leaf⟩
+
+def d200182112046688714 : Doc := ⟨200182112046688714, 0, "Royal decree", "1977-08-29", true, false, false,
+  .leaf⟩
+
 def d200182112046689904 : Doc := ⟨200182112046689904, 0, "Royal decree", "1977-09-30", true, false, false,
   .leaf⟩
 
 def d200182112046689973 : Doc := ⟨200182112046689973, 0, "Federal ministerial decree", "1976-05-25", true, false, false,
   .leaf⟩
 
+def d200182112046689974 : Doc := ⟨200182112046689974, 0, "Royal decree", "1977-11-04", true, false, false,
+  .leaf⟩
+
 def d200182112046690012 : Doc := ⟨200182112046690012, 0, "Royal decree", "1977-11-07", true, false, false,
+  .leaf⟩
+
+def d200182112046726298 : Doc := ⟨200182112046726298, 0, "Royal decree", "1977-12-12", true, false, false,
   .leaf⟩
 
 def d200182112046727517 : Doc := ⟨200182112046727517, 0, "Royal decree", "1975-01-06", true, false, false,
@@ -1686,21 +1701,6 @@ def d200182112048175113 : Doc := ⟨200182112048175113, 0, "Royal decree", "1971
   .leaf⟩
 
 def d200182112048221696 : Doc := ⟨200182112048221696, 0, "Gazette notice", "1970-06-08", true, false, false,
-  .leaf⟩
-
-def d200182112048221844 : Doc := ⟨200182112048221844, 0, "Royal decree", "1970-06-23", true, false, false,
-  .leaf⟩
-
-def d200182112048274912 : Doc := ⟨200182112048274912, 0, "Gazette notice", "1969-12-22", false, false, false,
-  .leaf⟩
-
-def d200182112048322681 : Doc := ⟨200182112048322681, 0, "Gazette notice", "1967-10-02", false, false, false,
-  .leaf⟩
-
-def d200182112048322823 : Doc := ⟨200182112048322823, 0, "Gazette notice", "1967-10-17", false, false, false,
-  .leaf⟩
-
-def d200182112048322970 : Doc := ⟨200182112048322970, 0, "Gazette notice", "1967-10-27", true, false, false,
   .leaf⟩
 
 end BeLaw.Refli.D
