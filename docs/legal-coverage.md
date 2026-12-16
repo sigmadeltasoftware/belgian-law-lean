@@ -728,7 +728,7 @@ The historical inventory compares 23,873 entries from 216 available Chrono
 adoption months before 1994. The archive matches 17,608 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,618 entries with an archive locator
-and no confirmed title match. Another 665 have no verified match or recovered
+and no confirmed title match. Another 663 have no verified match or recovered
 Gazette publication. The catalogue lacks an adoption date, published edition
 or printed page for 469 entries.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
@@ -750,7 +750,7 @@ A locator comparison with Wallex identified 109 additional Chrono entries in
 the existing search index. Each pairs the adoption date, Gazette edition and
 printed page with either the complete title or identifying details in the
 Wallex text. Thirty-three match by title and 76 by text. The inventory records
-the exact Wallex lookup key for each. The 665 unmatched entries include 335
+the exact Wallex lookup key for each. The 663 unmatched entries include 333
 royal decrees, 305 federal ministerial decrees, 24 Walloon orders and one
 Walloon ministerial order.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
@@ -865,6 +865,14 @@ The 23 November 1976 Gazette prints two notices provisionally approving the
 Bertrix-Libramont-Neufchâteau and Mons-Borinage sector plans. Each is indexed
 as a Gazette notice under its Chrono identifier.
 [Sector plan notices](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1976/11/23/36615.pdf#page=1)
+
+The 10 November 1982 Gazette prints a notice summarizing two royal decrees of
+16 July and 29 October 1982 on the administrative and pecuniary situation of
+the National Lottery's management. The notice fixes the salaries of the
+director general, deputy director general, inspectors general and first
+counsellors, with effect from 3 October 1980. Both decrees are indexed as
+Gazette notices under their Chrono identifiers.
+[National Lottery management notices](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1982/11/10/66833.pdf#page=1)
 
 A further 30 Chrono entries were checked against original Gazette pages. Six
 signed orders supply 23 article headings and summaries. Sixteen records have
@@ -1158,7 +1166,7 @@ own Wallex record.
 | Belgian court decisions summarized by Unia | 1,515 | 1,515 |
 | Belgian labour-court decisions summarized by Terra Laboris | 8,927 | 8,927 |
 
-The local index has 434,188 rows, including 41,365 ruling records. Its semantic
+The local index has 434,190 rows, including 41,365 ruling records. Its semantic
 index uses 127,340 distinct overlapping passages from 39,655 rulings with searchable body text.
 Each passage comes from the decision text, summary or abstract available for that record.
 An English semantic query about when waste-transport obligations begin returned
@@ -1168,8 +1176,8 @@ judgment 241141 second with a passage on acoustic power and wind speed.
 [Waste transport ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241274_pdf.pdf) ·
 [Wind turbine ruling](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/241141.pdf)
 
-The legislation and reviewed Gazette notice vectors cover 49,037 distinct
-passages from 4,962 indexed records, including 2,832 Wallex versions. An English
+The legislation and reviewed Gazette notice vectors cover 49,039 distinct
+passages from 4,964 indexed records, including 2,832 Wallex versions. An English
 semantic query about inland-vessel seaworthiness certificates ranked the 1991
 licence notice first among French Chrono notices and returned the certificate
 requirement. [Inland navigation licence notice](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1991/11/09/5048.pdf#page=1)
