@@ -725,7 +725,7 @@ summaries of their signed provisions.
 [German-speaking Community budget decree](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1989/04/26/18952.pdf#page=1)
 
 The historical inventory compares 23,873 entries from 216 available Chrono
-adoption months before 1994. The archive matches 19,604 entries by title,
+adoption months before 1994. The archive matches 19,639 entries by title,
 adoption date, Gazette edition and page; 1,996 of these title matches were
 added by comparing each Chrono title with the archived Dutch and French titles
 of the single record at the same adoption date, edition and page, including
@@ -737,8 +737,8 @@ NUMAC and date for another 85. Of the 701 entries that began unmatched, 395
 are imported, 279 are `source-pdf-conflict` and 27 are `source-pdf-missing`.
 739 entries keep an archive locator without a title match, 450 keep an
 incomplete catalogue locator (442 have archive records on the adoption date
-with a different title and 8 have none), and 35 keep two candidate identifiers
-whose titles are identical duplicates. Every kept exception records the
+with a different title and 8 have none), The 35 entries whose page prints two acts with the same title are linked to
+both identifiers with their case numbers. Every kept exception records the
 compared candidates and scores in its evidence field.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
 matches and 50 entries for which the archive has no matching locator.
@@ -1750,7 +1750,7 @@ Grouped notices share one publication; the inventory counts the publication
 once and links each described act to it. The historical Chrono queue covers
 23,873 entries from 216 adoption months before 1994 and cannot establish the
 national total; its kept exceptions are 739 locator-only entries whose archived
-title differs, 450 incomplete locators and 35 duplicate-identity entries.
+title differs and 450 incomplete locators.
 
 ## Local legislation and ruling search
 
