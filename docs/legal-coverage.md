@@ -728,7 +728,7 @@ The historical inventory compares 23,873 entries from 216 available Chrono
 adoption months before 1994. The archive matches 17,608 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,618 entries with an archive locator
-and no confirmed title match. Another 626 have no verified match or recovered
+and no confirmed title match. Another 623 have no verified match or recovered
 Gazette publication. The catalogue lacks an adoption date, published edition
 or printed page for 469 entries.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
@@ -750,8 +750,8 @@ A locator comparison with Wallex identified 109 additional Chrono entries in
 the existing search index. Each pairs the adoption date, Gazette edition and
 printed page with either the complete title or identifying details in the
 Wallex text. Thirty-three match by title and 76 by text. The inventory records
-the exact Wallex lookup key for each. The 626 unmatched entries include 316
-royal decrees, 285 federal ministerial decrees, 24 Walloon orders and one
+the exact Wallex lookup key for each. The 623 unmatched entries include 316
+royal decrees, 282 federal ministerial decrees, 24 Walloon orders and one
 Walloon ministerial order.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
 [Wallex scope](https://wallex.wallonie.be/home/que-contient-wallex.html)
@@ -988,6 +988,15 @@ the royal decree of 23 September 1958 on the general explosives regulation.
 They limit the quantities admitted at each quay and fix the mooring conditions
 for ships. The set is indexed as a publication summary without article headings.
 [Zeebrugge explosives prescriptions](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1980/10/07/33156.pdf#page=1)
+
+Three entries dated 6 January 1981 and 5 January 1981 have Council of State
+pages that do not contain the acts their cards describe: page 1955 prints
+university nominations rather than the two ministerial decrees, and page 1957
+prints private-militia authorisations rather than the coefficient decree. They
+are recorded as `source-pdf-conflict` with the card and page checksums, outside
+the imported corpus.
+[1981 page 1955](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1981/02/20/84546.pdf#page=1) ·
+[1981 page 1957](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1981/02/20/67215.pdf#page=1)
 
 A further 30 Chrono entries were checked against original Gazette pages. Six
 signed orders supply 23 article headings and summaries. Sixteen records have
