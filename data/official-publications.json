@@ -17641,5 +17641,39 @@
     "language": "fr",
     "summary": true,
     "body": "Article unique. Le jury de recrutement et de promotion du Service national des Fouilles est composé du directeur du Service national des Fouilles ou son remplaçant, des deux directeurs d'administration de l'Administration des affaires communautaires et des établissements scientifiques de l'Etat, de membres externes nommés du 1er avril 1987 au 31 mars 1991 et du chef du service concerné."
+  },
+  {
+    "identifier": "REFLEX36615",
+    "date": "1976-10-15",
+    "kind": "Gazette notice",
+    "authority": "Ministère de l'Aménagement du territoire",
+    "title": "Arrêté ministériel du 15 octobre 1976 arrêtant provisoirement le plan de secteur Bertrix-Libramont-Neufchâteau",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1976/11/23/36615.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=36615&lang=fr",
+    "catalog_sha256": "adfec67fb6195b5b9b95edf3b0e5b649a61690794b7bf68d6888f4ca1455da13",
+    "gazette_sha256": "ebaffc586dc402d6cb641456751de06eda3a14cf60a816c6aa2f19d35350bf24",
+    "gazette_date": "1976-11-23",
+    "gazette_page": 14853,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Par arrêté ministériel du 15 octobre 1976, le projet de plan de secteur de Bertrix-Libramont-Neufchâteau est provisoirement approuvé."
+  },
+  {
+    "identifier": "REFLEX36618",
+    "date": "1976-10-15",
+    "kind": "Gazette notice",
+    "authority": "Ministère de l'Aménagement du territoire",
+    "title": "Arrêté ministériel du 15 octobre 1976 concernant le projet provisoire plan de secteur Mons-Borinage",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1976/11/23/36618.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=36618&lang=fr",
+    "catalog_sha256": "c4c638e140e59fc8d405e4dab9f85693611052aef94b344273bd5d60c6923b44",
+    "gazette_sha256": "9151fe7bb3b51f83a760a203efc21375ef5a2979c808eabe7a5b085fb442c8c2",
+    "gazette_date": "1976-11-23",
+    "gazette_page": 14853,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Par arrêté ministériel du 15 octobre 1976, le projet de plan de secteur de Mons-Borinage est provisoirement approuvé."
   }
 ]
