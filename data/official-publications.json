@@ -17603,5 +17603,43 @@
     "language": "fr",
     "summary": true,
     "body": "Par arrêté ministériel du 23 février 1981 modifiant l'arrêté ministériel du 4 août 1955, pris en exécution de l'arrêté royal du 3 août 1955 déterminant les conditions de travail et le régime de rétribution du personnel spécial de pilotage de l'Administration de la Marine et de la Navigation intérieure, les conditions de travail sont modifiées, avec effet respectivement au 1er octobre 1979 et au 1er janvier 1980."
+  },
+  {
+    "identifier": "REFLEX21100",
+    "date": "1987-03-04",
+    "kind": "Federal ministerial decree",
+    "authority": "Ministère de l'Education nationale",
+    "title": "Arrêté ministériel du 4 mars 1987 fixant la composition du jury de recrutement et de promotion des Musées royaux d'Art et d'Histoire",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/07/02/21100.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=21100&lang=fr",
+    "catalog_sha256": "4853327876b930eb0f81472ad781bcb8f63ac735105c78694927127b8fadd4f5",
+    "gazette_sha256": "813ba904620d2343d9d5dedb8490e6cef8b4edec56e2c8126b8e0fc2b7634b1f",
+    "gazette_date": "1987-07-02",
+    "gazette_page": 10314,
+    "articles": [
+      "unique"
+    ],
+    "language": "fr",
+    "summary": true,
+    "body": "Article unique. Le jury de recrutement et de promotion des Musées royaux d'Art et d'Histoire est composé du directeur des Musées ou son remplaçant, des deux directeurs d'administration de l'Administration des affaires communautaires et des établissements scientifiques de l'Etat, de membres externes nommés du 1er avril 1987 au 31 mars 1991 et du chef du service concerné."
+  },
+  {
+    "identifier": "REFLEX21101",
+    "date": "1987-03-04",
+    "kind": "Federal ministerial decree",
+    "authority": "Ministère de l'Education nationale",
+    "title": "Arrêté ministériel du 4 mars 1987 fixant la composition du jury de recrutement et de promotion du Service national des Fouilles",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1987/07/02/21101.pdf#page=2",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=21101&lang=fr",
+    "catalog_sha256": "db1d1f66b0e53ea910543d5e61c6f381dc4d7e44e99e52348666a54c57e95373",
+    "gazette_sha256": "34ce2f111b93ffdd8a32b5da0f3b50a303bedceaf1b61a231044b89dfe5ef22c",
+    "gazette_date": "1987-07-02",
+    "gazette_page": 10314,
+    "articles": [
+      "unique"
+    ],
+    "language": "fr",
+    "summary": true,
+    "body": "Article unique. Le jury de recrutement et de promotion du Service national des Fouilles est composé du directeur du Service national des Fouilles ou son remplaçant, des deux directeurs d'administration de l'Administration des affaires communautaires et des établissements scientifiques de l'Etat, de membres externes nommés du 1er avril 1987 au 31 mars 1991 et du chef du service concerné."
   }
 ]
