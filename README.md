@@ -9,7 +9,7 @@ Belgian law as Lean 4 data:
   Flemish law, with their typed relations, as they were on 2026-12-09.
 - **[Gallilex](https://gallilex.cfwb.be)**, the legislation of the French Community:
   27,765 normative texts, with their typed relations.
-- **[Lex Iterata](https://refli.be/fr/lex)**: 225,905 publication identifiers
+- **[Lex Iterata](https://refli.be/fr/lex)**: 225,908 publication identifiers
   beyond the Justel primary-legislation copy. The catalog includes federal, regional and community
   orders and decrees.
 
