@@ -18222,5 +18222,22 @@
     "language": "fr",
     "summary": true,
     "body": "Par arrêté ministériel du 6 octobre 1978 est approuvée la décision du Conseil d'administration de la Caisse générale d'Epargne et de Retraite du 12 avril 1978 fixant le statut administratif et syndical du personnel de cet organisme."
+  },
+  {
+    "identifier": "REFLEX32677",
+    "date": "1979-08-14",
+    "kind": "Gazette notice",
+    "authority": "Secrétariat d'Etat à la Région flamande",
+    "title": "Arrêté royal du 14 août 1979 - Plan de secteur Ieper-Poperinge",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1979/09/28/32677.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=32677&lang=fr",
+    "catalog_sha256": "27bdad17faa1d548636b371db6c763fe61e22acf2ba11983ae5dcd5ae17f0cc2",
+    "gazette_sha256": "4fe291d2a3446f51843eecbca732d3c14991185563c9b0854885a30ccd1a1ee2",
+    "gazette_date": "1979-09-28",
+    "gazette_page": 10877,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Par arrêté royal du 14 août 1979, le plan de secteur Ieper-Poperinge est arrêté. Le plan se compose d'un plan avec des prescriptions urbanistiques complémentaires, de cinquante-trois photoplans indiquant la situation existante de fait, de quinze cartes reproduisant la situation existante de droit et de dix-sept cartes décrivant les zones de destination."
   }
 ]
