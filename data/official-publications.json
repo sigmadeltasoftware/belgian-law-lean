@@ -18341,5 +18341,39 @@
     "language": "fr",
     "summary": true,
     "body": "Fixe les prescriptions spéciales en matière d'opérations relatives aux explosifs dans le port de Zeebrugge, annexées à l'arrêté du chef du service des explosifs du 23 septembre 1980 pris en application de l'article 72 de l'arrêté royal du 23 septembre 1958 portant le Règlement général sur les explosifs. Les prescriptions limitent les quantités d'explosifs admises par quais et fixent les conditions d'amarrage des navires."
+  },
+  {
+    "identifier": "REFLEX43953",
+    "date": "1967-10-17",
+    "kind": "Gazette notice",
+    "authority": "Administration de la Marine et de la Navigation intérieure",
+    "title": "Arrêté ministériel du 17 octobre 1967 pilotage - Indemnités",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1967/12/06/43953.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=43953&lang=fr",
+    "catalog_sha256": "7fc2aabdf548bc47ae87b452630394303200c7bd2aa9ac17959e6cca6fdd6ee2",
+    "gazette_sha256": "892ecab91bb17737992d6d6196b17c19376e87f021dacad6f6bc8d940415e6d1",
+    "gazette_date": "1967-12-06",
+    "gazette_page": 12663,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Remplace, à partir du 1er janvier 1967, les articles 3, 4 et 5 de l'arrêté ministériel du 24 avril 1953 accordant au personnel spécial du Service du Pilotage de l'Administration de la Marine et de la Navigation intérieure des indemnités pour frais de transport, de séjour et de déplacement."
+  },
+  {
+    "identifier": "REFLEX95474",
+    "date": "1969-12-01",
+    "kind": "Royal decree",
+    "authority": "Ministère des Finances",
+    "title": "Arrêté royal du 1er décembre 1969 organique de la comptabilité patrimoniale de l'Etat",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1969/12/12/95474.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=95474&lang=fr",
+    "catalog_sha256": "eeeed0a2f723504906d3c7183913d7bf07f648101b4aef9861bc1942ff5114f8",
+    "gazette_sha256": "fd19dd948047e1f7116fdacfd3f78034bc1eb149b94e3a6b2be4ecffd3d2a983",
+    "gazette_date": "1969-12-12",
+    "gazette_page": 11996,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Arrêté royal du 1er décembre 1969 organique de la comptabilité patrimoniale de l'Etat. Le décret fixe les règles permettant d'établir le bilan de l'Etat, d'enregistrer les variations du patrimoine et d'apporter les éléments indispensables à la comptabilité nationale."
   }
 ]
