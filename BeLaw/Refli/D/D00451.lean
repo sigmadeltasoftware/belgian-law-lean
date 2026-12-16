@@ -983,6 +983,9 @@ def d200182112046503097 : Doc := ⟨200182112046503097, 0, "Royal decree", "1979
 def d200182112046541975 : Doc := ⟨200182112046541975, 0, "Gazette notice", "1980-04-04", false, false, false,
   .leaf⟩
 
+def d200182112046544601 : Doc := ⟨200182112046544601, 0, "Royal decree", "1980-04-24", true, false, false,
+  .leaf⟩
+
 def d200182112046546004 : Doc := ⟨200182112046546004, 0, "Royal decree", "1980-05-16", true, false, false,
   .leaf⟩
 
@@ -1223,6 +1226,9 @@ def d200182112051907490 : Doc := ⟨200182112051907490, 0, "Royal decree", "1981
 def d200182112053216414 : Doc := ⟨200182112053216414, 0, "Royal decree", "1980-03-04", true, false, false,
   .leaf⟩
 
+def d200182112053260408 : Doc := ⟨200182112053260408, 0, "Royal decree", "1980-04-04", true, false, false,
+  .leaf⟩
+
 def d200182112053261733 : Doc := ⟨200182112053261733, 0, "Federal ministerial decree", "1980-05-25", true, false, false,
   .leaf⟩
 
@@ -1242,6 +1248,12 @@ def d200182112053307239 : Doc := ⟨200182112053307239, 0, "Gazette notice", "19
   .leaf⟩
 
 def d200182112053307240 : Doc := ⟨200182112053307240, 0, "Gazette notice", "1988-08-18", false, false, false,
+  .leaf⟩
+
+def d200182112053311019 : Doc := ⟨200182112053311019, 0, "Federal ministerial decree", "1980-08-19", true, false, false,
+  .leaf⟩
+
+def d200182112053404475 : Doc := ⟨200182112053404475, 0, "Royal decree", "1980-07-22", true, false, false,
   .leaf⟩
 
 def d200182112053452283 : Doc := ⟨200182112053452283, 0, "Wallonia government order", "1988-06-09", false, true, false,
