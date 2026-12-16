@@ -800,6 +800,9 @@ def d200182112043509516 : Doc := ⟨200182112043509516, 0, "Wallonia ministerial
 def d200182112043510596 : Doc := ⟨200182112043510596, 0, "Federal ministerial decree", "1988-01-21", true, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
+def d200182112043514806 : Doc := ⟨200182112043514806, 0, "Federal ministerial decree", "1989-04-10", true, false, false,
+  .leaf⟩
+
 def d200182112043517117 : Doc := ⟨200182112043517117, 0, "Wallonia ministerial order", "1989-06-05", false, true, false,
   .node (.node .leaf ⟨"article", "1", 1, 0, true, [], 0⟩ .leaf) ⟨"article", "2", 2, 0, true, [], 0⟩ .leaf⟩
 
