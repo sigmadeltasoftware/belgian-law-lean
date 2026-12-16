@@ -17896,5 +17896,22 @@
     "language": "fr",
     "summary": true,
     "body": "Par arrêté ministériel du 20 mars 1977, qui produit ses effets le 1er janvier 1975, une allocation pour prestations nocturnes est accordée aux agents de l'Administration des Transports."
+  },
+  {
+    "identifier": "REFLEX34257",
+    "date": "1977-03-01",
+    "kind": "Gazette notice",
+    "authority": "Administration de l'Aéronautique",
+    "title": "Arrêté ministériel du 1er mars 1977 - Administration de l'Aéronautique - Allocation de vol accordée à certains agents de l'Administration de l'Aéronautique",
+    "url": "http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1977/06/18/34257.pdf#page=1",
+    "catalog_source": "http://reflex.raadvst-consetat.be/reflex/index.reflex?docid=34257&lang=fr",
+    "catalog_sha256": "153147e58f98422d408e1305cd15eb735ac7ac0c78b81b1d7df60073b59d5f10",
+    "gazette_sha256": "6f95d8755bd5d07c217c5a79a1896682bd4bdfdb2d07418c44b4d00a5b8f32cc",
+    "gazette_date": "1977-06-18",
+    "gazette_page": 8178,
+    "articles": [],
+    "language": "fr",
+    "summary": true,
+    "body": "Par arrêté ministériel du 1er mars 1977, une allocation de vol est accordée à certains agents de l'Administration de l'Aéronautique."
   }
 ]
