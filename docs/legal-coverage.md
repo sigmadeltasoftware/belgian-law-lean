@@ -726,7 +726,7 @@ summaries of their signed provisions.
 
 The historical inventory compares 23,873 entries from 216 available Chrono
 adoption months before 1994. The archive matches 19,604 entries by title,
-adoption date, Gazette edition and page; 3,879 of these title matches were
+adoption date, Gazette edition and page; 1,996 of these title matches were
 added by comparing each Chrono title with the archived Dutch and French titles
 of the single record at the same adoption date, edition and page, including
 the bracketed new titles that Justel prepends. A further 1,883 entries share
