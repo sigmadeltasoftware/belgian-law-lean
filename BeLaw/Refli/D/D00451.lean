@@ -965,7 +965,16 @@ def d200182112046492832 : Doc := ⟨200182112046492832, 0, "Gazette notice", "19
 def d200182112046492837 : Doc := ⟨200182112046492837, 0, "Gazette notice", "1981-03-31", true, false, false,
   .leaf⟩
 
+def d200182112046495396 : Doc := ⟨200182112046495396, 0, "Federal ministerial decree", "1980-01-15", true, false, false,
+  .leaf⟩
+
+def d200182112046495424 : Doc := ⟨200182112046495424, 0, "Federal ministerial decree", "1980-01-15", true, false, false,
+  .leaf⟩
+
 def d200182112046496619 : Doc := ⟨200182112046496619, 0, "Gazette notice", "1980-01-30", true, false, false,
+  .leaf⟩
+
+def d200182112046497914 : Doc := ⟨200182112046497914, 0, "Federal ministerial decree", "1980-02-08", true, false, false,
   .leaf⟩
 
 def d200182112046547372 : Doc := ⟨200182112046547372, 0, "Federal ministerial decree", "1979-06-15", true, false, false,
