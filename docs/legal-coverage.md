@@ -728,7 +728,7 @@ The historical inventory compares 23,873 entries from 216 available Chrono
 adoption months before 1994. The archive matches 17,608 entries by title,
 adoption date, Gazette edition and page. The catalogue itself supplies a matching
 NUMAC and date for another 85. There are 4,618 entries with an archive locator
-and no confirmed title match. Another 497 have no verified match or recovered
+and no confirmed title match. Another 486 have no verified match or recovered
 Gazette publication. The catalogue lacks an adoption date, published edition
 or printed page for 469 entries.
 The 11 newly reviewed pre-1994 months added 1,116 entries, including 800 exact archive
@@ -750,8 +750,8 @@ A locator comparison with Wallex identified 109 additional Chrono entries in
 the existing search index. Each pairs the adoption date, Gazette edition and
 printed page with either the complete title or identifying details in the
 Wallex text. Thirty-three match by title and 76 by text. The inventory records
-the exact Wallex lookup key for each. The 497 unmatched entries include 232
-royal decrees, 240 federal ministerial decrees, 24 Walloon orders and one
+the exact Wallex lookup key for each. The 486 unmatched entries include 228
+royal decrees, 233 federal ministerial decrees, 24 Walloon orders and one
 Walloon ministerial order.
 [Historical inventory comparison](../results/coverage/reflex-chrono-pre-1994-inventory.csv.gz) ·
 [Wallex scope](https://wallex.wallonie.be/home/que-contient-wallex.html)
@@ -1097,6 +1097,13 @@ recorded as `source-pdf-conflict` because their card pages print judicial
 appointments, national orders, collection permits, expropriations or other acts.
 [Liège port concessions](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1978/08/11/32172.pdf#page=1) ·
 [Insurance control regulation](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1978/11/08/32924.pdf#page=1)
+
+Eleven 1979 entries were checked against their card pages and all eleven were
+recorded as `source-pdf-conflict`: the pages print provincial approvals,
+import bans, association extensions, judicial appointments, salary tables or
+other acts rather than the described decrees. None could be imported from the
+card PDF.
+[1979 page 791](http://reflex.raadvst-consetat.be/reflex/pdf/Mbbs/1979/01/20/78073.pdf#page=1)
 
 A further 30 Chrono entries were checked against original Gazette pages. Six
 signed orders supply 23 article headings and summaries. Sixteen records have
